@@ -1,2 +1,3 @@
 # abishainfs.github.io
-I NEED to write stuff down
+
+Portfolio of Abishai Choragudi. To change anything, see [AGENTS.md](AGENTS.md).

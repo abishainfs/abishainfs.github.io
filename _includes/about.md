@@ -1,0 +1,3 @@
+Abishai is an industrial designer from Hyderabad, India, and is currently investigating ideas around care+health & design at [Response_Able Futures](https://www.response-able-futures.eu/). Not long ago he was building products at [Casegoods](https://casegoods.in) - a design practice in Mumbai.
+
+Since his boyhood, he's always been looking at objects upside down; the little details of how things are made hold the most interest, rather than the surfaces meant to be seen. These experiences made him truly believe that objects crafted with love can change the world. His work is equal parts analytical and emotional, approaching design as a responsibility to create better experiences.

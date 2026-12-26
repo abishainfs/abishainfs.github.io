@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<h1 class="bar"><b>selected work</b><a href="{{ '/all/' | relative_url }}">all work</a></h1>
+{%- assign list = site.projects | where: "selected", true | sort: "order" %}
+{%- for p in list %}
+<section class="row">
+{%- if p.cover %}
+<a class="cover" href="{{ p.url | relative_url }}" data-overlay tabindex="-1" aria-hidden="true"><img src="{{ p.cover | relative_url }}" alt=""{% if forloop.index > 2 %} loading="lazy"{% endif %}></a>
+{%- else %}
+<div class="cover empty"></div>
+{%- endif %}
+<div class="text">
+<h2>{{ p.title }}</h2>
+<p>{{ p.subtitle }}</p>
+{%- if p.blurb %}
+<p class="quiet blurb">{{ p.blurb }}</p>
+{%- endif %}
+{%- if p.status == "soon" %}
+<p class="quiet blurb">In progress</p>
+{%- else %}
+<p class="blurb"><a href="{{ p.url | relative_url }}" data-overlay>Read more…<span class="sr"> about {{ p.title }}</span></a></p>
+{%- endif %}
+</div>
+</section>
+{%- endfor %}

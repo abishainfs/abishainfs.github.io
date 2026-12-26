@@ -1,0 +1,24 @@
+# Site settings. Change text here, not in the layouts.
+title: abishai choragudi
+description: Abishai Choragudi is an industrial designer from Hyderabad, India, working on care, health and design.
+url: https://abishainfs.github.io
+baseurl: ""
+lang: en-GB
+email: abishainfs@gmail.com
+cv: ""          # e.g. /assets/abishai-choragudi-cv.pdf (the CV link appears once this is filled in)
+year: 2026
+
+markdown: kramdown
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
+  words:
+    output: true
+    permalink: /words/:name/
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+  - scope: { path: "", type: words }
+    values: { layout: word }
+exclude: [README.md, AGENTS.md, CLAUDE.md]

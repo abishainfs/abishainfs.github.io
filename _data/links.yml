@@ -1,0 +1,80 @@
+# Links between projects. Write each one once: it appears on both projects, and on the threads page.
+# from / to are file names in _projects, without .md. Keep "why" to one short sentence that reads well from either side.
+- from: drift-series
+  to: kieru
+  why: "Two ways of listening to wood: one bends it, the other joins it."
+- from: drift-series
+  to: portugal
+  why: "Both bend wood: with steam for the chair, with glue and a mould for the holder."
+- from: drift-series
+  to: designing-for-one
+  why: "Both begin with a body, and what it needs to feel supported."
+- from: drift-series
+  to: casegoods
+  why: "The chair, and the studio work around it."
+- from: drift-series
+  to: design-for-excellence
+  why: "Both work out how a design can be made well, more than once."
+- from: kieru
+  to: expeditions-in-metal
+  why: "The same question in two materials: what should a joint express?"
+- from: kieru
+  to: house-of-many-colours
+  why: "Both ask how a tradition can live in something new."
+- from: expeditions-in-metal
+  to: puzzles
+  why: "Parts that only make sense once they come together."
+- from: expeditions-in-metal
+  to: design-for-excellence
+  why: "Both guided by Sadasivan Iyer, a year apart: first the joint, then the production line."
+- from: expeditions-in-metal
+  to: designing-for-one
+  why: "In both, everything depends on how two parts connect."
+- from: jessa-rego
+  to: designing-for-one
+  why: "Two care projects, side by side: one object goes home with a person, the other stays in bed with them."
+- from: jessa-rego
+  to: go
+  why: "Both pair something you hold with something on a phone."
+- from: jessa-rego
+  to: casegoods
+  why: "In both, the handover matters as much as the object."
+- from: casegoods
+  to: rethread
+  why: "Both follow what happens around a product, not only the product."
+- from: design-for-excellence
+  to: kochi-biennale
+  why: "The same showerhead drawings: first to improve a part, then to question the factory."
+- from: design-for-excellence
+  to: rethread
+  why: "One asks how to make things better, the other why we make so many."
+- from: the-wing
+  to: future-collection
+  why: "Forms that began somewhere else: in a manta ray, in contour lines, in letters."
+- from: the-wing
+  to: portugal
+  why: "A ray became a seat, and river terraces became a desk."
+- from: go
+  to: postcards-from-europe
+  why: "Two ways of getting to know a new city."
+- from: go
+  to: future-collection
+  why: "Objects that exist mostly as images, and had to convince as images."
+- from: portugal
+  to: postcards-from-europe
+  why: "The same drawing of Porto is a postcard in one, and the start of a desk in the other."
+- from: square-meter
+  to: designing-for-one
+  why: "One asks who I am when I design, the other who I am designing with."
+- from: square-meter
+  to: on-the-same-page
+  why: "Two attempts to put into words how I work."
+- from: on-the-same-page
+  to: the-wing
+  why: "One of the three projects in the talk."
+- from: on-the-same-page
+  to: design-for-excellence
+  why: "One of the three projects in the talk."
+- from: on-the-same-page
+  to: drift-series
+  why: "One of the three projects in the talk."

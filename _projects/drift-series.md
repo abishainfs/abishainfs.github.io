@@ -1,14 +1,15 @@
 ---
 title: Drift Series
 subtitle: Collection of Furniture in White Ash
-year: 2025
+year: 2026
+years: 2025–2026
 order: 1
 selected: true
 cover: /images/drift-series/01-chair.jpg
 blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, which led us to steam-bent ash.
 facts:
 - label: Studio
-  value: Casegoods, Mumbai
+  value: '[Casegoods](https://casegoods.in), Mumbai'
 - label: With
   value: Kenneth Rodrigues, Creative Director
 - label: My role
@@ -16,7 +17,7 @@ facts:
 - label: Material
   value: White ash
 - label: Shown at
-  value: Transitions, an exhibition of 45 chairs by Indian designers
+  value: '[Transition](https://indiadesignid.com/to-sit-or-not-to-sit-transition-invites-you-to-reimagine-the-simplest-object-a-chair/), India Design ID 2025, an exhibition of 45 chairs'
 sections:
 - kind: text
   text: 'Casegoods set out to design its first dining chair: something with a clear formal identity, responsibly sourced material, and a construction method suited to batch production. I worked on it with Kenneth Rodrigues from concept to exhibition.'

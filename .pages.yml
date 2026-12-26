@@ -22,7 +22,8 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: subtitle, label: Subtitle, type: string }
-      - { name: year, label: Year, type: number }
+      - { name: year, label: Year (used for sorting), type: number }
+      - { name: years, label: 'Year as shown, if it is a range (2025–2026)', type: string }
       - { name: in_progress, label: In progress (listed but not open yet), type: boolean, default: false }
       - { name: selected, label: Show in selected work, type: boolean, default: false }
       - { name: order, label: Order (1 is first), type: number, default: 50 }
@@ -63,6 +64,26 @@ content:
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
+  - name: links
+    label: Links between projects
+    type: file
+    path: _data/links.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: from, label: Project, type: reference, options: { collection: projects, value: '{basename}', label: '{primary}', search: fields.title } }
+      - { name: to, label: Connects to, type: reference, options: { collection: projects, value: '{basename}', label: '{primary}', search: fields.title } }
+      - { name: why, label: Why (one short sentence that reads from either side), type: string }
+  - name: threads
+    label: Threads
+    type: file
+    path: _data/threads.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: question, label: Question, type: string }
+      - { name: projects, label: Projects, type: reference, options: { collection: projects, multiple: true, value: '{basename}', label: '{primary}', search: fields.title } }
   - name: about
     label: About text
     type: file

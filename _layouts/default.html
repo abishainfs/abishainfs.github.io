@@ -27,6 +27,7 @@
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>selected work</a>
     <a href="{{ '/all/' | relative_url }}"{% if page.url == "/all/" %} aria-current="page"{% endif %}>all work</a>
+    <a href="{{ '/threads/' | relative_url }}"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
     {%- for l in site.links %}
     <a href="{{ l.url }}">{{ l.label }} ↗</a>
     {%- endfor %}

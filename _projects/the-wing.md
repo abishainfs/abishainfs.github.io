@@ -15,6 +15,8 @@ facts:
   value: Runner-up, Design Culture Award 2022, ARCH College, Jaipur
 - label: Status
   value: Concept
+- label: More
+  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/nature-and-form-bd2006-spring-2021/a-seating-artefact-the-wing-spring-2021-ug190029)'
 sections:
 - kind: full
   image: /images/the-wing/01-beach.jpg
@@ -52,4 +54,7 @@ sections:
 - kind: full
   image: /images/the-wing/04-seat.jpg
   alt: Render of a person sitting on the blue surface of the seat with a dog nearby
+- kind: video
+  video: https://vimeo.com/547844092
+  alt: 'The Wing: A Seating Artefact'
 ---

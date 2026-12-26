@@ -1,0 +1,51 @@
+---
+title: Three Objects from Portugal
+subtitle: A holder, a desk and a hanger
+year: 2023
+order: 9
+cover: /images/portugal/01-chhotu.jpg
+facts:
+- label: Context
+  value: Exchange semester, Instituto Politécnico de Castelo Branco
+- label: Materials
+  value: Moulded veneer; wood and acrylic; folded metal
+sections:
+- kind: full
+  image: /images/portugal/01-chhotu.jpg
+  alt: Curved veneer object with a narrow neck, standing on a cardboard box
+- kind: text
+  text: '**Chhotu**
+
+
+    "Chhotu" is Hindi for little one: an affectionate name for a small, cheerful helper. This one holds your wallet, watch and phone, for people who are always in a hurry. It is five sheets of veneer, glued and pressed in a mould.'
+- kind: pair
+  image: /images/portugal/02-chhotu-side.jpg
+  alt: Side view of the holder, a single continuous curve
+  image_2: /images/portugal/03-chhotu-front.jpg
+  alt_2: Front view of the holder
+- kind: full
+  image: /images/portugal/04-mould.jpg
+  alt: The raw bent veneer beside its blue two-part mould
+  caption: Straight from the mould, before cutting
+- kind: text
+  text: '**Strate**
+
+
+    A desk that started in Porto, with [this drawing](/work/postcards-from-europe/), and moved up the Douro to its terraced vineyards. The drawers stack like layers of rock.'
+- kind: full
+  image: /images/portugal/05-strate.jpg
+  alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
+- kind: pair
+  image: /images/portugal/07-strate-sketches.jpg
+  alt: Sketches of stacked drawers and angled desktops
+  image_2: /images/portugal/06-strate-detail.jpg
+  alt_2: Close view of the stacked wooden layers
+- kind: text
+  text: '**Boomerang**
+
+
+    A wall hanger cut from one small sheet. The shape came from fitting in more hooks, and only then did it look like a boomerang.'
+- kind: full
+  image: /images/portugal/08-boomerang.jpg
+  alt: Blue metal wing-shaped hanger with a hook cut and folded out of its surface
+---

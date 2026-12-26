@@ -9,10 +9,11 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 2. Copy a file in `_projects/`. The filename becomes the address: `_projects/drift-series.md` is `/work/drift-series/`.
 3. Fill in the top section:
    - `title`, `subtitle`, `year` (a number)
+   - `years`: shown instead of `year` when it is a range, e.g. `2025–2026` (`year` still sorts)
    - `order`: position in selected work. `selected: true` puts it on the homepage; everything appears in all work
    - `in_progress: true` lists it without a link. Remove or set to false to open the page
    - `cover` (shown cropped to 4:5), `blurb` (two sentences for the homepage)
-   - `facts`: list of `label` and `value` (Role, Team, Partner, Material...)
+   - `facts`: list of `label` and `value` (Role, Team, Partner, Material...). Values accept Markdown links
    - `sections`: the page itself, in order. Each has a `kind`:
 
 | kind | uses |
@@ -24,6 +25,12 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
 
 `image` also accepts a full `https://` address, so images can live elsewhere if the site nears GitHub Pages' 1 GB limit. Never put video files in this repository.
+
+## Links between projects
+- `_data/links.yml`: pairs of projects with one sentence on why. Each is written once and appears on both pages under "connected to", and as an arc on `/threads/`. Add one or two for every new project, and only when there is a real reason.
+- `_data/threads.yml`: the questions that run through several projects, shown as buttons on `/threads/`.
+- Inside text, link with `[words](/work/other-project/)`. It opens in the overlay.
+- If you rename or delete a project file, update both data files.
 
 ## Other content
 Bio: `_includes/about.md`. Email, CV, year and extra links: `_config.yml`.

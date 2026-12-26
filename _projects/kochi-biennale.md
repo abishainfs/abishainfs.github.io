@@ -16,7 +16,7 @@ facts:
 - label: Curators
   value: Amshu Chukki, Suvani Suri
 - label: Guide
-  value: Ryan Abreu
+  value: '[Ryan Abreu](https://www.instagram.com/ryan.abreu88/)'
 - label: Medium
   value: Graphite on archival paper, pinned to tackboard
 sections:

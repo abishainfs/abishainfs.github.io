@@ -2,7 +2,7 @@
 title: The Future Collection
 subtitle: Concepts for Odisha Design Week
 year: 2021
-order: 7
+order: 12
 cover: /images/future-collection/01-contours.jpg
 facts:
 - label: For

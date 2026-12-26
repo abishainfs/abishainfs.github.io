@@ -32,7 +32,7 @@ nav a[aria-current]{color:var(--ink)}
 .text{max-width:30rem}
 .blurb{margin-top:1.3rem}
 .index{list-style:none}
-.index li{display:grid;grid-template-columns:4rem 1fr 1.4fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.index li{display:grid;grid-template-columns:5.6rem 1fr 1.4fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .project header{padding:.7rem 0 1.4rem;max-width:40rem}
 .project h1{font:400 2.5rem/1.1 Garamond,Georgia,serif}
 .project dl{margin-top:1.4rem;border-top:1px solid var(--line)}
@@ -54,6 +54,23 @@ figcaption{margin-top:.5rem;color:var(--quiet);max-width:38rem}
 .small{max-width:50%}
 .video iframe{aspect-ratio:16/9;height:auto}
 .zoom{cursor:zoom-in}
+.connected{margin-top:3.5rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.connected h2{font-weight:650}
+.connected ul{margin-top:.5rem;list-style:none}
+.connected li{display:grid;grid-template-columns:14rem 1fr;gap:1rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.connected p{margin-top:1rem}
+.threads{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;padding:.9rem 0 .3rem}
+.threads button{padding:0;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
+.threads button:hover{text-decoration:underline;text-underline-offset:.2em}
+.threads button[aria-pressed=true]{color:var(--ink);font-weight:650}
+.question{min-height:1.9em;font:400 1.5rem/1.25 Garamond,Georgia,serif}
+.map{position:relative;margin-top:.9rem;padding-left:26%}
+.map svg{position:absolute;inset:0 auto 0 0;width:25%;height:100%;overflow:visible}
+.map path{fill:none;stroke:#b3b3b3;transition:stroke .2s,opacity .2s}
+.map path.on{stroke:var(--link);stroke-width:1.6}
+.map ul{list-style:none}
+.map li{display:grid;grid-template-columns:5.6rem 13rem 1fr;gap:1rem;align-items:center;height:2.9rem;border-bottom:1px solid var(--line);line-height:1.25;transition:opacity .2s}
+.map .lit li:not(.on),.map svg.lit path:not(.on){opacity:.22}
 .next{margin-top:3rem;padding-top:.9rem;border-top:1px solid var(--line)}
 dialog{border:0;padding:0;color:inherit}
 .overlay{position:fixed;inset:0 auto 0 0;margin:0;width:68.5vw;max-width:none;height:100dvh;max-height:none;padding:1rem 1rem 4rem;background:var(--bg);border-right:1px solid var(--line);overflow:auto;overscroll-behavior:contain}
@@ -81,11 +98,17 @@ main,.about{position:static;width:auto;padding:1rem}
 .bio p+p{display:none}
 nav{display:flex;flex-wrap:wrap;gap:.65rem 1.3rem}
 .row{grid-template-columns:36% 1fr;gap:.9rem}
-.index li{grid-template-columns:3rem 1fr;gap:.2rem .8rem}
+.index li{grid-template-columns:5.2rem 1fr;gap:.2rem .8rem}
 .index li>:last-child{grid-column:2}
 .overlay{width:100vw;border:0}
 .overlay .close{left:auto;right:.6rem}
 .small{max-width:none}
+.connected li{grid-template-columns:1fr;gap:.1rem}
+.map{padding-left:18%}
+.map svg{width:17%}
+.map li{grid-template-columns:1fr;gap:0;align-content:center;height:3.6rem}
+.map li>:first-child{display:none}
+.map li>:last-child{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .sketch>a{padding:6%}
 nav a,.close,.blurb a{padding-block:.5rem}
 }

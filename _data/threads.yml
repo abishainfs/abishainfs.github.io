@@ -1,0 +1,50 @@
+# Questions that run through several projects. Shown as buttons on the threads page.
+- name: joints
+  question: "What should the place where two parts meet say?"
+  projects:
+  - kieru
+  - expeditions-in-metal
+  - designing-for-one
+  - puzzles
+- name: bodies
+  question: "How does an object hold a person?"
+  projects:
+  - drift-series
+  - designing-for-one
+  - the-wing
+- name: care
+  question: "What can an object do between people?"
+  projects:
+  - jessa-rego
+  - designing-for-one
+  - casegoods
+  - square-meter
+- name: making
+  question: "How do things get made, and what does it ask of people?"
+  projects:
+  - drift-series
+  - design-for-excellence
+  - kochi-biennale
+  - casegoods
+  - rethread
+  - expeditions-in-metal
+- name: borrowed forms
+  question: "Where does a form come from?"
+  projects:
+  - the-wing
+  - future-collection
+  - portugal
+  - kochi-biennale
+- name: places
+  question: "How do you get to know a place?"
+  projects:
+  - go
+  - postcards-from-europe
+  - house-of-many-colours
+  - portugal
+- name: looking back
+  question: "What shapes the way I work?"
+  projects:
+  - square-meter
+  - on-the-same-page
+  - postcards-from-europe

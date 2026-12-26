@@ -15,6 +15,10 @@ facts:
   value: Wood
 - label: Made
   value: Frame prototype and 1:5 model
+- label: Guides
+  value: Kaulav Bhagat, Manasa Mahalaxmi
+- label: More
+  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/explorations-in-wood-bd2010-spring-2022/a-search-for-the-traditional-contemporary-spring-2022-ug190029)'
 sections:
 - kind: text
   text: 'The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware. There was one constraint: it could only be made from wood.'

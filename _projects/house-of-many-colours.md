@@ -1,6 +1,39 @@
 ---
 title: The House of Many Colours
 subtitle: Residential Interior Design
-order: 8
-in_progress: true
+year: 2020
+order: 9
+cover: /images/house-of-many-colours/01-street.jpg
+facts:
+- label: Context
+  value: CEPT University, Remodelling Residences
+- label: Site
+  value: Old city, Ahmedabad
+- label: Status
+  value: Student project
+sections:
+- kind: text
+  text: A house in the old city of Ahmedabad, for a traditional Indian family.
+- kind: full
+  image: /images/house-of-many-colours/01-street.jpg
+  alt: Painterly render of a three-storey house with arched windows and tiled eaves under a cloudy sky
+- kind: text
+  text: Three questions guided it. Which connections, and which separations, will be meaningful? How do I make them while being sensitive to privacy? And can a space do more than I intend it to?
+- kind: small
+  image: /images/house-of-many-colours/02-spaces.jpg
+  alt: Colour-coded diagram of four floors showing private rooms, programmatic spaces, gathering spaces and circulation
+- kind: pair
+  image: /images/house-of-many-colours/03-plans-a.jpg
+  alt: Basement and ground floor plans in grey tones
+  image_2: /images/house-of-many-colours/04-plans-b.jpg
+  alt_2: First floor plan and a section through the house
+- kind: full
+  image: /images/house-of-many-colours/05-verandah.jpg
+  alt: Render of a sunlit verandah with chairs, seen past large leaves
+- kind: full
+  image: /images/house-of-many-colours/07-living.jpg
+  alt: Render of a dining table and living area opening onto a courtyard tree
+- kind: full
+  image: /images/house-of-many-colours/06-basement.jpg
+  alt: Render of a bedroom with arched windows and carved wooden doors
 ---

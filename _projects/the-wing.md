@@ -1,11 +1,55 @@
 ---
 title: The Wing
 subtitle: A Seating Artefact for a Beach
+year: 2021
 order: 4
 selected: true
 cover: /images/the-wing/01-beach.jpg
+blurb: Public seating for Shivrajpur beach, drawn from the way a manta ray moves. Runner-up, Design Culture Award 2022.
+facts:
+- label: Context
+  value: CEPT University, Nature and Form
+- label: Site
+  value: Shivrajpur beach, Gujarat
+- label: Recognition
+  value: Runner-up, Design Culture Award 2022, ARCH College, Jaipur
+- label: Status
+  value: Concept
 sections:
-  - kind: full
-    image: /images/the-wing/01-beach.jpg
-    alt: Render of a long curved wire-frame seat with blue, pink and orange panels on a beach, with silhouetted people sitting around a fire
+- kind: full
+  image: /images/the-wing/01-beach.jpg
+  alt: Render of a long curved wire-frame seat with blue, pink and orange panels on a beach, with silhouetted people around a fire
+- kind: text
+  text: 'How can we read an animal''s form and biology, and use what we learn to design something people sit on? I looked at the manta ray. Two things shaped the design: what people on a beach need and want, and the principles I could draw from the ray.'
+- kind: small
+  image: /images/the-wing/05-movement.jpg
+  alt: Purple line drawing of a manta ray with arrows showing how its wings and tail move
+- kind: text
+  text: Paper models helped turn abstract qualities such as motion, structure and movement into form.
+- kind: pair
+  image: /images/the-wing/06-model-folded.jpg
+  alt: Folded paper model with drawn figures standing around it
+  image_2: /images/the-wing/07-model-curved.jpg
+  alt_2: Curved paper model with drawn figures sitting on it
+- kind: full
+  image: /images/the-wing/09-ribs.jpg
+  alt: Blue ribbed version of the seat with grey figures
+- kind: full
+  image: /images/the-wing/08-wireframe.jpg
+  alt: Wire-frame version of the seat with grey figures
+  caption: Two of the structures I compared for strength, weather resistance, maintenance and ease of making.
+- kind: text
+  text: The chosen version is a frame of aluminium rod and sheet, with moulded panels where people sit and lie down.
+- kind: full
+  image: /images/the-wing/10-exploded.jpg
+  alt: Exploded drawing of the seat showing panels, joints, aluminium rods, sheets and anchors with material labels
+- kind: full
+  image: /images/the-wing/02-evening.jpg
+  alt: Render of the seat at sunset with people gathered around a fire
+- kind: full
+  image: /images/the-wing/03-morning.jpg
+  alt: Render of the seat from above in morning light
+- kind: full
+  image: /images/the-wing/04-seat.jpg
+  alt: Render of a person sitting on the blue surface of the seat with a dog nearby
 ---

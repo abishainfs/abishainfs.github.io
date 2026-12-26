@@ -1,6 +1,55 @@
 ---
 title: Kieru
-subtitle: Shelving for a Furniture Store in Gujarat
-order: 6
-in_progress: true
+subtitle: Shelving for a Handicraft Store in Gujarat
+year: 2022
+order: 3
+selected: true
+cover: /images/kieru/01-shelf.jpg
+blurb: A display shelf made only from wood, for the handicraft store Garvi Gurjari. No fasteners are used in any of the main loadbearing joints.
+facts:
+- label: Context
+  value: CEPT University, Exploration in Wood
+- label: Designed for
+  value: Garvi Gurjari
+- label: Material
+  value: Wood
+- label: Made
+  value: Frame prototype and 1:5 model
+sections:
+- kind: text
+  text: 'The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware. There was one constraint: it could only be made from wood.'
+- kind: full
+  image: /images/kieru/01-shelf.jpg
+  alt: Wooden shelf prototype with one shelf resting on an inclined post, in front of a concrete wall
+- kind: text
+  text: I wanted to understand the material before drawing the object, so the work moved from the tree, to joints, to a structure that leans.
+- kind: full
+  image: /images/kieru/02-sketches.jpg
+  alt: Sheet of early pen sketches, from a tree section to small shelf studies
+- kind: full
+  image: /images/kieru/03-development.jpg
+  alt: Sheet of sketches developing the inclined support and its joints
+- kind: pair
+  image: /images/kieru/09-bench.jpg
+  alt: A hand holding a chisel to a piece of bark-covered wood on a bench
+  image_2: /images/kieru/10-marking.jpg
+  alt_2: A notebook of joint sketches beside a marked-out length of timber
+- kind: text
+  text: 'Seven members carry the load: three horizontal members, two vertical posts, one inclined support and one foot. Not a single fastener is used in the main loadbearing joints.'
+- kind: full
+  image: /images/kieru/06-exploded.jpg
+  alt: Exploded line drawing of the shelf, separated into its wooden members and pegs
+- kind: pair
+  image: /images/kieru/08-joint.jpg
+  alt: Close view of a pegged joint where the inclined post crosses a shelf member
+  image_2: /images/kieru/07-bracket.jpg
+  alt_2: A small wooden bracket held in a mortise under a shelf
+  caption: A simple mortise takes different brackets, depending on what is on display.
+- kind: full
+  image: /images/kieru/04-elevations.jpg
+  alt: Front and side elevation drawings with dimensions
+- kind: small
+  image: /images/kieru/12-model.jpg
+  alt: Complete 1:5 scale model of the shelf with four levels
+  caption: The full shelf at 1:5 scale
 ---

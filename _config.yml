@@ -7,18 +7,14 @@ lang: en-GB
 email: abishainfs@gmail.com
 cv: ""          # e.g. /assets/abishai-choragudi-cv.pdf (the CV link appears once this is filled in)
 year: 2026
+links: []       # extra links under "all work", e.g. [{ label: notes, url: "https://..." }]
 
 markdown: kramdown
 collections:
   projects:
     output: true
     permalink: /work/:name/
-  words:
-    output: true
-    permalink: /words/:name/
 defaults:
   - scope: { path: "", type: projects }
     values: { layout: project }
-  - scope: { path: "", type: words }
-    values: { layout: word }
-exclude: [README.md, AGENTS.md, CLAUDE.md]
+exclude: [README.md, AGENTS.md, CLAUDE.md, tools]

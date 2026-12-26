@@ -1,0 +1,70 @@
+# The editor at https://app.pagescms.org reads this file.
+media:
+  input: images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 20MB
+settings:
+  content:
+    merge: true
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: '{primary}.md'
+    view:
+      primary: title
+      fields: [cover, title, year, selected, in_progress, order]
+      sort: [order, year, title]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: subtitle, label: Subtitle, type: string }
+      - { name: year, label: Year, type: number }
+      - { name: in_progress, label: In progress (listed but not open yet), type: boolean, default: false }
+      - { name: selected, label: Show in selected work, type: boolean, default: false }
+      - { name: order, label: Order (1 is first), type: number, default: 50 }
+      - { name: cover, label: Cover image, type: image }
+      - { name: blurb, label: Short text on the front page, type: text }
+      - name: facts
+        label: Facts
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Value, type: string }
+      - name: sections
+        label: Page (drag to reorder)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {kind} {caption}'
+        fields:
+          - name: kind
+            label: What is it?
+            type: select
+            default: full
+            options:
+              values:
+                - { value: full, label: Image }
+                - { value: pair, label: Two images side by side }
+                - { value: sketch, label: Sketch on black }
+                - { value: small, label: Small image }
+                - { value: text, label: Text }
+                - { value: video, label: Video }
+          - { name: image, label: Image, type: image }
+          - { name: image_2, label: Second image (pairs only), type: image }
+          - { name: caption, label: Caption, type: string }
+          - { name: alt, label: Describe the image for people who cannot see it, type: string }
+          - { name: alt_2, label: Describe the second image, type: string }
+          - { name: text, label: Text (text blocks only), type: text }
+          - { name: video, label: YouTube or Vimeo address, type: string }
+      - { name: body, label: Extra text, type: text, hidden: true }
+  - name: about
+    label: About text
+    type: file
+    path: _includes/about.md
+    format: raw

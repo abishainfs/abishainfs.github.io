@@ -4,6 +4,5 @@ subtitle: From hospital ward to rehabilitation
 year: 2026
 order: 2
 selected: true
-status: soon
+in_progress: true
 ---
-In progress.

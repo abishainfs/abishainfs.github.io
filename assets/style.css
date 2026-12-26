@@ -1,11 +1,13 @@
-@font-face{font-family:Sono;src:url(fonts/sono-latin-ext-full-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
-@font-face{font-family:Sono;src:url(fonts/sono-latin-full-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
-@font-face{font-family:Manuale;src:url(fonts/manuale-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212;font-style:italic}
+@font-face{font-family:Garamond;src:url(fonts/eb-garamond-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:Garamond;src:url(fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
 :root{--bg:#f3f3f3;--ink:#262626;--quiet:#6e6e6e;--line:#c9c9c9;--link:#8a00eb;--gap:1.4rem}
 *{box-sizing:border-box}
 html{font-size:clamp(14px,.52vw + 7.6px,19px);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.3 Sono,ui-monospace,monospace;font-variation-settings:"MONO" .3}
-h1,h2,p,ul,dl,dd,figure{margin:0;padding:0;font-size:1rem;font-weight:400}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 .96rem/1.42 Inter,system-ui,sans-serif}
+h1,h2,p,ul,dl,dd,figure{margin:0;padding:0;font-size:inherit;font-weight:400}
 b,strong,nav a{font-weight:650}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:.2em}
@@ -17,7 +19,7 @@ main{width:68.5vw;padding:1rem 0 5rem 1rem}
 .about{position:fixed;top:0;right:0;bottom:0;width:29.5vw;padding:1rem;overflow:auto}
 .bar{display:flex;justify-content:space-between;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
 .bar>a:last-child{font-weight:650}
-.name{margin-top:.7rem;font:400 2.1rem/1.1 Manuale,Georgia,serif}
+.name{margin-top:.7rem;font:400 2.5rem/1.05 Garamond,Georgia,serif}
 .name a{color:#666}
 .bio p{margin-top:1.3rem}
 .bio p+p{color:var(--quiet)}
@@ -32,11 +34,15 @@ nav a[aria-current]{color:var(--ink)}
 .index{list-style:none}
 .index li{display:grid;grid-template-columns:4rem 1fr 1.4fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .project header{padding:.7rem 0 1.4rem;max-width:40rem}
-.project h1{font:400 2.1rem/1.15 Manuale,Georgia,serif}
+.project h1{font:400 2.5rem/1.1 Garamond,Georgia,serif}
 .project dl{margin-top:1.4rem;border-top:1px solid var(--line)}
 .project dl div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.4rem 0;border-bottom:1px solid var(--line)}
 .project dt{color:var(--quiet)}
 .body>*{margin-bottom:1.3rem}
+.words{max-width:38rem}
+.words>*+*{margin-top:1.3rem}
+.words h2{font-weight:650}
+.words ul,.words ol{padding-left:1.4rem}
 .body>p,.body>ul,.body>ol,.body>h2,.body>blockquote{max-width:38rem}
 .body>ul,.body>ol{padding-left:1.4rem}
 .body>h2{margin-top:2.6rem;font-weight:650}
@@ -48,13 +54,21 @@ figcaption{margin-top:.5rem;color:var(--quiet);max-width:38rem}
 .small{max-width:50%}
 .video iframe{aspect-ratio:16/9;height:auto}
 .zoom{cursor:zoom-in}
-.word .body{font-size:1.08rem;line-height:1.6}
 .next{margin-top:3rem;padding-top:.9rem;border-top:1px solid var(--line)}
 dialog{border:0;padding:0;color:inherit}
 .overlay{position:fixed;inset:0 auto 0 0;margin:0;width:68.5vw;max-width:none;height:100dvh;max-height:none;padding:1rem 1rem 4rem;background:var(--bg);border-right:1px solid var(--line);overflow:auto;overscroll-behavior:contain}
-.overlay::backdrop{background:rgb(243 243 243/.72)}
-.overlay[open]{animation:slide .28s cubic-bezier(.2,.7,.2,1)}
-@keyframes slide{from{transform:translateX(-2.5rem);opacity:0}}
+.overlay{z-index:5}
+.overlay[open]{animation:in .28s cubic-bezier(.2,.7,.2,1)}
+.overlay.closing{animation:out .26s ease forwards}
+@keyframes in{from{transform:translateX(-2.5rem);opacity:0}}
+@keyframes out{to{opacity:0}}
+.about>*,main{transition:opacity .28s}
+.about-toggle{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+@media(min-width:761px){
+.reading .about>*{opacity:.3}
+.reading.on-about .about>*{opacity:1}
+.on-about:not(.reading) main{opacity:.3}
+}
 .close{position:fixed;top:.55rem;z-index:2;padding:.4rem .6rem;border:0;background:var(--bg);color:var(--link);font:inherit;font-weight:650;cursor:pointer}
 .overlay .close{left:calc(68.5vw - 6rem)}
 .overlay .project>.bar .quiet{margin-right:5rem}
@@ -75,5 +89,5 @@ nav{display:flex;flex-wrap:wrap;gap:.65rem 1.3rem}
 .sketch>a{padding:6%}
 nav a,.close,.blurb a{padding-block:.5rem}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:1ms!important;transition:none!important}}
 @media print{.overlay,.about nav{display:none}}

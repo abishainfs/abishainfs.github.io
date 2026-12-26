@@ -16,7 +16,7 @@ layout: default
 {%- if p.blurb %}
 <p class="quiet blurb">{{ p.blurb }}</p>
 {%- endif %}
-{%- if p.status == "soon" %}
+{%- if p.in_progress %}
 <p class="quiet blurb">In progress</p>
 {%- else %}
 <p class="blurb"><a href="{{ p.url | relative_url }}" data-overlay>Read more…<span class="sr"> about {{ p.title }}</span></a></p>

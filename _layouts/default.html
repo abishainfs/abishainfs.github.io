@@ -10,26 +10,26 @@
 {%- if page.cover %}
 <meta property="og:image" content="{{ site.url }}{{ page.cover | relative_url }}">
 {%- endif %}
-{%- if page.status == "soon" %}
+{%- if page.in_progress %}
 <meta name="robots" content="noindex">
 {%- endif %}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4' fill='%239500ff'/></svg>">
-<link rel="preload" href="{{ '/assets/fonts/sono-latin-full-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
 </head>
 <body>
-<aside class="about">
-  <div class="bar"><b>about</b><span class="quiet">{{ site.year }}</span></div>
+<aside class="about" id="about">
+  <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button><span class="quiet">{{ site.year }}</span></div>
   <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
   <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.cv != "" %} | <a href="{{ site.cv | relative_url }}">CV</a>{% endif %}</p>
   <div class="bio">{% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}</div>
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>selected work</a>
     <a href="{{ '/all/' | relative_url }}"{% if page.url == "/all/" %} aria-current="page"{% endif %}>all work</a>
-    {%- if site.words.size > 0 %}
-    <a href="{{ '/words/' | relative_url }}"{% if page.url == "/words/" %} aria-current="page"{% endif %}>words</a>
-    {%- endif %}
+    {%- for l in site.links %}
+    <a href="{{ l.url }}">{{ l.label }} ↗</a>
+    {%- endfor %}
   </nav>
 </aside>
 <main>

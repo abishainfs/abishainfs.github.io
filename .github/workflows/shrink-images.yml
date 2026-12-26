@@ -1,0 +1,27 @@
+name: Shrink images
+on:
+  push:
+    branches: [main]
+    paths: ["images/**"]
+permissions:
+  contents: write
+  pages: write
+concurrency: shrink-images
+jobs:
+  shrink:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet --break-system-packages pillow
+      - run: python3 tools/shrink.py images
+      - name: Save and rebuild if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add images
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Shrink images"
+          git pull --rebase -q && git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

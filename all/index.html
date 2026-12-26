@@ -6,6 +6,6 @@ title: all work
 <ul class="index">
 {%- assign list = site.projects | sort: "year", "first" | reverse %}
 {%- for p in list %}
-<li><span class="quiet">{{ p.year }}</span><span>{% if p.status == "soon" %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
+<li><span class="quiet">{{ p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
 </ul>

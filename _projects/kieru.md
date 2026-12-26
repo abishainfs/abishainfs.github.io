@@ -49,10 +49,10 @@ sections:
   image_2: /images/kieru/07-bracket.jpg
   alt_2: A small wooden bracket held in a mortise under a shelf
   caption: A simple mortise takes different brackets, depending on what is on display.
-- kind: full
+- kind: wide
   image: /images/kieru/04-elevations.jpg
   alt: Front and side elevation drawings with dimensions
-- kind: small
+- kind: full
   image: /images/kieru/12-model.jpg
   alt: Complete 1:5 scale model of the shelf with four levels
   caption: The full shelf at 1:5 scale

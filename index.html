@@ -2,23 +2,11 @@
 layout: default
 ---
 <h1 class="bar"><b>selected work</b><a href="{{ '/all/' | relative_url }}">all work</a></h1>
+<div class="grid">
 {%- assign list = site.projects | where: "selected", true | sort: "order" %}
 {%- for p in list %}
-<section class="row">
-{%- if p.cover %}
-<a class="cover" href="{{ p.url | relative_url }}" data-overlay tabindex="-1" aria-hidden="true"><img src="{{ p.cover | relative_url }}" alt=""{% if forloop.index > 2 %} loading="lazy"{% endif %}></a>
-{%- else %}
-<div class="cover empty"></div>
-{%- endif %}
-<div class="text">
-<h2>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</h2>
-<p>{{ p.subtitle }}</p>
-{%- if p.blurb %}
-<p class="quiet blurb">{{ p.blurb }}</p>
-{%- endif %}
-{%- if p.in_progress %}
-<p class="quiet blurb">In progress</p>
-{%- endif %}
-</div>
-</section>
+<a class="card" href="{{ p.url | relative_url }}" data-overlay>
+{%- if p.cover %}<img src="{{ p.cover | relative_url }}" alt="">{% else %}<span class="empty"></span>{% endif %}
+<h2>{{ p.title }}</h2><p class="quiet">{{ p.subtitle }}</p></a>
 {%- endfor %}
+</div>

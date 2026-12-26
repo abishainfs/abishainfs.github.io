@@ -2,8 +2,8 @@
 title: Design for Excellence
 subtitle: Re-engineering a Showerhead
 year: 2022
-order: 13
-cover: /images/showerhead/01-drawing.jpg
+order: 11
+cover: /images/showerhead/16-hephaestus.jpg
 facts:
 - label: Context
   value: CEPT University, Immersion in DFX
@@ -17,21 +17,64 @@ sections:
 - kind: text
   text: What does it take to make an ordinary object well? The studio looked at how design and manufacturing shape each other. I took an existing showerhead and proposed a better way to produce it.
 - kind: full
-  image: /images/showerhead/01-drawing.jpg
-  alt: Engineering drawing sheet of a showerhead cover plate with sections, details and notes
-- kind: text
-  text: Before modelling anything, I sketched and measured the part. It helped me understand its construction and notice details.
+  image: /images/showerhead/15-parts.jpg
+  alt: Exploded drawing of the showerhead with a numbered parts list
 - kind: full
   image: /images/showerhead/03-measure.jpg
-  alt: Pen sketches of showerhead parts with measurements
+  alt: Hand sketches measuring the parts of the showerhead
 - kind: text
-  text: 'Each drawing had to answer three questions: what am I trying to communicate, who is it for, and what will help them read it?'
+  text: 'Before modelling anything, I sketched and measured the part. It helped me understand its construction and notice details.
+
+
+    Each drawing had to answer three questions: what am I trying to communicate, who is it for, and what will help them read it?'
+- kind: text
+  text: '**Finding the fault**
+
+
+    The face plate had small defects along its edge. I simulated how plastic fills the mould from the side, and the result warped in the same places as the real part.'
+- kind: gallery
+  images:
+  - image: /images/showerhead/12-defects.jpg
+    alt: Two close photographs of flawed edges on a moulded showerhead plate
+    caption: Defects on the real part
+  - image: /images/showerhead/10-side-gate.jpg
+    alt: Simulation of the plate filled from the side, with uneven colour near the edge
+    caption: Filled from the side
+  - image: /images/showerhead/11-centre-gate.jpg
+    alt: Simulation of the plate filled from the centre, with more even colour
+    caption: Filled from the centre
+- kind: gallery
+  images:
+  - image: /images/showerhead/01-drawing.jpg
+    alt: Engineering drawing of the showerhead cover plate with sections, details and notes
+  - image: /images/showerhead/02-simulation.jpg
+    alt: Page from the mould simulation report
+- kind: text
+  text: Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. So it was a better part, and a harder mould.
 - kind: full
-  image: /images/showerhead/02-simulation.jpg
-  alt: Colour-mapped simulation of plastic filling a cover plate, mostly blue and green
-  caption: A mould simulation, used to improve how the part is injected
+  image: /images/showerhead/13-secret-life.jpg
+  alt: Illustrated chart following a showerhead from raw material to packaging
 - kind: text
-  text: The studio also visited 14 factories, to see injection moulding, press tools and machining at work, and how vendors, unions and labour laws shape what gets made.
+  text: '**The secret life of a showerhead**
+
+
+    Engineering process charts are boring! They are hard to understand, for workers on the factory floor and for shareholders in the boardroom. I redrew them as something you would want to read.'
+- kind: text
+  text: '**The factories**
+
+
+    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like, rather than what they looked like.'
+- kind: gallery
+  images:
+  - image: /images/showerhead/16-hephaestus.jpg
+    alt: Ink drawing of a forging press sunk into the ground, with orange sparks
+    caption: Heart of Hephaestus
+  - image: /images/showerhead/17-mould.jpg
+    alt: Ink drawing of a robot arm feeding a burning furnace, with people hanging above
+    caption: Breaking the Mould
+  - image: /images/showerhead/18-lake-of-fire.jpg
+    alt: Ink drawing of a deep pit furnace with glowing orange metal at the bottom
+    caption: Lake of Fire
 - kind: text
   text: The same drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
 ---

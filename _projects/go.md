@@ -2,7 +2,7 @@
 title: GO
 subtitle: Getting to know a new city
 year: 2023
-order: 8
+order: 9
 cover: /images/go/01-in-hand.jpg
 facts:
 - label: Context
@@ -10,7 +10,7 @@ facts:
 - label: My role
   value: 'GO Mate, the physical device: form, modelling and visualisation; the Memoryscapes feature'
 - label: Methods
-  value: Survey of 75 people, card sorting, usability testing
+  value: Survey of 33 people, card sorting, usability testing
 - label: More
   value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/phygital-products-bd3007-monsoon-2023/go-plan-explore-go-monsoon-2023-ug190029)'
 sections:
@@ -20,6 +20,19 @@ sections:
   caption: Visualisation
 - kind: text
   text: People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore.
+- kind: text
+  text: We asked 33 people how they find places. They told us there was no single place to look, that they trust a friend's suggestion over any media, and that they only go when it feels worth it.
+- kind: gallery
+  images:
+  - image: /images/go/slide-19.jpg
+    alt: Slide with a behavioural map of someone new to a city
+  - image: /images/go/slide-15.jpg
+    alt: 'Slide listing survey findings: lack of a platform, trust is king, intrinsic motivation'
+  - image: /images/go/slide-25.jpg
+    alt: Slide with columns of ideas, one group circled
+  - image: /images/go/slide-08.jpg
+    alt: Slide with the problem statement about floating populations in a city
+  caption: From the jury presentation
 - kind: gallery
   images:
   - image: /images/go/03-sketches.jpg
@@ -27,14 +40,34 @@ sections:
   - image: /images/go/04-sketches.jpg
     alt: Notebook page showing a dot pattern and the device held in a hand
 - kind: text
-  text: I worked on GO Mate, the part you hold. It guides with light and touch.
-- kind: full
-  image: /images/go/02-street.jpg
-  alt: The round device held up in front of a wide street in Ahmedabad
-  caption: Visualisation
-- kind: text
-  text: I also developed Memoryscapes, a feature for returning to the sights and sounds of a trip.
-- kind: full
-  image: /images/go/05-features.jpg
-  alt: Presentation image of the GO Mate opened into two halves, with its features listed
+  text: 'I worked on GO Mate, the part you hold. It guides with light and touch.
+
+
+    I also developed Memoryscapes, a feature for returning to the sights and sounds of a trip.'
+- kind: gallery
+  images:
+  - image: /images/go/slide-43.jpg
+    alt: Slide introducing GO Mate, a dark round device opened in two halves
+  - image: /images/go/02-street.jpg
+    alt: The round device held up in front of a wide street in Ahmedabad
+    caption: Visualisation
+  - image: /images/go/slide-49.jpg
+    alt: Slide showing the device on a desk beside the app
+  - image: /images/go/slide-53.jpg
+    alt: Slide with many screens of the finished app
+- kind: gallery
+  images:
+  - image: /images/go/poster-product-1.jpg
+    alt: Part 1 of the product poster for GO, in cream and orange
+  - image: /images/go/poster-product-2.jpg
+    alt: Part 2 of the product poster for GO, in cream and orange
+  - image: /images/go/poster-product-3.jpg
+    alt: Part 3 of the product poster for GO, in cream and orange
+  - image: /images/go/poster-research-1.jpg
+    alt: Part 1 of the research poster for GO
+  - image: /images/go/poster-research-2.jpg
+    alt: Part 2 of the research poster for GO
+  - image: /images/go/poster-research-3.jpg
+    alt: Part 3 of the research poster for GO
+  caption: The two exhibition posters
 ---

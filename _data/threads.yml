@@ -3,7 +3,6 @@
   question: "What should the place where two parts meet say?"
   projects:
   - kieru
-  - expeditions-in-metal
   - designing-for-one
   - puzzles
 - name: bodies
@@ -16,6 +15,7 @@
   question: "What can an object do between people?"
   projects:
   - jessa-rego
+  - accessibility-of-joy
   - designing-for-one
   - casegoods
 - name: making
@@ -26,7 +26,6 @@
   - kochi-biennale
   - casegoods
   - rethread
-  - expeditions-in-metal
 - name: borrowed forms
   question: "Where does a form come from?"
   projects:
@@ -38,6 +37,7 @@
   question: "How do you get to know a place?"
   projects:
   - go
+  - accessibility-of-joy
   - postcards-from-europe
   - house-of-many-colours
   - portugal

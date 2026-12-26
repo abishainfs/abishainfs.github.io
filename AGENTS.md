@@ -18,7 +18,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 
 | kind | uses |
 |---|---|
-| `full`, `small` | `image`, `alt`, `caption` |
+| `full`, `wide` | `image`, `alt`, `caption` |
 | `sketch` | same, on a black panel, for drawings |
 | `gallery` | `images`: a list of `image`, `alt`, `caption`. Cross-fades by itself. Portrait first image = half width |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
@@ -34,7 +34,11 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 - If you rename or delete a project file, update both data files.
 
 ## Layout, and why
-The page is two columns. Text blocks run across both. A portrait image or gallery takes one column, and the text block right after it sits beside it. `_data/sizes.json` holds image sizes and is written by `tools/shrink.py`, so run that after adding images.
+Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images.
+Aim for an image and its text next to each other.
+
+## His voice
+The ethos page is his own wording, in lowercase. Do not rewrite it. Never make renders or generated images for him: ask him to make them.
 
 ## Other content
 CV: `_data/cv.yml` and `_data/skills.yml`. Ethos: `_data/ethos.yml`.

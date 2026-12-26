@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.subtitle | default: site.description | escape }}">
+<meta name="description" content="{{ page.blurb | default: page.subtitle | default: site.description | escape }}">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
-<meta property="og:description" content="{{ page.subtitle | default: site.description | escape }}">
+<meta property="og:description" content="{{ page.blurb | default: page.subtitle | default: site.description | escape }}">
 {%- if page.cover %}
 <meta property="og:image" content="{{ site.url }}{{ page.cover | relative_url }}">
 {%- endif %}

@@ -2,7 +2,7 @@
 title: On the Same PAGE
 subtitle: A talk at my old college
 year: 2025
-order: 18
+order: 17
 cover: /images/on-the-same-page/01-title.jpg
 facts:
 - label: Event

@@ -1,0 +1,44 @@
+---
+title: The Accessibility of Joy
+subtitle: Who gets to take part in public life?
+year: 2026
+order: 8
+cover: /images/accessibility-of-joy/03-oases.jpg
+blurb: A poster on how the everyday infrastructure of a city decides who gets to take part in it.
+facts:
+- label: For
+  value: Application to [Response_Able Futures](https://www.response-able-futures.eu/)
+- label: Starting point
+  value: Joyspan, from Kerry Burnight's work on ageing
+- label: Medium
+  value: Poster
+sections:
+- kind: wide
+  image: /images/accessibility-of-joy/01-poster.jpg
+  alt: The full poster, in pale green and yellow with isometric drawings and five numbered sections
+- kind: text
+  text: People across ages, genders, and cultures thrive when products and services allow them to engage with confidence throughout different stages of life. As people grow older, a decline mindset emerges not from age itself, but from interactions that signal they can no longer use these products and services in the ways they once could.
+- kind: full
+  image: /images/accessibility-of-joy/02-city.jpg
+  alt: Panel titled The City as a Kit of Parts, with an isometric city
+- kind: full
+  image: /images/accessibility-of-joy/03-oases.jpg
+  alt: Panel titled The Role of Accessibility, with a green island surrounded by traffic
+- kind: text
+  text: 'Cities in India have been building parks, promenades and museums. The blind spot is the way there. Such piecemeal development has produced oases, almost as if a reward for traversing the treacherous paths that lead to them!
+
+
+    People don''t stop going to public spaces; they stop crossing the thresholds that lead to them.'
+- kind: text
+  text: Can I see where I'm going? Who's around me? Is the footpath predictable and safe? When the answer is no, they lose an opportunity to find joy. Not going slowly becomes not growing.
+- kind: gallery
+  images:
+  - image: /images/accessibility-of-joy/04-senses.jpg
+    alt: Drawing of a dark street with questions about seeing and sensing the way
+  - image: /images/accessibility-of-joy/05-people.jpg
+    alt: Drawing of people gathered in a public space, titled Who's around me?
+  - image: /images/accessibility-of-joy/06-paths.jpg
+    alt: Two drawings of a person facing a crossing and a crowded road
+  - image: /images/accessibility-of-joy/07-moments.jpg
+    alt: Three figures walking, under the words Accessibility is for moments, not identities
+---

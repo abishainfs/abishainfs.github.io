@@ -49,7 +49,7 @@ sections:
 - kind: full
   image: /images/kochi-biennale/06-board.jpg
   alt: Large tackboard covered in drawings, prints, notes and small objects
-- kind: small
+- kind: full
   image: /images/kochi-biennale/07-panel.jpg
   alt: One large drawing and seven small ones pinned to a hessian panel
 ---

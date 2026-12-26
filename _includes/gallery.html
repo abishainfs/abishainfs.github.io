@@ -3,8 +3,8 @@
 {%- assign w = 3 -%}{%- assign h = 2 -%}
 {%- if z %}{% assign w = z[0] %}{% assign h = z[1] %}{% endif -%}
 {%- assign box = w | times: 100 | divided_by: h -%}
-<figure class="gallery{% if box < 110 %} half{% endif %}" role="group" aria-label="Gallery, {{ include.images | size }} images">
-<div class="slides" style="aspect-ratio:{{ w }}/{{ h }}">
+<figure class="gallery{% if box > 320 %} both{% endif %}" style="--r:{{ w }}/{{ h }}" role="group" aria-label="Gallery, {{ include.images | size }} images">
+<div class="slides">
 {%- for i in include.images -%}
 {%- assign dim = site.data.sizes[i.image] -%}
 {%- assign fit = 0 -%}

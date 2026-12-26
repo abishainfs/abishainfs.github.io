@@ -50,11 +50,11 @@ content:
             default: full
             options:
               values:
-                - { value: full, label: Image }
+                - { value: full, label: Image (one column) }
+                - { value: wide, label: Wide image (both columns) }
                 - { value: gallery, label: Gallery (images that fade into each other) }
                 - { value: pair, label: Two images side by side }
                 - { value: sketch, label: Sketch on black }
-                - { value: small, label: Small image }
                 - { value: text, label: Text }
                 - { value: video, label: Video }
           - { name: image, label: Image, type: image }

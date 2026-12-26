@@ -3,7 +3,7 @@ title: Drift Series
 subtitle: Collection of Furniture in White Ash
 year: 2026
 years: 2025–2026
-order: 1
+order: 2
 selected: true
 cover: /images/drift-series/02-dining.jpg
 blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, which led us to steam-bent ash.
@@ -46,8 +46,6 @@ sections:
   - image: /images/drift-series/12-miniature.jpg
     alt: A small blue printed chair standing on the arm of a full-size prototype
     caption: Small and full size
-  - image: /images/drift-series/13-looking.jpg
-    alt: Abishai looking closely along the backrest of a prototype
 - kind: gallery
   images:
   - image: /images/drift-series/14-rig.jpg
@@ -83,9 +81,12 @@ sections:
     alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
   text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us - or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
-- kind: full
-  image: /images/drift-series/06-stand.jpg
-  alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
+- kind: gallery
+  images:
+  - image: /images/drift-series/08-with-chair.jpg
+    alt: Abishai kneeling beside the finished Drift chair
+  - image: /images/drift-series/06-stand.jpg
+    alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
   caption: India Design ID 2025
 - kind: text
   text: 'Three variants came out of the project: dining, lounge and bar. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'

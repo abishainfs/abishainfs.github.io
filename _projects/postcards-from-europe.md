@@ -2,7 +2,7 @@
 title: Postcards from Europe
 subtitle: Summer 2022
 year: 2022
-order: 17
+order: 16
 cover: /images/postcards-from-europe/04-belem.jpg
 facts:
 - label: Medium
@@ -34,7 +34,7 @@ sections:
   caption: Torre de Belém, and Padrão dos Descobrimentos, Lisbon
 - kind: text
   text: Each time we set sail on a journey, only uncertainty is guaranteed.
-- kind: small
+- kind: full
   image: /images/postcards-from-europe/06-chair.jpg
   alt: Drawing of the carved leg and seat of an eighteenth-century French chair
   caption: A French chair, Museu Nacional de Arte Antiga, Lisbon

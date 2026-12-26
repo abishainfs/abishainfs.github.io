@@ -2,7 +2,7 @@
 title: Three Objects from Portugal
 subtitle: A holder, a desk and a hanger
 year: 2023
-order: 9
+order: 10
 cover: /images/portugal/01-chhotu.jpg
 facts:
 - label: Context

@@ -6,9 +6,9 @@
 <figure class="gallery{% if box < 110 %} half{% endif %}" role="group" aria-label="Gallery, {{ include.images | size }} images">
 <div class="slides" style="aspect-ratio:{{ w }}/{{ h }}">
 {%- for i in include.images -%}
-{%- assign s = site.data.sizes[i.image] -%}
+{%- assign dim = site.data.sizes[i.image] -%}
 {%- assign fit = 0 -%}
-{%- if s %}{% assign fit = s[0] | times: 100 | divided_by: s[1] | minus: box | abs %}{% endif -%}
+{%- if dim %}{% assign fit = dim[0] | times: 100 | divided_by: dim[1] | minus: box | abs %}{% endif -%}
 <a class="zoom{% if fit > 22 %} whole{% endif %}" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | escape }}"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" loading="lazy"></a>
 {%- endfor -%}
 </div>

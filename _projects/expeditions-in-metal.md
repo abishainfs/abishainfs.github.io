@@ -17,11 +17,11 @@ sections:
 - kind: full
   image: /images/expeditions-in-metal/01-base-joint.jpg
   alt: Steel post on a triangular base, held upright by two turnbuckles and cables
-- kind: text
-  text: How do you turn the idea of New Year into a detail? It is a time when people put grudges on hold and are willing to adjust. So we looked for a joint that could do the same.
 - kind: small
   image: /images/expeditions-in-metal/02-sketch.jpg
   alt: Ink sketch of a tetrahedral frame with a curved surface inside
+- kind: text
+  text: How do you turn the idea of New Year into a detail? It is a time when people put grudges on hold and are willing to adjust. So we looked for a joint that could do the same.
 - kind: full
   image: /images/expeditions-in-metal/03-installation.jpg
   alt: Visualisation of a tetrahedral installation in an airport terminal

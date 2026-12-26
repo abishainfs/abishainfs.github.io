@@ -13,16 +13,17 @@ sections:
 - kind: full
   image: /images/portugal/01-chhotu.jpg
   alt: Curved veneer object with a narrow neck, standing on a cardboard box
+- kind: gallery
+  images:
+  - image: /images/portugal/02-chhotu-side.jpg
+    alt: Side view of the holder, a single continuous curve
+  - image: /images/portugal/03-chhotu-front.jpg
+    alt: Front view of the holder
 - kind: text
   text: '**Chhotu**
 
 
     "Chhotu" is Hindi for little one: an affectionate name for a small, cheerful helper. This one holds your wallet, watch and phone, for people who are always in a hurry. It is five sheets of veneer, glued and pressed in a mould.'
-- kind: pair
-  image: /images/portugal/02-chhotu-side.jpg
-  alt: Side view of the holder, a single continuous curve
-  image_2: /images/portugal/03-chhotu-front.jpg
-  alt_2: Front view of the holder
 - kind: full
   image: /images/portugal/04-mould.jpg
   alt: The raw bent veneer beside its blue two-part mould
@@ -35,11 +36,12 @@ sections:
 - kind: full
   image: /images/portugal/05-strate.jpg
   alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
-- kind: pair
-  image: /images/portugal/07-strate-sketches.jpg
-  alt: Sketches of stacked drawers and angled desktops
-  image_2: /images/portugal/06-strate-detail.jpg
-  alt_2: Close view of the stacked wooden layers
+- kind: gallery
+  images:
+  - image: /images/portugal/07-strate-sketches.jpg
+    alt: Sketches of stacked drawers and angled desktops
+  - image: /images/portugal/06-strate-detail.jpg
+    alt: Close view of the stacked wooden layers
 - kind: text
   text: '**Boomerang**
 

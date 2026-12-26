@@ -1,6 +1,6 @@
 """Makes images web-sized: upright, sRGB, 2000 px at most, no metadata (so no location).
 Usage: python tools/shrink.py [folder or files]   Files that are already fine are left alone."""
-import io, sys
+import io, json, sys
 from pathlib import Path
 from PIL import Image, ImageCms, ImageOps
 
@@ -37,3 +37,11 @@ for f in files:
             if buf.tell() <= LIMIT: break
         f.write_bytes(buf.getvalue())
     print(f"{f}: {before//1024} KB -> {f.stat().st_size//1024} KB")
+
+# Remember every image's size, so pages keep their shape while images load.
+sizes = {}
+for f in sorted(Path("images").rglob("*")):
+    if f.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}:
+        with Image.open(f) as im:
+            sizes[f"/{f.as_posix()}"] = list(im.size)
+Path("_data/sizes.json").write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {v}" for k, v in sizes.items()) + "\n}\n")

@@ -31,13 +31,12 @@ sections:
   alt: Basement and ground floor plans in grey tones
   image_2: /images/house-of-many-colours/04-plans-b.jpg
   alt_2: First floor plan and a section through the house
-- kind: full
-  image: /images/house-of-many-colours/05-verandah.jpg
-  alt: Render of a sunlit verandah with chairs, seen past large leaves
-- kind: full
-  image: /images/house-of-many-colours/07-living.jpg
-  alt: Render of a dining table and living area opening onto a courtyard tree
-- kind: full
-  image: /images/house-of-many-colours/06-basement.jpg
-  alt: Render of a bedroom with arched windows and carved wooden doors
+- kind: gallery
+  images:
+  - image: /images/house-of-many-colours/05-verandah.jpg
+    alt: Render of a sunlit verandah with chairs, seen past large leaves
+  - image: /images/house-of-many-colours/07-living.jpg
+    alt: Render of a dining table and living area opening onto a courtyard tree
+  - image: /images/house-of-many-colours/06-basement.jpg
+    alt: Render of a bedroom with arched windows and carved wooden doors
 ---

@@ -21,18 +21,19 @@ sections:
   alt: Two pairs of hands passing a red cylindrical baton between them
 - kind: text
   text: After hospital, heart patients spend around two weeks at home before rehabilitation starts. It is a quiet period, with little information and many questions.
-- kind: pair
-  image: /images/jessa-rego/03-emotions.jpg
-  alt: A hand points at a printed patient journey surrounded by emoji cards and photographs
-  image_2: /images/jessa-rego/02-journey-map.jpg
-  alt_2: Hands pointing at a large printed journey map on a table
-  caption: We drew the patient's journey and asked the ReGo team where it was wrong.
+- kind: gallery
+  images:
+  - image: /images/jessa-rego/03-emotions.jpg
+    alt: A hand points at a printed patient journey surrounded by emoji cards and photographs
+    caption: We drew the patient's journey and asked the ReGo team where it was wrong.
+  - image: /images/jessa-rego/02-journey-map.jpg
+    alt: Hands pointing at a large printed journey map on a table
+    caption: We drew the patient's journey and asked the ReGo team where it was wrong.
+  - image: /images/jessa-rego/04-session.jpg
+    alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
+    caption: The co-creation session
 - kind: text
   text: 'We ran a co-creation session with staff, and tested prototypes at ReGo and with physiotherapists on the ward. One question kept coming back: who is there for patients in the meantime?'
-- kind: small
-  image: /images/jessa-rego/04-session.jpg
-  alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
-  caption: The co-creation session
 - kind: text
   text: 'That became a baton. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on. Inside are a resistance band printed with exercises and the first rehabilitation appointment.'
 - kind: full

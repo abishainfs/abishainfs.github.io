@@ -25,24 +25,24 @@ sections:
 - kind: full
   image: /images/kieru/01-shelf.jpg
   alt: Wooden shelf prototype with one shelf resting on an inclined post, in front of a concrete wall
+- kind: gallery
+  images:
+  - image: /images/kieru/02-sketches.jpg
+    alt: Sheet of early pen sketches, from a tree section to small shelf studies
+  - image: /images/kieru/03-development.jpg
+    alt: Sheet of sketches developing the inclined support and its joints
 - kind: text
   text: I wanted to understand the material before drawing the object, so the work moved from the tree, to joints, to a structure that leans.
-- kind: full
-  image: /images/kieru/02-sketches.jpg
-  alt: Sheet of early pen sketches, from a tree section to small shelf studies
-- kind: full
-  image: /images/kieru/03-development.jpg
-  alt: Sheet of sketches developing the inclined support and its joints
 - kind: pair
   image: /images/kieru/09-bench.jpg
   alt: A hand holding a chisel to a piece of bark-covered wood on a bench
   image_2: /images/kieru/10-marking.jpg
   alt_2: A notebook of joint sketches beside a marked-out length of timber
-- kind: text
-  text: 'Seven members carry the load: three horizontal members, two vertical posts, one inclined support and one foot. Not a single fastener is used in the main loadbearing joints.'
 - kind: full
   image: /images/kieru/06-exploded.jpg
   alt: Exploded line drawing of the shelf, separated into its wooden members and pegs
+- kind: text
+  text: 'Seven members carry the load: three horizontal members, two vertical posts, one inclined support and one foot. Not a single fastener is used in the main loadbearing joints.'
 - kind: pair
   image: /images/kieru/08-joint.jpg
   alt: Close view of a pegged joint where the inclined post crosses a shelf member

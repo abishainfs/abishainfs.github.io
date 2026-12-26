@@ -20,6 +20,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 |---|---|
 | `full`, `small` | `image`, `alt`, `caption` |
 | `sketch` | same, on a black panel, for drawings |
+| `gallery` | `images`: a list of `image`, `alt`, `caption`. Cross-fades by itself. Portrait first image = half width |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
@@ -32,7 +33,11 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 - Inside text, link with `[words](/work/other-project/)`. It opens in the overlay.
 - If you rename or delete a project file, update both data files.
 
+## Layout, and why
+The page is two columns. Text blocks run across both. A portrait image or gallery takes one column, and the text block right after it sits beside it. `_data/sizes.json` holds image sizes and is written by `tools/shrink.py`, so run that after adding images.
+
 ## Other content
+CV: `_data/cv.yml` and `_data/skills.yml`. Ethos: `_data/ethos.yml`.
 Bio: `_includes/about.md`. Email, CV, year and extra links: `_config.yml`.
 
 ## Rules

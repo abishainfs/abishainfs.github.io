@@ -36,14 +36,14 @@ sections:
   caption: Jhula, and Notation
 - kind: text
   text: Inside this ecosystem, machines boss humans around and punish them.
-- kind: full
-  image: /images/kochi-biennale/02-lights-out.jpg
-  alt: Drawing of a perforated showerhead plate beside a block with trailing cables
-  caption: Lights Out
-- kind: full
-  image: /images/kochi-biennale/05-the-baptism.jpg
-  alt: Section drawing of a small figure in a tank of water, connected to a hose
-  caption: The Baptism
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/02-lights-out.jpg
+    alt: Drawing of a perforated showerhead plate beside a block with trailing cables
+    caption: Lights Out
+  - image: /images/kochi-biennale/05-the-baptism.jpg
+    alt: Section drawing of a small figure in a tank of water, connected to a hose
+    caption: The Baptism
 - kind: text
   text: The display brought together the work of five of us, to show how design students think and make decisions about issues that affect everyday life.
 - kind: full

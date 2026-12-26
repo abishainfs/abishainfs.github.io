@@ -8,7 +8,7 @@ title: threads
 <button type="button" aria-pressed="false" id="{{ t.name | slugify }}" data-question="{{ t.question | escape }}" data-projects="{{ t.projects | join: ' ' }}">{{ t.name }}</button>
 {%- endfor %}
 </div>
-<p class="question" aria-live="polite">Pick a thread, or point at a project to see what it connects to.</p>
+<p class="question" aria-live="polite">Pick a thread, point at a project to see what it connects to, or give one a pull.</p>
 <div class="map" data-links="{{ site.data.links | jsonify | escape }}">
 <svg aria-hidden="true"></svg>
 <ul>

@@ -1,0 +1,40 @@
+# The CV page. Each section has entries with a date, a title and an optional note.
+- section: Education
+  entries:
+  - when: 2026 – now
+    what: "[Response_Able Futures](https://www.response-able-futures.eu/), Erasmus Mundus Joint Master's in Design and Healthcare"
+    note: LUCA School of Arts, Belgium; University of Aveiro, Portugal; Sheffield Hallam University, UK. Erasmus Mundus scholarship.
+  - when: 2019 – 2024
+    what: "[CEPT University](https://portfolio.cept.ac.in/student/abishai-choragudi-ug190029), Ahmedabad, Bachelor of Design"
+    note: Distinguished Student Award. President's Merit Scholarship, all five years.
+  - when: 2023
+    what: Instituto Politécnico de Castelo Branco, Portugal, exchange semester
+    note: Interior and Equipment Design
+- section: Work
+  entries:
+  - when: Jul 2024 – Jun 2026
+    what: "[Casegoods](/work/casegoods/), Mumbai, Product Designer and Communications Coordinator"
+    note: Design, prototyping and technical detailing, reporting to the Creative Director. Day-to-day client and retailer communication, quotations and order follow-up. Graphics and print for selected projects.
+  - when: Dec 2023 – Jul 2024
+    what: Casegoods, Mumbai, Intern
+  - when: May – Jul 2021
+    what: "[Odisha Design Council](/work/future-collection/), Product Design Intern"
+    note: Conceptual products and visuals for Odisha Design Week 2021.
+- section: Care and health projects
+  entries:
+  - when: "2026"
+    what: "[Jessa / ReGo](/work/jessa-rego/), Jessa Hospital, Hasselt"
+    note: Service design for heart patients between hospital and rehabilitation. Journey mapping, co-creation with staff, prototyping on the ward.
+  - when: "2026"
+    what: "[Designing for One](/work/designing-for-one/), Sint Gerardus, Diepenbeek"
+    note: An adaptable night mattress, designed with one young person and the carers around them.
+- section: Shown and shared
+  entries:
+  - when: Dec 2025
+    what: "[On the Same PAGE](/work/on-the-same-page/), talk at my old college"
+  - when: Feb 2025
+    what: "[Drift chair](/work/drift-series/) in Transition, India Design ID"
+  - when: Dec 2022
+    what: "[Students' Biennale](/work/kochi-biennale/), Kochi, in the group show Agents: Glimpses of a Studio Process"
+  - when: "2022"
+    what: "[The Wing](/work/the-wing/), runner-up, Design Culture Award, ARCH College, Jaipur"

@@ -22,9 +22,11 @@
 <aside class="about" id="about">
   <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button><span class="quiet">{{ site.year }}</span></div>
   <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.cv != "" %} | <a href="{{ site.cv | relative_url }}">CV</a>{% endif %}</p>
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.cv != "" %} | <a href="{{ site.cv | relative_url }}">PDF CV</a>{% endif %}</p>
   <div class="bio">{% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}</div>
   <nav>
+    <a href="{{ '/cv/' | relative_url }}"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
+    <a href="{{ '/ethos/' | relative_url }}"{% if page.url == "/ethos/" %} aria-current="page"{% endif %}>ethos</a>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>selected work</a>
     <a href="{{ '/all/' | relative_url }}"{% if page.url == "/all/" %} aria-current="page"{% endif %}>all work</a>
     <a href="{{ '/threads/' | relative_url }}"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
@@ -37,6 +39,6 @@
 {{ content }}
 </main>
 <dialog class="overlay" id="overlay" aria-label="Project"><button class="close" type="button">close</button><div class="overlay-body"></div></dialog>
-<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><button class="close" type="button">close</button><img alt=""></dialog>
+<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><img alt=""><p class="under"><span class="says"></span><span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></p><button class="close" type="button">close</button></dialog>
 </body>
 </html>

@@ -35,14 +35,14 @@ sections:
   alt_2: Card base plate fitted between two black tubes
 - kind: text
   text: After three iterations, the base became a tension joint with turnbuckles, steel cables and eye bolts.
-- kind: full
-  image: /images/expeditions-in-metal/06-spring-joint.jpg
-  alt: Two metal rods twisted around each other between wooden blocks
-  caption: The rods twist as they are assembled, and take up small errors in the frame.
-- kind: full
-  image: /images/expeditions-in-metal/07-cups.jpg
-  alt: Five copper cups hanging in two rows from thin steel strips
-  caption: Copper diyas, arranged like champagne glasses
+- kind: gallery
+  images:
+  - image: /images/expeditions-in-metal/06-spring-joint.jpg
+    alt: Two metal rods twisted around each other between wooden blocks
+    caption: The rods twist as they are assembled, and take up small errors in the frame.
+  - image: /images/expeditions-in-metal/07-cups.jpg
+    alt: Five copper cups hanging in two rows from thin steel strips
+    caption: Copper diyas, arranged like champagne glasses
 - kind: text
   text: Before this came joinery studies, and a hostel shelf with strict limits on material, welds and cost.
 - kind: pair

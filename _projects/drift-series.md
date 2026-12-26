@@ -5,7 +5,7 @@ year: 2026
 years: 2025–2026
 order: 1
 selected: true
-cover: /images/drift-series/01-chair.jpg
+cover: /images/drift-series/02-dining.jpg
 blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, which led us to steam-bent ash.
 facts:
 - label: Studio
@@ -19,17 +19,74 @@ facts:
 - label: Shown at
   value: '[Transition](https://indiadesignid.com/to-sit-or-not-to-sit-transition-invites-you-to-reimagine-the-simplest-object-a-chair/), India Design ID 2025, an exhibition of 45 chairs'
 sections:
+- kind: gallery
+  images:
+  - image: /images/drift-series/02-dining.jpg
+    alt: The Drift dining chair in pale ash, on a pink plinth
+    caption: Dining
+  - image: /images/drift-series/03-lounge.jpg
+    alt: The Drift lounge chair, lower and wider, with a green leather seat pad
+    caption: Lounge
+  - image: /images/drift-series/04-arm.jpg
+    alt: The arm and backrest seen from the front corner
+  - image: /images/drift-series/05-back.jpg
+    alt: The backrest seen from behind, where it meets the rear leg
 - kind: text
   text: 'Casegoods set out to design its first dining chair: something with a clear formal identity, responsibly sourced material, and a construction method suited to batch production. I worked on it with Kenneth Rodrigues from concept to exhibition.'
-- kind: full
-  image: /images/drift-series/01-chair.jpg
-  alt: Close view of the Drift chair in pale ash, showing the curved backrest meeting the arm
 - kind: text
   text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form, and steam-bent wood gave us both the structure and the expression.'
+- kind: gallery
+  images:
+  - image: /images/drift-series/10-half-chair.jpg
+    alt: A rough half chair standing against a mirror, so it reads as whole
+    caption: A half chair and a mirror
+  - image: /images/drift-series/11-clay.jpg
+    alt: A corner of the armrest built up in brown modelling clay over a grey block
+    caption: Working out the armrest in clay
+  - image: /images/drift-series/12-miniature.jpg
+    alt: A small blue printed chair standing on the arm of a full-size prototype
+    caption: Small and full size
+  - image: /images/drift-series/13-looking.jpg
+    alt: Abishai looking closely along the backrest of a prototype
+- kind: gallery
+  images:
+  - image: /images/drift-series/14-rig.jpg
+    alt: Side view of a person seated in a plywood box with rows of holes and an adjustable armrest, with a tape measure beside it
+  - image: /images/drift-series/15-rig-seated.jpg
+    alt: A person typing at a desk while seated in the plywood rig
+  - image: /images/drift-series/16-rig-desk.jpg
+    alt: Another person resting an arm on the rig's stacked battens
+  - image: /images/drift-series/17-rig-second.jpg
+    alt: A third person seated in the rig at a table
+  caption: The fitting rig
 - kind: text
   text: An adjustable ergonomic rig let us test seat height, depth, armrest position and back curvature with people in the studio. Those findings directly informed the chair's proportions.
+- kind: gallery
+  images:
+  - image: /images/drift-series/20-drawing-hands.jpg
+    alt: Hands and a pencil over a full-scale drawing of the arm joint
+  - image: /images/drift-series/21-joint-drawing.jpg
+    alt: Two pieces of ash laid over the drawing of the joint they form
+  - image: /images/drift-series/22-dowel.jpg
+    alt: A dark dowel standing in a drilled hole in the backrest
+  - image: /images/drift-series/23-straps.jpg
+    alt: A bar stool frame held together with blue ratchet straps while the glue sets
+- kind: gallery
+  images:
+  - image: /images/drift-series/24-shaping.jpg
+    alt: A carpenter shaping the meeting point of arm and backrest by hand
+  - image: /images/drift-series/25-fillet.jpg
+    alt: A hand passing a small ash fillet over a router table
+  - image: /images/drift-series/26-frame.jpg
+    alt: The unfinished arm and backrest in the workshop, with another chair behind it
+  - image: /images/drift-series/27-finished.jpg
+    alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
   text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us - or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
+- kind: full
+  image: /images/drift-series/06-stand.jpg
+  alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
+  caption: India Design ID 2025
 - kind: text
   text: 'Three variants came out of the project: dining, lounge and bar. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
 ---

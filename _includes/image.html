@@ -1,1 +1,4 @@
-<figure class="{{ include.style }}"><a class="zoom" href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy"></a>{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}</figure>
+{%- assign z = site.data.sizes[include.src] -%}
+{%- assign tall = false -%}
+{%- if z %}{% assign r = z[0] | times: 100 | divided_by: z[1] %}{% if r < 110 %}{% assign tall = true %}{% endif %}{% endif -%}
+<figure class="{{ include.style }}{% if include.style == 'small' or tall and include.style != 'sketch' %} half{% endif %}"><a class="zoom" href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}"{% if z %} width="{{ z[0] }}" height="{{ z[1] }}"{% endif %} loading="lazy"></a>{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}</figure>

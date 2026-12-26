@@ -20,18 +20,18 @@ sections:
   caption: Visualisation
 - kind: text
   text: People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore.
-- kind: full
-  image: /images/go/03-sketches.jpg
-  alt: Notebook page of red and black form sketches for a round device
+- kind: gallery
+  images:
+  - image: /images/go/03-sketches.jpg
+    alt: Notebook page of red and black form sketches for a round device
+  - image: /images/go/04-sketches.jpg
+    alt: Notebook page showing a dot pattern and the device held in a hand
 - kind: text
   text: I worked on GO Mate, the part you hold. It guides with light and touch.
 - kind: full
   image: /images/go/02-street.jpg
   alt: The round device held up in front of a wide street in Ahmedabad
   caption: Visualisation
-- kind: full
-  image: /images/go/04-sketches.jpg
-  alt: Notebook page showing a dot pattern and the device held in a hand
 - kind: text
   text: I also developed Memoryscapes, a feature for returning to the sights and sounds of a trip.
 - kind: full

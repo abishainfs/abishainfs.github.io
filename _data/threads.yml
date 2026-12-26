@@ -18,7 +18,6 @@
   - jessa-rego
   - designing-for-one
   - casegoods
-  - square-meter
 - name: making
   question: "How do things get made, and what does it ask of people?"
   projects:
@@ -45,6 +44,5 @@
 - name: looking back
   question: "What shapes the way I work?"
   projects:
-  - square-meter
   - on-the-same-page
   - postcards-from-europe

@@ -1,6 +1,8 @@
 {%- assign s = include.s -%}
 {%- if s.kind == "text" -%}
 <div class="words">{{ s.text | markdownify }}</div>
+{%- elsif s.kind == "gallery" -%}
+{% include gallery.html images=s.images caption=s.caption %}
 {%- elsif s.kind == "pair" -%}
 {% include pair.html a=s.image b=s.image_2 alt_a=s.alt alt_b=s.alt_2 caption=s.caption %}
 {%- elsif s.kind == "video" -%}

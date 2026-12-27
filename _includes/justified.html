@@ -5,6 +5,6 @@
 {%- assign w = 3 -%}{%- assign h = 2 -%}
 {%- if z %}{% assign w = z[0] %}{% assign h = z[1] %}{% endif -%}
 {%- assign k = w | times: 1.0 | divided_by: h | round: 4 -%}
-<figure style="--k:{{ k }}"><a class="zoom" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | smartify | escape }}"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" width="{{ w }}" height="{{ h }}"{% include srcset.html src=i.image phone="60vw" %} loading="lazy"></a>{% if i.caption %}<figcaption>{{ i.caption | smartify }}</figcaption>{% endif %}</figure>
+<figure style="--k:{{ k }}"><a class="zoom{% if i.clean %} whole{% endif %}" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | smartify | escape }}"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" width="{{ w }}" height="{{ h }}"{% include srcset.html src=i.image phone="60vw" %} loading="lazy"></a>{% if i.caption %}<figcaption>{{ i.caption | smartify }}</figcaption>{% endif %}</figure>
 {%- endfor -%}
 </div>

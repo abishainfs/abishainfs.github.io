@@ -60,6 +60,8 @@ content:
                 - { value: note, label: Window onto a field note (title, text, link) }
                 - { value: part, label: Heading for a part (deep dives only) }
                 - { value: story, label: 'Scroll drawing (words are in _data/stories.yml)' }
+                - { value: room, label: The pencil drawing of the pieces (Drawn at Casegoods) }
+                - { value: people, label: 'The people (names are in _data/people.yml)' }
                 - { value: order, label: The enquiry drawing (Casegoods; words are in _data/enquiry.yml) }
                 - { value: framed, label: Framed picture (white card and caption) }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
@@ -67,6 +69,8 @@ content:
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: video, label: Video }
+          - { name: id, label: Name to link to (optional), type: string }
+          - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
           - name: images
             label: Pictures (galleries only)
@@ -75,6 +79,7 @@ content:
             fields:
               - { name: image, label: Image, type: image }
               - { name: caption, label: Caption, type: string }
+              - { name: clean, label: No grain, type: boolean }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
           - { name: caption, label: Caption, type: string }
@@ -117,6 +122,8 @@ content:
                 - { value: note, label: Window onto a field note (title, text, link) }
                 - { value: part, label: Heading for a part (deep dives only) }
                 - { value: story, label: 'Scroll drawing (words are in _data/stories.yml)' }
+                - { value: room, label: The pencil drawing of the pieces (Drawn at Casegoods) }
+                - { value: people, label: 'The people (names are in _data/people.yml)' }
                 - { value: order, label: The enquiry drawing (Casegoods; words are in _data/enquiry.yml) }
                 - { value: framed, label: Framed picture (white card and caption) }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
@@ -124,6 +131,8 @@ content:
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: video, label: Video }
+          - { name: id, label: Name to link to (optional), type: string }
+          - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
           - name: images
             label: Pictures (galleries only)
@@ -132,6 +141,7 @@ content:
             fields:
               - { name: image, label: Image, type: image }
               - { name: caption, label: Caption, type: string }
+              - { name: clean, label: No grain, type: boolean }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
           - { name: caption, label: Caption, type: string }

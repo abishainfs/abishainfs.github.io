@@ -33,11 +33,19 @@ sections:
   - image: /images/casegoods/06-lamp.jpg
     alt: A small metal bowl lamp, lit, on a desk
     caption: Front Facing Light, prototype
+- kind: full
+  clean: true
+  image: /images/casegoods-drawn/40-lineup.jpg
+  alt: Pencil drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
+  caption: 'Some of the pieces I drew there, all at the same scale'
 - kind: text
   text: '**Between the drawing and the workshop**
 
 
-    Sketches, models and drawings; joinery, stability and finish. For the [Drift chair](/work/drift-series/), that meant comparing timbers and working with wood-bending specialists to see what the material would allow.'
+    Sketches, models and drawings; joinery, stability and finish. For the [Drift chair](/work/drift-series/), that meant comparing timbers and working with wood-bending specialists to see what the material would allow.
+
+
+    The rest of the pieces, the drawings, and everyone I learnt from are in [Drawn at Casegoods](/work/drawn-at-casegoods/).'
 - kind: text
   text: |-
     **Between the client and the studio**

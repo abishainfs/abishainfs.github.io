@@ -533,3 +533,31 @@ figcaption{margin-top:.8rem;line-height:1.5}
 }
 @media print{.story.runs{height:auto}.story.runs .stage{position:static}}
 .story.runs .says li+li{opacity:0}
+
+/* The pencil drawing on Drawn at Casegoods */
+.room,.people{grid-column:1/-1;min-width:0}
+.wide-paper{overflow-x:auto;scrollbar-width:none}
+.wide-paper::-webkit-scrollbar{display:none}
+.desk{position:relative;width:100%;min-width:52rem}
+.desk img,.desk svg{position:absolute;max-width:none}
+.desk .floor,.desk svg{inset:0;width:100%;height:100%}
+.desk .layer{opacity:.8;transition:opacity .5s ease,filter .5s ease}
+.desk path{fill:transparent;cursor:pointer}
+.room.on .layer{opacity:.34}
+.room.on .layer.lit{opacity:1;filter:drop-shadow(0 0 0 #1a181e)}
+.room ul{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;margin-top:1.4rem;list-style:none}
+.room ul a{color:var(--quiet);text-decoration:none;font-size:.88rem;transition:color .4s}
+.room ul a.lit,.room ul a:hover{color:var(--ink)}
+.words[id]{scroll-margin-top:4.4rem}
+.words[id]:focus{outline:0}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem 2.4rem}
+.people h2{color:var(--quiet);font-size:.88rem;margin-bottom:1.5rem}
+.people ul{list-style:none}
+.people li+li{margin-top:1.4rem}
+.people li b{display:block;font:400 1.18rem/1.28 var(--serif);text-wrap:balance}
+.people li p{margin-top:.25rem;font-size:.86rem;line-height:1.5;color:var(--quiet);text-wrap:pretty}
+.text-serif .people li p,.text-serif .room ul a{font-family:var(--serif);font-size:calc(.88rem*var(--up));line-height:1.42}
+@media(max-width:1000px){.people{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.people{grid-template-columns:1fr}.wide-paper{margin:0 -1rem;padding:0 1rem}.room ul{gap:.55rem 1.3rem}}
+@media(prefers-reduced-motion:reduce){.desk .layer{transition:none}}
+@media print{.desk{min-width:0}}

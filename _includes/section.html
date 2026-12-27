@@ -9,8 +9,12 @@
 {% include story.html name=s.story %}
 {%- elsif s.kind == "order" -%}
 {% include order.html %}
+{%- elsif s.kind == "room" -%}
+{% include room.html %}
+{%- elsif s.kind == "people" -%}
+{% include people.html %}
 {%- elsif s.kind == "text" -%}
-<div class="words"><div>{{ s.text | markdownify }}</div></div>
+<div class="words"{% if s.id %} id="{{ s.id }}"{% endif %}><div>{{ s.text | markdownify }}</div></div>
 {%- elsif s.kind == "gallery" -%}
 {% include gallery.html images=s.images caption=s.caption %}
 {%- elsif s.kind == "justified" -%}

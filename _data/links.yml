@@ -14,6 +14,14 @@
   to: casegoods
   pull: 3
   why: "Same studio, same sawdust."
+- from: casegoods
+  to: drawn-at-casegoods
+  pull: 3
+  why: "The other half of the same job."
+- from: drift-series
+  to: drawn-at-casegoods
+  pull: 3
+  why: "The chair standing at the back of the pencil drawing."
 - from: jessa-rego
   to: designing-for-one
   pull: 2

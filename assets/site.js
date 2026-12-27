@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); orders(body); window.stories?.(body); arrive(body);
+      galleries(body); papers(body); orders(body); rooms(body); window.stories?.(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -154,6 +154,34 @@
     });
   }
   // Galleries: a slow cross-fade that rests while you point at it, and stops for good once you use the arrows.
+  // The pencil drawing: the piece under the pointer gets darker, a click goes to its text.
+  function rooms(root) {
+    root.querySelectorAll('.room').forEach(r => {
+      const links = [...r.querySelectorAll('ul a')], layers = [...r.querySelectorAll('.layer')], ids = a => a.dataset.layers.split(' ');
+      const light = a => {
+        r.classList.toggle('on', !!a);
+        links.forEach(l => l.classList.toggle('lit', l === a));
+        layers.forEach(l => l.classList.toggle('lit', !!a && ids(a).includes(l.dataset.id)));
+      };
+      const of = t => t.dataset?.id && links.find(a => ids(a).includes(t.dataset.id));
+      r.querySelector('svg').addEventListener('pointerover', e => { if (e.pointerType === 'mouse') light(of(e.target)); });
+      r.querySelector('svg').addEventListener('pointerleave', () => light());
+      r.querySelector('svg').addEventListener('click', e => of(e.target)?.click());
+      links.forEach(a => {
+        a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') light(a); });
+        a.addEventListener('pointerleave', () => light());
+        a.addEventListener('focus', () => { if (a.matches(':focus-visible')) light(a); }); a.addEventListener('blur', () => light());
+        const to = a.getAttribute('href');
+        if (to[0] === '#') a.addEventListener('click', e => {
+          e.preventDefault(); const at = r.parentNode.querySelector(to); if (!at) return;
+          at.tabIndex = -1; at.focus({ preventScroll: true });
+          at.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+        });
+      });
+      const w = r.querySelector('.wide-paper'); if (w.scrollWidth > w.clientWidth) w.scrollLeft = (w.scrollWidth - w.clientWidth) * .42;
+    });
+  }
+
   function galleries(root) {
     root.querySelectorAll('.gallery').forEach(g => {
       const slides = [...g.querySelectorAll('.slides a')], says = g.querySelector('.says'), count = g.querySelector('.count');
@@ -278,7 +306,7 @@
       i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
     });
   }
-  galleries(document); papers(document); orders(document); window.stories?.(document); arrive(document);
+  galleries(document); papers(document); orders(document); rooms(document); window.stories?.(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;

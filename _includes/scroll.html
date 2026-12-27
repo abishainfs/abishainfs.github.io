@@ -1,4 +1,5 @@
 <figure class="scroll">
+<p class="hint"><span class="mouse">This one is a long roll of paper. Drag it sideways to follow it, or use the arrows underneath.</span><span class="touch">This one is a long roll of paper. Swipe it sideways to follow it, or use the arrows underneath.</span></p>
 <div class="paper" tabindex="0" role="group" aria-label="{{ include.alt | default: 'A long drawing. Scroll sideways to follow it.' | escape }}">
 {%- if include.drawing %}{% capture file %}scrolls/{{ include.drawing }}.html{% endcapture %}{% include {{ file }} %}
 {%- else %}{% for i in include.images %}{% assign d = site.data.sizes[i.image] %}<div class="leaf strip"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}"{% if d %} width="{{ d[0] }}" height="{{ d[1] }}"{% endif %} loading="lazy"></div>{% endfor %}{% endif -%}

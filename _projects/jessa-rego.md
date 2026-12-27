@@ -63,7 +63,8 @@ sections:
   image: /images/jessa-rego/07-band-and-site.jpg
   alt: A resistance band with hand-drawn exercises, a grey tube with a round tag, and a phone showing an exercise
   caption: The band, a later baton with its tag, and the website
-- kind: wide
+- kind: full
+  clean: true
   image: /images/jessa-rego/05-hartreis.jpg
   caption: 'Hartreis, from the ward to rehab'
   alt: 'Four line drawings: a patient in bed with a phone, exercising with a band beside a physiotherapist, leaving hospital with the baton in a bag, and the baton at home beside a vase of flowers'
@@ -81,10 +82,14 @@ sections:
     caption: 'A name, a date'
     alt: The red baton held at an angle, with boxes marked on it for a name and an appointment date
   caption: Testing at ReGo
-- kind: full
-  image: /images/jessa-rego/09-presenting.jpg
-  alt: Katherine and Abishai presenting beside their poster, Abishai holding the baton
-  caption: Presenting the project
+- kind: gallery
+  images:
+  - image: /images/jessa-rego/10-final.jpg
+    caption: 'The final presentation, at the hospital'
+    alt: Abishai and Katherine talking to a visitor between large printed posters, with two batons standing in front
+  - image: /images/jessa-rego/09-presenting.jpg
+    caption: 'Going through it, with the band in hand'
+    alt: Katherine and Abishai beside their poster, Abishai holding the resistance band
 - kind: text
   text: |-
     This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.

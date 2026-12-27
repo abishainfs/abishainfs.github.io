@@ -26,5 +26,5 @@
 {% include video.html vimeo=id title=s.alt caption=s.caption %}
 {%- endif -%}
 {%- elsif s.image -%}
-{% include image.html src=s.image alt=s.alt caption=s.caption style=s.kind %}
+{% include image.html src=s.image alt=s.alt caption=s.caption style=s.kind clean=s.clean %}
 {%- endif -%}

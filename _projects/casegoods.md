@@ -92,6 +92,35 @@ sections:
 
     good communication is load bearing.
 - kind: text
+  text: |-
+    **These days**
+
+    The studio has a new gallery in Mumbai now. These were taken there between October and December 2026, after I'd left for Belgium, so the room and the photographs aren't mine. (The [Drift chair](/work/drift-series/) is in there too, though!)
+- kind: justified
+  height: 17
+  images:
+  - image: /images/casegoods/20-gallery-wall.jpg
+    caption: 'The gallery'
+    alt: A long daybed in rust-coloured cloth under a weathered plaster wall, with wooden armchairs, a low table and a tube light
+  - image: /images/casegoods/21-gallery-above.jpg
+    caption: 'From above'
+    alt: The gallery seen from upstairs, with a skylight, a tall glazed cabinet, chairs and plants
+  - image: /images/casegoods/22-woven.jpg
+    caption: 'Woven chairs and stools'
+    alt: Low wooden chairs and stools with woven seats, scattered on a grey stone floor
+  - image: /images/casegoods/24-woven-close.jpg
+    caption: 'How the back is tied on'
+    alt: Close view of a dark chair frame with a woven back tied to it
+  - image: /images/casegoods/26-leg.jpg
+    caption: 'A leg, close'
+    alt: Close view of a turned wooden leg meeting a thick wooden rail
+  - image: /images/casegoods/23-table.jpg
+    caption: 'A round table'
+    alt: A round wooden table with a darker pentagon in the middle of its top
+  - image: /images/casegoods/25-brass.jpg
+    caption: 'Brass, in a cabinet'
+    alt: Small polished brass vessels on a wooden shelf in a glazed cabinet
+- kind: text
   text: '*Read more:* [Iterative Craft](https://us.framacph.com/blogs/stories/casegoods-iterative-craft), Frama on how the studio works.'
 cover: /images/casegoods/12-with-prototype.jpg
 ---

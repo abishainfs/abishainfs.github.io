@@ -18,6 +18,10 @@ facts:
 - label: Status
   value: Prototype, not yet tested in use
 sections:
+- kind: wide
+  image: /images/designing-for-one/00-group.jpg
+  caption: 'All of us outside Sint Gerardus'
+  alt: A group of about twenty students and lecturers, smiling, in two rows in front of the Sint Gerardus sign
 - kind: full
   image: /images/designing-for-one/01-layers.jpg
   caption: 'Cushions, sheet, mattress'

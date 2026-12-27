@@ -17,6 +17,7 @@ layout: default
 <div class="brief"><p><span class="quiet">The goal</span>{{ page.goal | smartify }}</p><p><span class="quiet">What I did</span>{{ page.made | smartify }}</p></div>
 {%- endif %}
 </header>
+<p class="hint"><span class="mouse">Click</span><span class="touch">Tap</span> any picture to see it larger.{% assign many = page.sections | where: "kind", "gallery" %}{% if many.size > 0 %} The arrows under a picture mean there are more behind it.{% endif %}</p>
 <div class="body{% if page.wall %} wall{% endif %}">
 {{ content }}
 {%- for s in page.sections %}

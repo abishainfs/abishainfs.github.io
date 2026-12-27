@@ -1,6 +1,7 @@
 # The scroll drawing on the Casegoods page. The enquiry is made up. Never put a real client's words, name, address or price in here.
 # In "message" and "reply", <b data-p="name"> marks a phrase. A row with the same "from" gets a thread from it.
 # A row with "ask" starts as an orange question and is answered by the reply.
+hint: Keep scrolling, slowly, and follow the threads.
 before: An enquiry (I made this one up)
 message: >-
   hi! we saw <b data-p="shelf">the shelf with two bays</b> and love it. could we get <b data-p="two">two of them</b>,

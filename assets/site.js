@@ -64,6 +64,15 @@
         const run = () => { v *= .94; p.scrollLeft += v; if (Math.abs(v) > .5) glide = requestAnimationFrame(run); };
         if (!still.matches) run();
       };
+      // The first time it comes into view, the paper slides a little and back, to show that it moves.
+      let touched = still.matches;
+      ['pointerdown', 'wheel', 'keydown', 'touchstart'].forEach(t => p.addEventListener(t, () => touched = true, { passive: true }));
+      const peek = new IntersectionObserver(e => {
+        if (!e.at(-1).isIntersecting) return;
+        peek.disconnect();
+        setTimeout(() => { if (touched || p.scrollLeft > 4) return; p.scrollTo({ left: 110, behavior: 'smooth' }); setTimeout(() => { if (!touched) p.scrollTo({ left: 0, behavior: 'smooth' }); }, 900); }, 500);
+      }, { threshold: .7 });
+      peek.observe(p);
       p.addEventListener('pointerup', drop); p.addEventListener('pointercancel', drop);
     });
   }

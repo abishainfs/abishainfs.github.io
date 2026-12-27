@@ -8,5 +8,5 @@
 <li><span class="label">{{ t.name }}</span><ul>{% for r in t.rows %}<li class="row" data-from="{{ r.from }}"{% if r.ask %} data-ask="1"{% endif %}>{% if r.ask %}<span class="open" aria-hidden="true">{{ r.ask }}</span>{% endif %}<span class="set">{{ r.text }}</span></li>{% endfor %}</ul></li>
 {%- endfor %}
 </ul>
-<ol class="says">{% for l in e.says %}<li>{{ l }}</li>{% endfor %}</ol>
+<ol class="says">{% for l in e.says %}<li>{{ l }}{% if forloop.first %}<span class="hint">{{ e.hint }}</span>{% endif %}</li>{% endfor %}</ol>
 </div></div>

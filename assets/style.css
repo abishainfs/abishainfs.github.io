@@ -140,9 +140,9 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .essay .body{padding-top:1.6rem}
 /* A long roll of tracing paper. The first leaf stays put while the next one, half see-through, slides over it. */
 .body>.scroll{grid-column:1/-1;container-type:inline-size}
-.paper{--h:clamp(24rem,66vh,33rem);display:flex;height:var(--h);overflow:auto hidden;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab;border:solid #dedacd;border-width:1px 0;background:#f8f6ef}
+.paper{--h:clamp(24rem,66vh,33rem);display:flex;height:var(--h);overflow:auto hidden;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab;cursor:url(drag.png) 42 17,grab;cursor:-webkit-image-set(url(drag.png) 1x,url(drag@2x.png) 2x) 42 17,grab;border:solid #dedacd;border-width:1px 0;background:#f8f6ef}
 .paper::-webkit-scrollbar{display:none}
-.paper.pulling{cursor:grabbing;user-select:none;-webkit-user-select:none}
+.paper.pulling{cursor:grabbing;cursor:url(dragging.png) 42 17,grabbing;cursor:-webkit-image-set(url(dragging.png) 1x,url(dragging@2x.png) 2x) 42 17,grabbing;user-select:none;-webkit-user-select:none}
 .lay{display:flex;flex:none;width:200cqw}
 .leaf{position:relative;flex:none;height:100%}
 .lay .leaf{width:100cqw;padding:1.1rem 1.2rem}
@@ -485,3 +485,16 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .order.runs .stage{top:4.6rem;height:auto}
 }
 @media print{.order.runs{height:auto}}
+/* Small directions: what can be clicked, dragged or scrolled, and where to go next. */
+.hint{color:var(--quiet);font-size:.82rem;line-height:1.5}
+.project>.hint{margin:-1.4rem 0 1.6rem}
+.scroll .hint{margin-bottom:.8rem}
+.touch{display:none}
+@media(hover:none){.mouse{display:none}.touch{display:inline}}
+.order .says .hint{display:block;margin-top:.5rem;font-family:var(--sans)}
+.order:not(.runs) .hint{display:none}
+.onward{margin-top:5rem}
+.onward .quiet:last-child{margin-left:.6em}
+.text-serif .hint,.text-serif .next{font-family:var(--serif);font-size:calc(.86rem*var(--up))}
+@media(max-width:760px){.project>.hint{margin:-.6rem 0 1.2rem}.onward .quiet:last-child{display:block;margin:.3rem 0 0}}
+@media print{.hint,.onward{display:none}}

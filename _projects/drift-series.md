@@ -116,6 +116,14 @@ sections:
   caption: India Design ID 2025
 - kind: text
   text: 'Three variants came out of the project: dining, lounge and bar. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
+- kind: gallery
+  images:
+  - image: /images/drift-series/40-dark.jpg
+    caption: 'The dining chair in a darker wood, 2026'
+    alt: The Drift dining chair in a dark reddish wood with a tan seat, on a grey stone floor
+  - image: /images/drift-series/41-dark-arm.jpg
+    caption: 'Its arm and back'
+    alt: Close view of the arm meeting the backrest and the rear leg, in dark reddish wood
 - kind: slot
   caption: 'Hand drawing: a body in the fitting rig, with the measurements that mattered'
 ---

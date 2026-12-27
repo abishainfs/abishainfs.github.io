@@ -16,7 +16,7 @@ sections:
     caption: 'In aluminium'
     alt: 'A tall round aluminium side table in front of a slatted dark wood wall'
   - image: /images/casegoods-pieces/slant-2.jpg
-    caption: ''
+    caption: 'Lower and wider, also in aluminium'
     alt: 'A lower, wider aluminium side table in front of a slatted dark wood wall'
 - kind: justified
   height: 14

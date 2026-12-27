@@ -2,7 +2,7 @@
 title: Three Cylinder Table
 subtitle: Casegoods
 product: https://casegoods.in/products/three-cylinder-table
-mine: 'Two short animations of the table, for social media.'
+mine: 'Two short animations of the table, for social media. Kenneth Rodrigues worked on them with me, and gave the creative direction.'
 sections:
 - kind: clip
   clip: /assets/clips/three-cylinder-assembly

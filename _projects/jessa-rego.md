@@ -1,6 +1,6 @@
 ---
 title: Jessa / ReGo
-subtitle: From hospital ward to rehabilitation
+subtitle: The quiet weeks after the hospital
 year: 2026
 order: 1
 kinds: [care]
@@ -24,82 +24,62 @@ sections:
   caption: 'The baton'
   alt: Two pairs of hands passing a red cylindrical baton between them, in a consultation room
 - kind: text
-  text: 'After hospital, heart patients spend around two weeks at home before rehabilitation starts. Not much information, plenty of questions.
-
-
-    What do you give someone to get them through those two weeks?'
-- kind: text
   text: |-
-    I went in thinking we would design a product. Something useful for the staff or the patients, and preferably revolutionary.
+    When you leave the hospital after something happens to your heart, there are two to three weeks at home before rehabilitation begins. You're not in the hospital any more, and not yet in rehab. We called these the quiet weeks.
 
-    It turned out the job was to find the right spot first. So we mapped, a lot.
+    How might we help patients take charge of their own health in that time?
 - kind: gallery
   images:
+  - image: /images/jessa-rego/12-table.jpg
+    caption: 'The patient''s journey, with photos and emoji cards for the parts that are hard to say'
+    alt: A table from above, covered with a printed patient journey, photographs of places, and emoji cards
   - image: /images/jessa-rego/02-journey-map.jpg
     alt: Hands pointing at a large printed journey map on a table
-    caption: The patient's journey, drawn with the ReGo team
-  - image: /images/jessa-rego/03-emotions.jpg
-    alt: A hand points at a printed patient journey surrounded by emoji cards and photographs
-    caption: Emoji cards, for the parts that are hard to say
-- kind: scroll
-  drawing: jessa
-  caption: Our maps, redrawn. The questions in red are part what we heard, part what we guessed.
+    caption: 'Going through it, step by step'
+  - image: /images/jessa-rego/04-session.jpg
+    alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
+    caption: 'A co-creation session with the ReGo team'
 - kind: text
   text: |-
-    Then we talked to patients, and properly interviewed at least five of them. Some knew there was rehab. They just didn't think it was for them. We got very curious about why.
-
-    That is when we dropped the revolutionary idea, and started looking for moments we could nudge.
-- kind: full
-  image: /images/jessa-rego/04-session.jpg
-  alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
-  caption: The co-creation session with the ReGo team
+    We drew the journey with the ReGo team, made things with them, and talked to patients. People do leave with good information, but on that day it's too much to take in. And then they're at home, and nobody has a way to keep them going.
+- kind: wide
+  clean: true
+  image: /images/jessa-rego/05-hartreis.jpg
+  caption: 'What we proposed, from the ward to the breakfast table'
+  alt: 'Four line drawings: a patient in bed with a phone, exercising with a band beside a physiotherapist, leaving hospital with the baton in a bag, and the baton at home beside a vase of flowers'
 - kind: text
   text: |-
-    The moment we chose was the gap after discharge, when nobody is really talking to the patient. It sounds obvious. It was the most important thing we found.
+    **A band.** Patients learn the exercises with a physio on the ward. The same exercises are printed on the band.
 
-    So we made a baton, as in a relay race. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on.
+    **A baton.** The nurse hands it over at discharge, as in a relay race: we were glad to help you through this part, and now it's yours to carry on. The band and the first rehab appointment are inside. At home it becomes a small vase, so it stays in sight.
 
-    Inside are a resistance band printed with exercises and the first rehabilitation appointment.
+    **Hartreis.** A website that opens when you tap your phone on the baton, with exercises, what you can and can't do, food, and breathing.
 - kind: full
   image: /images/jessa-rego/07-band-and-site.jpg
   alt: A resistance band with hand-drawn exercises, a grey tube with a round tag, and a phone showing an exercise
-  caption: The band, a later baton with its tag, and the website
-- kind: full
+  caption: 'All three of them'
+- kind: wide
   clean: true
-  image: /images/jessa-rego/05-hartreis.jpg
-  caption: 'Hartreis, from the ward to rehab'
-  alt: 'Four line drawings: a patient in bed with a phone, exercising with a band beside a physiotherapist, leaving hospital with the baton in a bag, and the baton at home beside a vase of flowers'
-- kind: text
-  text: 'On the ward, patients meet the band in their morning exercises. A tap of the phone opens Hartreis, the website we made for them, so they know it before they leave.
-
-
-    At home, the same tap works on the baton. It becomes a small vase, so it stays in sight.'
+  image: /images/jessa-rego/11-screens.jpg
+  caption: 'Hartreis. The menu is the band, being pulled by two hands'
+  alt: 'Four phone screens. A menu shaped like a red resistance band held by two hands, a stack of exercise cards, a traffic light answering whether you can go to a sauna, and a breathing exercise'
 - kind: gallery
   images:
   - image: /images/jessa-rego/08-explaining.jpg
-    caption: 'Explaining the baton'
+    caption: 'Trying the baton out at ReGo'
     alt: A person in a green clinical top holding the red baton while explaining something, face out of frame
   - image: /images/jessa-rego/06-in-hand.jpg
     caption: 'A name, a date'
     alt: The red baton held at an angle, with boxes marked on it for a name and an appointment date
-  caption: Testing at ReGo
-- kind: gallery
-  images:
-  - image: /images/jessa-rego/10-final.jpg
-    caption: 'The final presentation, at the hospital'
-    alt: Abishai and Katherine talking to a visitor between large printed posters, with two batons standing in front
-  - image: /images/jessa-rego/09-presenting.jpg
-    caption: 'Going through it, with the band in hand'
-    alt: Katherine and Abishai beside their poster, Abishai holding the resistance band
+- kind: wide
+  image: /images/jessa-rego/09-presenting.jpg
+  caption: 'Katherine and I at the final presentation, in the hospital'
+  alt: Katherine and Abishai beside their poster, Abishai holding the resistance band
 - kind: text
   text: |-
-    This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.
-
     The real test is at discharge, with and without the baton: who goes on to start rehabilitation?
-- kind: slot
-  caption: 'Hand drawing: the baton changing hands, nurse to patient, as a three-frame strip'
 - kind: slot
   caption: 'Photo: every baton version in one row, same light, plain paper'
 - kind: slot
-  caption: 'Render: the same baton in PLA, aluminium, bamboo, moulded ply and veneer'
+  caption: 'Video: the handover, hands only, ten seconds, then the tap of a phone'
 ---

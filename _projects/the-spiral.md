@@ -25,7 +25,7 @@ sections:
   alt: Front page of the newsletter, with a line drawing of desks seen from above and the editors' note
 - kind: text
   text: |-
-    The Spiral is the student newsletter of the Faculty of Design. I wrote [a piece on B.V. Doshi](/writing/unsigned/) for it first, and then ended up as its co-editor along with Tejaswini Nettem, a good friend of mine. We ran it for about a year.
+    The Spiral is the student newsletter of the Faculty of Design. I was already writing for it when it was called The Plinth. When it became The Spiral, I wrote [a piece on B.V. Doshi](/writing/unsigned/), and I was also its co-editor along with Tejaswini Nettem, a good friend of mine. We ran it for about a year.
 - kind: framed
   image: /images/posters/01-spiral-away.jpg
   caption: 'Spiral Away / Poster for our writing workshop, 2023'

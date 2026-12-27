@@ -13,7 +13,7 @@ facts:
 - label: When
   value: October 2021
 - label: Made with
-  value: Classmates from CEPT, and a carpenter at Hunnarshala
+  value: Harshavi Patel, Shiyani Mittal, other classmates from CEPT, and a carpenter at Hunnarshala
 - label: Height
   value: 280 mm, so you sit on the floor to use it
 sections:

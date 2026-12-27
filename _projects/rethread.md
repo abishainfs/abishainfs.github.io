@@ -28,4 +28,9 @@ sections:
   alt: 'Service diagram: garments move from sourcing to a shared inventory, out to subscribers, and back through quality checks, repair and upcycling'
 - kind: text
   text: My part was how the clothes circulate. Everything returns to a shared inventory, by way of washing, repair or upcycling.
+- kind: note
+  title: Thinking in Systems, a Reflection
+  link: https://notes.abishai.in/thinking-in-systems,-a-reflection
+  text: |-
+    As a design student, it’s very enticing to create grand, super-invasive solutions, which celebrate my own vanity (in the pretext of education) but it is truly the systems thinker who understands his role as a humble gear in the machinery.
 ---

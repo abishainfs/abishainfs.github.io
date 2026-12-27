@@ -14,7 +14,7 @@ wing:
 drift:
   colour: '#f04a00'
   ink: '#bd3a00'
-  stops: 0 .09 .23 .47 .68 .84
+  stops: 0 .09 .23 .54 .78 .91
   alt: 'Drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same kind of capsule then sweeps up from the floor to make the four legs, and runs along the frame. The seat comes down last.'
   says:
   - This is a capsule. It's the end of the armrest, cut straight through.

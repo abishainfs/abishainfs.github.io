@@ -75,102 +75,88 @@
       };
     },
 
-    // The capsule, sliced out of the real chair and swept along every part of it. Lines only. What's behind stays hidden, with a small depth map that is never drawn.
+    // The capsule, sliced out of the real chair and swept along the arm and the back as loose capsules. Then the chair turns, and the rest is built from the front. Lines only: each piece is painted with a paper-coloured inside, from far to near, so what's behind stays hidden.
     drift(add, W, H, small, data, svg) {
-      const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
+      const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.max(2, Math.min(3, devicePixelRatio || 1));
       const cv = stage.querySelector('canvas') || stage.insertBefore(document.createElement('canvas'), svg), c = cv.getContext('2d');
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.setAttribute('aria-hidden', 'true');
       cv.style.cssText = `position:absolute;pointer-events:none;left:${box.left - home.left}px;top:${box.top - home.top}px;width:${W}px;height:${H}px`;
+      let paper = '#fff'; for (let e = stage; e; e = e.parentElement) { const b = getComputedStyle(e).backgroundColor; if (b && !/, 0\)$|transparent/.test(b)) { paper = b; break; } }
       const fit = Math.min(W / (small ? 700 : 760), H / 1010), word = add('text', 'hot-ink light', { 'text-anchor': 'middle' }, '60 × 20 mm');
       const mid = q => q.reduce((s, v) => [s[0] + v[0] / q.length, s[1] + v[1] / q.length, s[2] + v[2] / q.length], [0, 0, 0]);
       const between = (p, q, t) => p.map((v, k) => [mix(v[0], q[k][0], t), mix(v[1], q[k][1], t), mix(v[2], q[k][2], t)]);
-      // A part is a row of capsules. Its lines sit at even distances, whatever the bend.
-      const part = (L, gap, rings = [], tail = 6) => {
-        const K = L[0].length, C = L.map(mid), D = [0]; let out = 0;
+      // A part is a row of capsules, set at even distances whatever the bend.
+      const part = (L, gap) => {
+        const C = L.map(mid), D = [0];
         for (let i = 1; i < C.length; i++) D.push(D[i - 1] + Math.hypot(C[i][0] - C[i - 1][0], C[i][1] - C[i - 1][1], C[i][2] - C[i - 1][2]));
-        const at = d => { let i = 1; while (i < D.length - 1 && D[i] < d) i++; return i - 1 + (d - D[i - 1]) / (D[i] - D[i - 1] || 1); };
-        const loop = u => { const i = Math.min(L.length - 2, Math.floor(u)); return between(L[i], L[i + 1], u - i); };
-        const n = L.slice(0, -1).map((q, i) => q.map((a, k) => {
-          const b = q[(k + 1) % K], d = L[i + 1][k], u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [d[0] - a[0], d[1] - a[1], d[2] - a[2]];
-          const r = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], m = C[i]; out += r[0] * (a[0] - m[0]) + r[1] * (a[1] - m[1]) + r[2] * (a[2] - m[2]); return r;
-        }));
-        if (out < 0) n.forEach(r => r.forEach(v => { v[0] *= -1; v[1] *= -1; v[2] *= -1; }));
-        const all = D.at(-1), count = gap ? Math.round(all / gap) : 0, ribs = [];
-        for (let i = 0; count && i <= count; i++) { const d = all * i / count; ribs.push({ d, q: loop(at(d)), ring: false }); }
-        rings.forEach(r => { const near = ribs.reduce((a, e) => Math.abs(e.d - r * all) < Math.abs(a.d - r * all) ? e : a); near.ring = true; });
-        return { L, K, n, D, all, at, loop, ribs, tail: tail * (gap || 1) };
+        const all = D.at(-1), at = d => { let i = 1; while (i < D.length - 1 && D[i] < d) i++; return between(L[i - 1], L[i], clamp((d - D[i - 1]) / (D[i] - D[i - 1] || 1))); };
+        const n = Math.round(all / gap); return { all, at, q: Array.from({ length: n + 1 }, (_, i) => at(all * i / n)) };
       };
-      const B = data.back, body = B.slice(1, -1), back = part(body, 22, [.13, .3, .5, .7, .87], 9);
-      const legs = data.legs.map(l => part(l, 44, [.42], 6)), frame = data.frame.map(l => part(l, 40, [.5], 4)), seat = part(data.seat, 0);
-      const Q = .5, w = Math.ceil(W * Q), h = Math.ceil(H * Q), Z = new Float32Array(w * h);
-      const tri = (a, b, d) => { // one triangle of the depth map
-        const x0 = Math.max(0, Math.floor(Math.min(a[0], b[0], d[0]) * Q)), x1 = Math.min(w - 1, Math.ceil(Math.max(a[0], b[0], d[0]) * Q)), y0 = Math.max(0, Math.floor(Math.min(a[1], b[1], d[1]) * Q)), y1 = Math.min(h - 1, Math.ceil(Math.max(a[1], b[1], d[1]) * Q));
-        const ax = a[0] * Q, ay = a[1] * Q, ux = b[0] * Q - ax, uy = b[1] * Q - ay, vx = d[0] * Q - ax, vy = d[1] * Q - ay, det = ux * vy - uy * vx; if (Math.abs(det) < 1e-6) return;
-        for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
-          const px = x + .5 - ax, py = y + .5 - ay, s = (px * vy - py * vx) / det, t = (ux * py - uy * px) / det;
-          if (s < -.002 || t < -.002 || s + t > 1.002) continue;
-          const z = a[2] + s * (b[2] - a[2]) + t * (d[2] - a[2]), i = y * w + x; if (z > Z[i]) Z[i] = z;
-        }
+      const back = part(data.back.slice(1, -1), 11), legs = data.legs.map(l => part(l, 24)), frame = data.frame.map(l => part(l, 30)), marks = [.13, .3, .5, .7, .87];
+      const rim = z => { const l = data.seat, k = l[0].length; return [...l.map(e => e[0]), ...l.map(e => e[k / 2]).reverse()].map(v => [v[0], v[1], v[2] + z]); }, rims = [rim(7.5), rim(-7.5)];
+      // The shape around a set of points. Each point remembers which capsule it came from.
+      const wrap = pts => {
+        const s = pts.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]), half = a => { const h = []; for (const v of a) { while (h.length > 1 && (h.at(-1)[0] - h.at(-2)[0]) * (v[1] - h.at(-2)[1]) - (h.at(-1)[1] - h.at(-2)[1]) * (v[0] - h.at(-2)[0]) <= 0) h.pop(); h.push(v); } h.pop(); return h; };
+        return [...half(s), ...half(s.reverse())];
       };
-      const seen = (x, y, z, slack) => { // allowed to look a pixel around, so that outlines don't break up
-        const i = Math.floor(x * Q), j = Math.floor(y * Q); if (i < 1 || j < 1 || i > w - 2 || j > h - 2) return true;
-        const o = j * w + i; return z >= Math.min(Z[o], Z[o - 1], Z[o + 1], Z[o - w], Z[o + w]) - slack;
-      };
-      const trace = (q, slack) => { // adds the part of a line that can be seen to the current path
-        let pen = false;
-        for (let i = 0; i < q.length; i++) {
-          const a = q[Math.max(0, i - 1)], b = q[i], k = i ? Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4)) : 1;
-          for (let j = 1; j <= k; j++) { const t = j / k, x = mix(a[0], b[0], t), y = mix(a[1], b[1], t); if (!seen(x, y, mix(a[2], b[2], t), slack)) { pen = false; continue; } pen ? c.lineTo(x, y) : c.moveTo(x, y); pen = true; }
-        }
-      };
-      const keys = [[0, -180], [.05, -180], [.17, -214], [.3, -214], [.46, -166], [.66, -196], [.82, -202], [.97, -330]];
+      const poly = q => { q.forEach((v, i) => i ? c.lineTo(v[0], v[1]) : c.moveTo(v[0], v[1])); c.closePath(); };
+      const soft = q => { const n = q.length, m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.moveTo(...m(q[n - 1], q[0])); q.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...m(v, q[(i + 1) % n]))); c.closePath(); };
+      const sides = h => h.forEach((v, i) => { const w = h[(i + 1) % h.length]; if (v[3] !== w[3]) { c.moveTo(v[0], v[1]); c.lineTo(w[0], w[1]); } });
+      const rimmed = (h, g, k) => h.forEach((v, i) => { const w = h[(i + 1) % h.length], j = g.indexOf(v); if (v[3] === k && w[3] === k && j >= 0 && g[(j + 1) % g.length] === w) { c.moveTo(v[0], v[1]); c.lineTo(w[0], w[1]); } });
+      const keys = [[0, -180], [.05, -180], [.17, -214], [.3, -214], [.44, -166], [.58, -330], [.8, -338], [1, -322]];
       const spin = p => { let i = 1; while (i < keys.length - 1 && p > keys[i][0]) i++; const a = keys[i - 1], b = keys[i]; return mix(a[1], b[1], ease(p, a[0], b[0])); };
-      const css = t => `rgb(${Math.round(mix(150, 240, t))},${Math.round(mix(146, 74, t))},${Math.round(mix(141, 0, t))})`;
+      const css = (t, a) => `rgba(${Math.round(mix(120, 240, t))},${Math.round(mix(116, 74, t))},${Math.round(mix(112, 0, t))},${a})`, ink = '#3a3835', hot = '#f04a00';
       c.lineJoin = c.lineCap = 'round';
       return p => {
-        const u = ease(p, .06, .24) * .3 + ease(p, .2, .46) * .7, whole = ease(p, .22, .4), pan = ease(p, .27, .47), out = ease(p, .04, .17);
+        const u = ease(p, .06, .24) * .3 + ease(p, .2, .44) * .7, whole = ease(p, .22, .4), pan = ease(p, .27, .47), out = ease(p, .04, .17), solid = ease(p, .46, .56);
         const turn = rad(spin(p)), tilt = rad(mix(0, mix(30, 18, whole), out)), zoom = mix(Math.min(W, 620) / 130, mix(fit * (small ? 1.3 : 2.1), fit, whole), out);
-        const head = mid(back.loop(Math.min(back.at(u * back.all), body.length - 1.001))), eye = [mix(head[0], 0, pan), mix(head[1], -30, pan), mix(head[2], 385, pan * pan)];
+        const head = mid(back.at(u * back.all)), eye = [mix(head[0], 0, pan), mix(head[1], -30, pan), mix(head[2], 385, pan * pan)];
         const A = Math.cos(turn), S = Math.sin(turn), C = Math.cos(tilt), D = Math.sin(tilt);
         const see = v => { const x = v[0] - eye[0], y = v[2] - eye[2], z = -(v[1] - eye[1]), r = z * A - x * S; return [W / 2 + (x * A + z * S) * zoom, H / 2 - (y * C - r * D) * zoom, y * D + r * C]; };
-        const front = n => n[2] * D + (-n[1] * A - n[0] * S) * C > 0, work = [];
-        const add3 = (o, go, drop = 0) => {
-          if (go <= 0) return;
-          const L = o.L, dist = go * o.all, at = Math.min(L.length - 1, o.at(dist)), end = Math.min(L.length - 1, Math.max(1, Math.ceil(at))), lift = q => drop ? q.map(v => [v[0], v[1], v[2] + drop]) : q;
-          const P = []; for (let i = 0; i < end; i++) P.push(lift(L[i]).map(see));
-          P.push(lift(o.loop(Math.min(at, L.length - 1.0001))).map(see));
-          const F = o.n.slice(0, end).map(r => r.map(front));
-          for (let i = 0; i < end; i++) for (let k = 0; k < o.K; k++) if (F[i][k]) { const j = (k + 1) % o.K; tri(P[i][k], P[i][j], P[i + 1][j]); tri(P[i][k], P[i + 1][j], P[i + 1][k]); }
-          [P[0], P[end]].forEach(q => { const m = mid(q); q.forEach((v, k) => tri(m, v, q[(k + 1) % o.K])); });
-          work.push({ o, go, dist, P, F, end, lift });
+        const stroke = (how, w) => { c.strokeStyle = how; c.lineWidth = w; c.stroke(); }, deep = q => q.reduce((s, v) => s + v[2], 0) / q.length;
+        // The part of a capsule that faces us, once it belongs to a solid shape.
+        const facing = (o, i, way) => {
+          const a = o.q[i].map(see), b = o.q[Math.max(0, i - 1)].map(see), d = o.q[Math.min(o.q.length - 1, i + 1)].map(see), n = a.length, on = a.map((v, k) => { const j = (k + 1) % n; return (((a[j][0] - v[0]) * (d[k][1] - b[k][1]) - (a[j][1] - v[1]) * (d[k][0] - b[k][0])) * way) > 0; });
+          for (let k = 0; k < n; k++) if (on[k]) { if (!on[(k + n - 1) % n]) c.moveTo(a[k][0], a[k][1]); c.lineTo(a[(k + 1) % n][0], a[(k + 1) % n][1]); }
         };
-        Z.fill(-1e9);
-        add3(back, Math.max(u, .002));
-        legs.forEach((l, j) => add3(l, ease(p, .47 + j * .022, .59 + j * .022)));
-        frame.forEach((l, j) => add3(l, ease(p, .59 + j * .014, .67 + j * .014)));
-        const sit = ease(p, .69, .78); if (sit > 0) add3(seat, 1, 90 * (1 - sit));
-        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
-        work.forEach(({ o, go, dist, P, F, end, lift }) => {
-          const hot = 1 - ease(go, .94, 1), slab = o === seat, ink = slab ? sit : 1;
-          o.ribs.forEach(r => {
-            if ((go < 1 && r.d > dist - 9) || r.d < 1 || r.d > o.all - 1) return;
-            const warm = r.ring ? 1 : clamp(1 - (dist - r.d) / o.tail) * hot, q = r.q.map(see); q.push(q[0]);
-            c.beginPath(); trace(q, 3); c.strokeStyle = css(warm); c.lineWidth = r.ring ? 1.5 : mix(.7, 1.1, warm); c.stroke();
+        // Which way round the capsules of a part were drawn.
+        const way = o => { if (o.way) return o.way; const a = o.q[0], b = o.q[1], m = mid(a), n = a.length; let s = 0; a.forEach((v, k) => { const w = a[(k + 1) % n], x = [w[0] - v[0], w[1] - v[1], w[2] - v[2]], y = [b[k][0] - v[0], b[k][1] - v[1], b[k][2] - v[2]]; s += (x[1] * y[2] - x[2] * y[1]) * (v[0] - m[0]) + (x[2] * y[0] - x[0] * y[2]) * (v[1] - m[1]) + (x[0] * y[1] - x[1] * y[0]) * (v[2] - m[2]); }); return o.way = s > 0 ? -1 : 1; };
+        const tube = (o, go, rings, bare) => {
+          if (go <= 0) return;
+          const n = o.q.length - 1, e = go * n, last = Math.min(n, Math.ceil(e)), P = o.q.slice(0, last).map(q => q.map(see)); P.push(o.at(go * o.all).map(see));
+          P.forEach((q, i) => q.forEach(v => v[3] = i));
+          const hull = P.slice(1).map((q, i) => ({ i, h: wrap([...P[i], ...q]), z: deep(P[i]) + deep(q) })), order = hull.slice().sort((a, b) => a.z - b.z);
+          const ends = [0, P.length - 1], near = ends.map(i => { const j = i ? i - 1 : 1; return deep(P[i]) > deep(P[j]); });
+          order.forEach(s => {
+            const set = [s, hull[s.i - 1], hull[s.i + 1]].filter(a => a && a.z <= s.z);
+            c.beginPath(); set.forEach(a => poly(a.h)); c.fillStyle = paper; c.fill();
+            c.beginPath(); set.forEach(a => { sides(a.h); if (a !== s) rimmed(s.h, a.h, Math.max(s.i, a.i)); }); stroke(ink, 1.15);
+            ends.forEach((k, j) => { if (s.i !== (k ? k - 1 : 0)) return; c.beginPath(); if (near[j]) { soft(P[k]); c.fill(); } else if (!bare && (k < n || go > .999)) facing(o, k ? n : 0, way(o)); stroke(go < .999 && k ? hot : ink, go < .999 && k ? 1.6 : 1.15); });
+            rings.forEach(r => { const k = Math.round(r * n); if (k === s.i && k < P.length - 1) { c.beginPath(); facing(o, k, way(o)); stroke(hot, 1.6); } });
           });
-          if (slab) { // two rims, 16 mm apart
-            const drop = 90 * (1 - sit), l = o.L, side = [...l.map(e => e[0]), ...l.map(e => e[o.K / 2]).reverse()]; side.push(side[0]);
-            c.globalAlpha = ink; c.strokeStyle = '#3a3835'; c.lineWidth = 1;
-            [7.5, -7.5].forEach(z => { c.beginPath(); trace(side.map(v => see([v[0], v[1], v[2] + z + drop])), z > 0 ? 14 : 1); c.stroke(); }); c.globalAlpha = 1; return;
-          }
-          c.beginPath(); // the outline
-          for (let k = 0; k < o.K; k++) { let run = [];
-            for (let i = 0; i < end; i++) { if (F[i][k] !== F[i][(k + o.K - 1) % o.K]) { if (!run.length) run.push(P[i][k]); run.push(P[i + 1][k]); } else if (run.length) { trace(run, 6); run = []; } }
-            if (run.length) trace(run, 6);
-          }
-          if (!slab) { const q = [...P[0], P[0][0]]; trace(q, 5); if (go > .999) trace([...P[end], P[end][0]], 5); }
-          c.globalAlpha = ink; c.strokeStyle = '#3a3835'; c.lineWidth = 1; c.stroke(); c.globalAlpha = 1;
-          if (hot > .01 && go < 1) { c.beginPath(); const q = P[end]; if (o !== back) { trace([...q, q[0]], 5); c.strokeStyle = css(1); c.lineWidth = 1.6 * hot; c.stroke(); return; } const m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.moveTo(...m(q.at(-1), q[0])); q.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...m(v, q[(i + 1) % q.length]))); c.closePath(); c.globalAlpha = hot; c.strokeStyle = css(1); c.lineWidth = 1.6; c.stroke(); c.globalAlpha = 1; }
-        });
+        };
+        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+        // First, loose capsules. The one in front covers the ones behind it, and the colour fades the further back they are.
+        const loose = 1 - ease(p, .49, .57);
+        if (loose > 0) {
+          c.globalAlpha = 1;
+          const d = u * back.all, n = back.q.length - 1, row = [];
+          for (let i = 0; i <= n && back.all * i / n < d - 5; i++) row.push({ q: back.q[i].map(see), t: clamp(1 - (d - back.all * i / n) / 260) });
+          row.push({ q: back.at(d).map(see), t: 1, now: true });
+          row.map(r => ({ ...r, z: deep(r.q) })).sort((a, b) => a.z - b.z).forEach(r => { c.beginPath(); soft(r.q); c.fillStyle = paper; c.fill(); stroke(r.now ? hot : css(r.t * r.t * (1 - ease(p, .43, .5)), mix(.55, .95, r.t)), r.now ? 1.8 : mix(.8, 1.15, r.t)); });
+        }
+        // Then the chair, from the front, so the order never changes: back legs, frame, seat, front legs, arms.
+        if (solid > 0) {
+          if (loose < 1) { c.globalAlpha = 1 - loose; }
+          const leg = (j, k) => tube(legs[j], ease(p, .56 + k * .035, .68 + k * .035), [.42]), sit = ease(p, .8, .88);
+          const rear = legs.map((l, j) => [j, mid(l.q[0])[1]]).sort((a, b) => b[1] - a[1]).map(a => a[0]);
+          const far = rear.slice(0, 2), close = rear.slice(2), byDepth = a => a.sort((x, y) => see(mid(legs[x].q[0]))[2] - see(mid(legs[y].q[0]))[2]);
+          byDepth(far).forEach(j => leg(j, 1 + rear.indexOf(j) * .5));
+          const was = c.globalAlpha; c.globalAlpha = was * ease(sit, .5, 1); if (sit > .5) frame.slice(1).forEach(o => tube(o, 1, [], true)); c.globalAlpha = was; tube(frame[0], ease(p, .7, .79), [.5]);
+          if (sit > 0) { const q = rims.map(r => r.map(v => see([v[0], v[1], v[2] + 90 * (1 - sit)]))); c.globalAlpha = was * Math.min(1, sit * 4); c.beginPath(); poly(wrap(q.flat())); c.fillStyle = paper; c.fill(); stroke(ink, 1.15); c.beginPath(); poly(q[0]); stroke(ink, 1.15); c.globalAlpha = was; }
+          byDepth(close).forEach(j => leg(j, (rear.indexOf(j) - 2) * .5));
+          tube(back, 1, marks); c.globalAlpha = 1;
+        }
         word.setAttribute('x', W / 2); word.setAttribute('y', H * .5 + zoom * 10 + 34); show(word, 1 - ease(p, .04, .08));
       };
     },

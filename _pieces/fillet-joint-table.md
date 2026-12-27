@@ -11,7 +11,7 @@ sections:
   alt: 'Pencil drawing of a hexagonal low table on three wide legs, from three sides'
 - kind: full
   image: /images/casegoods-drawn/12-fillet-room.jpg
-  caption: ''
+  caption: 'In a room'
   alt: 'A low table with a pale top resting in two dark wooden legs, next to a black leather sofa'
 - kind: justified
   height: 15

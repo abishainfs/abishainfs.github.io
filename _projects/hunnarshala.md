@@ -70,5 +70,5 @@ sections:
 - kind: framed
   image: /images/hunnarshala/11-all-of-us.jpg
   caption: 'All of us, with the table / Bhuj, 2021'
-  alt: Six students and a carpenter sitting around a low wooden table in an open workshop
+  alt: Five students and a carpenter sitting around a low wooden table in an open workshop
 ---

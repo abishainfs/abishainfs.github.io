@@ -73,6 +73,7 @@ sections:
     alt: Simulation of the plate filled from the side
     caption: Filled from the side
   - image: /images/showerhead/12-defects.jpg
+    clean: true
     alt: Two close photographs of flawed edges on the moulded plate
     caption: The defects on the real part
   - image: /images/showerhead/11-centre-gate.jpg

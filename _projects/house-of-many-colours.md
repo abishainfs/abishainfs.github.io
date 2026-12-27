@@ -34,7 +34,7 @@ sections:
   alt: Colour-coded diagram of four floors showing private rooms, programmatic spaces, gathering spaces and circulation
 - kind: pair
   image: /images/house-of-many-colours/03-plans-a.jpg
-  caption: 'The four plans'
+  caption: 'Three plans and a section'
   alt: Basement and ground floor plans in grey tones
   image_2: /images/house-of-many-colours/04-plans-b.jpg
   alt_2: First floor plan and a section through the house

@@ -55,6 +55,7 @@ sections:
 - kind: gallery
   images:
   - image: /images/showerhead/12-defects.jpg
+    clean: true
     alt: Two close photographs of flawed edges on a moulded showerhead plate
     caption: Defects on the real part
   - image: /images/showerhead/10-side-gate.jpg
@@ -67,6 +68,7 @@ sections:
     caption: Filled from the centre
 - kind: full
   image: /images/showerhead/13-secret-life.jpg
+  clean: true
   alt: Illustrated chart following a showerhead from raw material to packaging
   caption: The secret life of a showerhead
 - kind: text

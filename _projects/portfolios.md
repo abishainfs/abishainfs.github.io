@@ -97,12 +97,12 @@ sections:
     caption: 'August 2024, Fillet Joint Collection'
   - image: /images/portfolios/2024-b.jpg
     clean: true
-    alt: 'White page with three photographs of a small lamp and the words front facing light'
-    caption: 'August 2024, Front Facing Light'
-  - image: /images/portfolios/2024-c.jpg
-    clean: true
     alt: 'White page with a long flow diagram and a drawing of packaging'
     caption: 'August 2024, packaging'
+  - image: /images/portfolios/2024-c.jpg
+    clean: true
+    alt: 'White page with three photographs of a small lamp and the words front facing light'
+    caption: 'August 2024, Front Facing Light'
 - kind: text
   text: |-
     **2026**

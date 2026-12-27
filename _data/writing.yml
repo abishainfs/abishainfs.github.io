@@ -1,4 +1,8 @@
 # The writing page. A link to a page, a PDF in assets/writing/, or another site. "cover" is optional: entries with one show it underneath the list.
+- title: Field Notes
+  year: 2026
+  note: My notes, and highlights from things I have read
+  link: https://notes.abishai.in
 - title: ways in which we may design matter
   year: 2026
   note: Substack, on a masterclass with Designmatters

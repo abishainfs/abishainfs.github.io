@@ -27,12 +27,12 @@ sections:
     caption: Slant Side Table
     text: 'I was part of making the whole drawing set, in three sizes.'
   - id: ffc
-    image: /images/casegoods-drawn/10-ffc.jpg
+    image: /images/casegoods-drawn/10-ffc-leather.jpg
     alt: A wooden folding chair with a slung leather seat, on a tiled floor
     caption: Folding Flat Chair
     text: 'I was part of the team who remade the model and the drawings, with Kenneth checking them. It was later licensed to Frama in Copenhagen.'
   - id: fillet
-    image: /images/casegoods-drawn/12-fillet.jpg
+    image: /images/casegoods-drawn/12-fillet-room.jpg
     alt: A low table with a pale top resting in two dark wooden legs
     caption: Fillet Edge Table
     text: 'With Atelier Pesmois, in France. I made the drawing set, and developed the sizes with Kenneth.'

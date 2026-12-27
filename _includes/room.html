@@ -2,9 +2,9 @@
 <div class="room">
 <p class="hint"><span class="mouse">Click any piece to read about it.</span><span class="touch">Tap any piece to read about it, and swipe sideways to see the rest.</span></p>
 <div class="wide-paper" tabindex="0" role="group" aria-label="Pencil drawing of the pieces, all at the same scale"><div class="desk" style="aspect-ratio:{{ r.w }}/{{ r.h }}">
-<img class="floor" src="{{ '/assets/room/floor.webp' | relative_url }}" alt="">
+<img class="floor" src="{{ '/assets/room/floor.webp' | relative_url }}?2" alt="">
 {%- for l in r.layers %}
-<img class="layer" data-id="{{ l.id }}" src="{{ '/assets/room/' | append: l.id | append: '.webp' | relative_url }}" alt="" style="left:{{ l.x }}%;top:{{ l.y }}%;width:{{ l.w }}%;height:{{ l.h }}%">
+<img class="layer" data-id="{{ l.id }}" src="{{ '/assets/room/' | append: l.id | append: '.webp' | relative_url }}?2" alt="" style="left:{{ l.x }}%;top:{{ l.y }}%;width:{{ l.w }}%;height:{{ l.h }}%">
 {%- endfor %}
 <svg viewBox="0 0 {{ r.w }} {{ r.h }}" aria-hidden="true">{% for l in r.layers %}<path data-id="{{ l.id }}" d="{{ l.hit }}"/>{% endfor %}</svg>
 </div></div>

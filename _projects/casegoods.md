@@ -35,7 +35,7 @@ sections:
     caption: Front Facing Light, prototype
 - kind: full
   clean: true
-  image: /images/casegoods-drawn/40-lineup.jpg
+  image: /images/casegoods-drawn/40-room.jpg
   alt: Pencil drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
   caption: 'Some of the pieces I drew there, all at the same scale'
 - kind: text

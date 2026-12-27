@@ -19,12 +19,15 @@ sections:
 - kind: gallery
   images:
   - image: /images/portfolios/2020-a.jpg
+    clean: true
     alt: 'Cover with four vertical photographs of interiors'
     caption: 'November 2020, cover'
   - image: /images/portfolios/2020-b.jpg
+    clean: true
     alt: 'Page with a dark basement plan and three interior renders'
     caption: 'November 2020, the basement'
   - image: /images/portfolios/2020-c.jpg
+    clean: true
     alt: 'Page with a section through a four-storey house in greys'
     caption: 'November 2020, the section'
 - kind: text
@@ -119,6 +122,7 @@ sections:
     alt: 'Page about the Drift Series with chairs in a row and pencil drawings'
     caption: '2026, Drift Series'
   - image: /images/portfolios/2026-c.jpg
+    clean: true
     alt: 'Page of workshop photographs titled The Process'
     caption: '2026, the process'
 ---

@@ -33,6 +33,7 @@ sections:
   caption: One stroke, in three drawings
 - kind: wide
   image: /images/deep-wing/03-motif.jpg
+  clean: true
   alt: Six steps reducing a manta ray to a few curved blue strokes, beside the final motif
   caption: Arriving at the motif
 - kind: text
@@ -41,6 +42,7 @@ sections:
 - kind: gallery
   images:
   - image: /images/deep-wing/06-patterns.jpg
+    clean: true
     alt: Blue and cream repeating patterns built from the motif
     caption: Patterns from the motif
   - image: /images/deep-wing/05-essence.jpg

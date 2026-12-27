@@ -2,7 +2,7 @@
 title: Art Light
 subtitle: Casegoods
 product: https://casegoods.in/products/art-light
-mine: 'I remodelled the small bespoke version and refitted it for an LED housing, with Raunaq, Shailesh, Karan Dalal, Kenneth and many others.'
+mine: 'I remodelled the small bespoke version and refitted it for an LED housing, with Raunaq, Shailesh, Karan Dalal, Vishal Mehta, Kenneth and many others.'
 sections:
 - kind: full
   image: /images/casegoods-drawn/21-art-wall.jpg

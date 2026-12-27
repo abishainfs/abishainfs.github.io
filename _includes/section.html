@@ -25,6 +25,8 @@
 {% include scroll.html drawing=s.drawing images=s.images caption=s.caption alt=s.alt %}
 {%- elsif s.kind == "pair" -%}
 {% include pair.html a=s.image b=s.image_2 alt_a=s.alt alt_b=s.alt_2 caption=s.caption %}
+{%- elsif s.kind == "clip" -%}
+<figure class="clip"><video src="{{ s.clip | relative_url }}.mp4" poster="{{ s.clip | relative_url }}.jpg" muted loop playsinline preload="none" aria-label="{{ s.alt | escape }}"></video><figcaption>{{ s.caption | smartify }}</figcaption></figure>
 {%- elsif s.kind == "video" -%}
 {%- if s.video contains "youtu" -%}
 {%- assign id = s.video | split: "v=" | last | split: "&" | first | split: "/" | last | split: "?" | first -%}

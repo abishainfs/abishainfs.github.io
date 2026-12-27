@@ -3,6 +3,7 @@ title: Kieru
 subtitle: Shelving for a Handicraft Store in Gujarat
 year: 2022
 order: 10
+kinds: [furniture]
 cover: /images/kieru/01-shelf.jpg
 blurb: A display shelf made only from wood, for the handicraft store Garvi Gurjari. No fasteners are used in any of the main loadbearing joints.
 goal: 'A display shelf for small crafts, using nothing but wood.'

@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); arrive(body);
+      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); window.clips?.(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -193,7 +193,7 @@
       const light = a => {
         r.classList.toggle('on', !!a);
         links.forEach(l => l.classList.toggle('lit', l === a));
-        layers.forEach(l => l.classList.toggle('lit', !!a && ids(a).includes(l.dataset.id)));
+        [...layers, ...r.querySelectorAll('.desk path')].forEach(l => l.classList.toggle('lit', !!a && ids(a).includes(l.dataset.id)));
       };
       const of = t => t.dataset?.id && links.find(a => ids(a).includes(t.dataset.id));
       r.querySelector('svg').addEventListener('pointerover', e => { if (e.pointerType === 'mouse') light(of(e.target)); });
@@ -536,4 +536,28 @@ document.querySelectorAll('.switches button').forEach(b => b.addEventListener('c
   document.startViewTransition && !still.matches ? document.startViewTransition(change) : change();
 }));
 mark();
+}
+
+// The list of all work: show one kind, or turn the order around. The choice is kept in the address, so /all/#posters can be shared.
+{
+  const bar = document.querySelector('.sorts'), list = document.querySelector('.index');
+  if (bar && list) {
+    const rows = [...list.children], years = rows.map(r => +r.firstElementChild.textContent.trim().slice(-4)); // the list comes sorted, newest first
+    const press = (set, on) => set.forEach(b => b.setAttribute('aria-pressed', b === on));
+    const kinds = [...bar.querySelectorAll('[data-kind]')], orders = [...bar.querySelectorAll('[data-order]')];
+    const only = b => { press(kinds, b); rows.forEach(r => r.hidden = b.dataset.kind !== 'everything' && !r.dataset.kinds.split(' ').includes(b.dataset.kind)); };
+    kinds.forEach(b => b.onclick = () => { only(b); history.replaceState(history.state, '', b.dataset.kind === 'everything' ? location.pathname : '#' + b.dataset.kind); });
+    orders.forEach(b => b.onclick = () => { press(orders, b); const old = b.dataset.order === 'old'; rows.map((r, i) => [r, i]).sort((a, c) => old ? years[a[1]] - years[c[1]] || a[1] - c[1] : a[1] - c[1]).forEach(([r]) => list.append(r)); });
+    const first = kinds.find(b => '#' + b.dataset.kind === location.hash); if (first) only(first);
+    bar.hidden = false;
+  }
+}
+// Short silent clips play only while they can be seen, and not at all for people who prefer less motion.
+{
+  const still = matchMedia('(prefers-reduced-motion:reduce)');
+  window.clips = root => root.querySelectorAll('.clip video').forEach(v => {
+    if (still.matches) { v.controls = true; return; }
+    new IntersectionObserver(e => e.at(-1).isIntersecting ? v.play().catch(() => v.controls = true) : v.pause(), { threshold: .35 }).observe(v);
+  });
+  window.clips(document);
 }

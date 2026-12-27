@@ -3,10 +3,11 @@ title: 'The Foundation Day Lamp'
 subtitle: 'A new one every year'
 year: 2022
 order: 22
+kinds: [objects]
 cover: /images/foundation-day-lamp/01-lamp-2022.jpg
 blurb: 'Every year the Faculty of Design makes a lamp for its Foundation Day. These are two of them.'
 goal: "Design and make the lamp for Foundation Day."
-made: 'Worked on the models and drawings with the other students. In 2022 I also mentored students through it, along with Ansh, and wrote about it for the college magazine.'
+made: 'Worked on the models and drawings with the other students. In 2022 I also mentored students through it, along with Ansh.'
 threads: false
 years: 2021–2022
 facts:

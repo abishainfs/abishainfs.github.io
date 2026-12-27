@@ -4,6 +4,7 @@ subtitle: "2020 to 2026"
 year: 2026
 years: 2020–2026
 order: 24
+kinds: [posters]
 cover: /images/portfolios/2023-a.jpg
 blurb: "My portfolios over the years, kept as they were."
 threads: false

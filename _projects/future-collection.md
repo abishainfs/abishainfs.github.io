@@ -3,6 +3,7 @@ title: The Future Collection
 subtitle: Concepts for Odisha Design Week
 year: 2021
 order: 19
+kinds: [objects]
 cover: /images/future-collection/01-contours.jpg
 goal: 'Have something worth looking at in a design week that happened on a screen.'
 made: 'Conceptual products and furniture, modelled and visualised during my internship at the Odisha Design Council.'

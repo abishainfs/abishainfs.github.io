@@ -25,8 +25,35 @@ sections:
   - image: /images/casegoods-pieces/fillet-square.jpg
     caption: 'Square, with a stone top'
     alt: 'A square low table with a grey stone top on dark wooden legs'
+- kind: text
+  text: |-
+    The fillet joint is a detail that Paul Michelon developed, when he was creative director there. It's a small, gentle curve where two surfaces meet. Two of the tables were shown at the India Design Show in 2024, one with a black marble top and one fully in teak, and I was part of developing and producing them.
+
+    Paul thinks almost like a graphic designer when he proportions something. Detailing that, and still keeping the spirit intact, was tough but rewarding!
+- kind: justified
+  height: 19
+  images:
+  - image: /images/casegoods-pieces/fillet-joint-close.jpg
+    caption: 'The joint, in teak'
+    alt: 'Close view of a teak table top curving into its leg'
+  - image: /images/casegoods-pieces/fillet-marble-close.jpg
+    caption: 'The joint, with marble'
+    alt: 'Close view of black marble curving into a teak leg'
+  - image: /images/casegoods-pieces/fillet-show.jpg
+    caption: 'At the show, 2024'
+    alt: 'Low tables in marble and teak in an exhibition room'
+- kind: text
+  text: |-
+    There was also going to be a family of beds, with headboards, side platforms and even side tables built into the frame. The models are in balsa, with 3D printed joints that could be swapped for longer or shorter ones.
+- kind: justified
+  height: 19
+  images:
+  - image: /images/casegoods-pieces/fillet-beds.jpg
+    caption: 'Balsa models of the beds'
+    alt: 'Small models of beds with red headboards and grey mattresses'
+  - image: /images/casegoods-pieces/fillet-bed-joint.jpg
+    caption: 'The detail at full size'
+    alt: 'A pine prototype of the joint at full scale, with a small bed model behind it'
 - kind: slot
-  caption: 'Sketches'
-- kind: slot
-  caption: 'Models and drawings'
+  caption: 'More sketches'
 ---

@@ -20,6 +20,8 @@ content:
       sort: [order, year, title]
       default: { sort: order, order: asc }
     fields:
+      - { name: password, label: 'Behind the password (Accessibility of Joy only)', type: boolean }
+      - { name: kinds, label: Shown under (on the page of all work), type: select, options: { multiple: true, values: [care, furniture, objects, spaces, drawings, posters] } }
       - { name: title, label: Title, type: string, required: true }
       - { name: subtitle, label: Subtitle, type: string }
       - { name: year, label: Year (used for sorting), type: number }
@@ -100,6 +102,7 @@ content:
     type: collection
     path: _deep
     fields:
+      - { name: password, label: 'Behind the password (Accessibility of Joy only)', type: boolean }
       - { name: title, label: Title, type: string }
       - { name: subtitle, label: Subtitle, type: string }
       - { name: cover, label: Cover image (for sharing), type: image }

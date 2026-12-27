@@ -75,83 +75,104 @@
       };
     },
 
-    // The capsule, sliced out of the real chair and swept along every part of it. Painted on a canvas, from back to front, so that it can have a surface.
+    // The capsule, sliced out of the real chair and swept along every part of it. Lines only. What's behind stays hidden, with a small depth map that is never drawn.
     drift(add, W, H, small, data, svg) {
       const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
       const cv = stage.querySelector('canvas') || stage.insertBefore(document.createElement('canvas'), svg), c = cv.getContext('2d');
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.setAttribute('aria-hidden', 'true');
       cv.style.cssText = `position:absolute;pointer-events:none;left:${box.left - home.left}px;top:${box.top - home.top}px;width:${W}px;height:${H}px`;
-      c.lineJoin = c.lineCap = 'round';
-      const fit = Math.min(W / (small ? 700 : 760), H / 1010), HOT = [240, 74, 0], word = add('text', 'hot-ink', { 'text-anchor': 'middle' }, '60 × 20 mm');
-      // Which way is out, and how much light each little face gets.
-      const cross = (a, b, d) => { const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [d[0] - a[0], d[1] - a[1], d[2] - a[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], l = Math.hypot(...n) || 1; return [n[0] / l, n[1] / l, n[2] / l]; };
+      const fit = Math.min(W / (small ? 700 : 760), H / 1010), word = add('text', 'hot-ink light', { 'text-anchor': 'middle' }, '60 × 20 mm');
       const mid = q => q.reduce((s, v) => [s[0] + v[0] / q.length, s[1] + v[1] / q.length, s[2] + v[2] / q.length], [0, 0, 0]);
-      const light = part => {
-        const L = part.loops, K = L[0].length; let out = 0;
-        part.n = L.slice(0, -1).map((q, i) => { const m = mid(q); return q.map((a, k) => { const n = cross(a, q[(k + 1) % K], L[i + 1][k]); out += n[0] * (a[0] - m[0]) + n[1] * (a[1] - m[1]) + n[2] * (a[2] - m[2]); return n; }); });
-        if (out < 0) part.n.forEach(r => r.forEach(n => { n[0] *= -1; n[1] *= -1; n[2] *= -1; }));
-        return part;
+      const between = (p, q, t) => p.map((v, k) => [mix(v[0], q[k][0], t), mix(v[1], q[k][1], t), mix(v[2], q[k][2], t)]);
+      // A part is a row of capsules. Its lines sit at even distances, whatever the bend.
+      const part = (L, gap, rings = [], tail = 6) => {
+        const K = L[0].length, C = L.map(mid), D = [0]; let out = 0;
+        for (let i = 1; i < C.length; i++) D.push(D[i - 1] + Math.hypot(C[i][0] - C[i - 1][0], C[i][1] - C[i - 1][1], C[i][2] - C[i - 1][2]));
+        const at = d => { let i = 1; while (i < D.length - 1 && D[i] < d) i++; return i - 1 + (d - D[i - 1]) / (D[i] - D[i - 1] || 1); };
+        const loop = u => { const i = Math.min(L.length - 2, Math.floor(u)); return between(L[i], L[i + 1], u - i); };
+        const n = L.slice(0, -1).map((q, i) => q.map((a, k) => {
+          const b = q[(k + 1) % K], d = L[i + 1][k], u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [d[0] - a[0], d[1] - a[1], d[2] - a[2]];
+          const r = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], m = C[i]; out += r[0] * (a[0] - m[0]) + r[1] * (a[1] - m[1]) + r[2] * (a[2] - m[2]); return r;
+        }));
+        if (out < 0) n.forEach(r => r.forEach(v => { v[0] *= -1; v[1] *= -1; v[2] *= -1; }));
+        const all = D.at(-1), count = gap ? Math.round(all / gap) : 0, ribs = [];
+        for (let i = 0; count && i <= count; i++) { const d = all * i / count; ribs.push({ d, q: loop(at(d)), ring: false }); }
+        rings.forEach(r => { const near = ribs.reduce((a, e) => Math.abs(e.d - r * all) < Math.abs(a.d - r * all) ? e : a); near.ring = true; });
+        return { L, K, n, D, all, at, loop, ribs, tail: tail * (gap || 1) };
       };
-      const tips = [data.back[0], data.back.at(-1)], near = [data.back[1], data.back.at(-2)], back = light({ loops: data.back.map(q => q.map(v => [...v])), every: 2, rings: [6, 26, 47, 68, 88], tail: 16 });
-      const legs = data.legs.map(l => light({ loops: l, every: 1, rings: [6], tail: 7 }));
-      const frame = data.frame.map((l, i) => light({ loops: l, every: 1, rings: [[8], [6], [6], [4]][i], tail: 6 }));
-      const real = data.seat, wide = 226, half = real.map(q => Math.max(...q.map(v => Math.abs(v[0])))), seat = light({ loops: real.map(q => q.map(v => [...v])), every: 1, rings: [4], tail: 6 });
-      let was = '';
-      const shape = (cut, bend) => {
-        const now = cut.toFixed(3) + bend.toFixed(3); if (now === was) return; was = now;
-        real.forEach((q, i) => q.forEach((v, k) => { const o = seat.loops[i][k]; o[0] = v[0] + clampTo(v[0] / 30) * (wide - half[i]) * (1 - cut); o[1] = v[1]; o[2] = mix(530 + data.flat[i][k], v[2], bend); }));
-        light(seat);
-      };
-      const clampTo = v => Math.max(-1, Math.min(1, v)), sun = [.62, -.3, .72];
-      const tone = Array.from({ length: 33 }, (_, i) => { const t = i / 32; return [mix(158, 253, t), mix(151, 250, t), mix(143, 246, t)]; });
-      const css = (a, b, t) => `rgb(${Math.round(mix(a[0], b[0], t))},${Math.round(mix(a[1], b[1], t))},${Math.round(mix(a[2], b[2], t))})`;
-      return p => {
-        const out = ease(p, .06, .18), u = ease(p, .09, .26) * .42 + ease(p, .21, .46) * .58, whole = ease(p, .46, .6);
-        const turn = rad(-34 * ease(p, .06, .18) - 128 * ease(p, .18, .44) - 44 * ease(p, .46, .68) - 125 * ease(p, .84, .99)), tilt = rad(mix(0, mix(26, 17, whole), out));
-        const zoom = mix(Math.min(W, 620) / 130, mix(fit * (small ? 1.02 : 1.18), fit, whole), out), eye = [mix(270, mix(150, 0, ease(p, .18, .36)), out), mix(-277, 10, out), mix(650, mix(690, 385, whole), out)];
-        const A = Math.cos(turn), B = Math.sin(turn), C = Math.cos(tilt), D = Math.sin(tilt);
-        const see = v => { const x = v[0] - eye[0], y = v[2] - eye[2], z = -(v[1] - eye[1]), r = z * A - x * B; return [W / 2 + (x * A + z * B) * zoom, H / 2 - (y * C - r * D) * zoom, y * D + r * C]; };
-        const front = n => n[2] * D + (-n[1] * A - n[0] * B) * C, faces = [];
-        const sweep = (part, go, calm = 0) => {
-          if (go <= 0) return;
-          const L = part.loops, at = go * (L.length - 1), end = Math.min(L.length - 1, Math.ceil(at)), K = L[0].length, t = at - (end - 1), hot = (1 - ease(go, .93, 1)) * (1 - calm);
-          const P = []; for (let i = 0; i <= end; i++) P.push((i < end ? L[i] : L[end].map((v, k) => v.map((e, j) => mix(L[end - 1][k][j], e, t)))).map(see));
-          for (let i = 0; i < end; i++) for (let k = 0; k < K; k++) {
-            const n = part.n[i][k]; if (front(n) < (part === seat ? -.5 : -.3)) continue;
-            const j = (k + 1) % K, a = P[i][k], b = P[i][j], d = P[i + 1][j], e = P[i + 1][k];
-            const lit = Math.max(0, n[0] * sun[0] + n[1] * sun[1] + n[2] * sun[2]), warm = clamp(1 - (at - i) / part.tail) * hot;
-            faces.push([(a[2] + b[2] + d[2] + e[2]) / 4, a, b, d, e, Math.round((.22 + .78 * Math.pow(lit, .8)) * 32), warm, i % part.every === 0 ? 1 : 0, part.rings.includes(i) ? 1 : 0]);
-          }
-          [[0, 0], [end, 1]].forEach(([i, lead]) => {
-            const q = L[i], w = L[i ? i - 1 : 1], m = mid(q), o = mid(w), v = [m[0] - o[0], m[1] - o[1], m[2] - o[2]], l = Math.hypot(...v) || 1;
-            if (front(v.map(e => e / l)) < 0) { if (lead && hot) faces.push([Math.max(...P[i].map(e => e[2])) + 1, P[i], hot, 0]); return; }
-            faces.push([P[i].reduce((s, e) => s + e[2], 0) / K + (part === seat ? -8 : 3), P[i], lead ? hot : part === back ? 1 - ease(p, .06, .14) : 0, 1]);
-          });
-        };
-        // The arm is a full capsule until just before its very end, so that's where the cut is.
-        const tip = ease(p, .3, .44); [back.loops[0], back.loops.at(-1)].forEach((q, e) => q.forEach((v, k) => v.forEach((_, j) => v[j] = mix(near[e][k][j] + (j === 1 ? -.5 : 0), tips[e][k][j], tip))));
-        const cut = ease(p, .75, .8), bend = ease(p, .8, .88);
-        sweep(back, Math.max(u, .0001));
-        legs.forEach((l, j) => sweep(l, ease(p, .47 + j * .022, .58 + j * .022)));
-        frame.forEach((l, j) => sweep(l, ease(p, .57 + j * .014, .65 + j * .014)));
-        const slab = ease(p, .665, .745); if (slab > 0) { shape(cut, bend); sweep(seat, slab); }
-        faces.sort((a, b) => a[0] - b[0]);
-        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
-        const thin = Math.max(.35, Math.min(.8, zoom * .9));
-        for (const q of faces) {
-          if (q.length === 4) { // the end of a capsule
-            const z = q[1], h = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.beginPath(); c.moveTo(...h(z.at(-1), z[0])); z.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...h(v, z[(i + 1) % z.length]))); c.closePath();
-            if (q[3]) { c.fillStyle = css([222, 217, 210], [255, 214, 190], q[2]); c.fill(); }
-            c.strokeStyle = css([190, 185, 180], HOT, q[2]); c.lineWidth = mix(.6, 2.2, q[2]); c.stroke(); continue;
-          }
-          const [, a, b, d, e, l, warm, rib, ring] = q;
-          c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.lineTo(d[0], d[1]); c.lineTo(e[0], e[1]); c.closePath();
-          c.fillStyle = c.strokeStyle = css(tone[l], [255, 186, 150], warm * .55); c.lineWidth = .7; c.fill(); c.stroke();
-          if (ring || rib) { c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.strokeStyle = ring ? 'rgb(240,74,0)' : css([176, 170, 162], HOT, warm); c.lineWidth = ring ? 2 : mix(thin, 1.1, warm); c.stroke(); }
+      const B = data.back, body = B.slice(1, -1), back = part(body, 22, [.13, .3, .5, .7, .87], 9);
+      const legs = data.legs.map(l => part(l, 44, [.42], 6)), frame = data.frame.map(l => part(l, 40, [.5], 4)), seat = part(data.seat, 0);
+      const Q = .5, w = Math.ceil(W * Q), h = Math.ceil(H * Q), Z = new Float32Array(w * h);
+      const tri = (a, b, d) => { // one triangle of the depth map
+        const x0 = Math.max(0, Math.floor(Math.min(a[0], b[0], d[0]) * Q)), x1 = Math.min(w - 1, Math.ceil(Math.max(a[0], b[0], d[0]) * Q)), y0 = Math.max(0, Math.floor(Math.min(a[1], b[1], d[1]) * Q)), y1 = Math.min(h - 1, Math.ceil(Math.max(a[1], b[1], d[1]) * Q));
+        const ax = a[0] * Q, ay = a[1] * Q, ux = b[0] * Q - ax, uy = b[1] * Q - ay, vx = d[0] * Q - ax, vy = d[1] * Q - ay, det = ux * vy - uy * vx; if (Math.abs(det) < 1e-6) return;
+        for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+          const px = x + .5 - ax, py = y + .5 - ay, s = (px * vy - py * vx) / det, t = (ux * py - uy * px) / det;
+          if (s < -.002 || t < -.002 || s + t > 1.002) continue;
+          const z = a[2] + s * (b[2] - a[2]) + t * (d[2] - a[2]), i = y * w + x; if (z > Z[i]) Z[i] = z;
         }
-        const off = Math.min(1, cut * 4) * (1 - ease(p, .8, .84)); // what the board was before it got cut
-        if (off > .01) { c.globalAlpha = off; c.setLineDash([4, 4]); c.lineWidth = 1; c.strokeStyle = '#8b8680'; c.beginPath(); [[-wide, -319, 538], [wide, -319, 538], [wide, 118, 538], [-wide, 118, 538]].map(see).forEach((v, i) => i ? c.lineTo(v[0], v[1]) : c.moveTo(v[0], v[1])); c.closePath(); c.stroke(); c.setLineDash([]); c.globalAlpha = 1; }
-        word.setAttribute('x', W / 2); word.setAttribute('y', H * .5 + zoom * 10 + 34); show(word, 1 - ease(p, .06, .1));
+      };
+      const seen = (x, y, z, slack) => { // allowed to look a pixel around, so that outlines don't break up
+        const i = Math.floor(x * Q), j = Math.floor(y * Q); if (i < 1 || j < 1 || i > w - 2 || j > h - 2) return true;
+        const o = j * w + i; return z >= Math.min(Z[o], Z[o - 1], Z[o + 1], Z[o - w], Z[o + w]) - slack;
+      };
+      const trace = (q, slack) => { // adds the part of a line that can be seen to the current path
+        let pen = false;
+        for (let i = 0; i < q.length; i++) {
+          const a = q[Math.max(0, i - 1)], b = q[i], k = i ? Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4)) : 1;
+          for (let j = 1; j <= k; j++) { const t = j / k, x = mix(a[0], b[0], t), y = mix(a[1], b[1], t); if (!seen(x, y, mix(a[2], b[2], t), slack)) { pen = false; continue; } pen ? c.lineTo(x, y) : c.moveTo(x, y); pen = true; }
+        }
+      };
+      const keys = [[0, -180], [.05, -180], [.17, -214], [.3, -214], [.46, -166], [.66, -196], [.82, -202], [.97, -330]];
+      const spin = p => { let i = 1; while (i < keys.length - 1 && p > keys[i][0]) i++; const a = keys[i - 1], b = keys[i]; return mix(a[1], b[1], ease(p, a[0], b[0])); };
+      const css = t => `rgb(${Math.round(mix(150, 240, t))},${Math.round(mix(146, 74, t))},${Math.round(mix(141, 0, t))})`;
+      c.lineJoin = c.lineCap = 'round';
+      return p => {
+        const u = ease(p, .06, .24) * .3 + ease(p, .2, .46) * .7, whole = ease(p, .22, .4), pan = ease(p, .27, .47), out = ease(p, .04, .17);
+        const turn = rad(spin(p)), tilt = rad(mix(0, mix(30, 18, whole), out)), zoom = mix(Math.min(W, 620) / 130, mix(fit * (small ? 1.3 : 2.1), fit, whole), out);
+        const head = mid(back.loop(Math.min(back.at(u * back.all), body.length - 1.001))), eye = [mix(head[0], 0, pan), mix(head[1], -30, pan), mix(head[2], 385, pan * pan)];
+        const A = Math.cos(turn), S = Math.sin(turn), C = Math.cos(tilt), D = Math.sin(tilt);
+        const see = v => { const x = v[0] - eye[0], y = v[2] - eye[2], z = -(v[1] - eye[1]), r = z * A - x * S; return [W / 2 + (x * A + z * S) * zoom, H / 2 - (y * C - r * D) * zoom, y * D + r * C]; };
+        const front = n => n[2] * D + (-n[1] * A - n[0] * S) * C > 0, work = [];
+        const add3 = (o, go, drop = 0) => {
+          if (go <= 0) return;
+          const L = o.L, dist = go * o.all, at = Math.min(L.length - 1, o.at(dist)), end = Math.min(L.length - 1, Math.max(1, Math.ceil(at))), lift = q => drop ? q.map(v => [v[0], v[1], v[2] + drop]) : q;
+          const P = []; for (let i = 0; i < end; i++) P.push(lift(L[i]).map(see));
+          P.push(lift(o.loop(Math.min(at, L.length - 1.0001))).map(see));
+          const F = o.n.slice(0, end).map(r => r.map(front));
+          for (let i = 0; i < end; i++) for (let k = 0; k < o.K; k++) if (F[i][k]) { const j = (k + 1) % o.K; tri(P[i][k], P[i][j], P[i + 1][j]); tri(P[i][k], P[i + 1][j], P[i + 1][k]); }
+          [P[0], P[end]].forEach(q => { const m = mid(q); q.forEach((v, k) => tri(m, v, q[(k + 1) % o.K])); });
+          work.push({ o, go, dist, P, F, end, lift });
+        };
+        Z.fill(-1e9);
+        add3(back, Math.max(u, .002));
+        legs.forEach((l, j) => add3(l, ease(p, .47 + j * .022, .59 + j * .022)));
+        frame.forEach((l, j) => add3(l, ease(p, .59 + j * .014, .67 + j * .014)));
+        const sit = ease(p, .69, .78); if (sit > 0) add3(seat, 1, 90 * (1 - sit));
+        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+        work.forEach(({ o, go, dist, P, F, end, lift }) => {
+          const hot = 1 - ease(go, .94, 1), slab = o === seat, ink = slab ? sit : 1;
+          o.ribs.forEach(r => {
+            if (r.d > dist - 1 || r.d < 1 || r.d > o.all - 1) return;
+            const warm = r.ring ? 1 : clamp(1 - (dist - r.d) / o.tail) * hot, q = r.q.map(see); q.push(q[0]);
+            c.beginPath(); trace(q, 5); c.strokeStyle = css(warm); c.lineWidth = r.ring ? 1.5 : mix(.7, 1.1, warm); c.stroke();
+          });
+          if (slab) { // two rims, 16 mm apart
+            const drop = 90 * (1 - sit), l = o.L, side = [...l.map(e => e[0]), ...l.map(e => e[o.K / 2]).reverse()]; side.push(side[0]);
+            c.globalAlpha = ink; c.strokeStyle = '#3a3835'; c.lineWidth = 1;
+            [7.5, -7.5].forEach(z => { c.beginPath(); trace(side.map(v => see([v[0], v[1], v[2] + z + drop])), z > 0 ? 14 : 1); c.stroke(); }); c.globalAlpha = 1; return;
+          }
+          c.beginPath(); // the outline
+          for (let k = 0; k < o.K; k++) { let run = [];
+            for (let i = 0; i < end; i++) { if (F[i][k] !== F[i][(k + o.K - 1) % o.K]) { if (!run.length) run.push(P[i][k]); run.push(P[i + 1][k]); } else if (run.length) { trace(run, 6); run = []; } }
+            if (run.length) trace(run, 6);
+          }
+          for (let i = 1; i < end; i++) for (let k = 0; k < o.K; k++) if (F[i][k] !== F[i - 1][k]) trace([P[i][k], P[i][(k + 1) % o.K]], 6);
+          if (!slab) { const q = [...P[0], P[0][0]]; trace(q, 5); if (go > .999) trace([...P[end], P[end][0]], 5); }
+          c.globalAlpha = ink; c.strokeStyle = '#3a3835'; c.lineWidth = 1; c.stroke(); c.globalAlpha = 1;
+          if (hot > .01 && go < 1) { c.beginPath(); const q = P[end]; if (o !== back) { trace([...q, q[0]], 5); c.strokeStyle = css(1); c.lineWidth = 1.6 * hot; c.stroke(); return; } const m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.moveTo(...m(q.at(-1), q[0])); q.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...m(v, q[(i + 1) % q.length]))); c.closePath(); c.globalAlpha = hot; c.strokeStyle = css(1); c.lineWidth = 1.6; c.stroke(); c.globalAlpha = 1; }
+        });
+        word.setAttribute('x', W / 2); word.setAttribute('y', H * .5 + zoom * 10 + 34); show(word, 1 - ease(p, .04, .08));
       };
     },
 
@@ -188,40 +209,19 @@
       });
     },
 
-    // Looking from the foot of the bed: a body, a mattress, and what holds the cushions.
-    night(add, W, H, small) {
-      const cx = W / 2, w = Math.min(W * .86, 620), y = H * .64, h = Math.min(H * .2, 96), k = w / 620;
-      const sling = add('path', 'thick'), board = add('path', 'hot thick'), clash = add('path', 'hot thick');
-      const bed = add('path', 'thick'), cuts = [add('path'), add('path')], sheet = add('path', 'hot thick'), knobs = Array.from({ length: 17 }, () => add('circle', 'hot full'));
-      const cush = [add('path', 'pillow'), add('path', 'pillow')], fins = [add('path', 'hot thick'), add('path', 'hot thick')], body = add('path', 'body thick'), was = add('path', 'thin');
-      const T = (x, yy, t, c = 'quiet', a = 'middle') => add('text', c, { x, y: yy, 'text-anchor': a }, t);
-      const tm = T(cx, y + h * .62, 'mattress'), ts = T(cx, y - 200 * k - (small ? 16 : 6), 'hoist sling'), tb = T(cx - w * .3, y - 14, 'turning aid', 'hot-ink'), tf = T(cx + 114 * k, y + h + 24, 'fin', 'hot-ink'), tw = T(cx + 114 * k, y + h + 24, 'the old cut'), tk = T(cx, y + h + 26, 'sheet with raised connectors', 'hot-ink');
-      const blob = (x, yy, a, b, r) => { const c = Math.cos(r), s = Math.sin(r); return curve(Array.from({ length: 12 }, (_, i) => { const t = i / 12 * Math.PI * 2, u = Math.cos(t) * a, v = Math.sin(t) * b * (Math.sin(t) > 0 ? .86 : 1); return [x + u * c - v * s, yy + u * s + v * c]; }), true); };
-      const pillow = (x, dir, yy) => { const a = 58 * k, b = 78 * k; return `M${f(x)} ${f(yy)}h${f(dir * a)}Q${f(x + dir * (a + 10 * k))} ${f(yy - b * .55)} ${f(x + dir * a * .8)} ${f(yy - b)}Q${f(x + dir * a * .3)} ${f(yy - b * .92)} ${f(x + dir * 4 * k)} ${f(yy - b * .3)}Z`; };
+    // One table top, photographed from above while it was being made. Every photo is lined up on the same boards, so the table stays still and everything around it changes.
+    table(add, W, H, small, data) {
+      const k = Math.min(W / 1200, H / 800), all = data.map(m => add('image', '', { href: m.src, width: 1200 * k, height: 800 * k, x: 0, y: (H - 800 * k) / 2 }));
       return p => {
-        const first = 1 - ease(p, .2, .26), turn = ease(p, .05, .14) * first, slots = ease(p, .24, .3) * (1 - ease(p, .6, .66)), grow = mix(ease(p, .43, .54) * (1 - ease(p, .6, .66)), 1, ease(p, .8, .92)), sh = ease(p, .64, .72);
-        const a = mix(74, 104, grow) * k, b = mix(44, 52, grow) * k, lift = b * .86;
-        bed.setAttribute('d', `M${f(cx - w / 2)} ${f(y)}h${f(w)}v${f(h)}h${f(-w)}Z`);
-        body.setAttribute('d', blob(cx, y - lift - turn * 14 * k, a, b, turn * rad(15)));
-        was.setAttribute('d', blob(cx, y - 44 * .86 * k, 74 * k, 44 * k, 0)); show(was, grow);
-        board.setAttribute('d', line([[cx - 112 * k, y - 3 - turn * 34 * k], [cx + 112 * k, y - 3 + 0]])); show(board, first * ease(p, .03, .07));
-        const top = y - 190 * k; sling.setAttribute('d', `M${f(cx - 26 * k)} ${f(top)}Q${f(cx - 150 * k)} ${f(y - 70 * k)} ${f(cx - 70 * k)} ${f(y - 8)}Q${f(cx)} ${f(y + 5)} ${f(cx + 70 * k)} ${f(y - 8)}Q${f(cx + 150 * k)} ${f(y - 70 * k)} ${f(cx + 26 * k)} ${f(top)}M${f(cx - 40 * k)} ${f(top)}h${f(80 * k)}`); show(sling, first);
-        const q = 8 * k + 2, z = [cx - 76 * k, y - 10]; clash.setAttribute('d', `M${f(z[0] - q)} ${f(z[1] - q)}l${f(2 * q)} ${f(2 * q)}m0 ${f(-2 * q)}l${f(-2 * q)} ${f(2 * q)}`); show(clash, first * ease(p, .12, .16));
-        const near = mix(84, mix(84, 116, grow), Math.max(ease(p, .43, .5), sh)) * k, hold = ease(p, .24, .32), drop = mix(-60, 0, hold) * k, late = ease(p, .43, .54) * (1 - ease(p, .6, .66)), press = -26 * k * ease(p, .62, .67) * (1 - ease(p, .72, .78));
-        [-1, 1].forEach((d, i) => {
-          const x = cx + d * near; cush[i].setAttribute('d', pillow(x, d, y + drop + press - late * 16 * k)); show(cush[i], hold);
-          const c = cx + d * (84 + 30) * k; cuts[i].setAttribute('d', `M${f(c - 3)} ${f(y)}v${f(h * .5)}h6v${f(-h * .5)}`); show(cuts[i], slots);
-          const fx = x + d * 30 * k; fins[i].setAttribute('d', `M${f(fx)} ${f(y + drop - late * 16 * k - 16 * k)}v${f(h * .46 + 16 * k)}`); show(fins[i], slots);
-        });
-        const sy = y - 3; sheet.setAttribute('d', `M${f(cx - w / 2 * sh)} ${f(sy)}H${f(cx + w / 2 * sh)}`); show(sheet, sh > 0 ? 1 : 0);
-        knobs.forEach((e, i) => { const x = cx + (i - 8) * w / 17.5; e.setAttribute('cx', x); e.setAttribute('cy', sy - 4 * k); e.setAttribute('r', 4.6 * k + .6); show(e, Math.abs(i - 8) > 1 ? ease(p, .66 + Math.abs(i - 8) * .006, .7 + Math.abs(i - 8) * .006) : 0); });
-        show(ts, first); show(tb, first * ease(p, .05, .1)); show(tf, slots * (1 - late)); show(tw, late); show(tk, sh);
+        const at = p * (all.length - 1) * 1.02, i = Math.min(all.length - 1, Math.floor(at)), t = ease(at - i, .45, 1);
+        all.forEach((e, j) => show(e, j === i ? 1 : j === i + 1 ? t : 0));
       };
     }
   };
 
   const needs = {
-    drift: async () => (await fetch('/assets/drift.json?4')).json()
+    drift: async () => (await fetch('/assets/drift.json?6')).json(),
+    table: () => Promise.all(Array.from({ length: 11 }, async (_, i) => { const m = new Image(); m.src = `/assets/frames/table/${String(i).padStart(2, '0')}.webp`; await m.decode(); return m; }))
   };
   window.stories = root => root.querySelectorAll('.story').forEach(box => {
     const stage = box.querySelector('.stage'), svg = box.querySelector('svg'), says = [...box.querySelectorAll('.says li')], make = stories[box.dataset.story];

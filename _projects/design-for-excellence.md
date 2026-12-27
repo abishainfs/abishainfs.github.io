@@ -3,6 +3,7 @@ title: Design for Excellence
 subtitle: Re-engineering a Showerhead
 year: 2022
 order: 4
+kinds: [objects]
 cover_clean: true
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true

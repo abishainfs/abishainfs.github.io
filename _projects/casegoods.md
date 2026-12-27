@@ -4,6 +4,8 @@ subtitle: The work around the object
 year: 2026
 years: 2023–2026
 order: 7
+selected: true
+kinds: [furniture]
 goal: 'Get a piece of furniture from a conversation to somebody''s home.'
 made: 'Developed furniture and bespoke pieces, made drawings and prototypes with the workshop, wrote quotations, and looked after clients.'
 facts:
@@ -35,8 +37,8 @@ sections:
     caption: Front Facing Light, prototype
 - kind: full
   clean: true
-  image: /images/casegoods-drawn/40-room.jpg
-  alt: Pencil drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
+  image: /images/casegoods-drawn/43-line-up.jpg
+  alt: Line drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
   caption: 'Some of the pieces I drew there, all at the same scale'
 - kind: text
   text: '**Between the drawing and the workshop**

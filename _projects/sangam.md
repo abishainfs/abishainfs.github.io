@@ -3,6 +3,7 @@ title: 'Sangam'
 subtitle: 'A confluence of streets in Varanasi, drawn with G Geetanjali Reddy'
 year: 2019
 order: 17
+kinds: [spaces, drawings]
 cover: /images/sangam/04-lane.jpg
 blurb: 'Ink and watercolour drawings of three street junctions in Varanasi, moving away from the river.'
 goal: 'See how street life changes as you walk away from the river.'

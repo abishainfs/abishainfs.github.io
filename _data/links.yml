@@ -21,7 +21,7 @@
 - from: drift-series
   to: drawn-at-casegoods
   pull: 3
-  why: "The chair standing at the back of the pencil drawing."
+  why: "The chair standing at the back of the line drawing."
 - from: jessa-rego
   to: designing-for-one
   pull: 2
@@ -82,7 +82,3 @@
   to: design-for-excellence
   pull: 2
   why: "This is where I first learned about moulds."
-- from: the-incision
-  to: sangam
-  pull: 1
-  why: "Both began with ink and watercolour."

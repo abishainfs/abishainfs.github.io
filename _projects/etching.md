@@ -3,7 +3,8 @@ title: 'Etching and Lithography'
 subtitle: "Kashmir summer school, 2022"
 year: 2022
 order: 9
-cover: /images/etching/01-house.jpg
+kinds: [drawings]
+cover: /images/etching/20-house-blue.jpg
 blurb: "An etching and some lithography from a summer school, and why it stayed with me."
 goal: 'Learn to draw the houses of Kashmir, then learn to print them.'
 made: "Drew the houses, etched and printed one plate, and learned some lithography."
@@ -14,11 +15,9 @@ facts:
   value: 'Intaglio etching, stone lithography'
 sections:
 - kind: framed
-  image: /images/etching/01-house.jpg
-  alt: 'The plate in progress, a timber-framed house leaning over a river with small boats'
-  caption: 'House on the water / In process, 2022'
-- kind: slot
-  caption: 'The final print, in blue'
+  image: /images/etching/20-house-blue.jpg
+  caption: 'House on the water / The final print, 2022'
+  alt: 'Etching in blue of a timber-framed house leaning over rough water with small boats, under streaks of rain'
 - kind: text
   text: |-
     This was a summer school at CEPT on the vernacular architecture of Kashmir. We first spent time sketching the houses, to understand how they are put together, and then learned to etch them.
@@ -26,6 +25,12 @@ sections:
     What I found quite different from drawing on paper is that you can't really go back. One error made early on amplifies into a blunder which can ruin the print, and you only find out at the very end!
 - kind: gallery
   images:
+  - image: /images/etching/01-house.jpg
+    alt: 'The plate in progress, a timber-framed house leaning over a river with small boats'
+    caption: 'The house, in process'
+  - image: /images/etching/24-plate.jpg
+    alt: 'A metal plate with the house blocked out in dark ground, and a small boat below it'
+    caption: 'The plate, partly blocked out'
   - image: /images/etching/03-transfer.jpg
     alt: 'A hand drawing on tracing paper next to finished line drawings and two small yellow prints'
     caption: 'Drawing, before the plate'
@@ -67,6 +72,18 @@ sections:
     Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and it can be used again.
 
     So the same stone goes from person to person, for years.
+- kind: framed
+  image: /images/etching/21-framed.jpg
+  caption: 'The same print, framed'
+  alt: 'The blue etching in a pale wooden frame on a dark wall'
+- kind: framed
+  image: /images/etching/22-window-brown.jpg
+  caption: 'A window / Brown ink'
+  alt: 'Small etching in brown ink of a latticed window in a brick and timber wall'
+- kind: framed
+  image: /images/etching/23-window-black.jpg
+  caption: 'Another window / Black ink'
+  alt: 'Small etching in black ink of a latticed window and a wooden railing'
 - kind: text
   text: |-
     **Ever since**

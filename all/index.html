@@ -5,12 +5,16 @@ title: all work
 ---
 <h1 class="sr">all work</h1>
 <p class="bar tabs"><a href="{{ '/' | relative_url }}">selected</a><a href="{{ '/all/' | relative_url }}" aria-current="page">all</a></p>
+<div class="sorts" hidden>
+<div role="group" aria-label="Show">{% assign shows = "everything,care,furniture,objects,spaces,drawings,posters" | split: "," %}{% for k in shows %}<button type="button" data-kind="{{ k }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ k }}</button>{% endfor %}</div>
+<div role="group" aria-label="Order"><button type="button" data-order="new" aria-pressed="true">newest first</button><button type="button" data-order="old" aria-pressed="false">oldest first</button></div>
+</div>
 <ul class="index">
 {%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
 {%- for y in years %}
 {%- assign list = y.items | sort: "order" %}
 {%- for p in list %}
-<li><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span>{% if p.cover %}{% assign mini = p.cover | replace_first: "/images/", "/small/" | append: ".webp" %}<img class="peek" src="{% if site.data.sizes[mini] %}{{ mini | relative_url }}{% else %}{{ p.cover | relative_url }}{% endif %}" alt="" loading="lazy">{% endif %}</li>
+<li data-kinds="{{ p.kinds | join: ' ' }}"><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span>{% if p.cover %}{% assign mini = p.cover | replace_first: "/images/", "/small/" | append: ".webp" %}<img class="peek" src="{% if site.data.sizes[mini] %}{{ mini | relative_url }}{% else %}{{ p.cover | relative_url }}{% endif %}" alt="" loading="lazy">{% endif %}</li>
 {%- endfor %}
 {%- endfor %}
 </ul>

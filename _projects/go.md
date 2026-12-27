@@ -3,6 +3,7 @@ title: GO
 subtitle: Getting to know a new city
 year: 2023
 order: 5
+kinds: [objects]
 cover: /images/go/01-in-hand.jpg
 selected: true
 facts:

@@ -4,7 +4,9 @@ subtitle: Tables, chairs and lights, 2023 to 2026
 year: 2026
 years: 2023–2026
 order: 7.5
-cover: /images/casegoods-drawn/00-cover.jpg
+kinds: [furniture, objects]
+cover: /images/casegoods-drawn/02-cover.jpg
+cover_clean: true
 blurb: The pieces I modelled and drew at Casegoods, all in one room.
 facts:
 - label: Studio
@@ -67,7 +69,7 @@ sections:
     image: /images/casegoods-drawn/21-art-wall.jpg
     alt: A brass cylinder light on a dark wall
     caption: Art Light
-    text: 'I remodelled the small bespoke version and refitted it for an LED housing, with Raunaq, Shailesh, Karan Dalal, Kenneth and many others.'
+    text: 'I remodelled the small bespoke version and refitted it for an LED housing, with Raunaq, Shailesh, Karan Dalal, Vishal Mehta, Kenneth and many others.'
   - id: spindle
     page: /work/piece/spindle-chair/
     image: /images/casegoods-drawn/42-spindle.jpg
@@ -75,6 +77,19 @@ sections:
     alt: Pencil drawing of an armchair with round, tapering legs
     caption: Spindle Chair
     text: 'Only the modelling, with Kenneth.'
+  - id: cylinder
+    page: /work/piece/three-cylinder-table/
+    link: https://casegoods.in/products/three-cylinder-table
+    image: /images/casegoods-pieces/3ct-marble.jpg
+    alt: 'A round marble table standing on one upright cylinder and one lying down'
+    caption: Three Cylinder Table
+    text: 'Two short animations of it, for social media.'
+  - id: packaging
+    page: /work/piece/packaging-and-engraving/
+    image: /images/casegoods-pieces/pack-engraved.jpg
+    alt: 'A red wooden block with a small engraved logo in dappled light'
+    caption: Packaging and Engraving
+    text: 'A script that draws the boxes, and a very small logo.'
   - id: drift
     page: /work/drift-series/
     image: /images/drift-series/02-dining.jpg

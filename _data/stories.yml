@@ -14,14 +14,14 @@ wing:
 drift:
   colour: '#f04a00'
   ink: '#bd3a00'
-  stops: 0 .1 .23 .47 .66 .88
-  alt: 'Drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same kind of capsule then sweeps up from the floor to make the four legs, and runs along the frame. The seat starts as a flat board, is cut to shape, and bends.'
+  stops: 0 .09 .23 .47 .68 .84
+  alt: 'Drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same kind of capsule then sweeps up from the floor to make the four legs, and runs along the frame. The seat comes down last.'
   says:
   - This is a capsule. It's the end of the armrest, cut straight through.
   - If you follow it along the arm, it stays the same for a while. Then it gets to the corner.
   - Here it has to turn, stand up, lean back and become the backrest, all in one sweeping motion. For me this is the pièce de résistance of the chair.
   - The legs sweep up from the floor in the same way, with a capsule of 50 × 20 mm. And then it runs through the frame too.
-  - Even the seat is one, just very wide, and 16 mm thick. It starts out flat, gets cut, and is then bent.
+  - Even the seat is one, just very wide, and 16 mm thick.
   - That's why it was earlier called the capsule chair. But because of the way in which the capsule moves through it, it became the Drift chair.
 mould:
   colour: '#f04a00'
@@ -33,14 +33,14 @@ mould:
   - The wall warped, and this matched the defects on the real part. (I've exaggerated it here, so that you can see it.)
   - So I tried it from the centre. It filled more evenly, needed less pressure, and was slightly faster.
   - But for this, somebody has to bore a hole through the full depth of the die, which is costly and hard to make. It's a better part, with a much more painful mould.
-night:
-  colour: '#2f62d9'
-  ink: '#2450b5'
-  stops: 0 .22 .42 .61 .79
-  alt: 'A cross-section of a bed, seen from its foot. A turning aid collides with a hoist sling. Cushions are then held by fins in cuts in the mattress, and stop fitting when the body grows. Finally a sheet with raised connectors holds the cushions, which move outwards as the body grows.'
+table:
+  colour: '#8a5a2b'
+  ink: '#6f4620'
+  stops: 0 .13 .27 .52 .66
+  alt: 'Photographs of the same table top from above, all lined up. First five loose boards, then the boards pushed together by several hands, then a frame around them, then the legs coming up through two slots, and finally somebody working at the finished table.'
   says:
-  - This is a bed, seen from its foot. Our first idea was a turning aid, and it failed, because the hoist sling got in the way.
-  - So we looked at the cushions instead. Each one is held by a clear fin, which slots into a narrow cut in the mattress.
-  - But then the child grows, and the cuts stay where they are, so the whole thing has to be remade.
-  - We moved the connection out of the mattress and onto a sheet. It has raised connectors, and each cushion presses down over them.
-  - Now, as the child grows, the cushions can move too, and the mattress stays the same. (It still needs to be tested in use.)
+  - It starts as five boards on the floor. (Keep an eye on the knot in the middle one.)
+  - They get pushed together, one groove into the next.
+  - Then the frame goes around them, cut at 45° in the corners. One side is in a darker wood.
+  - The legs come up through the two slots.
+  - And then it's a table.

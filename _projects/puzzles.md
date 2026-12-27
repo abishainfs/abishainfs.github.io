@@ -3,6 +3,7 @@ title: A Journey Through Puzzles
 subtitle: A maze made of wire, a kebab made of mazes
 year: 2024
 order: 13
+kinds: [objects]
 cover: /images/puzzles/01-wire-maze.jpg
 goal: 'Make puzzles people want to pick up.'
 made: 'A maze in galvanised wire and a 3D-printed stacking puzzle, tested with people. One of them came out close to unsolvable.'

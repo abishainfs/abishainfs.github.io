@@ -3,6 +3,7 @@ title: Kochi Biennale
 subtitle: Ruminations on Industrial Production
 year: 2022
 order: 8
+kinds: [drawings, posters]
 cover: /images/kochi-biennale/03-jhula.jpg
 blurb: 'Drawings that turn the parts of a showerhead into a factory. Shown at the Students'' Biennale in Kochi, in the group show Agents: Glimpses of a Studio Process.'
 goal: 'Ask what a factory turns into when efficiency is all that matters.'

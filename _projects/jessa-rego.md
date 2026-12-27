@@ -3,6 +3,7 @@ title: Jessa / ReGo
 subtitle: From hospital ward to rehabilitation
 year: 2026
 order: 1
+kinds: [care]
 selected: true
 cover: /images/jessa-rego/01-baton.jpg
 blurb: A baton handed to heart patients as they leave hospital, to carry them through the quiet weeks before rehabilitation begins.

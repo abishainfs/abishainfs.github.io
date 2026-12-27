@@ -3,6 +3,7 @@ title: 'Mouse Case'
 subtitle: "Vacuum-formed, eventually"
 year: 2022
 order: 18
+kinds: [objects]
 cover: /images/mouse-case/05-open.jpg
 blurb: "A vacuum-formed case for my computer mouse, made to learn how vacuum forming works."
 goal: 'Carry a mouse in a bag.'

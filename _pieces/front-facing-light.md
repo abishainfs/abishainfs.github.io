@@ -19,8 +19,29 @@ sections:
   - image: /images/casegoods-pieces/front-double.jpg
     caption: 'Double'
     alt: 'Two round wall lights, one above the other, orange inside'
+- kind: text
+  text: |-
+    This light already existed, and it went through a small rethink. We wanted to stop depending on vendors, especially for the welding. Prototyping it showed us that threaded rivets would do just that, and it even cost less.
+- kind: justified
+  height: 18
+  images:
+  - image: /images/casegoods-pieces/front-single-drawing.jpg
+    caption: 'The single, and how it''s fixed'
+    alt: 'Line drawing of a half-round light with its fixing plate'
+    clean: true
+  - image: /images/casegoods-pieces/front-double-drawing.jpg
+    caption: 'The double'
+    alt: 'Line drawing of two half-round lights on one plate'
+    clean: true
+- kind: justified
+  height: 18
+  images:
+  - image: /images/casegoods-pieces/front-print-lit.jpg
+    caption: 'A 3D printed prototype, lit'
+    alt: 'A bowl-shaped prototype lamp with a mirrored bulb, lit, on a desk'
+  - image: /images/casegoods-pieces/front-print-inside.jpg
+    caption: 'And its inside'
+    alt: 'The inside of a white printed lamp part with two metal inserts'
 - kind: slot
-  caption: 'Sketches'
-- kind: slot
-  caption: 'Models and drawings'
+  caption: 'More sketches'
 ---

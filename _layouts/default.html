@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ page.description | default: page.blurb | default: page.goal | default: page.subtitle | default: site.description | escape }}">
-<meta property="og:image" content="{{ site.url }}{{ page.cover | default: page.image | default: site.cover | relative_url }}">
+<meta property="og:image" content="{% assign face = page.cover %}{% if page.password %}{% assign face = page.cover_locked %}{% endif %}{{ site.url }}{{ face | default: page.image | default: site.cover | relative_url }}">
 {%- if page.in_progress %}
 <meta name="robots" content="noindex">
 {%- endif %}

@@ -6,7 +6,7 @@ years: 2025–2026
 order: 3
 selected: true
 cover: /images/drift-series/02-dining.jpg
-blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, which led us to steam-bent ash.
+blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, cut and carved by hand from three strips of ash.
 facts:
 - label: Studio
   value: '[Casegoods](https://casegoods.in), Mumbai'
@@ -41,7 +41,7 @@ sections:
   text: |-
     So the Drift chair started long ago as a project that Kenneth Rodrigues called the capsule chair…
 - kind: text
-  text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form, and steam-bent wood gave us both the structure and the expression.'
+  text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form. For the exhibition it was cut and carved by hand from three strips, and after that we moved on to steam-bending it.'
 - kind: story
   story: drift
 - kind: gallery

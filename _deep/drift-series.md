@@ -47,6 +47,16 @@ sections:
   - image: /images/deep-drift/17-idea-back.jpg
     alt: Grey model of a leg meeting the end of a backrest
     caption: And one for how it meets the back
+- kind: full
+  clean: true
+  image: /images/deep-drift/18-rhino.jpg
+  alt: Rhino window with four views of the backrest, curved from above and leaning back from the side
+  caption: The backrest in Rhino, from four sides
+- kind: full
+  clean: true
+  image: /images/deep-drift/19-legs.jpg
+  alt: Two front views of the chair in green line on black, one with front legs that lean out above the seat and one with straight front legs
+  caption: Front legs that lean out towards the arms, or straight ones
 - kind: slot
   caption: 'Screenshots: the Fusion surfacing, and SolidWorks'
 - kind: part
@@ -57,7 +67,7 @@ sections:
   caption: The first version, in three strips
 - kind: text
   text: |-
-    The first version of the back was not steam-bent. It was made of three strips, one on top of the other, and the lowest one carried on into the arms. All of it was then cut and carved by hand.
+    The first version of the back was not steam-bent. It was made of three strips, one on top of the other, and the lowest one carried on into the arms. All of it was then cut and carved by hand. This is the one that was shown at India Design ID 2025.
 - kind: text
   text: |-
     It reminds me of Hans Wegner's [Round Chair](https://www.moma.org/collection/works/4041). In the first version, from 1949, he hadn't quite figured out the joint between the arms and the back, so he wrapped the back in cane. The year after, he worked out a beautiful zigzag joint, removed the cane, and just displayed it to the whole world.
@@ -122,7 +132,7 @@ sections:
     The lounge was a little too wide, and its cushion was one inch, which I noted down as "too stingy".
 - kind: text
   text: |-
-    After this first version we moved on to steam-bending, where the wood takes the curve itself, instead of the curve being cut out of it.
+    After this first version we moved on to steam-bending it, where the wood takes the curve itself, instead of the curve being cut out of it.
 - kind: slot
   caption: 'Photos: steam-bending the back'
 - kind: part

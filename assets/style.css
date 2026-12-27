@@ -205,8 +205,9 @@ main,.about{position:static;width:auto;padding:1rem}
 nav{flex-wrap:nowrap;justify-content:space-between;gap:.3rem;white-space:nowrap;font-size:min(1em,4vw)}
 .grid{grid-template-columns:1fr 1fr;gap:1.4rem .9rem}
 .body{grid-template-columns:1fr;gap:2rem}
-.index li{grid-template-columns:5.2rem 1fr;gap:.2rem .8rem}
-.index li>:last-child{grid-column:2}
+.index li{grid-template-columns:5.9rem 1fr;gap:.2rem .8rem}
+.index li>:first-child{grid-row:span 2;white-space:nowrap}
+.index li>:nth-child(n+3):not(.peek){grid-column:2}
 .overlay{width:100vw;border:0}
 .overlay .close{left:auto;right:.6rem}
 .project dl{grid-template-columns:1fr}
@@ -270,11 +271,11 @@ img.wait{opacity:0}
 img.came{transition:opacity .5s ease}
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.card:hover .pic img{transform:none}}
 @media print{.grain-everywhere body::after,.peek{display:none}}
-/* Purple text is one gradient stretched across the window. Switched in _data/look.yml. */
+/* Purple text is one gradient stretched across the window. site.js sets --gx, how far from the left each link sits. Switched in _data/look.yml. */
 @supports((-webkit-background-clip:text) or (background-clip:text)){
-.gradient :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything){color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) fixed;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
+.gradient :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything,.fieldnote a,.deeper a,.parts a){color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) var(--gx,0) 0/100vw 100%;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
 }
-@media(forced-colors:active),print{.bio a,nav a,.tabs a,.bar>a,.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.sheet a,.map li a,.threads button,.everything{color:inherit!important;background:none!important}}
+@media(forced-colors:active),print{.bio a,nav a,.tabs a,.bar>a,.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.sheet a,.map li a,.threads button,.everything,.fieldnote a,.deeper a,.parts a{color:inherit!important;background:none!important}}
 
 /* Room to breathe. */
 body{line-height:1.56}

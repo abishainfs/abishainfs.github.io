@@ -2,6 +2,6 @@
 # tint: true makes the pictures on the front page purple. Inside a project everything is in full colour.
 # grain: images, everywhere or off
 # gradient: true or false (purple text that shifts from blue to pink across the window)
-tint: true
+tint: false
 grain: images
-gradient: false
+gradient: true

@@ -361,3 +361,13 @@ if (plumb) {
   addEventListener('resize', measure); measure();
 }
 }
+
+// Gradient text: line every link up with one gradient as wide as the window.
+if (document.documentElement.classList.contains('gradient')) {
+  let due = 0;
+  const line = () => { due = 0; const all = [...document.querySelectorAll('a,.card h2,.threads button,.everything')], left = all.map(e => e.getBoundingClientRect().left); all.forEach((e, i) => e.style.setProperty('--gx', -Math.round(left[i]) + 'px')); };
+  const soon = () => due ||= requestAnimationFrame(line);
+  line(); soon(); addEventListener('load', soon); addEventListener('resize', soon);
+  if (document.fonts) document.fonts.ready.then(soon);
+  new MutationObserver(soon).observe(document.body, { childList: true, subtree: true });
+}

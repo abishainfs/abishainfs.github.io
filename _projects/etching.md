@@ -68,7 +68,7 @@ sections:
     caption: 'The inking table, with the stones underneath'
 - kind: text
   text: |-
-    **Since then**
+    **Ever since**
 
     One lovely thing about CEPT was that you could go see an exhibition, and then go down to the workshop and actually learn to make a print yourself. I think you experience the art in a deeper way after that.
 

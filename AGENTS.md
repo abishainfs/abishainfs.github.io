@@ -64,7 +64,7 @@ Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_include
 - Every image needs an `alt`. No placeholder text on the live site.
 
 ## Added 27 December 2026
-- **Purple front page.** `tint: true` in `_data/look.yml` puts one purple over the pictures on `/`. No colour on hover: he finds it jittery. Inside a project everything is in full colour.
+- **Purple front page (switched off on 27 December, at his request; the text gradient is on instead).** `tint: true` in `_data/look.yml` puts one purple over the pictures on `/`. No colour on hover: he finds it jittery. Inside a project everything is in full colour.
 - **Deep dives.** A file in `_deep/` with the same name as a project gives that project a "deep dive" link and a page at `/deep/<name>/`. Same section kinds, plus `part` (a heading; list the same words under `parts` at the top). The project page stays short; the detail goes here.
 - **Field notes.** Section kind `note` (title, text, link) shows a short excerpt with a link. Only quote notes that are public on notes.abishai.in, in his exact words (spelling fixed).
 - **Factory visits:** never name the companies, and never publish critical remarks about them.

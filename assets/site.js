@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body);
+      galleries(body); papers(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -43,6 +43,29 @@
       body.replaceChildren(); // also stops any video
       if (opener) opener.focus({ preventScroll: true });
     }, 250);
+  }
+  // Rolls of tracing paper: drag with the mouse, swipe, use the arrow keys or the two arrows.
+  function papers(root) {
+    root.querySelectorAll('.paper').forEach(p => {
+      let from = null, v = 0, last = 0, glide = 0;
+      const pull = by => { cancelAnimationFrame(glide); p.scrollBy({ left: by * p.clientWidth, behavior: still.matches ? 'auto' : 'smooth' }); };
+      const fig = p.parentNode;
+      fig.querySelector('.prev').onclick = () => pull(-1);
+      fig.querySelector('.nxt').onclick = () => pull(1);
+      p.addEventListener('pointerdown', e => {
+        if (e.pointerType !== 'mouse' || e.button) return;
+        cancelAnimationFrame(glide); from = { x: e.clientX, at: p.scrollLeft }; last = e.clientX; v = 0;
+        p.setPointerCapture(e.pointerId); p.classList.add('pulling');
+      });
+      p.addEventListener('pointermove', e => { if (!from) return; p.scrollLeft = from.at - (e.clientX - from.x); v = last - e.clientX; last = e.clientX; });
+      const drop = () => {
+        if (!from) return;
+        from = null; p.classList.remove('pulling');
+        const run = () => { v *= .94; p.scrollLeft += v; if (Math.abs(v) > .5) glide = requestAnimationFrame(run); };
+        if (!still.matches) run();
+      };
+      p.addEventListener('pointerup', drop); p.addEventListener('pointercancel', drop);
+    });
   }
   // Galleries: a slow cross-fade that rests while you point at it, and stops for good once you use the arrows.
   function galleries(root) {
@@ -159,7 +182,7 @@
       e.preventDefault(); leave();
     }
   });
-  galleries(document);
+  galleries(document); papers(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;

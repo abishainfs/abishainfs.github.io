@@ -13,6 +13,8 @@ facts:
   value: Caring Context, a 10-week service-learning module at [LUCA School of Arts](https://www.luca-arts.be/en/about-luca-school-arts)
 - label: Team
   value: Abishai Choragudi, Katherine Hinostroza
+- label: Methods
+  value: Stakeholder and journey mapping, patient interviews, co-creation with staff, prototyping
 - label: Status
   value: Prototype, tested with staff, not yet at discharge
 sections:
@@ -24,6 +26,11 @@ sections:
 
 
     What do you give someone to get them through those two weeks?'
+- kind: text
+  text: |-
+    I went in thinking we would design a product. Something useful for the staff or the patients, and preferably revolutionary.
+
+    It turned out the job was to find the right spot first. So we mapped, a lot.
 - kind: gallery
   images:
   - image: /images/jessa-rego/02-journey-map.jpg
@@ -32,19 +39,25 @@ sections:
   - image: /images/jessa-rego/03-emotions.jpg
     alt: A hand points at a printed patient journey surrounded by emoji cards and photographs
     caption: Emoji cards, for the parts that are hard to say
-  - image: /images/jessa-rego/04-session.jpg
-    alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
-    caption: The co-creation session
+- kind: scroll
+  drawing: jessa
+  caption: Our maps, redrawn. The questions in red are part what we heard, part what we guessed.
 - kind: text
-  text: 'We mapped the journey with the ReGo team and ran a co-creation session with them. Then we tested prototypes, first at ReGo and then with physiotherapists on the ward.
+  text: |-
+    Then we talked to patients, and properly interviewed at least five of them. Some knew there was rehab. They just didn't think it was for them. We got very curious about why.
 
-
-    One question kept coming back: who is there for patients in the meantime?'
+    That is when we dropped the revolutionary idea, and started looking for moments we could nudge.
+- kind: full
+  image: /images/jessa-rego/04-session.jpg
+  alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
+  caption: The co-creation session with the ReGo team
 - kind: text
-  text: 'So we made a baton, as in a relay race. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on.
+  text: |-
+    The moment we chose was the gap after discharge, when nobody is really talking to the patient. It sounds obvious. It was the most important thing we found.
 
+    So we made a baton, as in a relay race. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on.
 
-    Inside are a resistance band printed with exercises and the first rehabilitation appointment.'
+    Inside are a resistance band printed with exercises and the first rehabilitation appointment.
 - kind: full
   image: /images/jessa-rego/07-band-and-site.jpg
   alt: A resistance band with hand-drawn exercises, a grey tube with a round tag, and a phone showing an exercise
@@ -69,8 +82,8 @@ sections:
   alt: Katherine and Abishai presenting beside their poster, Abishai holding the baton
   caption: Presenting the project
 - kind: text
-  text: 'The real test is at discharge, with and without the baton: who goes on to start rehabilitation?
+  text: |-
+    This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.
 
-
-    The material is open too. Hospitals already hold a lot of metal, and I would like the next version to feel as if it belongs at home.'
+    The real test is at discharge, with and without the baton: who goes on to start rehabilitation?
 ---

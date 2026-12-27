@@ -54,6 +54,7 @@ content:
                 - { value: wide, label: Wide image (both columns) }
                 - { value: gallery, label: Gallery (images that fade into each other) }
                 - { value: pair, label: Two images side by side }
+                - { value: scroll, label: Long roll of drawings (scrolls sideways) }
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: video, label: Video }

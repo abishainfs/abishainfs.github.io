@@ -21,6 +21,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `full`, `wide` | `image`, `alt`, `caption` |
 | `sketch` | same, on a black panel, for drawings |
 | `gallery` | `images`: a list of `image`, `alt`, `caption`. Cross-fades by itself. Portrait first image = half width |
+| `scroll` | a roll of tracing paper that scrolls sideways: `images` (same as gallery, laid edge to edge, all the same height) or `drawing` (a file in `_includes/scrolls/`), and `caption` |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |

@@ -21,7 +21,7 @@ layout: default
 <div class="body{% if page.wall %} wall{% endif %}">
 {{ content }}
 {%- if page.password %}{% assign key = page.url | split: "/" | last %}{% capture words %}{{ page.locked | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endcapture %}{% include locked.html name=key page="work" text=words %}{% endif %}
-{%- unless page.password %}{% for s in page.sections %}{% assign eager = forloop.first %}
+{%- unless page.password %}{% for s in page.sections %}{% if forloop.index < 3 %}{% assign eager = true %}{% else %}{% assign eager = false %}{% endif %}
 {% include section.html s=s %}
 {%- endfor %}{% endunless %}
 </div>

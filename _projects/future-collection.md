@@ -32,11 +32,13 @@ sections:
   text: Some of the objects began with letters and typography.
 - kind: framed
   image: /images/future-collection/04-odw.jpg
+  clean: true
   caption: 'O, D and W / Odisha Design Week'
   alt: The letters O, D and W redrawn as large three-dimensional objects beside the Odisha Design Week logo
 - kind: gallery
   images:
   - image: /images/future-collection/03-bench-sketch.jpg
+    clean: true
     caption: 'A table and stepped seating'
     alt: Colour sketch of a round red table and stepped seating on a yellow background
   - image: /images/future-collection/06-lamp-sketch.jpg

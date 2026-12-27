@@ -30,6 +30,7 @@ sections:
   text: '**The Kebab** looks simple: put the pieces back on the skewer. Each piece hides its own path inside.'
 - kind: pair
   image: /images/puzzles/04-kebab.jpg
+  clean: true
   caption: 'The Kebab'
   alt: 'Line render of the assembled puzzle: three solid shapes on a skewer'
   image_2: /images/puzzles/02-kebab-parts.jpg

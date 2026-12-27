@@ -34,6 +34,12 @@ sections:
   id: kenya-hara
   text: |-
     In November 2023, two months after this edition came out, Kenya Hara, the art director of Muji, came to CEPT to give [a talk](https://www.vibesofindia.com/japans-kenya-hara-discusses-shapes-for-pasta-and-other-design-issues-at-cept/). I got to meet him, and he gave me his autograph, which was wonderful! (Muji was also opening its flagship store and café in Mumbai around then, and he was in India for that too.)
-- kind: slot
-  caption: "Photograph of Kenya Hara's autograph, from the talk at CEPT, November 2023"
+- kind: full
+  image: /images/the-spiral/02-hara-talk.jpg
+  caption: 'Kenya Hara in conversation with Saleem Bhatri at CEPT, November 2023'
+  alt: Two men sitting in wooden armchairs with leather seats on a wood-panelled stage, beside a CEPT University lectern
+- kind: full
+  image: /images/the-spiral/03-hara-autograph.jpg
+  caption: 'His autograph, on a card from the Muji shop in Chiado, Lisbon'
+  alt: A signed Muji card lying on a white copy of Designing Design by Kenya Hara
 ---

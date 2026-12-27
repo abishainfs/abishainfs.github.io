@@ -134,7 +134,7 @@ sections:
 - kind: text
   id: nakashima
   text: |-
-    George Nakashima was my favourite woodworker before I ever got to Casegoods (I know, he's everybody's favourite woodworker). Then, quite by chance, my time at the studio overlapped with its collaboration with his daughter, Mira Nakashima. The collection is out now, and it's in the [November-December 2026 issue of Architectural Digest India](https://www.zinio.com/gb/publications/architectural-digest-india/5361).
+    George Nakashima was my favourite woodworker before I ever got to Casegoods (I know, he's everybody's favourite woodworker). Then, quite by chance, my time at the studio overlapped with its collaboration with his daughter, Mira Nakashima. The collection is out now, and [Architectural Digest India](https://www.architecturaldigest.in/story/nakashimas-iconic-grass-seated-lounge-chairs-are-being-re-issued-by-casegoods-ad100/) wrote about the grass-seated lounge chairs.
 - kind: text
   text: '*Read more:* [Iterative Craft](https://us.framacph.com/blogs/stories/casegoods-iterative-craft), Frama on how the studio works.'
 cover: /images/casegoods/12-with-prototype.jpg

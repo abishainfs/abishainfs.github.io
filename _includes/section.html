@@ -3,6 +3,8 @@
 <!-- space for: {{ s.caption | replace: "--", "-" }} -->
 {%- elsif s.kind == "framed" -%}
 {% include framed.html src=s.image alt=s.alt caption=s.caption %}
+{%- elsif s.kind == "note" -%}
+{% include note.html title=s.title text=s.text link=s.link %}
 {%- elsif s.kind == "text" -%}
 <div class="words"><div>{{ s.text | markdownify }}</div></div>
 {%- elsif s.kind == "gallery" -%}

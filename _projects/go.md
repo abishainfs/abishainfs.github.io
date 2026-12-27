@@ -26,19 +26,25 @@ sections:
 - kind: gallery
   images:
   - image: /images/go/slide-19.jpg
+    caption: 'A map of what a newcomer does'
     alt: Slide with a behavioural map of someone new to a city
   - image: /images/go/slide-15.jpg
+    caption: 'What people told us'
     alt: 'Slide listing survey findings: lack of a platform, trust is king, intrinsic motivation'
   - image: /images/go/slide-25.jpg
+    caption: 'Sorting ideas'
     alt: Slide with columns of ideas, one group circled
   - image: /images/go/slide-08.jpg
+    caption: 'The problem'
     alt: Slide with the problem statement about floating populations in a city
   caption: From the jury presentation
 - kind: gallery
   images:
   - image: /images/go/03-sketches.jpg
+    caption: 'Looking for the shape'
     alt: Notebook page of red and black form sketches for a round device
   - image: /images/go/04-sketches.jpg
+    caption: 'Lights, and how it sits in a hand'
     alt: Notebook page showing a dot pattern and the device held in a hand
 - kind: text
   text: 'I worked on GO Mate, the part you hold. It guides with light and touch.
@@ -48,27 +54,36 @@ sections:
 - kind: gallery
   images:
   - image: /images/go/slide-43.jpg
+    caption: 'GO Mate, opened'
     alt: Slide introducing GO Mate, a dark round device opened in two halves
   - image: /images/go/02-street.jpg
     alt: The round device held up in front of a wide street in Ahmedabad
     caption: Visualisation
   - image: /images/go/slide-49.jpg
+    caption: 'The device and the app'
     alt: Slide showing the device on a desk beside the app
   - image: /images/go/slide-53.jpg
+    caption: 'Screens from the app'
     alt: Slide with many screens of the finished app
 - kind: gallery
   images:
   - image: /images/go/poster-product-1.jpg
+    caption: 'The product poster, 1 of 3'
     alt: Part 1 of the product poster for GO, in cream and orange
   - image: /images/go/poster-product-2.jpg
+    caption: 'The product poster, 2 of 3'
     alt: Part 2 of the product poster for GO, in cream and orange
   - image: /images/go/poster-product-3.jpg
+    caption: 'The product poster, 3 of 3'
     alt: Part 3 of the product poster for GO, in cream and orange
   - image: /images/go/poster-research-1.jpg
+    caption: 'The research poster, 1 of 3'
     alt: Part 1 of the research poster for GO
   - image: /images/go/poster-research-2.jpg
+    caption: 'The research poster, 2 of 3'
     alt: Part 2 of the research poster for GO
   - image: /images/go/poster-research-3.jpg
+    caption: 'The research poster, 3 of 3'
     alt: Part 3 of the research poster for GO
   caption: The two exhibition posters
 - kind: slot

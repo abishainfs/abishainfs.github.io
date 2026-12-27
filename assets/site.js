@@ -164,7 +164,7 @@
 
   document.addEventListener('click', async e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
-    const zoom = e.target.closest('a.zoom'), link = e.target.closest('a[data-overlay],a[href^="/work/"]');
+    const zoom = e.target.closest('a.zoom'), link = e.target.closest('a[data-overlay],a[href^="/work/"]:not([data-plain])');
     if (zoomed.open) return;
     if (e.target.closest('.about-toggle')) return focusAbout(!root.classList.contains('on-about'));
     if (about.contains(e.target)) { if (overlay.open) focusAbout(true); return; }
@@ -350,3 +350,14 @@
   const start = buttons.find(b => '#' + b.id === location.hash);
   if (start) press(start);
 })();
+
+// Deep dives: the plumb line gets longer as you read down.
+{
+const root = document.documentElement, plumb = document.querySelector('.plumb');
+if (plumb) {
+  let due = 0;
+  const measure = () => { due = 0; plumb.style.setProperty('--down', Math.min(1, scrollY / Math.max(1, root.scrollHeight - innerHeight)).toFixed(4)); };
+  addEventListener('scroll', () => due ||= requestAnimationFrame(measure), { passive: true });
+  addEventListener('resize', measure); measure();
+}
+}

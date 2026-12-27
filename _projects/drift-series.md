@@ -28,11 +28,18 @@ sections:
     alt: The Drift lounge chair, lower and wider, with a green leather seat pad
     caption: Lounge
   - image: /images/drift-series/04-arm.jpg
+    caption: 'The arm'
     alt: The arm and backrest seen from the front corner
   - image: /images/drift-series/05-back.jpg
+    caption: 'Where the back meets the leg'
     alt: The backrest seen from behind, where it meets the rear leg
 - kind: text
   text: 'Casegoods set out to design its first dining chair: something with a clear formal identity, responsibly sourced material, and a construction method suited to batch production. I worked on it with Kenneth Rodrigues from concept to exhibition.'
+- kind: note
+  title: The Capsule Story
+  link: https://notes.abishai.in/the-capsule-story
+  text: |-
+    So the Drift chair started long ago as a project that Kenneth Rodrigues called the capsule chair…
 - kind: text
   text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form, and steam-bent wood gave us both the structure and the expression.'
 - kind: gallery
@@ -49,12 +56,16 @@ sections:
 - kind: gallery
   images:
   - image: /images/drift-series/14-rig.jpg
+    caption: 'The fitting rig'
     alt: Side view of a person seated in a plywood box with rows of holes and an adjustable armrest, with a tape measure beside it
   - image: /images/drift-series/15-rig-seated.jpg
+    caption: 'Sitting in it, working'
     alt: A person typing at a desk while seated in the plywood rig
   - image: /images/drift-series/16-rig-desk.jpg
+    caption: 'Adjusting the armrest'
     alt: Another person resting an arm on the rig's stacked battens
   - image: /images/drift-series/17-rig-second.jpg
+    caption: 'Another body, another height'
     alt: A third person seated in the rig at a table
   caption: The fitting rig
 - kind: text
@@ -62,30 +73,45 @@ sections:
 - kind: gallery
   images:
   - image: /images/drift-series/20-drawing-hands.jpg
+    caption: 'The arm joint, drawn full size'
     alt: Hands and a pencil over a full-scale drawing of the arm joint
   - image: /images/drift-series/21-joint-drawing.jpg
+    caption: 'Ash on top of its own drawing'
     alt: Two pieces of ash laid over the drawing of the joint they form
   - image: /images/drift-series/22-dowel.jpg
+    caption: 'A dowel in the backrest'
     alt: A dark dowel standing in a drilled hole in the backrest
   - image: /images/drift-series/23-straps.jpg
+    caption: 'The bar stool, waiting for glue'
     alt: A bar stool frame held together with blue ratchet straps while the glue sets
 - kind: gallery
   images:
   - image: /images/drift-series/24-shaping.jpg
+    caption: 'Shaping the arm by hand'
     alt: A carpenter shaping the meeting point of arm and backrest by hand
   - image: /images/drift-series/25-fillet.jpg
+    caption: 'A fillet, at the router'
     alt: A hand passing a small ash fillet over a router table
   - image: /images/drift-series/26-frame.jpg
+    caption: 'Unfinished'
     alt: The unfinished arm and backrest in the workshop, with another chair behind it
   - image: /images/drift-series/27-finished.jpg
+    caption: 'The first finished chair'
     alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
   text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us – or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
+- kind: note
+  title: Ways of Making
+  link: https://notes.abishai.in/ways-of-making
+  text: |-
+    sometimes kenneth would sketch something and by evening deviji would already have some rough mockup or solution worked out in solid wood. there was very little separation between drawing and making.
 - kind: gallery
   images:
   - image: /images/drift-series/08-with-chair.jpg
+    caption: 'India Design ID 2025'
     alt: Abishai kneeling beside the finished Drift chair
   - image: /images/drift-series/06-stand.jpg
+    caption: 'The Casegoods stand, India Design ID 2025'
     alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
   caption: India Design ID 2025
 - kind: text

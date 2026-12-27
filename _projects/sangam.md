@@ -1,8 +1,8 @@
 ---
 title: 'Sangam'
-subtitle: 'A confluence of streets in Varanasi'
+subtitle: 'A confluence of streets in Varanasi, drawn with G Geetanjali Reddy'
 year: 2019
-order: 21
+order: 17
 cover: /images/sangam/04-lane.jpg
 blurb: 'Ink and watercolour drawings of three street junctions in Varanasi, moving away from the river.'
 goal: 'See how street life changes as you walk away from the river.'
@@ -10,8 +10,8 @@ made: 'Walked, watched and drew with Geetanjali, then put it all on one sheet.'
 facts:
 - label: Context
   value: 'CEPT University, first year'
-- label: With
-  value: 'G Geetanjali Reddy'
+- label: Made with
+  value: '**G Geetanjali Reddy**'
 - label: Site
   value: 'Dashashwamedh Ghat to the inner lanes, Varanasi'
 - label: Medium
@@ -32,6 +32,7 @@ sections:
 - kind: gallery
   images:
   - image: /images/sangam/04-lane.jpg
+    caption: 'One street in'
     alt: 'Watercolour of a narrow lane with a café sign'
   - image: /images/sangam/03-junction.jpg
     alt: 'Watercolour of a street corner with a signpost, stalls and a goat'
@@ -41,6 +42,7 @@ sections:
     caption: 'The inner lanes'
 - kind: wide
   image: /images/sangam/05-street.jpg
+  caption: 'The street, curving away'
   alt: 'Long drawing of a curved street of buildings seen from above'
 - kind: full
   image: /images/sangam/07-section.jpg
@@ -49,8 +51,10 @@ sections:
 - kind: text
   text: |-
     Fewer people come through the inner lanes. They stay longer, though.
+
+    And if you are wondering who made the poster this good: a great deal of that is Geetanjali.
 - kind: wide
   image: /images/sangam/01-sheet.jpg
   alt: 'The full sheet with title, seven drawings and text'
-  caption: 'The whole sheet'
+  caption: 'The whole sheet, by G Geetanjali Reddy and Abishai Choragudi'
 ---

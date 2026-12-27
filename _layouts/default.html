@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }}{% if site.data.look.gradient %} gradient{% endif %}">
+<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }}{% if site.data.look.gradient %} gradient{% endif %}{% if site.data.look.tint %} tint{% endif %}{% if page.collection == "deep" %} is-deep{% endif %}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

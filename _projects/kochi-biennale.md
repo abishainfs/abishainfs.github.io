@@ -2,7 +2,7 @@
 title: Kochi Biennale
 subtitle: Ruminations on Industrial Production
 year: 2022
-order: 9
+order: 8
 cover: /images/kochi-biennale/03-jhula.jpg
 blurb: 'Drawings that turn the parts of a showerhead into a factory. Shown at the Students'' Biennale in Kochi, in the group show Agents: Glimpses of a Studio Process.'
 goal: 'Ask what a factory turns into when efficiency is all that matters.'
@@ -17,7 +17,7 @@ facts:
 - label: Curators
   value: Amshu Chukki, Suvani Suri
 - label: Guide
-  value: '[Ryan Abreu](https://www.instagram.com/ryan.abreu88/)'
+  value: Ryan Abreu
 - label: Medium
   value: Graphite on archival paper, pinned to tackboard
 sections:
@@ -65,8 +65,10 @@ sections:
     alt: Drawings and showerhead parts laid out in a loose grid on a table, seen from above
     caption: On the studio table
   - image: /images/kochi-biennale/12-studio.jpg
+    caption: 'The studio'
     alt: A studio desk covered in papers, with drawings pinned to the wall behind it
   - image: /images/kochi-biennale/14-studio-wall.jpg
+    caption: 'The studio wall'
     alt: Drawings pinned to a studio wall around one large print
 - kind: gallery
   images:
@@ -74,17 +76,22 @@ sections:
     alt: One large drawing and seven small ones pinned to a hessian panel
     caption: On the wall in Kochi
   - image: /images/kochi-biennale/15-corner.jpg
+    caption: 'One corner of the board'
     alt: One end of the tackboard, with drawings, notes and showerhead parts
   - image: /images/kochi-biennale/16-portion.jpg
+    caption: 'Drawings, cyanotypes and a showerhead'
     alt: Overlapping drawings, cyanotypes and a showerhead pinned to hessian
   - image: /images/kochi-biennale/17-cyanotype.jpg
+    caption: 'A cyanotype of a valve'
     alt: A cyanotype of a valve, pinned beneath a note about a bill of qualities
 - kind: text
   text: The display brought together the work of five of us, to show how design students think and make decisions about issues that affect everyday life.
 - kind: gallery
   images:
   - image: /images/kochi-biennale/06-board.jpg
+    caption: 'The whole board'
     alt: Large tackboard covered in drawings, prints, notes and small objects
   - image: /images/kochi-biennale/18-wall.jpg
+    caption: 'At the Biennale'
     alt: The same tackboard on a white wall, seen from the front
 ---

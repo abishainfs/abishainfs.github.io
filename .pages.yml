@@ -56,6 +56,8 @@ content:
                 - { value: wide, label: Wide image (both columns) }
                 - { value: gallery, label: Gallery (images that fade into each other) }
                 - { value: pair, label: Two images side by side }
+                - { value: note, label: Window onto a field note (title, text, link) }
+                - { value: part, label: Heading for a part (deep dives only) }
                 - { value: framed, label: Framed picture (white card and caption) }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
@@ -77,13 +79,69 @@ content:
           - { name: alt_2, label: Describe the second image, type: string }
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
+          - { name: title, label: Title (field notes only), type: string }
+          - { name: link, label: Link (field notes only), type: string }
+      - { name: body, label: Extra text, type: text, hidden: true }
+  - name: deep
+    label: Deep dives (same file name as the project)
+    type: collection
+    path: _deep
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: subtitle, label: Subtitle, type: string }
+      - { name: cover, label: Cover image (for sharing), type: image }
+      - { name: parts, label: Parts (listed at the top), type: string, list: true }
+      - name: sections
+        label: Page (drag to reorder)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {kind} {caption}'
+        fields:
+          - name: kind
+            label: What is it?
+            type: select
+            default: full
+            options:
+              values:
+                - { value: full, label: Image (one column) }
+                - { value: wide, label: Wide image (both columns) }
+                - { value: gallery, label: Gallery (images that fade into each other) }
+                - { value: pair, label: Two images side by side }
+                - { value: note, label: Window onto a field note (title, text, link) }
+                - { value: part, label: Heading for a part (deep dives only) }
+                - { value: framed, label: Framed picture (white card and caption) }
+                - { value: scroll, label: Long roll of drawings (scrolls sideways) }
+                - { value: slot, label: Space for a drawing or photo (hidden on the site) }
+                - { value: sketch, label: Sketch on black }
+                - { value: text, label: Text }
+                - { value: video, label: Video }
+          - { name: image, label: Image, type: image }
+          - name: images
+            label: Gallery images (galleries only)
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image }
+              - { name: caption, label: Caption, type: string }
+              - { name: alt, label: Describe the image for people who cannot see it, type: string }
+          - { name: image_2, label: Second image (pairs only), type: image }
+          - { name: caption, label: Caption, type: string }
+          - { name: alt, label: Describe the image for people who cannot see it, type: string }
+          - { name: alt_2, label: Describe the second image, type: string }
+          - { name: text, label: Text (text blocks only), type: text }
+          - { name: video, label: YouTube or Vimeo address, type: string }
+          - { name: title, label: Title (field notes only), type: string }
+          - { name: link, label: Link (field notes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: look
-    label: Grain and gradient
+    label: Purple pictures, grain and gradient
     type: file
     path: _data/look.yml
     format: yaml
     fields:
+      - { name: tint, label: Purple pictures on the front page, type: boolean }
       - name: grain
         label: Grain
         type: select

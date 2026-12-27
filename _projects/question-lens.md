@@ -3,7 +3,7 @@ published: false
 title: Question Lens
 subtitle: Better questions for people in hospital beds
 year: 2026
-order: 18
+order: 26
 cover: /images/question-lens/01-map.png
 blurb: A tool that challenges your interview questions before a patient has to answer them.
 facts:
@@ -16,6 +16,7 @@ facts:
 sections:
 - kind: full
   image: /images/question-lens/01-map.png
+  caption: 'The map'
   alt: A map with an aim in the centre, linked to patients, nurses, rehabilitation staff, carers and doctors. Two groups are marked nothing asked yet
 - kind: text
   text: |-

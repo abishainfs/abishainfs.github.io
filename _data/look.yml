@@ -1,5 +1,7 @@
 # Switches for how the site looks. Change a word, save, and wait a minute.
+# tint: true makes the pictures on the front page purple. Inside a project everything is in full colour.
 # grain: images, everywhere or off
-# gradient: true or false
+# gradient: true or false (purple text that shifts from blue to pink across the window)
+tint: true
 grain: images
-gradient: true
+gradient: false

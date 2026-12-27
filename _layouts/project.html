@@ -23,6 +23,12 @@ layout: default
 {% include section.html s=s %}
 {%- endfor %}
 </div>
+{%- assign slug = page.url | split: "/" | last %}
+{%- assign down = "/deep/" | append: slug | append: "/" %}
+{%- assign deep = site.deep | where: "url", down | first %}
+{%- if deep %}
+<p class="deeper"><a href="{{ deep.url | relative_url }}"><i aria-hidden="true"></i>deep dive</a><span class="quiet">{{ deep.subtitle | smartify }}</span></p>
+{%- endif %}
 {% include connected.html %}
 {%- assign list = site.projects | sort: "order" %}
 {%- assign found = false %}

@@ -2,11 +2,11 @@
 title: 'The Foundation Day Lamp'
 subtitle: 'A new one every year'
 year: 2022
-order: 23
+order: 22
 cover: /images/foundation-day-lamp/01-lamp-2022.jpg
 blurb: 'Every year the Faculty of Design makes a lamp for its Foundation Day. These are two of them.'
 goal: 'Make a lamp worth gathering around.'
-made: 'Worked on the models and drawings with the other students, and wrote about the 2022 lamp for the college magazine.'
+made: 'Worked on the models and drawings with the other students. In 2022 I also mentored students through it, along with Ansh, and wrote about it for the college magazine.'
 threads: false
 years: 2021–2022
 facts:
@@ -27,6 +27,8 @@ sections:
 - kind: text
   text: |-
     In 2022 we began with moving parts and big ideas. Then came the deadline. What stayed is a metal stem with plywood arms in layers, turning as they climb.
+
+    By then I was one of the older ones, so Ansh and I mentored the students working on it.
 - kind: gallery
   images:
   - image: /images/foundation-day-lamp/06-study.jpg

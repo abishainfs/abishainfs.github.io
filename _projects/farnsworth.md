@@ -2,7 +2,7 @@
 title: 'Farnsworth, After Hours'
 subtitle: 'Mies van der Rohe hosts a concert'
 year: 2020
-order: 19
+order: 23
 cover: /images/farnsworth/06-astroworld.jpg
 blurb: 'Posters for concerts that never happened, at the quietest house in Illinois.'
 goal: 'Find out what happens to a very serious house when you put a very loud person in it.'
@@ -27,11 +27,11 @@ sections:
     So I booked Travis Scott.
 - kind: framed
   image: /images/farnsworth/07-damn.jpg
-  alt: 'Black and white poster of a rapper standing on the roof of the Farnsworth House above parked cars, with the word DAMN in red'
+  alt: 'Black and white poster with Kendrick Lamar on the roof of the Farnsworth House, Thom Yorke at a keyboard inside, parked cars in front and the word DAMN in red'
   caption: 'DAMN. / Plano, Illinois'
 - kind: text
   text: |-
-    Then Kendrick Lamar, on the roof. The parking was a problem.
+    Then Kendrick Lamar, on the roof. Thom Yorke stayed indoors with his keys, as you would expect. The parking was a problem.
 - kind: gallery
   images:
   - image: /images/farnsworth/01-party.jpg
@@ -41,9 +41,12 @@ sections:
     alt: 'Render of sports cars parked on the grass beside the house'
     caption: 'The parking'
   - image: /images/farnsworth/02-party.jpg
+    caption: 'Red and pink'
     alt: 'Render of the terrace lit red and pink with people on it'
   - image: /images/farnsworth/04-party.jpg
+    caption: 'The crowd'
     alt: 'Render from the side with a crowd under pink light'
   - image: /images/farnsworth/03-party.jpg
+    caption: 'From above'
     alt: 'Render of the terrace from above, washed in coloured light'
 ---

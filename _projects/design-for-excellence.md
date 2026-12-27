@@ -5,6 +5,7 @@ year: 2022
 order: 4
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true
+blurb: 'One ordinary showerhead, taken apart and re-planned: the drawings, the mould, the defects and the people on the factory floor.'
 facts:
 - label: Context
   value: CEPT University, Immersion in DFX
@@ -16,23 +17,34 @@ facts:
   value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/df-x-an-immersion-bd3003-monsoon-2022/a-search-for-excellence-monsoon-2022-ug190029)'
 sections:
 - kind: text
-  text: What does it take to make an ordinary object well? The studio looked at how design and manufacturing shape each other. I took an existing showerhead and proposed a better way to produce it.
+  text: |-
+    What does it take to make an ordinary object well?
+
+    This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects. So I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.
 - kind: full
   image: /images/showerhead/15-parts.jpg
   alt: Exploded drawing of the showerhead with a numbered parts list
-- kind: full
-  image: /images/showerhead/03-measure.jpg
-  alt: Hand sketches measuring the parts of the showerhead
+  caption: Eight parts. Thirty-seven components, once you count every screw and washer.
+- kind: gallery
+  images:
+  - image: /images/showerhead/03-measure.jpg
+    alt: Hand sketches measuring the parts of the showerhead
+    caption: Taking it apart with a pen
+  - image: /images/showerhead/01-drawing.jpg
+    alt: Engineering drawing of the showerhead cover plate with sections, details and notes
+    caption: The cover plate, ready for somebody else to make
 - kind: text
-  text: 'Before modelling anything, I sketched and measured the part. It helped me understand its construction and notice details.
+  text: |-
+    Before modelling anything, I sketched and measured the part. It helped me understand its construction and notice details.
 
-
-    Each drawing had to answer three questions: what am I trying to communicate, who is it for, and what will help them read it?'
+    Each drawing had to answer three questions: what am I trying to communicate, who is it for, and what will help them read it?
 - kind: text
-  text: '**Finding the fault**
+  text: |-
+    **Finding the fault**
 
+    The face plate had small defects along its edge. I simulated how plastic fills the mould from the side, and the result warped in the same places as the real part.
 
-    The face plate had small defects along its edge. I simulated how plastic fills the mould from the side, and the result warped in the same places as the real part.'
+    Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. Better part, painful mould.
 - kind: gallery
   images:
   - image: /images/showerhead/12-defects.jpg
@@ -44,27 +56,22 @@ sections:
   - image: /images/showerhead/11-centre-gate.jpg
     alt: Simulation of the plate filled from the centre, with more even colour
     caption: Filled from the centre
-- kind: gallery
-  images:
-  - image: /images/showerhead/01-drawing.jpg
-    alt: Engineering drawing of the showerhead cover plate with sections, details and notes
-  - image: /images/showerhead/02-simulation.jpg
-    alt: Page from the mould simulation report
-- kind: text
-  text: Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. Better part, painful mould.
 - kind: full
   image: /images/showerhead/13-secret-life.jpg
   alt: Illustrated chart following a showerhead from raw material to packaging
+  caption: The secret life of a showerhead
 - kind: text
-  text: '**The secret life of a showerhead**
+  text: |-
+    **The secret life of a showerhead**
 
-
-    Engineering process charts are boring! They are hard to understand, for workers on the factory floor and for shareholders in the boardroom. I redrew them as something you would want to read.'
+    Engineering process charts are boring! They are hard to understand, for workers on the factory floor and for shareholders in the boardroom. I redrew them as something you would want to read.
 - kind: text
-  text: '**The factories**
+  text: |-
+    **The factories**
 
+    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like.
 
-    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like.'
+    The same drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
 - kind: gallery
   images:
   - image: /images/showerhead/16-hephaestus.jpg
@@ -76,8 +83,6 @@ sections:
   - image: /images/showerhead/18-lake-of-fire.jpg
     alt: Ink drawing of a deep pit furnace with glowing orange metal at the bottom
     caption: Lake of Fire
-- kind: text
-  text: The same drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
 - kind: slot
   caption: 'Hand drawing: plastic filling the mould, from the side and from the centre, next to each other'
 ---

@@ -62,3 +62,19 @@
   to: postcards-from-europe
   pull: 2
   why: "Same pen, different river."
+- from: etching
+  to: kochi-biennale
+  pull: 3
+  why: "One in acid, one in graphite, both in black."
+- from: etching
+  to: design-for-excellence
+  pull: 1
+  why: "The showerhead patents ended up as cyanotypes."
+- from: mouse-case
+  to: design-for-excellence
+  pull: 2
+  why: "Plastic, moulds, regret."
+- from: the-incision
+  to: sangam
+  pull: 1
+  why: "Ink, watercolour and other people's stories."

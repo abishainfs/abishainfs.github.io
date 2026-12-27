@@ -2,7 +2,7 @@
 title: Postcards from Europe
 subtitle: Summer 2022
 year: 2022
-order: 16
+order: 20
 cover: /images/postcards-from-europe/04-belem.jpg
 goal: 'Draw the places that made me stop.'
 made: 'Pencil and pen drawings, printed as postcards.'

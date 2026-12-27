@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{%- assign slug = page.url | split: "/" | last %}
+{%- assign up = "/work/" | append: slug | append: "/" %}
+{%- assign top = site.projects | where: "url", up | first %}
+<div class="plumb" aria-hidden="true"><i><svg viewBox="0 0 12 26"><path d="M6 0v4M2.2 4h7.6v3.2L11 9.4 6 26 1 9.4l1.2-2.2z"/></svg></i></div>
+<article class="project deep">
+<div class="bar"><a href="{{ up | relative_url }}" data-plain><b>back up to {{ top.title }}</b></a><span class="quiet">deep dive</span></div>
+<header>
+<h1>{{ page.title | smartify }}</h1>
+<p>{{ page.subtitle | smartify }}</p>
+{%- if page.parts %}
+<ol class="parts">
+{%- for p in page.parts %}<li><a href="#{{ p | slugify }}">{{ p | smartify }}</a></li>{% endfor %}
+</ol>
+{%- endif %}
+</header>
+<div class="body">
+{%- for s in page.sections %}
+{%- if s.kind == "part" %}
+<h2 class="part" id="{{ s.text | slugify }}">{{ s.text | smartify }}</h2>
+{%- else %}
+{% include section.html s=s %}
+{%- endif %}
+{%- endfor %}
+</div>
+<p class="next"><span class="quiet">that was the bottom.</span> <a href="{{ up | relative_url }}" data-plain>back up to {{ top.title }}</a></p>
+</article>

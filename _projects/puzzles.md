@@ -2,7 +2,7 @@
 title: A Journey Through Puzzles
 subtitle: A maze made of wire, a kebab made of mazes
 year: 2024
-order: 12
+order: 13
 cover: /images/puzzles/01-wire-maze.jpg
 goal: 'Make puzzles people want to pick up.'
 made: 'A maze in galvanised wire and a 3D-printed stacking puzzle, tested with people. One of them came out close to unsolvable.'
@@ -16,16 +16,19 @@ facts:
 sections:
 - kind: full
   image: /images/puzzles/01-wire-maze.jpg
+  caption: 'Mire of Wire'
   alt: A hand reaching into a maze of bent wire
 - kind: text
   text: '**Mire of Wire** takes a flat maze into three dimensions. You move a puck from one red ribbon to another without crossing the yellow ones.'
 - kind: full
   image: /images/puzzles/03-sketches.jpg
+  caption: 'Mazes, before they were mazes'
   alt: Sketches of gridded blocks and maze paths
 - kind: text
   text: '**The Kebab** looks simple: put the pieces back on the skewer. Each piece hides its own path inside.'
 - kind: pair
   image: /images/puzzles/04-kebab.jpg
+  caption: 'The Kebab'
   alt: 'Line render of the assembled puzzle: three solid shapes on a skewer'
   image_2: /images/puzzles/02-kebab-parts.jpg
   alt_2: The 3D-printed puzzle in four white parts on a wooden table

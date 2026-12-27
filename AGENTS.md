@@ -62,3 +62,13 @@ Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_include
 - Casegoods and client work needs their permission, and credit to the studio and photographer.
 - British English. Do not invent facts, dates, roles, outcomes or quotes. Ask, or leave them out.
 - Every image needs an `alt`. No placeholder text on the live site.
+
+## Added 27 December 2026
+- **Purple front page.** `tint: true` in `_data/look.yml` puts one purple over the pictures on `/`. No colour on hover: he finds it jittery. Inside a project everything is in full colour.
+- **Deep dives.** A file in `_deep/` with the same name as a project gives that project a "deep dive" link and a page at `/deep/<name>/`. Same section kinds, plus `part` (a heading; list the same words under `parts` at the top). The project page stays short; the detail goes here.
+- **Field notes.** Section kind `note` (title, text, link) shows a short excerpt with a link. Only quote notes that are public on notes.abishai.in, in his exact words (spelling fixed).
+- **Factory visits:** never name the companies, and never publish critical remarks about them.
+- **People:** credit them by name, but don't link to their personal sites or LinkedIn. Geetanjali gets heavy credit on Sangam.
+- **Every picture has a caption.** Don't show the same picture twice on a page.
+- Birdsafe and A Fractal Odyssey were removed at his request. Don't bring them back.
+- `_projects/portfolios.md` holds old portfolios. Leave out pages with contact details or photographs of him in CV layouts.

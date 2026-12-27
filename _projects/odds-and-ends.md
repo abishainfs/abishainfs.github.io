@@ -4,7 +4,7 @@ subtitle: 'Things with no better home'
 year: 2022
 order: 25
 cover: /images/odds-and-ends/01-design-is-dead.jpg
-blurb: 'Posters, drawings and a case for a computer mouse.'
+blurb: 'Posters, ink, a lake and a stapler.'
 wall: true
 years: 2018–2022
 threads: false
@@ -22,16 +22,29 @@ sections:
   text: |-
     Drawn before design college. I went anyway.
 - kind: framed
-  image: /images/odds-and-ends/11-mouse-bag.jpg
-  alt: 'A white moulded case clipped to a black backpack'
-  caption: 'Mouse Case / Vacuum-formed plastic, 2022'
+  image: /images/odds-and-ends/02-thol.jpg
+  alt: 'Ink sketch of a tree beside the words Fake Plastic Trees, with a small pressed flower'
+  caption: 'Fake Plastic Trees / Thol, 2022'
 - kind: text
   text: |-
-    Milled a mould. Got the block height wrong. The part slipped and milled itself wrong too. Sanded, greased, formed. All this so I could carry a mouse.
-- kind: framed
-  image: /images/odds-and-ends/12-mouse-mould.jpg
-  alt: 'Two shapes formed in a white plastic sheet inside a vacuum former'
-  caption: 'Mouse Case / In the machine'
+    A weekend at Thol, with a pen and nothing to deliver.
+- kind: gallery
+  images:
+  - image: /images/odds-and-ends/07-thol.jpg
+    alt: 'Ink sketch of a person on a swing hung between trees'
+    caption: 'The swing'
+  - image: /images/odds-and-ends/05-thol.jpg
+    alt: 'Ink sketch of a leaning tree with a person beneath it'
+    caption: 'The leaning tree'
+  - image: /images/odds-and-ends/03-thol.jpg
+    alt: 'Ink sketch of tall reeds'
+    caption: 'Reeds'
+  - image: /images/odds-and-ends/06-thol.jpg
+    alt: 'Ink sketch of a wide lake with trees on the far bank'
+    caption: 'The lake'
+  - image: /images/odds-and-ends/04-thol.jpg
+    alt: 'Ink sketch of a single tree at the edge of open ground'
+    caption: 'One tree'
 - kind: framed
   image: /images/odds-and-ends/03-stapler.jpg
   alt: 'Exploded drawing of a stapler with labelled parts in red and black'

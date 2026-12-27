@@ -20,6 +20,7 @@ facts:
 sections:
 - kind: full
   image: /images/jessa-rego/01-baton.jpg
+  caption: 'The baton'
   alt: Two pairs of hands passing a red cylindrical baton between them, in a consultation room
 - kind: text
   text: 'After hospital, heart patients spend around two weeks at home before rehabilitation starts. Not much information, plenty of questions.
@@ -64,6 +65,7 @@ sections:
   caption: The band, a later baton with its tag, and the website
 - kind: wide
   image: /images/jessa-rego/05-hartreis.jpg
+  caption: 'Hartreis, from the ward to rehab'
   alt: 'Four line drawings: a patient in bed with a phone, exercising with a band beside a physiotherapist, leaving hospital with the baton in a bag, and the baton at home beside a vase of flowers'
 - kind: text
   text: 'On the ward, patients meet the band in their morning exercises. A tap of the phone opens Hartreis, the website we made for them, so they know it before they leave.
@@ -73,8 +75,10 @@ sections:
 - kind: gallery
   images:
   - image: /images/jessa-rego/08-explaining.jpg
+    caption: 'Explaining the baton'
     alt: A person in a green clinical top holding the red baton while explaining something, face out of frame
   - image: /images/jessa-rego/06-in-hand.jpg
+    caption: 'A name, a date'
     alt: The red baton held at an angle, with boxes marked on it for a name and an appointment date
   caption: Testing at ReGo
 - kind: full

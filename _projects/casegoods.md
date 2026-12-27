@@ -18,14 +18,17 @@ facts:
 sections:
 - kind: full
   image: /images/casegoods/12-with-prototype.jpg
+  caption: 'Looking for trouble'
   alt: Abishai looking closely along the backrest of a chair prototype in the workshop
 - kind: text
   text: On paper I was a product designer and communications coordinator. In practice that meant developing furniture and bespoke projects, answering clients, talking to the workshop, and working out what on earth needed to happen next.
 - kind: gallery
   images:
   - image: /images/casegoods/01-sketch.jpg
+    caption: 'Working out a lamp part'
     alt: Blue ink sketches of a small lamp part, with a fountain pen and a printed piece on the page
   - image: /images/casegoods/02-lamp-drawing.jpg
+    caption: 'The part, standing on its drawing'
     alt: A turned metal cup standing on its technical drawing
   - image: /images/casegoods/06-lamp.jpg
     alt: A small metal bowl lamp, lit, on a desk
@@ -43,8 +46,10 @@ sections:
 - kind: gallery
   images:
   - image: /images/casegoods/05-workshop.jpg
+    caption: 'Inside a brass cylinder'
     alt: Two people in the workshop looking into a brass cylinder, one holding a tool inside it
   - image: /images/casegoods/09-grinding.jpg
+    caption: 'Grinding a backrest'
     alt: A grinder shaping the backrest of a chair, in black and white
   - image: /images/casegoods/03-laser.jpg
     alt: A laser head over a dark red wooden block
@@ -55,8 +60,10 @@ sections:
 - kind: gallery
   images:
   - image: /images/casegoods/10-abishai.jpg
+    caption: 'With the Drift chair'
     alt: Abishai standing behind the Drift chair at an exhibition, in black and white
   - image: /images/casegoods/11-carrying.jpg
+    caption: 'Also part of the job'
     alt: Abishai carrying the Drift chair, smiling
   caption: India Design ID 2025
 - kind: text
@@ -64,8 +71,20 @@ sections:
 
 
     Dispatch, loans, care and repair. The chair isn''t finished when it leaves the workshop.'
+- kind: note
+  title: when are things “finished”?
+  link: https://notes.abishai.in/when-are-things-%22finished%22
+  text: |-
+    the chair is not finished when the drawing is finished
 - kind: text
   text: "A piece of furniture may pass through ten or twenty people's hands before it reaches a room: carpenter, polisher, packer, driver, accounts. The cleaner it looks, the easier it is to forget them. That is a big part of why I wandered off towards services and care, and [Jessa / ReGo](/work/jessa-rego/)."
+- kind: note
+  title: communication is infrastructure
+  link: https://notes.abishai.in/people,-labour-and-systems
+  text: |-
+    a bad email doesn’t just stay a bad email. it can become the wrong dimension, the wrong finish, a missed deadline…
+
+    good communication is load bearing.
 - kind: text
   text: '*Read more:* [Iterative Craft](https://us.framacph.com/blogs/stories/casegoods-iterative-craft), Frama on how the studio works.'
 cover: /images/casegoods/12-with-prototype.jpg

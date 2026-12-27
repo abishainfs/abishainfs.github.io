@@ -10,4 +10,7 @@ layout: null
 {%- for p in site.projects %}{% unless p.in_progress %}
 <url><loc>{{ site.url }}{{ p.url }}</loc></url>
 {%- endunless %}{% endfor %}
+{%- for p in site.deep %}
+<url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{%- endfor %}
 </urlset>

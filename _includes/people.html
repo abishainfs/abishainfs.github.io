@@ -1,5 +1,4 @@
-<div class="people">
-{%- for g in site.data.people %}
-<section><h2>{{ g.group }}</h2><ul>{% for p in g.people %}<li><b>{{ p.name }}</b><p>{{ p.line | smartify }}</p></li>{% endfor %}</ul></section>
-{%- endfor %}
-</div>
+<section class="people">
+<h2>{{ site.data.people.title }}</h2>
+<ul>{% for p in site.data.people.people %}<li><b>{{ p.name }}</b><p>{{ p.line | smartify }}</p></li>{% endfor %}</ul>
+</section>

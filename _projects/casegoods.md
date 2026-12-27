@@ -45,7 +45,7 @@ sections:
     Sketches, models and drawings; joinery, stability and finish. For the [Drift chair](/work/drift-series/), that meant comparing timbers and working with wood-bending specialists to see what the material would allow.
 
 
-    The rest of the pieces, the drawings, and everyone I learnt from are in [Drawn at Casegoods](/work/drawn-at-casegoods/).'
+    The rest of the pieces and the drawings are in [Drawn at Casegoods](/work/drawn-at-casegoods/).'
 - kind: text
   text: |-
     **Between the client and the studio**

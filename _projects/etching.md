@@ -24,10 +24,20 @@ sections:
     This was a summer school at CEPT on the vernacular architecture of Kashmir. We first spent time sketching the houses, to understand how they are put together, and then learned to etch them.
 
     What I found quite different from drawing on paper is that you can't really go back. One error made early on amplifies into a blunder which can ruin the print, and you only find out at the very end!
-- kind: full
-  image: /images/etching/04-wall.jpg
-  alt: 'Small drawings of houses, doors and windows pinned in rows to hessian'
-  caption: 'The whole group''s drawings, before etching'
+- kind: gallery
+  images:
+  - image: /images/etching/03-transfer.jpg
+    alt: 'A hand drawing on tracing paper next to finished line drawings and two small yellow prints'
+    caption: 'Drawing, before the plate'
+  - image: /images/etching/04-wall.jpg
+    alt: 'Small drawings of houses, doors and windows pinned in rows to hessian'
+    caption: 'The whole group''s drawings, before etching'
+  - image: /images/etching/02-ground.jpg
+    alt: 'Hands pressing a cloth against a metal plate on a glass table'
+    caption: 'Working on the plate'
+  - image: /images/etching/05-press.jpg
+    alt: 'Two hands on a heavy cast-iron press'
+    caption: 'The press'
 - kind: text
   text: |-
     **How it works**
@@ -41,24 +51,6 @@ sections:
     7. Print.
 - kind: gallery
   images:
-  - image: /images/etching/03-transfer.jpg
-    alt: 'A hand drawing on tracing paper next to finished line drawings and two small yellow prints'
-    caption: 'Drawing, before the plate'
-  - image: /images/etching/02-ground.jpg
-    alt: 'Hands pressing a cloth against a metal plate on a glass table'
-    caption: 'Working on the plate'
-  - image: /images/etching/05-press.jpg
-    alt: 'Two hands on a heavy cast-iron press'
-    caption: 'The press'
-- kind: text
-  text: |-
-    **Lithography**
-
-    Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and it can be used again.
-
-    So the same stone goes from person to person, for years.
-- kind: gallery
-  images:
   - image: /images/etching/07-grinding.jpg
     alt: 'Hands sliding one litho stone over another on wet metal rollers'
     caption: 'Grinding one stone with another'
@@ -70,21 +62,28 @@ sections:
     caption: 'The inking table, with the stones underneath'
 - kind: text
   text: |-
+    **Lithography**
+
+    Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and it can be used again.
+
+    So the same stone goes from person to person, for years.
+- kind: text
+  text: |-
     **Ever since**
 
     One lovely thing about CEPT was that you could go see an exhibition, and then go down to the workshop and actually learn to make a print yourself. I think you experience the art in a deeper way after that.
 
     It has become quite an important part of how I work, and how I see things in general. There are two manta rays on film for a cyanotype from the same year, three old showerhead patents from a few months later, and then [the factory drawings](/work/kochi-biennale/) for Kochi. None of these are etchings, strictly speaking, but I do think they come from the same place.
-- kind: gallery
-  images:
-  - image: /images/etching/10-manta.jpg
-    alt: 'Two manta rays in white line on black'
-    caption: 'Manta rays, film for a cyanotype'
-  - image: /images/etching/11-showerhead-patents.jpg
-    alt: 'Three patent drawings of showerheads in white line on black'
-    caption: 'Three showerhead patents, film for a cyanotype'
-- kind: full
+- kind: framed
   image: /images/kochi-biennale/01-welcome-to-the-machine.jpg
   alt: 'Shaded section drawing of a vast factory interior beneath a sloping roof'
-  caption: 'Welcome to the Machine, graphite, 2022'
+  caption: 'Welcome to the Machine / Graphite, 2022'
+- kind: framed
+  image: /images/etching/10-manta.jpg
+  alt: 'Two manta rays in white line on black'
+  caption: 'Manta rays / Film for a cyanotype'
+- kind: framed
+  image: /images/etching/11-showerhead-patents.jpg
+  alt: 'Three patent drawings of showerheads in white line on black'
+  caption: 'Three showerhead patents / Film for a cyanotype'
 ---

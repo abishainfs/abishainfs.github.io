@@ -23,10 +23,10 @@ facts:
 sections:
 - kind: text
   text: If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go.
-- kind: full
+- kind: framed
   image: /images/kochi-biennale/01-welcome-to-the-machine.jpg
   alt: Shaded section drawing of a vast factory interior beneath a sloping roof
-  caption: Welcome to the Machine
+  caption: Welcome to the Machine / Graphite, 2022
 - kind: text
   text: I took my own engineering drawings of a showerhead and reimagined them as parts of a factory. The pipe became an assembly line. The body became an electroplating tank.
 - kind: gallery
@@ -43,12 +43,14 @@ sections:
   - image: /images/kochi-biennale/09-bill-of-qualities.jpg
     alt: A bill of materials table with one row rewritten by hand, pinned under orange and white notes
     caption: Bill of Qualities
-- kind: pair
+- kind: framed
   image: /images/kochi-biennale/03-jhula.jpg
   alt: Drawing of a showerhead face crossed by jagged lines, with a small figure looking over a section below
-  image_2: /images/kochi-biennale/04-notation.jpg
-  alt_2: Drawing of a screw detail with small figures standing beneath it
-  caption: Jhula, and Notation
+  caption: Jhula / 2022
+- kind: framed
+  image: /images/kochi-biennale/04-notation.jpg
+  alt: Drawing of a screw detail with small figures standing beneath it
+  caption: Notation / 2022
 - kind: text
   text: Inside this ecosystem, machines boss humans around and punish them.
 - kind: gallery

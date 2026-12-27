@@ -16,9 +16,9 @@ facts:
 sections:
 - kind: text
   text: How can we celebrate materials and modernity through objects? And how do you show them at a design week that happens on a screen?
-- kind: full
+- kind: framed
   image: /images/future-collection/01-contours.jpg
-  caption: 'Future Contours'
+  caption: 'Future Contours / Odisha Design Week, 2021'
   alt: Poster titled Future Contours showing a sculptural form with a white shell over a gold ribbed frame
 - kind: text
   text: I designed a line of conceptual products and furniture around modern manufacturing and parametric design. None of it had to stand up in real life, so the pictures had to do all the work.
@@ -29,9 +29,9 @@ sections:
     alt: Four glossy turquoise digital models exploring related curved forms
 - kind: text
   text: Some of the objects began with letters and typography.
-- kind: full
+- kind: framed
   image: /images/future-collection/04-odw.jpg
-  caption: 'O, D and W, for Odisha Design Week'
+  caption: 'O, D and W / Odisha Design Week'
   alt: The letters O, D and W redrawn as large three-dimensional objects beside the Odisha Design Week logo
 - kind: gallery
   images:

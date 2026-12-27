@@ -4,6 +4,7 @@
 - {name: Fillet Edge Table, layers: [fillet], to: '#fillet'}
 - {name: Truncated Pyramid Table, layers: [tpt], to: '#pyramid'}
 - {name: Art Light, layers: [pendant], to: '#light'}
+- {name: Front Facing Light, layers: [ffl], to: '#front'}
 - {name: Post Lamp, layers: [post], to: '#post'}
 - {name: Spindle Chair, layers: [spindle], to: '#spindle'}
 - {name: Drift Series, layers: [dining, lounge, bar], to: /work/drift-series/}

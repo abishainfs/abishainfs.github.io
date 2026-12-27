@@ -65,6 +65,7 @@ content:
                 - { value: people, label: 'The people (names are in _data/people.yml)' }
                 - { value: order, label: The enquiry drawing (Casegoods; words are in _data/enquiry.yml) }
                 - { value: framed, label: Framed picture (white card and caption) }
+                - { value: cards, label: 'Cards in a grid (pictures, each with a caption and one line)' }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
@@ -80,6 +81,8 @@ content:
             fields:
               - { name: image, label: Image, type: image }
               - { name: caption, label: Caption, type: string }
+              - { name: text, label: One line under the caption (cards only), type: string }
+              - { name: id, label: Name to link to (cards only), type: string }
               - { name: clean, label: No grain, type: boolean }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
@@ -127,6 +130,7 @@ content:
                 - { value: people, label: 'The people (names are in _data/people.yml)' }
                 - { value: order, label: The enquiry drawing (Casegoods; words are in _data/enquiry.yml) }
                 - { value: framed, label: Framed picture (white card and caption) }
+                - { value: cards, label: 'Cards in a grid (pictures, each with a caption and one line)' }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
@@ -142,6 +146,8 @@ content:
             fields:
               - { name: image, label: Image, type: image }
               - { name: caption, label: Caption, type: string }
+              - { name: text, label: One line under the caption (cards only), type: string }
+              - { name: id, label: Name to link to (cards only), type: string }
               - { name: clean, label: No grain, type: boolean }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }

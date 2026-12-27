@@ -8,7 +8,7 @@ title: CV
 {%- for s in site.data.cv %}
 <section><h2>{{ s.section }}</h2><ul>
 {%- for e in s.entries %}
-<li><span class="quiet">{{ e.when }}</span><div>{{ e.what | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if e.note %}<br><span class="quiet">{{ e.note }}</span>{% endif %}</div></li>
+<li><span class="quiet">{{ e.when }}</span><div>{{ e.what | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if e.note %}<br><span class="quiet">{{ e.note | smartify }}</span>{% endif %}</div></li>
 {%- endfor %}
 </ul></section>
 {%- endfor %}

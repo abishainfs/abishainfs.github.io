@@ -3,5 +3,5 @@
 {%- if include.drawing %}{% capture file %}scrolls/{{ include.drawing }}.html{% endcapture %}{% include {{ file }} %}
 {%- else %}{% for i in include.images %}{% assign d = site.data.sizes[i.image] %}<div class="leaf strip"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}"{% if d %} width="{{ d[0] }}" height="{{ d[1] }}"{% endif %} loading="lazy"></div>{% endfor %}{% endif -%}
 </div>
-<figcaption><span class="says">{{ include.caption }}</span><span class="steps"><button type="button" class="prev" aria-label="Pull the paper back">←</button><button type="button" class="nxt" aria-label="Pull the paper along">→</button></span></figcaption>
+<figcaption><span class="says">{{ include.caption | smartify }}</span><span class="steps"><button type="button" class="prev" aria-label="Pull the paper back">←</button><button type="button" class="nxt" aria-label="Pull the paper along">→</button></span></figcaption>
 </figure>

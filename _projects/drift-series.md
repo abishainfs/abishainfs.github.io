@@ -80,7 +80,7 @@ sections:
   - image: /images/drift-series/27-finished.jpg
     alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
-  text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us - or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
+  text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us – or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
 - kind: gallery
   images:
   - image: /images/drift-series/08-with-chair.jpg

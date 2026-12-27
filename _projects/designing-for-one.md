@@ -12,7 +12,7 @@ facts:
 - label: Context
   value: Designing for One, a two-week module at [LUCA School of Arts](https://www.luca-arts.be/en/about-luca-school-arts)
 - label: Team
-  value: Başak Aşırok, Abishai Choragudi, Kath Hinostroza
+  value: Başak Aşırok, Abishai Choragudi, Katherine Hinostroza
 - label: Lecturers
   value: Andrea Wilkinson, Niels Hendriks
 - label: Status

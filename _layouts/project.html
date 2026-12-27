@@ -5,7 +5,7 @@ layout: default
 <div class="bar"><a href="{{ '/' | relative_url }}" class="back"><b>work</b></a><span class="quiet">{{ page.years | default: page.year }}</span></div>
 <header>
 <h1>{{ page.title }}</h1>
-<p>{{ page.subtitle }}</p>
+<p>{{ page.subtitle | smartify }}</p>
 {%- if page.facts %}
 <dl>
 {%- for f in page.facts %}
@@ -14,7 +14,7 @@ layout: default
 </dl>
 {%- endif %}
 {%- if page.goal %}
-<div class="brief"><p><span class="quiet">The goal</span>{{ page.goal }}</p><p><span class="quiet">What I did</span>{{ page.made }}</p></div>
+<div class="brief"><p><span class="quiet">The goal</span>{{ page.goal | smartify }}</p><p><span class="quiet">What I did</span>{{ page.made | smartify }}</p></div>
 {%- endif %}
 </header>
 <div class="body">

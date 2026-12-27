@@ -7,7 +7,7 @@
 {%- assign url = "/work/" | append: other | append: "/" -%}
 {%- for p in site.projects -%}
 {%- if p.url == url and p.in_progress != true -%}
-<li><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet">{{ l.why }}</span></li>
+<li><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet">{{ l.why | smartify }}</span></li>
 {%- endif -%}
 {%- endfor -%}
 {%- endif -%}

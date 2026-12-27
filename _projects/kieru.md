@@ -81,6 +81,8 @@ sections:
   clean: true
   caption: 'The full shelf at 1:5 scale. I was experimenting with glass surfaces, to show the structure.'
   alt: Complete 1:5 scale model of the shelf with three levels, the top one clear
+- kind: text
+  text: I started out loving George Nakashima (a very obvious favourite, I know), and later I happened to be at [Casegoods](/work/casegoods/#nakashima) while the studio was working on a collection with his daughter, Mira Nakashima.
 - kind: slot
   caption: 'Render: the same mortise with three or four attachments, each holding its product'
 ---

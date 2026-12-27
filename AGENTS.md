@@ -90,3 +90,5 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - `clean: true` on an image leaves the grain off (for drawings on white).
 - The Jessa poster shows staff quotes and participation figures. They are blurred in both presentation photos; keep it that way in any new picture of it.
 - No pictures of the young people at Sint Gerardus without written permission.
+- **Scroll drawings.** Section kind `story` with `story: wing | drift | parts | mould | joy | night`. Words and colours are in `_data/stories.yml` (keep one number in `stops` for each sentence); the lines are in `assets/stories.js`. One simple idea each, black ink and one colour, real detours only: every sentence has to come from Abishai's own notes or pages. Check them at 390 px and 1440 px, and with reduced motion (they show the last frame and all the words).
+- `drift` is made of real slices of the chair (`assets/drift.json`), and `parts` is 60 stills of the same model (`assets/frames/drift/`), both made from his STEP file at his request. Do not put the STEP file or anything more precise than this in the repo.

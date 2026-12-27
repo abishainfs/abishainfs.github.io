@@ -42,6 +42,8 @@ sections:
     So the Drift chair started long ago as a project that Kenneth Rodrigues called the capsule chair…
 - kind: text
   text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form, and steam-bent wood gave us both the structure and the expression.'
+- kind: story
+  story: drift
 - kind: gallery
   images:
   - image: /images/drift-series/10-half-chair.jpg

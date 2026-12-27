@@ -45,6 +45,8 @@ sections:
     The face plate had small defects along its edge. I simulated how plastic fills the mould from the side, and the result warped in the same places as the real part.
 
     Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. Better part, painful mould.
+- kind: story
+  story: mould
 - kind: gallery
   images:
   - image: /images/showerhead/12-defects.jpg

@@ -498,3 +498,38 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .text-serif .hint,.text-serif .next{font-family:var(--serif);font-size:calc(.86rem*var(--up))}
 @media(max-width:760px){.project>.hint{margin:-.6rem 0 1.2rem}.onward .quiet:last-child{display:block;margin:.3rem 0 0}}
 @media print{.hint,.onward{display:none}}
+/* Scroll drawings, one for each of the main projects. Black ink and one colour. Words in _data/stories.yml, lines in assets/stories.js. */
+.story{grid-column:1/-1}
+.story svg{display:none;width:100%;height:24rem;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+.story.drawn svg{display:block}
+.story .thick{stroke-width:1.8}
+.story .thin{stroke:#a8a8a8}
+.story .ghost{stroke:#b5b5b5;stroke-dasharray:3 4}
+.story .hot{stroke:var(--hot)}
+.story .full,.story .fill{fill:var(--hot);stroke:none}
+.story .dots{fill:var(--ink);stroke:none;opacity:.5}
+.story .boss{fill:var(--bg)}
+.story .bore{stroke-width:5;stroke-linecap:butt}
+.story .road{stroke:#c9c9c9;stroke-dasharray:1 6}
+.story .person{fill:var(--ink);stroke-width:3}
+.story .pillow{fill:#f1f1ee}
+.story .body{fill:var(--bg)}
+.story text{fill:var(--ink);stroke:none;font:400 .82rem var(--sans)}
+.story text.quiet{fill:var(--quiet)}
+.story text.hot-ink{fill:var(--hot-ink);font-weight:600}
+.story ol.says{display:grid;margin:1.6rem 0 0;padding:0;list-style:none}
+.story .says li{max-width:36rem;font:400 1.3rem/1.38 var(--serif);text-wrap:pretty}
+.story .says .hint{display:block;margin-top:.5rem;font-family:var(--sans)}
+.story:not(.runs) .hint{display:none}
+.story:not(.runs) .says li+li{margin-top:.6rem}
+.story.runs{height:calc(var(--n)*85vh)}
+.story.runs .stage{position:sticky;top:max(3.4rem,calc(50vh - 19rem));display:flex;flex-direction:column;height:min(40rem,calc(100vh - 4.4rem))}
+.story.runs svg{flex:1;height:auto;min-height:0}
+.story.runs .says li{grid-area:1/1}
+@media(max-width:760px){
+.story.runs .stage{top:4.2rem;height:min(37rem,calc(100svh - 5.4rem))}
+.story .says li{font-size:1.12rem;line-height:1.32}
+.story text{font-size:.78rem}
+}
+@media print{.story.runs{height:auto}.story.runs .stage{position:static}}
+.story.runs .says li+li{opacity:0}

@@ -33,6 +33,8 @@ sections:
 
 
     People don''t stop going to public spaces; they stop crossing the thresholds that lead to them.'
+- kind: story
+  story: joy
 - kind: text
   text: Can I see where I'm going? Who's around me? Is the footpath predictable and safe? When the answer is no, they lose an opportunity to find joy. Not going slowly becomes not growing.
 - kind: gallery

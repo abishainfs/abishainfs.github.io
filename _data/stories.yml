@@ -1,0 +1,67 @@
+# The words in the scroll drawings. Each drawing is made of lines in assets/stories.js.
+# "stops" says how far through the scroll (0 to 1) each sentence appears. Keep one number for each sentence.
+wing:
+  colour: '#0b7fc2'
+  ink: '#0a69a3'
+  stops: 0 .21 .43 .66 .81
+  alt: 'Line drawing. A manta ray made of thin ribs turns into a folded paper shelter, then into a row of ribs, and finally into a long curved seat. The seat leans back at 144.7 degrees at one end and 108 degrees at the other.'
+  says:
+  - I began with how a manta ray moves, with a wave that travels from the root of the wing to its tip.
+  - Then came the paper models, since they are quick and you can try many of them. Some of these were shelters, and not seats at all.
+  - When I came back to sitting, I tried it as a solid form, and then as ribs.
+  - The ribs then became a frame of thin aluminium rods.
+  - Along its length it goes from lying down to sitting up, because nobody sits on a beach the way they sit on a chair.
+drift:
+  colour: '#f04a00'
+  ink: '#bd3a00'
+  stops: 0 .11 .27 .56 .8
+  alt: 'Line drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same capsule then appears in the legs, the frame and the seat, and the whole chair is drawn around it.'
+  says:
+  - This is a capsule. It's the end of the armrest, cut straight through.
+  - If you follow it along the arm, it stays the same for a while. Then it gets to the corner.
+  - Here it has to turn, stand up, lean back and become the backrest, all in one sweeping motion. For me this is the pièce de résistance of the chair.
+  - And then it appears everywhere else too, in the legs, in the framing, and in the seat.
+  - That's why it was earlier called the capsule chair. But because of the way in which the capsule moves through it, it became the Drift chair.
+parts:
+  colour: '#f04a00'
+  ink: '#bd3a00'
+  stops: 0 .06 .27 .56 .76
+  alt: 'The ten parts of the dining chair come together. First the frame, then the four legs, then the seat, and then the back and arms in one piece. The chair then turns around to show its back.'
+  says:
+  - The dining chair has ten parts. These are straight from the CAD model.
+  - First the frame. Two rails open out in a V from the front apron, with a small piece holding them together.
+  - Then the four legs, and the seat.
+  - The back and the arms come last, as one piece, and sit on all four legs. (I've coloured it here, the real one is wood all the way through.)
+  - And this is how it looks from behind, where you can see the whole curve.
+mould:
+  colour: '#f04a00'
+  ink: '#bd3a00'
+  stops: 0 .32 .48 .73
+  alt: 'Two outlines of the same face plate. The first fills with plastic from its left side and its walls bow outwards. The second fills evenly from the centre. Underneath, the two moulds are cut open, and the second one needs a hole through the whole upper half.'
+  says:
+  - The face plate is moulded in plastic, and somebody has to decide where the plastic goes in. I first simulated it from the side.
+  - The wall warped, and this matched the defects on the real part. (I've exaggerated it here, so that you can see it.)
+  - So I tried it from the centre. It filled more evenly, needed less pressure, and was slightly faster.
+  - But for this, somebody has to bore a hole through the full depth of the die, which is costly and hard to make. It's a better part, with a much more painful mould.
+joy:
+  colour: '#e9dc3f'
+  ink: '#1f6a5a'
+  stops: 0 .13 .43 .61 .75
+  alt: 'Twelve small figures leave a house and walk towards a park. At each of three questions along the way some of them stop, and only two arrive. When the questions are answered the way opens, and all twelve reach the park.'
+  says:
+  - Let's say twelve people set out for the same park.
+  - On the way there, they each have to answer a few questions. When the answer is no, they lose an opportunity to find joy.
+  - From the park, it only looks like some people just don't show up. This is often mistaken as personal preference.
+  - People don't stop going to public spaces; they stop crossing the thresholds that lead to them.
+  - So this is where the design work is, like in the lighting, the pathways, and the cues that legitimise someone's presence there. (The twelve people are made up, please don't quote them!)
+night:
+  colour: '#2f62d9'
+  ink: '#2450b5'
+  stops: 0 .22 .42 .61 .79
+  alt: 'A cross-section of a bed, seen from its foot. A turning aid collides with a hoist sling. Cushions are then held by fins in cuts in the mattress, and stop fitting when the body grows. Finally a sheet with raised connectors holds the cushions, which move outwards as the body grows.'
+  says:
+  - This is a bed, seen from its foot. Our first idea was a turning aid, and it failed, because the hoist sling got in the way.
+  - So we looked at the cushions instead. Each one is held by a clear fin, which slots into a narrow cut in the mattress.
+  - But then the child grows, and the cuts stay where they are, so the whole thing has to be remade.
+  - We moved the connection out of the mattress and onto a sheet. It has raised connectors, and each cushion presses down over them.
+  - Now, as the child grows, the cushions can move too, and the mattress stays the same. (It still needs to be tested in use.)

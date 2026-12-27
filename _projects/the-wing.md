@@ -29,6 +29,8 @@ sections:
   image: /images/the-wing/05-movement.jpg
   caption: 'How a manta moves'
   alt: Purple line drawing of a manta ray with arrows showing how its wings and tail move
+- kind: story
+  story: wing
 - kind: text
   text: Paper models helped turn abstract qualities such as motion, structure and movement into form.
 - kind: gallery

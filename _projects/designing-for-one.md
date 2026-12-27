@@ -64,10 +64,10 @@ sections:
   - image: /images/designing-for-one/10-foam-close.jpg
     caption: 'Around the legs'
     alt: Close view of foam cushions around the drawn outline of the legs
+- kind: story
+  story: night
 - kind: text
-  text: We moved the connection out of the mattress and onto a sheet. Low-friction fabric carries raised connectors, and each cushion presses down over them. The mattress itself does not change. As the child grows, the layout can move too.
-- kind: text
-  text: Next, it needs testing with the people it was designed with, and refining with the people who make orthoses.
+  text: The sheet itself is a low-friction fabric. Next, all of this needs testing with the people it was designed with, and refining with the people who make orthoses.
 - kind: slot
   caption: 'Hand drawing: how a cushion presses onto the sheet, in section, with the connectors'
 - kind: slot

@@ -2,7 +2,7 @@
 title: From Capsule to Drift
 subtitle: "The modelling, the clay, the three boards, and how it all comes together."
 cover: /images/deep-drift/05-three-boards.jpg
-parts: [The capsule, On the screen, Three boards, The corner, Sitting in it, Ten parts]
+parts: [The capsule, On the screen, Three boards, The corner, Sitting in it]
 sections:
 - kind: part
   text: The capsule
@@ -28,7 +28,7 @@ sections:
   text: On the screen
 - kind: text
   text: |-
-    There was a lot of modelling in this project, going back and forth between Rhino, SolidWorks and Fusion.
+    There was a lot of modelling in this project, going back and forth between Rhino and Autodesk Fusion.
 
     The arm is simple, because the capsule stays the same all the way. The back is also simple, in a way. It's the surface between the two which is really complex, since the capsule has to turn, stand up and change its size there, and it should still feel like one smooth motion.
 - kind: gallery
@@ -42,9 +42,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/deep-drift/16-idea-arm.jpg
+    clean: true
     alt: Grey model of a leg cut into the underside of an armrest
     caption: An idea for how the leg meets the arm
   - image: /images/deep-drift/17-idea-back.jpg
+    clean: true
     alt: Grey model of a leg meeting the end of a backrest
     caption: And one for how it meets the back
 - kind: full
@@ -58,7 +60,7 @@ sections:
   alt: Two front views of the chair in green line on black, one with front legs that lean out above the seat and one with straight front legs
   caption: Front legs that lean out towards the arms, or straight ones
 - kind: slot
-  caption: 'Screenshots: the Fusion surfacing, and SolidWorks'
+  caption: 'Screenshots: the surfacing in Autodesk Fusion'
 - kind: part
   text: Three boards
 - kind: full
@@ -135,8 +137,4 @@ sections:
     After this first version we moved on to steam-bending it, where the wood takes the curve itself, instead of the curve being cut out of it.
 - kind: slot
   caption: 'Photos: steam-bending the back'
-- kind: part
-  text: Ten parts
-- kind: story
-  story: parts
 ---

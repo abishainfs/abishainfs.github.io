@@ -7,7 +7,7 @@
 {%- assign url = "/work/" | append: other | append: "/" -%}
 {%- for p in site.projects -%}
 {%- if p.url == url and p.in_progress != true -%}
-<li><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet">{{ l.why | smartify }}</span></li>
+<li><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a> {{ l.why | smartify }}</li>
 {%- endif -%}
 {%- endfor -%}
 {%- endif -%}
@@ -15,7 +15,7 @@
 {%- endcapture -%}
 {%- if items != "" %}
 <section class="connected">
-<h2>connected to</h2>
+<h2>Connected to</h2>
 <ul>{{ items }}</ul>
 {%- capture tags -%}
 {%- for t in site.data.threads -%}{%- if t.projects contains me %} <a href="{{ '/threads/' | relative_url }}#{{ t.name | slugify }}">{{ t.name }}</a>{% endif -%}{%- endfor -%}

@@ -18,6 +18,7 @@ facts:
 sections:
 - kind: full
   image: /images/on-the-same-page/01-title.jpg
+  clean: true
   caption: 'The first slide'
   alt: Title slide reading LXBXD, length x breadth x depth
 - kind: text
@@ -26,6 +27,7 @@ sections:
   text: '**Length** is how much of yourself you are willing to give a project. **Breadth** is who and what you can draw on, because things are rarely built in a silo. **Depth** is what comes out of all of it. It can''t be planned, but it keeps you going.'
 - kind: full
   image: /images/on-the-same-page/02-dimensions.jpg
+  clean: true
   caption: 'Three dimensions'
   alt: Slide titled three dimensions of inquiry, with columns for lengths, breadths and depths
 - kind: text

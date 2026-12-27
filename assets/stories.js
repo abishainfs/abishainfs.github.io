@@ -75,37 +75,83 @@
       };
     },
 
-    // The capsule, sliced out of the real chair and followed from one arm, round the back, to the other.
-    drift(add, W, H, small, data) {
-      const fit = Math.min(W / (small ? 860 : 760), H / 900), put = q => [q[0], q[2], -q[1]];
-      const sweep = data.sweep.map(a => a.map(put)), rest = data.others.map(a => a.map(put)), parts = data.parts.map(k => k.map(a => a.map(put)));
-      const n = sweep.length, lead = n - 1;
-      const body = parts.map(() => add('path')), loops = sweep.map(() => add('path')), others = rest.map(() => add('path', 'hot thick')), now = add('path', 'hot thick');
-      const word = add('text', 'hot-ink', { 'text-anchor': 'middle' }, '60 × 20 mm');
-      const poly = (pts, see) => { let d = ''; for (let i = 0; i < pts.length; i++) { const q = see(pts[i]); d += (i ? 'L' : 'M') + f(q[0]) + ' ' + f(q[1]); } return d; };
-      return p => {
-        const out = ease(p, .06, .2), whole = ease(p, .54, .68), u = ease(p, .1, .3) * .42 + ease(p, .24, .54) * .58, at = u * lead;
-        // Start by looking straight at the end of the arm, then step back and walk around with the capsule.
-        const turn = rad(-34 * ease(p, .06, .2) - 128 * ease(p, .2, .5) - 164 * ease(p, .56, .97)), tilt = rad(mix(0, mix(26, 17, whole), out));
-        const zoom = mix(Math.min(W, 620) / 130, mix(fit * (small ? 1.02 : 1.18), fit, whole), out), a = [mix(270, mix(150, 0, ease(p, .2, .38)), out), mix(650, mix(690, 385, whole), out), mix(303, -10, out)];
-        const g = camera(turn, tilt, zoom, W / 2, H * .5), c = g(a), dx = W / 2 - c[0], dy = H * .5 - c[1], see = q => { const r = g(q); return [r[0] + dx, r[1] + dy]; };
-        loops.forEach((e, i) => { const on = clamp(at - i + 1) * (i % 3 && i > 14 && i < 36 ? .5 : 1); if (on > 0 && i > 0) e.setAttribute('d', poly(sweep[i], see) + 'Z'); show(e, i ? on * mix(.62, .2, whole) : 0); });
-        const i = Math.min(lead - 1, Math.floor(at)), t = at - i;
-        now.setAttribute('d', curve(sweep[i].map((q, k) => see(q.map((v, j) => mix(v, sweep[i + 1][k][j], t)))), true));
-        others.forEach((e, j) => { const on = ease(p, .58 + j * .014, .64 + j * .014); if (on > 0) e.setAttribute('d', poly(rest[j], see) + 'Z'); show(e, on); });
-        parts.forEach((k, j) => { const on = j === 2 ? whole : ease(p, .66 + j * .008, .78 + j * .008); if (on > 0) body[j].setAttribute('d', k.map(l => poly(l, see)).join('')); show(body[j], on * (j === 2 ? .9 : .62)); });
-        word.setAttribute('x', W / 2); word.setAttribute('y', H * .5 + zoom * 10 + 34); show(word, 1 - ease(p, .06, .1));
+    // The capsule, sliced out of the real chair and swept along every part of it. Painted on a canvas, from back to front, so that it can have a surface.
+    drift(add, W, H, small, data, svg) {
+      const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
+      const cv = stage.querySelector('canvas') || stage.insertBefore(document.createElement('canvas'), svg), c = cv.getContext('2d');
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.setAttribute('aria-hidden', 'true');
+      cv.style.cssText = `position:absolute;pointer-events:none;left:${box.left - home.left}px;top:${box.top - home.top}px;width:${W}px;height:${H}px`;
+      c.lineJoin = c.lineCap = 'round';
+      const fit = Math.min(W / (small ? 700 : 760), H / 1010), HOT = [240, 74, 0], word = add('text', 'hot-ink', { 'text-anchor': 'middle' }, '60 × 20 mm');
+      // Which way is out, and how much light each little face gets.
+      const cross = (a, b, d) => { const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [d[0] - a[0], d[1] - a[1], d[2] - a[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], l = Math.hypot(...n) || 1; return [n[0] / l, n[1] / l, n[2] / l]; };
+      const mid = q => q.reduce((s, v) => [s[0] + v[0] / q.length, s[1] + v[1] / q.length, s[2] + v[2] / q.length], [0, 0, 0]);
+      const light = part => {
+        const L = part.loops, K = L[0].length; let out = 0;
+        part.n = L.slice(0, -1).map((q, i) => { const m = mid(q); return q.map((a, k) => { const n = cross(a, q[(k + 1) % K], L[i + 1][k]); out += n[0] * (a[0] - m[0]) + n[1] * (a[1] - m[1]) + n[2] * (a[2] - m[2]); return n; }); });
+        if (out < 0) part.n.forEach(r => r.forEach(n => { n[0] *= -1; n[1] *= -1; n[2] *= -1; }));
+        return part;
       };
-    },
-
-    // The ten parts of the chair, as a set of stills made from the CAD model.
-    parts(add, W, H, small, data, svg) {
-      const k = Math.min(W / 1000, H / 960), im = add('image', '', { width: 1000 * k, height: 960 * k, x: (W - 1000 * k) / 2, y: (H - 960 * k) / 2 });
-      let was = -1;
+      const tips = [data.back[0], data.back.at(-1)], near = [data.back[1], data.back.at(-2)], back = light({ loops: data.back.map(q => q.map(v => [...v])), every: 2, rings: [6, 26, 47, 68, 88], tail: 16 });
+      const legs = data.legs.map(l => light({ loops: l, every: 1, rings: [6], tail: 7 }));
+      const frame = data.frame.map((l, i) => light({ loops: l, every: 1, rings: [[8], [6], [6], [4]][i], tail: 6 }));
+      const real = data.seat, wide = 226, half = real.map(q => Math.max(...q.map(v => Math.abs(v[0])))), seat = light({ loops: real.map(q => q.map(v => [...v])), every: 1, rings: [4], tail: 6 });
+      let was = '';
+      const shape = (cut, bend) => {
+        const now = cut.toFixed(3) + bend.toFixed(3); if (now === was) return; was = now;
+        real.forEach((q, i) => q.forEach((v, k) => { const o = seat.loops[i][k]; o[0] = v[0] + clampTo(v[0] / 30) * (wide - half[i]) * (1 - cut); o[1] = v[1]; o[2] = mix(530 + data.flat[i][k], v[2], bend); }));
+        light(seat);
+      };
+      const clampTo = v => Math.max(-1, Math.min(1, v)), sun = [.62, -.3, .72];
+      const tone = Array.from({ length: 33 }, (_, i) => { const t = i / 32; return [mix(158, 253, t), mix(151, 250, t), mix(143, 246, t)]; });
+      const css = (a, b, t) => `rgb(${Math.round(mix(a[0], b[0], t))},${Math.round(mix(a[1], b[1], t))},${Math.round(mix(a[2], b[2], t))})`;
       return p => {
-        let i = Math.round(p * (data.length - 1)), j = i;
-        for (let d = 0; d < data.length; d++) { if (data[i - d]?.complete) { j = i - d; break; } if (data[i + d]?.complete) { j = i + d; break; } }
-        if (j !== was || !im.hasAttribute('href')) { im.setAttribute('href', data[j].src); was = data[j].complete ? j : -1; }
+        const out = ease(p, .06, .18), u = ease(p, .09, .26) * .42 + ease(p, .21, .46) * .58, whole = ease(p, .46, .6);
+        const turn = rad(-34 * ease(p, .06, .18) - 128 * ease(p, .18, .44) - 44 * ease(p, .46, .68) - 125 * ease(p, .84, .99)), tilt = rad(mix(0, mix(26, 17, whole), out));
+        const zoom = mix(Math.min(W, 620) / 130, mix(fit * (small ? 1.02 : 1.18), fit, whole), out), eye = [mix(270, mix(150, 0, ease(p, .18, .36)), out), mix(-277, 10, out), mix(650, mix(690, 385, whole), out)];
+        const A = Math.cos(turn), B = Math.sin(turn), C = Math.cos(tilt), D = Math.sin(tilt);
+        const see = v => { const x = v[0] - eye[0], y = v[2] - eye[2], z = -(v[1] - eye[1]), r = z * A - x * B; return [W / 2 + (x * A + z * B) * zoom, H / 2 - (y * C - r * D) * zoom, y * D + r * C]; };
+        const front = n => n[2] * D + (-n[1] * A - n[0] * B) * C, faces = [];
+        const sweep = (part, go, calm = 0) => {
+          if (go <= 0) return;
+          const L = part.loops, at = go * (L.length - 1), end = Math.min(L.length - 1, Math.ceil(at)), K = L[0].length, t = at - (end - 1), hot = (1 - ease(go, .93, 1)) * (1 - calm);
+          const P = []; for (let i = 0; i <= end; i++) P.push((i < end ? L[i] : L[end].map((v, k) => v.map((e, j) => mix(L[end - 1][k][j], e, t)))).map(see));
+          for (let i = 0; i < end; i++) for (let k = 0; k < K; k++) {
+            const n = part.n[i][k]; if (front(n) < (part === seat ? -.5 : -.3)) continue;
+            const j = (k + 1) % K, a = P[i][k], b = P[i][j], d = P[i + 1][j], e = P[i + 1][k];
+            const lit = Math.max(0, n[0] * sun[0] + n[1] * sun[1] + n[2] * sun[2]), warm = clamp(1 - (at - i) / part.tail) * hot;
+            faces.push([(a[2] + b[2] + d[2] + e[2]) / 4, a, b, d, e, Math.round((.22 + .78 * Math.pow(lit, .8)) * 32), warm, i % part.every === 0 ? 1 : 0, part.rings.includes(i) ? 1 : 0]);
+          }
+          [[0, 0], [end, 1]].forEach(([i, lead]) => {
+            const q = L[i], w = L[i ? i - 1 : 1], m = mid(q), o = mid(w), v = [m[0] - o[0], m[1] - o[1], m[2] - o[2]], l = Math.hypot(...v) || 1;
+            if (front(v.map(e => e / l)) < 0) { if (lead && hot) faces.push([Math.max(...P[i].map(e => e[2])) + 1, P[i], hot, 0]); return; }
+            faces.push([P[i].reduce((s, e) => s + e[2], 0) / K + (part === seat ? -8 : 3), P[i], lead ? hot : part === back ? 1 - ease(p, .06, .14) : 0, 1]);
+          });
+        };
+        // The arm is a full capsule until just before its very end, so that's where the cut is.
+        const tip = ease(p, .3, .44); [back.loops[0], back.loops.at(-1)].forEach((q, e) => q.forEach((v, k) => v.forEach((_, j) => v[j] = mix(near[e][k][j] + (j === 1 ? -.5 : 0), tips[e][k][j], tip))));
+        const cut = ease(p, .75, .8), bend = ease(p, .8, .88);
+        sweep(back, Math.max(u, .0001));
+        legs.forEach((l, j) => sweep(l, ease(p, .47 + j * .022, .58 + j * .022)));
+        frame.forEach((l, j) => sweep(l, ease(p, .57 + j * .014, .65 + j * .014)));
+        const slab = ease(p, .665, .745); if (slab > 0) { shape(cut, bend); sweep(seat, slab); }
+        faces.sort((a, b) => a[0] - b[0]);
+        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+        const thin = Math.max(.35, Math.min(.8, zoom * .9));
+        for (const q of faces) {
+          if (q.length === 4) { // the end of a capsule
+            const z = q[1], h = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.beginPath(); c.moveTo(...h(z.at(-1), z[0])); z.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...h(v, z[(i + 1) % z.length]))); c.closePath();
+            if (q[3]) { c.fillStyle = css([222, 217, 210], [255, 214, 190], q[2]); c.fill(); }
+            c.strokeStyle = css([190, 185, 180], HOT, q[2]); c.lineWidth = mix(.6, 2.2, q[2]); c.stroke(); continue;
+          }
+          const [, a, b, d, e, l, warm, rib, ring] = q;
+          c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.lineTo(d[0], d[1]); c.lineTo(e[0], e[1]); c.closePath();
+          c.fillStyle = c.strokeStyle = css(tone[l], [255, 186, 150], warm * .55); c.lineWidth = .7; c.fill(); c.stroke();
+          if (ring || rib) { c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.strokeStyle = ring ? 'rgb(240,74,0)' : css([176, 170, 162], HOT, warm); c.lineWidth = ring ? 2 : mix(thin, 1.1, warm); c.stroke(); }
+        }
+        const off = Math.min(1, cut * 4) * (1 - ease(p, .8, .84)); // what the board was before it got cut
+        if (off > .01) { c.globalAlpha = off; c.setLineDash([4, 4]); c.lineWidth = 1; c.strokeStyle = '#8b8680'; c.beginPath(); [[-wide, -319, 538], [wide, -319, 538], [wide, 118, 538], [-wide, 118, 538]].map(see).forEach((v, i) => i ? c.lineTo(v[0], v[1]) : c.moveTo(v[0], v[1])); c.closePath(); c.stroke(); c.setLineDash([]); c.globalAlpha = 1; }
+        word.setAttribute('x', W / 2); word.setAttribute('y', H * .5 + zoom * 10 + 34); show(word, 1 - ease(p, .06, .1));
       };
     },
 
@@ -175,8 +221,7 @@
   };
 
   const needs = {
-    drift: async () => (await fetch('/assets/drift.json')).json(),
-    parts: async () => { const all = Array.from({ length: 60 }, (_, i) => { const m = new Image(); m.src = `/assets/frames/drift/${String(i).padStart(2, '0')}.webp`; return m; }); await all[still.matches ? 59 : 0].decode(); return all; }
+    drift: async () => (await fetch('/assets/drift.json?4')).json()
   };
   window.stories = root => root.querySelectorAll('.story').forEach(box => {
     const stage = box.querySelector('.stage'), svg = box.querySelector('svg'), says = [...box.querySelectorAll('.says li')], make = stories[box.dataset.story];
@@ -189,7 +234,7 @@
       const r = svg.getBoundingClientRect(), now = Math.round(r.width) + 'x' + Math.round(r.height);
       if (!r.width || now === size || (needs[box.dataset.story] && !data)) return;
       size = now; svg.replaceChildren(); svg.setAttribute('viewBox', `0 0 ${Math.round(r.width)} ${Math.round(r.height)}`);
-      draw = make(pen(svg), r.width, r.height, r.width < 560, data); v = -1;
+      draw = make(pen(svg), r.width, r.height, r.width < 560, data, svg); v = -1;
     };
     if (needs[box.dataset.story]) { const near = new IntersectionObserver(async e => { if (!e.at(-1).isIntersecting) return; near.disconnect(); try { data = await needs[box.dataset.story](); measure(); still.matches ? draw?.(1) : wake(); } catch { box.classList.remove('runs', 'drawn'); says.forEach(e => e.style.opacity = 1); } }, { rootMargin: '1500px' }); near.observe(box); }
     if (still.matches) { const once = () => { measure(); draw && draw(1); }; new ResizeObserver(once).observe(svg); once(); return; }

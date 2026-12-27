@@ -3,6 +3,7 @@ title: Design for Excellence
 subtitle: Re-engineering a Showerhead
 year: 2022
 order: 4
+cover_clean: true
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true
 blurb: 'One ordinary showerhead, taken apart and re-planned: the drawings, the mould, the defects and the people on the factory floor.'
@@ -23,14 +24,17 @@ sections:
     This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects. So I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.
 - kind: full
   image: /images/showerhead/15-parts.jpg
+  clean: true
   alt: Exploded drawing of the showerhead with a numbered parts list
   caption: Eight parts. Thirty-seven components, once you count every screw and washer.
 - kind: gallery
   images:
   - image: /images/showerhead/03-measure.jpg
+    clean: true
     alt: Hand sketches measuring the parts of the showerhead
     caption: Taking it apart with a pen
   - image: /images/showerhead/01-drawing.jpg
+    clean: true
     alt: Engineering drawing of the showerhead cover plate with sections, details and notes
     caption: The cover plate, ready for somebody else to make
 - kind: text
@@ -53,9 +57,11 @@ sections:
     alt: Two close photographs of flawed edges on a moulded showerhead plate
     caption: Defects on the real part
   - image: /images/showerhead/10-side-gate.jpg
+    clean: true
     alt: Simulation of the plate filled from the side, with uneven colour near the edge
     caption: Filled from the side
   - image: /images/showerhead/11-centre-gate.jpg
+    clean: true
     alt: Simulation of the plate filled from the centre, with more even colour
     caption: Filled from the centre
 - kind: full
@@ -77,12 +83,15 @@ sections:
 - kind: gallery
   images:
   - image: /images/showerhead/16-hephaestus.jpg
+    clean: true
     alt: Ink drawing of a forging press sunk into the ground, with orange sparks
     caption: Heart of Hephaestus
   - image: /images/showerhead/17-mould.jpg
+    clean: true
     alt: Ink drawing of a robot arm feeding a burning furnace, with people hanging above
     caption: Breaking the Mould
   - image: /images/showerhead/18-lake-of-fire.jpg
+    clean: true
     alt: Ink drawing of a deep pit furnace with glowing orange metal at the bottom
     caption: Lake of Fire
 - kind: slot

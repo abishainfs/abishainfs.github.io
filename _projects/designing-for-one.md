@@ -45,9 +45,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/designing-for-one/04-sketch-a.jpg
+    clean: true
     caption: 'Where the cushions go'
     alt: Drawing of a figure lying on a bed between shaded cushions
   - image: /images/designing-for-one/05-sketch-b.jpg
+    clean: true
     caption: 'Ways to connect them'
     alt: Drawing of the same figure with cushion sections and connector ideas around it
 - kind: gallery

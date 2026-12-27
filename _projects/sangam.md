@@ -19,6 +19,7 @@ facts:
 sections:
 - kind: full
   image: /images/sangam/02-ghat.jpg
+  clean: true
   alt: 'Watercolour of a busy market street with a tree, crowds and old buildings'
   caption: 'The first junction, near the ghat'
 - kind: text
@@ -32,20 +33,25 @@ sections:
 - kind: gallery
   images:
   - image: /images/sangam/04-lane.jpg
+    clean: true
     caption: 'One street in'
     alt: 'Watercolour of a narrow lane with a café sign'
   - image: /images/sangam/03-junction.jpg
+    clean: true
     alt: 'Watercolour of a street corner with a signpost, stalls and a goat'
     caption: 'With goat'
   - image: /images/sangam/06-inner-lane.jpg
+    clean: true
     alt: 'Watercolour of a quiet inner lane with a cyclist and cloth awnings'
     caption: 'The inner lanes'
 - kind: wide
   image: /images/sangam/05-street.jpg
+  clean: true
   caption: 'The street, curving away'
   alt: 'Long drawing of a curved street of buildings seen from above'
 - kind: full
   image: /images/sangam/07-section.jpg
+  clean: true
   alt: 'Two sections through houses showing people cooking, reading and gathering in a café below'
   caption: 'Sections through the inner lanes'
 - kind: text
@@ -55,6 +61,7 @@ sections:
     A lot of the credit for this poster goes to Geetanjali. It would not look like this without her.
 - kind: wide
   image: /images/sangam/01-sheet.jpg
+  clean: true
   alt: 'The full sheet with title, seven drawings and text'
   caption: 'The whole sheet, by G Geetanjali Reddy and Abishai Choragudi'
 ---

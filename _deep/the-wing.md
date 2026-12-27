@@ -8,6 +8,7 @@ sections:
   text: The animal
 - kind: full
   image: /images/deep-wing/02-joints.jpg
+  clean: true
   alt: Blue watercolour studies of jointed bones and cartilage with handwritten notes
   caption: How the bones and cartilage join
 - kind: text
@@ -22,10 +23,12 @@ sections:
     Inside, the cartilage is staggered and cross-braced, and during motion each bone functions as an end-loaded cantilevered beam.
 - kind: full
   image: /images/deep-wing/07-notes.jpg
+  clean: true
   alt: Dotted notebook page titled Characteristics of Manta Rays, with diagrams of movement and bracing
   caption: Notes on movement and bracing
 - kind: wide
   image: /images/deep-wing/08-locomotion.jpg
+  clean: true
   alt: Three annotated sketches of a manta ray moving its fins through one stroke
   caption: One stroke, in three drawings
 - kind: wide
@@ -41,6 +44,7 @@ sections:
     alt: Blue and cream repeating patterns built from the motif
     caption: Patterns from the motif
   - image: /images/deep-wing/05-essence.jpg
+    clean: true
     alt: Five small diagrams, from curved and planar surfaces to mass and planar form transitions
     caption: The principles I took from it
 - kind: part
@@ -59,12 +63,15 @@ sections:
 - kind: gallery
   images:
   - image: /images/deep-wing/11-posture.jpg
+    clean: true
     alt: Pencil sketches of people lounging, hugging their knees and lying in a deckchair
     caption: On the ground, and in a deckchair
   - image: /images/deep-wing/12-posture.jpg
+    clean: true
     alt: Pencil sketches of people on chairs, stools and benches
     caption: On chairs and benches
   - image: /images/deep-wing/13-posture.jpg
+    clean: true
     alt: Pencil sketches of people crouching, sliding and lying on slopes
     caption: On a slope
 - kind: text
@@ -79,6 +86,7 @@ sections:
     | Carefree | 144.7° |
 - kind: full
   image: /images/deep-wing/09-angles.jpg
+  clean: true
   alt: Four blue line figures at 108, 116, 123 and 144.7 degrees
   caption: From alert to carefree
 - kind: part
@@ -99,6 +107,7 @@ sections:
     I began with paper models, since they are quick and you can try many of them. After that I tried a small one in aluminium sheet.
 - kind: full
   image: /images/deep-wing/10-ideas.jpg
+  clean: true
   alt: Grid of colour sketches, paper models and pencil drawings for the seat
   caption: Shelters, shells and benches
 - kind: full
@@ -114,6 +123,7 @@ sections:
     The aluminium frame did the best overall, so I went ahead with that.
 - kind: full
   image: /images/deep-wing/15-matrix.jpg
+  clean: true
   alt: Six radar charts comparing materials and manufacturing methods
   caption: Comparing materials and methods
 - kind: full

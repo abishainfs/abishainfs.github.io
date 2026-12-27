@@ -2,7 +2,7 @@
 {%- if s.kind == "slot" -%}
 <!-- space for: {{ s.caption | replace: "--", "-" }} -->
 {%- elsif s.kind == "framed" -%}
-{% include framed.html src=s.image alt=s.alt caption=s.caption %}
+{% include framed.html src=s.image alt=s.alt caption=s.caption clean=s.clean %}
 {%- elsif s.kind == "note" -%}
 {% include note.html title=s.title text=s.text link=s.link %}
 {%- elsif s.kind == "story" -%}
@@ -10,7 +10,7 @@
 {%- elsif s.kind == "order" -%}
 {% include order.html %}
 {%- elsif s.kind == "cards" -%}
-<div class="cards">{% for i in s.images %}{% include framed.html src=i.image alt=i.alt caption=i.caption text=i.text id=i.id %}{% endfor %}</div>
+<div class="cards">{% for i in s.images %}{% include framed.html src=i.image alt=i.alt caption=i.caption text=i.text id=i.id page=i.page link=i.link clean=i.clean %}{% endfor %}</div>
 {%- elsif s.kind == "room" -%}
 {% include room.html %}
 {%- elsif s.kind == "people" -%}

@@ -22,6 +22,7 @@ sections:
   text: '**Mire of Wire** takes a flat maze into three dimensions. You move a puck from one red ribbon to another without crossing the yellow ones.'
 - kind: full
   image: /images/puzzles/03-sketches.jpg
+  clean: true
   caption: 'Mazes, before they were mazes'
   alt: Sketches of gridded blocks and maze paths
 - kind: text

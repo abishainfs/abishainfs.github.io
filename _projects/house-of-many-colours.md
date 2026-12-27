@@ -28,6 +28,7 @@ sections:
   text: Three questions guided it. Which connections, and which separations, will be meaningful? How do I make them while being sensitive to privacy? And can a space do more than I intend it to?
 - kind: full
   image: /images/house-of-many-colours/02-spaces.jpg
+  clean: true
   caption: 'Who gets which room'
   alt: Colour-coded diagram of four floors showing private rooms, programmatic spaces, gathering spaces and circulation
 - kind: pair

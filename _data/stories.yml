@@ -14,25 +14,15 @@ wing:
 drift:
   colour: '#f04a00'
   ink: '#bd3a00'
-  stops: 0 .11 .27 .56 .8
-  alt: 'Line drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same capsule then appears in the legs, the frame and the seat, and the whole chair is drawn around it.'
+  stops: 0 .1 .23 .47 .66 .88
+  alt: 'Drawing made from slices of the real chair. A flat capsule travels along the armrest, turns the corner, stands up and leans back to become the backrest, and comes down the other arm. The same kind of capsule then sweeps up from the floor to make the four legs, and runs along the frame. The seat starts as a flat board, is cut to shape, and bends.'
   says:
   - This is a capsule. It's the end of the armrest, cut straight through.
   - If you follow it along the arm, it stays the same for a while. Then it gets to the corner.
   - Here it has to turn, stand up, lean back and become the backrest, all in one sweeping motion. For me this is the pièce de résistance of the chair.
-  - And then it appears everywhere else too, in the legs, in the framing, and in the seat.
+  - The legs sweep up from the floor in the same way, with a capsule of 50 × 20 mm. And then it runs through the frame too.
+  - Even the seat is one, just very wide, and 16 mm thick. It starts out flat, gets cut, and is then bent.
   - That's why it was earlier called the capsule chair. But because of the way in which the capsule moves through it, it became the Drift chair.
-parts:
-  colour: '#f04a00'
-  ink: '#bd3a00'
-  stops: 0 .06 .27 .56 .76
-  alt: 'The ten parts of the dining chair come together. First the frame, then the four legs, then the seat, and then the back and arms in one piece. The chair then turns around to show its back.'
-  says:
-  - The dining chair has ten parts. These are straight from the CAD model.
-  - First the frame. Two rails open out in a V from the front apron, with a small piece holding them together.
-  - Then the four legs, and the seat.
-  - The back and the arms come last, as one piece, and sit on all four legs. (I've coloured it here, the real one is wood all the way through.)
-  - And this is how it looks from behind, where you can see the whole curve.
 mould:
   colour: '#f04a00'
   ink: '#bd3a00'

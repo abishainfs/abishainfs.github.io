@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="project piece">
+<div class="bar"><a href="{{ '/work/drawn-at-casegoods/' | relative_url }}"><b>Drawn at Casegoods</b></a></div>
+<header>
+<h1>{{ page.title }}</h1>
+{%- if page.product %}
+<p>{% include out.html link=page.product name=page.title words="See it at Casegoods" %}</p>
+{%- endif %}
+</header>
+<div class="body">
+<div class="words both"><div>{{ page.mine | markdownify }}</div></div>
+{%- for s in page.sections %}
+{% include section.html s=s %}
+{%- endfor %}
+</div>
+<p class="next"><span class="quiet">back to</span> <a href="{{ '/work/drawn-at-casegoods/' | relative_url }}">Drawn at Casegoods</a></p>
+</article>

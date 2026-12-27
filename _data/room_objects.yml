@@ -1,7 +1,7 @@
 # The objects in the pencil drawing. layers are the drawings in assets/room, to is where a click goes.
 - {name: Slant Side Table, layers: [slant5, slant4, slant8], to: '#slant'}
 - {name: Folding Flat Chair, layers: [ffc], to: '#ffc'}
-- {name: Fillet Edge Table, layers: [fillet], to: '#fillet'}
+- {name: Fillet Joint Table, layers: [fillet], to: '#fillet'}
 - {name: Truncated Pyramid Table, layers: [tpt], to: '#pyramid'}
 - {name: Art Light, layers: [pendant], to: '#light'}
 - {name: Front Facing Light, layers: [ffl], to: '#front'}

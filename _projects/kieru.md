@@ -30,9 +30,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/kieru/02-sketches.jpg
+    clean: true
     caption: 'Starting with a tree'
     alt: Sheet of early pen sketches, from a tree section to small shelf studies
   - image: /images/kieru/03-development.jpg
+    clean: true
     caption: 'Learning to lean'
     alt: Sheet of sketches developing the inclined support and its joints
 - kind: text
@@ -57,6 +59,7 @@ sections:
   caption: A simple mortise takes different brackets, depending on what is on display.
 - kind: full
   image: /images/kieru/04-elevations.jpg
+  clean: true
   caption: 'Front and side'
   alt: Front and side elevation drawings with dimensions
 - kind: full

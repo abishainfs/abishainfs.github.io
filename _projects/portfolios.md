@@ -34,9 +34,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/portfolios/2021-a.jpg
+    clean: true
     alt: 'Cover with a blue line drawing of a manta ray over a grid'
     caption: '2021, cover'
   - image: /images/portfolios/2021-b.jpg
+    clean: true
     alt: 'Page of blue patterns, sketches and diagrams'
     caption: '2021, research'
   - image: /images/portfolios/2021-c.jpg
@@ -55,7 +57,8 @@ sections:
   - image: /images/portfolios/2023-b.jpg
     alt: 'Page with an exploded shelf in white line over an orange gradient'
     caption: 'March 2023, Kieru taken apart'
-  - image: /images/portfolios/2023-c.jpg
+  - image: /images/portfolios/2023-d.jpg
+    clean: true
     alt: 'Page introducing Kieru under a brown gradient banner'
     caption: 'March 2023, Kieru explained'
 - kind: text
@@ -69,12 +72,15 @@ sections:
     alt: 'The same gradient cover with a new square typeface in lowercase'
     caption: 'October 2023, cover'
   - image: /images/portfolios/2023b-b.jpg
+    clean: true
     alt: 'Contents page listing six projects in lowercase'
     caption: 'October 2023, contents'
   - image: /images/portfolios/2023b-c.jpg
+    clean: true
     alt: 'Page with one photograph of a wooden shelf model'
     caption: 'October 2023, one picture and some air'
   - image: /images/portfolios/2023b-d.jpg
+    clean: true
     alt: 'Flat drawing of a book jacket with red cutting lines and the year 2023'
     caption: 'October 2023, the laser-cut jacket'
 - kind: text
@@ -85,12 +91,15 @@ sections:
 - kind: gallery
   images:
   - image: /images/portfolios/2024-a.jpg
+    clean: true
     alt: 'White page with a wooden table and the words fillet joint collection'
     caption: 'August 2024, Fillet Joint Collection'
   - image: /images/portfolios/2024-b.jpg
+    clean: true
     alt: 'White page with three photographs of a small lamp and the words front facing light'
     caption: 'August 2024, Front Facing Light'
   - image: /images/portfolios/2024-c.jpg
+    clean: true
     alt: 'White page with a long flow diagram and a drawing of packaging'
     caption: 'August 2024, packaging'
 - kind: text
@@ -101,9 +110,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/portfolios/2026-a.jpg
+    clean: true
     alt: 'Dense page about GO with an orange banner, diagrams and photographs'
     caption: '2026, GO'
   - image: /images/portfolios/2026-b.jpg
+    clean: true
     alt: 'Page about the Drift Series with chairs in a row and pencil drawings'
     caption: '2026, Drift Series'
   - image: /images/portfolios/2026-c.jpg

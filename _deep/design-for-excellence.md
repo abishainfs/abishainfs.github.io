@@ -23,12 +23,15 @@ sections:
 - kind: gallery
   images:
   - image: /images/deep-dfx/06-drawing.jpg
+    clean: true
     alt: Engineering drawing of the showerhead's head subassembly with an exploded view and parts list
     caption: The head, assembled and exploded
   - image: /images/deep-dfx/07-drawing.jpg
+    clean: true
     alt: Engineering drawing of the spout surface with the position of every nozzle
     caption: The spout surface, with the position of every nozzle
   - image: /images/deep-dfx/08-drawing.jpg
+    clean: true
     alt: Engineering drawing of the full showerhead with its arm and a section
     caption: The full assembly, with its arm
 - kind: text
@@ -53,6 +56,7 @@ sections:
     These come from a simulation, so please take them as estimates. An accurate quote is not possible from this alone.
 - kind: full
   image: /images/deep-dfx/05-chart.jpg
+  clean: true
   alt: Flowchart in yellow and orange, divided into columns, for moulding the head subassembly
   caption: One of the five process charts
 - kind: part
@@ -65,12 +69,14 @@ sections:
 - kind: gallery
   images:
   - image: /images/showerhead/10-side-gate.jpg
+    clean: true
     alt: Simulation of the plate filled from the side
     caption: Filled from the side
   - image: /images/showerhead/12-defects.jpg
     alt: Two close photographs of flawed edges on the moulded plate
     caption: The defects on the real part
   - image: /images/showerhead/11-centre-gate.jpg
+    clean: true
     alt: Simulation of the plate filled from the centre
     caption: Filled from the centre
 - kind: text
@@ -113,9 +119,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/deep-dfx/03-mould-sketch.jpg
+    clean: true
     alt: Hand sketch of a two-part mould, with mild steel in yellow and die steel in blue
     caption: A mould, in two kinds of steel
   - image: /images/deep-dfx/02-bulb-sketch.jpg
+    clean: true
     alt: Red and black section sketch of a rounded product with numbered parts and notes on moulding
     caption: A sketch from class, looking at how a product was moulded
 - kind: part

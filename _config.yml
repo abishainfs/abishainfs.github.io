@@ -13,12 +13,17 @@ collections:
   projects:
     output: true
     permalink: /work/:name/
+  pieces:
+    output: true
+    permalink: /work/piece/:name/
   deep:
     output: true
     permalink: /deep/:name/
 defaults:
   - scope: { path: "", type: deep }
     values: { layout: deep }
+  - scope: { path: "", type: pieces }
+    values: { layout: piece }
   - scope: { path: "", type: projects }
     values: { layout: project }
 exclude: [README.md, AGENTS.md, CLAUDE.md, tools]

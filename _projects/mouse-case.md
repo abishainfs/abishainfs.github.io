@@ -32,9 +32,11 @@ sections:
 - kind: gallery
   images:
   - image: /images/mouse-case/07-part-a.jpg
+    clean: true
     alt: 'Computer model of the tray with an oval hollow'
     caption: 'The tray'
   - image: /images/mouse-case/08-part-b.jpg
+    clean: true
     alt: 'Computer model of the faceted lid'
     caption: 'The lid'
 - kind: text

@@ -16,6 +16,7 @@ facts:
 sections:
 - kind: full
   image: /images/question-lens/01-map.png
+  clean: true
   caption: 'The map'
   alt: A map with an aim in the centre, linked to patients, nurses, rehabilitation staff, carers and doctors. Two groups are marked nothing asked yet
 - kind: text

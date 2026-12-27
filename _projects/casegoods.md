@@ -53,7 +53,7 @@ sections:
     Clients often come with a feeling, or a picture, and that isn't something accounts or the workshop can start from yet. So a good part of my job was turning it into dimensions, materials, finishes, quantities and a delivery address, asking about whatever was missing, and passing each part on to the people who needed it. I handled the day-to-day of this, with senior oversight, and accounts made the formal invoices.
 - kind: text
   text: |-
-    **Product codes**
+    **Product codes (SKUs)**
 
     I also built a small website for the studio's product codes. You choose the product, its size and its materials, and the code builds itself as you go, along with a description you can copy. (It's an internal tool, so I haven't linked it here.)
 - kind: order

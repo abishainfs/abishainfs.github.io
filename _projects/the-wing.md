@@ -27,6 +27,7 @@ sections:
   text: 'How can we read an animal''s form and biology, and use what we learn to design something people sit on? I looked at the manta ray. Two things shaped the design: what people on a beach need and want, and the principles I could draw from the ray.'
 - kind: full
   image: /images/the-wing/05-movement.jpg
+  clean: true
   caption: 'How a manta moves'
   alt: Purple line drawing of a manta ray with arrows showing how its wings and tail move
 - kind: story

@@ -39,6 +39,7 @@ sections:
     caption: 'A table and stepped seating'
     alt: Colour sketch of a round red table and stepped seating on a yellow background
   - image: /images/future-collection/06-lamp-sketch.jpg
+    clean: true
     caption: 'A lamp that leans'
     alt: Pen sketches of a leaning lamp from two angles
 ---

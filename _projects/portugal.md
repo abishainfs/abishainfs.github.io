@@ -44,6 +44,7 @@ sections:
     caption: 'Strate, the scale model'
     alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
   - image: /images/portugal/07-strate-sketches.jpg
+    clean: true
     caption: 'Stacking drawers'
     alt: Sketches of stacked drawers and angled desktops
   - image: /images/portugal/06-strate-detail.jpg

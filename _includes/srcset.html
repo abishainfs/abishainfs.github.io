@@ -1,0 +1,4 @@
+{%- comment %} Offers phones a smaller copy, when tools/shrink.py has made one. {% endcomment -%}
+{%- assign small_src = include.src | replace_first: "/images/", "/small/" | append: ".webp" -%}
+{%- assign small_dim = site.data.sizes[small_src] -%}{%- assign full_dim = site.data.sizes[include.src] -%}
+{%- if small_dim %} srcset="{{ small_src | relative_url }} {{ small_dim[0] }}w, {{ include.src | relative_url }} {{ full_dim[0] }}w" sizes="(max-width:760px) {{ include.phone | default: '80vw' }}, {{ include.desk | default: '34vw' }}"{% endif -%}

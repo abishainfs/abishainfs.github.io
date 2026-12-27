@@ -38,7 +38,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 - If you rename or delete a project file, update both data files.
 
 ## Layout, and why
-Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images.
+Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes phone-sized copies to `small/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are two marked rules in `assets/style.css`.
 Aim for an image and its text next to each other.
 
 ## His voice

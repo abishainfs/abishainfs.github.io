@@ -117,3 +117,9 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - **3D models.** Section kind `model`, always low on the page, because the drawings come first. `assets/models/<name>.glb` is the model, `<name>.svg` the line drawing that is shown first (made from the same geometry and camera, so the two lie exactly on top of each other), and `_data/models/<name>.json` the camera and the place of each note. All three are generated together, so never edit one by hand. The words are in the project, under `points`; `at` has to match a name in the JSON (for Kieru 2: tenon, seat, curve, felt, arm). Nothing but the drawing loads until someone asks for the model. The viewer is Google's model-viewer in `assets/vendor/`, with its licences; don't load it, or anything else, from another site.
 - He wants the model as a pale maquette: near white, a quiet grain that runs along each member, soft shading, and bare objects. No colours or finishes.
 - Kieru 2 is a rework from 2026 in 3D. It has not been built, and the page has to say so.
+
+## Added 28 December 2026
+- **Kieru.** Drawings lead the page, then photos, then the Nakashima line, and the 3D maquette (`kind: model`) stays at the very bottom at his request. The posts lean, there are three levels, and the 2022 drawings show bolts at the base, so never write that it has no fasteners. Kieru 2 is a 2026 rework that has not been built: always say so.
+- **Nakashima.** Abishai was at Casegoods while the collection with Mira Nakashima was being made. Never imply that he worked on it.
+- **Kenya Hara** is on The Spiral page. The Mumbai shop was Muji's flagship, not its first in India.
+- **Cleaned scans** come from his original files. Remove scanner edges and dust only; never redraw a line.

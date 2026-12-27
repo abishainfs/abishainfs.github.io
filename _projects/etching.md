@@ -26,7 +26,7 @@ sections:
 - kind: gallery
   images:
   - image: /images/etching/01-house.jpg
-    alt: 'The plate in progress, a timber-framed house leaning over a river with small boats'
+    alt: 'Black line print of a timber-framed house leaning over a river with small boats, on white paper'
     caption: 'The house, in process'
   - image: /images/etching/24-plate.jpg
     alt: 'A metal plate with the house blocked out in dark ground, and a small boat below it'

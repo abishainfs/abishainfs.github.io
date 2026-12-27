@@ -143,5 +143,5 @@ sections:
   caption: The Wing cradles a person at the confluence of land and sea.
 - kind: text
   text: |-
-    It remained a concept. It was a runner-up at the Design Culture Award in 2022, and I also spoke about it in [a talk](/work/on-the-same-page/) at CEPT.
+    It remained a concept. It was a runner-up at the Design Culture Award in 2022, and I also spoke about it in [a talk](/work/on-the-same-page/) at my old college.
 ---

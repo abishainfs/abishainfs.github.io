@@ -18,7 +18,7 @@ sections:
   image: /images/casegoods/12-with-prototype.jpg
   alt: Abishai looking closely along the backrest of a chair prototype in the workshop
 - kind: text
-  text: I worked across the distance between an idea, the people who make it, and the people who use it. At Casegoods I was involved in the development of furniture and bespoke projects, while also helping clients, makers and the studio understand what needed to happen next.
+  text: On paper I was a product designer and communications coordinator. In practice that meant developing furniture and bespoke projects, answering clients, talking to the workshop, and working out what on earth needed to happen next.
 - kind: gallery
   images:
   - image: /images/casegoods/01-sketch.jpg
@@ -37,7 +37,7 @@ sections:
   text: '**Between the client and the studio**
 
 
-    Turning a conversation into dimensions, materials and options, then into a quotation someone could decide on. I handled day-to-day communication with senior oversight.'
+    A client comes with a feeling. You send back dimensions, materials, options and a quotation they can say yes to. I handled the day-to-day, with senior oversight.'
 - kind: gallery
   images:
   - image: /images/casegoods/05-workshop.jpg
@@ -61,9 +61,9 @@ sections:
   text: '**After the object leaves**
 
 
-    Dispatch, loans, care and repair. A product carries on being designed in how it is delivered, explained and looked after.'
+    Dispatch, loans, care and repair. The chair isn''t finished when it leaves the workshop.'
 - kind: text
-  text: The work taught me to see a product not as an isolated object, but as the result of a network of decisions, people and processes. That is much of what drew me towards services and care, and to [Jessa / ReGo](/work/jessa-rego/).
+  text: "A piece of furniture may pass through ten or twenty people's hands before it reaches a room: carpenter, polisher, packer, driver, accounts. The cleaner it looks, the easier it is to forget them. That is a big part of why I wandered off towards services and care, and [Jessa / ReGo](/work/jessa-rego/)."
 - kind: text
   text: '*Read more:* [Iterative Craft](https://us.framacph.com/blogs/stories/casegoods-iterative-craft), Frama on how the studio works.'
 cover: /images/casegoods/12-with-prototype.jpg

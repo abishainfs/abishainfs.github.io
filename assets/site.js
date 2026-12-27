@@ -182,16 +182,19 @@
   const NS = 'http://www.w3.org/2000/svg', still = matchMedia('(prefers-reduced-motion:reduce)');
   const svg = map.querySelector('svg'), list = map.querySelector('ul'), rows = new Map();
   const question = document.querySelector('.question'), prompt = question.textContent, buttons = [...document.querySelectorAll('.threads button')];
+  const all = document.querySelector('.everything'), small = matchMedia('(max-width:760px)');
+  // How each kind of string behaves: 3 is taut, 1 is slack. carry = how much of a pull is passed on.
+  const KIND = { 3: { stiff: .42, damp: .84, carry: .5 }, 2: { stiff: .16, damp: .9, carry: .24 }, 1: { stiff: .035, damp: .965, carry: .08 } };
   const make = n => svg.appendChild(document.createElementNS(NS, n));
   map.querySelectorAll('li').forEach(li => {
     const note = li.querySelector('.note');
     rows.set(li.dataset.p, { li, note, text: note.textContent, x: 0, y: 0, vx: 0, vy: 0, links: [] });
   });
   const links = JSON.parse(map.dataset.links).filter(l => rows.has(l.from) && rows.has(l.to));
-  links.forEach(l => { l.path = make('path'); l.a = rows.get(l.from); l.b = rows.get(l.to); l.a.links.push(l); l.b.links.push(l); l.s = l.v = 0; });
+  links.forEach(l => { l.path = make('path'); l.a = rows.get(l.from); l.b = rows.get(l.to); l.a.links.push(l); l.b.links.push(l); l.s = l.v = 0; l.pull = l.pull || 2; l.kind = KIND[l.pull]; l.path.classList.add('p' + l.pull); });
   // A project with more links gets a bigger dot.
   rows.forEach(r => { r.dot = make('circle'); r.dot.setAttribute('r', 1.8 + r.links.length * .45); const g = document.createElement('i'); g.className = 'grip'; r.li.prepend(g); });
-  let left = 0, held = null, running = false;
+  let left = 0, held = null, running = false, picked = null;
 
   function measure() {
     left = list.offsetLeft - 9;
@@ -206,8 +209,14 @@
       r.li.style.transform = r.x || r.y ? `translate(${r.x}px,${r.y}px)` : '';
     });
     links.forEach(l => {
-      const x1 = left + l.a.x, y1 = l.a.home + l.a.y, x2 = left + l.b.x, y2 = l.b.home + l.b.y, k = (l.reach + l.s) * 4 / 3;
-      l.path.setAttribute('d', `M${x1} ${y1}C${x1 - k} ${y1} ${x2 - k} ${y2} ${x2} ${y2}`);
+      const x1 = left + l.a.x, y1 = l.a.home + l.a.y, x2 = left + l.b.x, y2 = l.b.home + l.b.y;
+      if (l.pull === 3) { // pulled straight over a peg
+        const px = Math.min(x1, x2) - l.reach - l.s, py = (y1 + y2) / 2, c = 7 / Math.max(14, Math.hypot(px - x1, py - y1));
+        l.path.setAttribute('d', `M${x1} ${y1}L${px + (x1 - px) * c} ${py + (y1 - py) * c}Q${px} ${py} ${px + (x2 - px) * c} ${py + (y2 - py) * c}L${x2} ${y2}`);
+        return;
+      }
+      const k = (l.reach + l.s) * 4 / 3, sag = l.pull === 1 ? Math.min(84, 34 + Math.abs(y2 - y1) * .2) + l.s * 1.5 : 0;
+      l.path.setAttribute('d', `M${x1} ${y1}C${x1 - k} ${y1 + sag} ${x2 - k} ${y2 + sag} ${x2} ${y2}`);
     });
   }
   function frame() {
@@ -215,14 +224,14 @@
     rows.forEach(r => {
       if (r === held) return;
       let px = 0, py = 0;
-      r.links.forEach(l => { const o = l.a === r ? l.b : l.a; if (o === held) { px = o.x * .22; py = o.y * .22; } });
+      r.links.forEach(l => { const o = l.a === r ? l.b : l.a; if (o === held) { px = o.x * l.kind.carry; py = o.y * l.kind.carry; } });
       r.vx = (r.vx + (px - r.x) * .07) * .86; r.vy = (r.vy + (py - r.y) * .07) * .86;
       r.x += r.vx; r.y += r.vy;
       if (Math.abs(r.vx) + Math.abs(r.vy) + Math.abs(px - r.x) + Math.abs(py - r.y) > .05) busy = true;
       else if (!held) r.x = r.y = r.vx = r.vy = 0;
     });
     links.forEach(l => {
-      l.v = (l.v - l.s * .16 - (l.a.vx + l.b.vx) * .25) * .9; l.s += l.v;
+      l.v = (l.v - l.s * l.kind.stiff - (l.a.vx + l.b.vx) * .12) * l.kind.damp; l.s += l.v;
       if (Math.abs(l.v) + Math.abs(l.s) > .05) busy = true; else l.s = l.v = 0;
     });
     paint();
@@ -235,9 +244,12 @@
     const any = on.size > 0;
     list.classList.toggle('lit', any); svg.classList.toggle('lit', any);
     rows.forEach((r, p) => { r.li.classList.toggle('on', on.has(p)); r.dot.classList.toggle('on', any && on.has(p)); r.note.textContent = why && why[p] || r.text; });
+    const only = any && small.matches && (picked || buttons.some(b => b.getAttribute('aria-pressed') === 'true'));
+    list.classList.toggle('only', !!only); svg.classList.toggle('only', !!only); all.hidden = !only;
     links.forEach((l, i) => { const yes = any && isLink(l); if (yes && !l.path.classList.contains('on')) pluck(l, i % 2 ? 2.4 : -2.4); l.path.classList.toggle('on', yes); });
   }
   function thread() {
+    if (picked) return project(picked);
     const b = buttons.find(b => b.getAttribute('aria-pressed') === 'true');
     question.textContent = b ? b.dataset.question : prompt;
     const on = new Set(b ? b.dataset.projects.split(' ') : []);
@@ -247,30 +259,35 @@
     const on = new Set([p]), why = {};
     links.forEach(l => { const o = l.from === p ? l.to : l.to === p ? l.from : null; if (o) { on.add(o); why[o] = l.why; } });
     light(on, l => l.from === p || l.to === p, why);
+    if (on.size === 1) question.textContent = 'Not tied to anything. That’s okay.';
+    else question.textContent = picked ? 'Tap it again to open it.' : prompt;
   }
   function press(b) {
+    picked = null;
     const was = b.getAttribute('aria-pressed') === 'true';
     buttons.forEach(x => x.setAttribute('aria-pressed', x === b && !was));
     thread();
   }
   buttons.forEach(b => b.addEventListener('click', () => press(b)));
   rows.forEach((r, p) => {
-    let start = null, moved = false;
+    let start = null, moved = false, touch = false;
     r.li.addEventListener('pointerenter', e => e.pointerType === 'mouse' && !held && project(p));
     r.li.addEventListener('focusin', () => project(p));
     r.li.addEventListener('focusout', thread);
     r.li.addEventListener('dragstart', e => e.preventDefault());
     r.li.addEventListener('pointerdown', e => {
       moved = false;
-      if (e.button || (e.pointerType !== 'mouse' && !e.target.closest('.grip'))) return;
+      touch = e.pointerType === 'touch';
+      if (e.button) return;
       start = { x: e.clientX - r.x, y: e.clientY - r.y, id: e.pointerId };
-      if (e.pointerType !== 'mouse') project(p);
     });
     r.li.addEventListener('pointermove', e => {
       if (!start) return;
       const x = e.clientX - start.x, y = e.clientY - start.y;
-      if (!held && Math.hypot(x - r.x, y - r.y) < 5) return;
-      if (!held) { held = r; moved = true; r.li.setPointerCapture(start.id); r.li.classList.add('held'); }
+      const dx = Math.abs(x - r.x), dy = Math.abs(y - r.y);
+      // On a phone, sideways pulls the project and up or down scrolls the page.
+      if (!held && (touch && !e.target.closest('.grip') ? dx < 8 || dx < dy : dx + dy < 6)) return;
+      if (!held) { if (touch && !picked) project(p); held = r; moved = true; r.li.setPointerCapture(start.id); r.li.classList.add('held'); }
       r.vx = x - r.x; r.vy = y - r.y; r.x = x; r.y = y; wake();
     });
     const drop = () => {
@@ -280,9 +297,22 @@
     r.li.addEventListener('pointerup', drop);
     r.li.addEventListener('pointercancel', drop);
     r.li.addEventListener('pointerleave', () => { if (!held) start = null; });
-    r.li.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    r.li.addEventListener('click', e => { 
+      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; return; }
+      if (!touch || !small.matches) return;
+      if (picked !== p) { // first tap shows what it is tied to
+        e.preventDefault(); e.stopPropagation();
+        buttons.forEach(b => b.setAttribute('aria-pressed', false));
+        picked = p; project(p); top();
+      } else if (!e.target.closest('a')) r.li.querySelector('a').click();
+    }, true);
   });
+  const top = () => { const y = document.querySelector('.threads').getBoundingClientRect().top; if (y < 0) scrollBy({ top: y, behavior: still.matches ? 'auto' : 'smooth' }); };
+  all.addEventListener('click', () => { picked = null; buttons.forEach(b => b.setAttribute('aria-pressed', false)); thread(); });
   list.addEventListener('pointerleave', () => { if (!held) thread(); });
+  // Slack strings swing when the page scrolls.
+  let was = scrollY;
+  addEventListener('scroll', () => { const by = Math.max(-30, Math.min(30, scrollY - was)); was = scrollY; if (!still.matches) { links.forEach(l => { if (l.pull < 3) l.v += by * (l.pull === 1 ? .05 : .02); }); wake(); } }, { passive: true });
   new ResizeObserver(measure).observe(map);
   const start = buttons.find(b => '#' + b.id === location.hash);
   if (start) press(start);

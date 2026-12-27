@@ -18,7 +18,7 @@ sections:
   image: /images/future-collection/01-contours.jpg
   alt: Poster titled Future Contours showing a sculptural form with a white shell over a gold ribbed frame
 - kind: text
-  text: I designed a line of conceptual products and furniture around modern manufacturing and parametric design. The focus was on visuals that spark excitement and curiosity, woven together to tell each product's story.
+  text: I designed a line of conceptual products and furniture around modern manufacturing and parametric design. None of it had to stand up in real life, so the pictures had to do all the work.
 - kind: gallery
   images:
   - image: /images/future-collection/05-forms.jpg

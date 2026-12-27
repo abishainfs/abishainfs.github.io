@@ -82,6 +82,7 @@ content:
     fields:
       - { name: from, label: Project, type: reference, options: { collection: projects, value: '{basename}', label: '{primary}', search: fields.title } }
       - { name: to, label: Connects to, type: reference, options: { collection: projects, value: '{basename}', label: '{primary}', search: fields.title } }
+      - { name: pull, label: 'How close? 3 taut, 2 in between, 1 slack', type: number, default: 2 }
       - { name: why, label: Why (one short sentence that reads from either side), type: string }
   - name: threads
     label: Threads
@@ -132,6 +133,14 @@ content:
         fields:
           - { name: line, label: Belief, type: string }
           - { name: note, label: Note, type: text }
+      - name: reading
+        label: Of a designer
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: source, label: Source, type: string }
+          - { name: link, label: PDF, type: string }
   - name: writing
     label: Writing list
     type: file
@@ -144,6 +153,17 @@ content:
       - { name: note, label: Note, type: string }
       - { name: link, label: Link, type: string }
       - { name: cover, label: Cover, type: image }
+  - name: contact
+    label: Contact list
+    type: file
+    path: _data/contact.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: icon, label: 'Icon (email, linkedin, substack, behance, instagram)', type: string }
+      - { name: label, label: Label, type: string }
+      - { name: handle, label: Name shown, type: string }
+      - { name: link, label: Link, type: string }
   - name: about
     label: About text
     type: file

@@ -20,10 +20,10 @@ sections:
   image: /images/jessa-rego/01-baton.jpg
   alt: Two pairs of hands passing a red cylindrical baton between them, in a consultation room
 - kind: text
-  text: 'After hospital, heart patients spend around two weeks at home before rehabilitation starts. It is a quiet period, with little information and many questions.
+  text: 'After hospital, heart patients spend around two weeks at home before rehabilitation starts. Not much information, plenty of questions.
 
 
-    How might we help them take charge of their health in between?'
+    What do you give someone to get them through those two weeks?'
 - kind: gallery
   images:
   - image: /images/jessa-rego/02-journey-map.jpg
@@ -41,7 +41,7 @@ sections:
 
     One question kept coming back: who is there for patients in the meantime?'
 - kind: text
-  text: 'That became a baton. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on.
+  text: 'So we made a baton, as in a relay race. At discharge, it says: we were glad to help you through this part, and now it is yours to carry on.
 
 
     Inside are a resistance band printed with exercises and the first rehabilitation appointment.'

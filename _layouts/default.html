@@ -22,18 +22,14 @@
 <aside class="about" id="about">
   <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button><span class="quiet">{{ site.year }}</span></div>
   <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.cv != "" %} | <a href="{{ site.cv | relative_url }}">PDF CV</a>{% endif %}</p>
   <div class="bio">{% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}</div>
   <nav>
     <a href="{{ '/cv/' | relative_url }}"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
     <a href="{{ '/ethos/' | relative_url }}"{% if page.url == "/ethos/" %} aria-current="page"{% endif %}>ethos</a>
-    <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>selected work</a>
-    <a href="{{ '/all/' | relative_url }}"{% if page.url == "/all/" %} aria-current="page"{% endif %}>all work</a>
+    <a href="{{ '/' | relative_url }}"{% if page.url == "/" or page.url == "/all/" %} aria-current="page"{% endif %}>work</a>
     <a href="{{ '/threads/' | relative_url }}"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
     <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>writing</a>
-    {%- for l in site.links %}
-    <a href="{{ l.url }}">{{ l.label }} ↗</a>
-    {%- endfor %}
+    <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>contact</a>
   </nav>
 </aside>
 <main>

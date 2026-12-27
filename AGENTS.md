@@ -28,7 +28,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 `image` also accepts a full `https://` address, so images can live elsewhere if the site nears GitHub Pages' 1 GB limit. Never put video files in this repository.
 
 ## Links between projects
-- `_data/links.yml`: pairs of projects with one sentence on why. Each is written once and appears on both pages under "connected to", and as an arc on `/threads/`. Add one or two for every new project, and only when there is a real reason.
+- `_data/links.yml`: pairs of projects with one short line on why, and `pull` (3 taut, 2 in between, 1 slack). Each is written once and appears on both pages under "connected to", and as a string on `/threads/`. Never force one: a project with no links is fine.
 - `_data/threads.yml`: the questions that run through several projects, shown as buttons on `/threads/`.
 - Inside text, link with `[words](/work/other-project/)`. It opens in the overlay.
 - If you rename or delete a project file, update both data files.
@@ -38,6 +38,7 @@ Two columns. Every section (image, gallery or text) takes one column, left to ri
 Aim for an image and its text next to each other.
 
 ## His voice
+Plain, first person, warm, a bit cheeky. Short sentences. No matched pairs ("one does this, the other does that"), no lists of three for rhythm, no "not just X but Y", no summing-up line at the end. Read his Substack before writing anything for him.
 The ethos page is his own wording, in lowercase. Do not rewrite it. Never make renders or generated images for him: ask him to make them.
 
 ## Writing
@@ -45,7 +46,7 @@ The ethos page is his own wording, in lowercase. Do not rewrite it. Never make r
 
 ## Other content
 CV: `_data/cv.yml` and `_data/skills.yml`. Ethos: `_data/ethos.yml`.
-Bio: `_includes/about.md`. Email, CV, year and extra links: `_config.yml`.
+Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_includes/icons`. Year: `_config.yml`.
 
 ## Rules
 - This repository is public, including its history. Never commit raw files, patient or participant photos, or names without confirmed consent.

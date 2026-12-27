@@ -50,7 +50,7 @@ sections:
   - image: /images/showerhead/02-simulation.jpg
     alt: Page from the mould simulation report
 - kind: text
-  text: Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. So it was a better part, and a harder mould.
+  text: Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. Better part, painful mould.
 - kind: full
   image: /images/showerhead/13-secret-life.jpg
   alt: Illustrated chart following a showerhead from raw material to packaging
@@ -63,7 +63,7 @@ sections:
   text: '**The factories**
 
 
-    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like, rather than what they looked like.'
+    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like.'
 - kind: gallery
   images:
   - image: /images/showerhead/16-hephaestus.jpg

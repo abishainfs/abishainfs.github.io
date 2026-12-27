@@ -2,13 +2,14 @@
 layout: default
 title: threads
 ---
-<h1 class="bar"><b>threads</b><a href="{{ '/' | relative_url }}">selected work</a></h1>
+<h1 class="bar"><b>threads</b><a href="{{ '/' | relative_url }}">work</a></h1>
 <div class="threads" role="group" aria-label="Threads">
 {%- for t in site.data.threads %}
 <button type="button" aria-pressed="false" id="{{ t.name | slugify }}" data-question="{{ t.question | escape }}" data-projects="{{ t.projects | join: ' ' }}">{{ t.name }}</button>
 {%- endfor %}
 </div>
-<p class="question" aria-live="polite">Pick a thread, point at a project to see what it connects to, or give one a pull.</p>
+<p class="question" aria-live="polite">Pick a thread, or pull a project and see what comes with it.</p>
+<button type="button" class="everything" hidden>show everything</button>
 <div class="map" data-links="{{ site.data.links | jsonify | escape }}">
 <svg aria-hidden="true"></svg>
 <ul>
@@ -23,3 +24,4 @@ title: threads
 {%- endfor %}
 </ul>
 </div>
+<p class="quiet key">Taut string: close relatives. Slack string: distant cousins. No string: also fine.</p>

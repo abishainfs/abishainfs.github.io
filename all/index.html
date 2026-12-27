@@ -2,7 +2,8 @@
 layout: default
 title: all work
 ---
-<h1 class="bar"><b>all work</b><a href="{{ '/' | relative_url }}">selected work</a></h1>
+<h1 class="sr">all work</h1>
+<p class="bar tabs"><a href="{{ '/' | relative_url }}">selected</a><a href="{{ '/all/' | relative_url }}" aria-current="page">all</a></p>
 <ul class="index">
 {%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
 {%- for y in years %}

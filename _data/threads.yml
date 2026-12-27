@@ -1,33 +1,30 @@
-# Questions that run through several projects. Shown as buttons on the threads page.
+# Questions that run through several projects. Shown as buttons on the threads page. Only add a project if it really belongs.
 - name: joints
-  question: "What should the place where two parts meet say?"
+  question: "What happens where two things meet?"
   projects:
   - kieru
   - designing-for-one
-  - puzzles
 - name: bodies
-  question: "How does an object hold a person?"
+  question: "Will it hold you?"
   projects:
   - drift-series
   - designing-for-one
   - the-wing
 - name: care
-  question: "What can an object do between people?"
+  question: "Who is looking after whom?"
   projects:
   - jessa-rego
   - accessibility-of-joy
   - designing-for-one
-  - casegoods
 - name: making
-  question: "How do things get made, and what does it ask of people?"
+  question: "Who actually made this, and how?"
   projects:
   - drift-series
   - design-for-excellence
   - kochi-biennale
   - casegoods
-  - rethread
 - name: borrowed forms
-  question: "Where does a form come from?"
+  question: "Where did I steal this from?"
   projects:
   - the-wing
   - future-collection
@@ -39,10 +36,4 @@
   - go
   - accessibility-of-joy
   - postcards-from-europe
-  - house-of-many-colours
   - portugal
-- name: looking back
-  question: "What shapes the way I work?"
-  projects:
-  - on-the-same-page
-  - postcards-from-europe

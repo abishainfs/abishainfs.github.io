@@ -1,0 +1,11 @@
+---
+layout: default
+title: contact
+---
+<h1 class="bar"><b>contact</b><a href="{{ '/' | relative_url }}">work</a></h1>
+<ul class="contact">
+{%- for c in site.data.contact %}
+{%- capture icon %}icons/{{ c.icon }}.svg{% endcapture %}
+<li><a href="{{ c.link }}" rel="me">{% include {{ icon }} %}<span>{{ c.label }}</span><span>{{ c.handle }}</span></a></li>
+{%- endfor %}
+</ul>

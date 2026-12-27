@@ -1,71 +1,60 @@
 # Links between projects. Write each one once: it appears on both projects, and on the threads page.
-# from / to are file names in _projects, without .md. Keep "why" to one short sentence that reads well from either side.
-- from: drift-series
-  to: kieru
-  why: "Two ways of listening to wood: one bends it, the other joins it."
-- from: drift-series
-  to: portugal
-  why: "Both bend wood: with steam for the chair, with glue and a mould for the holder."
-- from: drift-series
-  to: designing-for-one
-  why: "Both start from a body: a chair fitted with a plywood rig, a bed modelled in foam."
-- from: drift-series
-  to: casegoods
-  why: "The chair, and the studio work around it."
-- from: drift-series
-  to: design-for-excellence
-  why: "Both work out how a design can be made well, more than once."
-- from: kieru
-  to: house-of-many-colours
-  why: "Both ask how a tradition can live in something new."
-- from: jessa-rego
-  to: designing-for-one
-  why: "Two care projects, side by side: one object goes home with a person, the other stays in bed with them."
-- from: jessa-rego
-  to: go
-  why: "Both pair something you hold with something on a phone."
-- from: jessa-rego
-  to: casegoods
-  why: "In both, the handover matters as much as the object."
-- from: casegoods
-  to: rethread
-  why: "Both follow what happens around a product, not only the product."
+# from / to are file names in _projects, without .md. "why" is one short line in his voice that reads well from either side.
+# pull: 3 is a close tie (a taut string), 2 is in between, 1 is a loose one (a slack string).
+# Don't force it. A project with no links is fine.
 - from: design-for-excellence
   to: kochi-biennale
-  why: "The same showerhead drawings: first to improve a part, then to question the factory."
-- from: design-for-excellence
-  to: rethread
-  why: "One asks how to make things better, the other why we make so many."
-- from: the-wing
-  to: future-collection
-  why: "Forms that began somewhere else: in a manta ray, in contour lines, in letters."
-- from: the-wing
-  to: portugal
-  why: "A ray became a seat, and river terraces became a desk."
-- from: go
-  to: postcards-from-europe
-  why: "Two ways of getting to know a new city."
-- from: go
-  to: future-collection
-  why: "Objects that exist mostly as images, and had to convince as images."
+  pull: 3
+  why: "The same showerhead. I wasn't done with it."
 - from: portugal
   to: postcards-from-europe
-  why: "The same drawing of Porto is a postcard in one, and the start of a desk in the other."
-- from: on-the-same-page
-  to: the-wing
-  why: "One of the three projects in the talk."
-- from: on-the-same-page
-  to: design-for-excellence
-  why: "One of the three projects in the talk."
-- from: on-the-same-page
-  to: drift-series
-  why: "One of the three projects in the talk."
+  pull: 3
+  why: "A drawing of Porto that ended up as both a postcard and a desk."
+- from: drift-series
+  to: casegoods
+  pull: 3
+  why: "Same studio, same sawdust."
+- from: jessa-rego
+  to: designing-for-one
+  pull: 2
+  why: "Both from my first semester of designing for care. Furniture only half prepared me."
 - from: accessibility-of-joy
   to: jessa-rego
-  why: "Both are about a threshold: the way to a park, and the way home from hospital."
+  pull: 2
+  why: "The poster I applied to the master's with, and what I did once they let me in."
+- from: jessa-rego
+  to: casegoods
+  pull: 2
+  why: "Nobody tells you how much of design is handing things over."
+- from: drift-series
+  to: kieru
+  pull: 2
+  why: "I can't leave wood alone."
+- from: drift-series
+  to: portugal
+  pull: 1
+  why: "More wood, bent against its will."
+- from: the-wing
+  to: portugal
+  pull: 1
+  why: "I stole from a manta ray, then from a river valley."
+- from: jessa-rego
+  to: go
+  pull: 1
+  why: "A thing in your hand, and a phone that has to keep up."
 - from: accessibility-of-joy
   to: go
-  why: "Two sides of the same question: what stops people from going out into their city?"
-- from: kieru
-  to: puzzles
-  why: "Pieces that hold each other: joints you can see, and paths you can't."
+  pull: 1
+  why: "Going out should not be this hard."
+- from: on-the-same-page
+  to: the-wing
+  pull: 1
+  why: "Exhibit A in the talk."
+- from: on-the-same-page
+  to: design-for-excellence
+  pull: 1
+  why: "Exhibit B in the talk."
+- from: on-the-same-page
+  to: drift-series
+  pull: 1
+  why: "Exhibit C in the talk."

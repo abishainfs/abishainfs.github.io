@@ -628,7 +628,7 @@ html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;p
 
 .swap::view-transition-old(root),.swap::view-transition-new(root){animation-duration:.18s}
 /* A small arrow after links that leave the site. */
-:is(.bio,.words,.prose,.sheet,.live-site figcaption) a[href^="http"]:not([href*="abishai.in"]):not(.out)::after,.project dl a[href^="http"]:not([href*="abishai.in"])::after{content:'\2009↗';content:'\2009↗'/'';font-size:.82em}
+:is(.bio,.words,.prose,.sheet,.live-site figcaption) a[href^="http"]:not([href*="abishai.in"]):not(.out)::after,.project dl a[href^="http"]:not([href*="abishai.in"])::after{content:'\202F↗';content:'\202F↗'/'';font-size:.82em}
 /* A working prototype in a phone frame. */
 .live-site .handset{position:relative;display:block;width:min(100%,22rem,calc(76vh*390/844));aspect-ratio:390/844;overflow:hidden;border-radius:2.1rem;background:#fff center/cover;box-shadow:0 0 0 1px rgba(30,30,40,.7),0 0 0 .5rem #fff,0 0 0 calc(.5rem + 1px) rgba(40,30,20,.16),0 24px 50px -26px rgba(40,30,20,.4);margin:.5rem}
 .body figure.live-site:not(.gallery):not(.pair) .handset img{width:100%;height:100%;max-height:none;object-fit:cover}

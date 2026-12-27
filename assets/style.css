@@ -43,7 +43,10 @@ nav a[aria-current]{color:var(--ink)}
 .body>*{min-width:0}
 .body>.both,.body>.pair,.body>.video{grid-column:1/-1}
 .body figure:not(.gallery):not(.pair) img{width:auto;max-width:100%;max-height:72vh}
+.body figure:not(.gallery):not(.pair) img[style]{width:min(100%,calc(72vh*var(--r)));aspect-ratio:var(--r)}
+.body>.both img[style]{width:min(100%,calc(80vh*var(--r)))!important}
 .body>.both img{max-height:80vh}
+@media(min-width:761px){.body>.words{position:sticky;top:4.4rem}}
 .words{max-width:30rem;text-wrap:pretty}
 .words>*+*{margin-top:1rem}
 .words h2{font-weight:650}

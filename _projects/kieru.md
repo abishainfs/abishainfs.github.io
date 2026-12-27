@@ -49,7 +49,7 @@ sections:
   image_2: /images/kieru/07-bracket.jpg
   alt_2: A small wooden bracket held in a mortise under a shelf
   caption: A simple mortise takes different brackets, depending on what is on display.
-- kind: wide
+- kind: full
   image: /images/kieru/04-elevations.jpg
   alt: Front and side elevation drawings with dimensions
 - kind: full

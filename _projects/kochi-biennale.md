@@ -28,6 +28,20 @@ sections:
   caption: Welcome to the Machine
 - kind: text
   text: I took my own engineering drawings of a showerhead and reimagined them as parts of a factory. The pipe became an assembly line. The body became an electroplating tank.
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/08-nozzle.jpg
+    alt: Engineering drawing of a spout, scribbled over in blue hatching and pink marker
+    caption: The Nozzle Shall Decide
+  - image: /images/kochi-biennale/11-uncomfortables.jpg
+    alt: Marked-up drawing of a figure sitting on a machine, with a yellow note reading model
+    caption: Uncomfortables
+  - image: /images/kochi-biennale/10-exploded-men.jpg
+    alt: Exploded showerhead assembly drawing covered in red handwritten notes
+    caption: Exploded Men
+  - image: /images/kochi-biennale/09-bill-of-qualities.jpg
+    alt: A bill of materials table with one row rewritten by hand, pinned under orange and white notes
+    caption: Bill of Qualities
 - kind: pair
   image: /images/kochi-biennale/03-jhula.jpg
   alt: Drawing of a showerhead face crossed by jagged lines, with a small figure looking over a section below
@@ -44,12 +58,32 @@ sections:
   - image: /images/kochi-biennale/05-the-baptism.jpg
     alt: Section drawing of a small figure in a tank of water, connected to a hose
     caption: The Baptism
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/13-table.jpg
+    alt: Drawings and showerhead parts laid out in a loose grid on a table, seen from above
+    caption: On the studio table
+  - image: /images/kochi-biennale/12-studio.jpg
+    alt: A studio desk covered in papers, with drawings pinned to the wall behind it
+  - image: /images/kochi-biennale/14-studio-wall.jpg
+    alt: Drawings pinned to a studio wall around one large print
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/07-panel.jpg
+    alt: One large drawing and seven small ones pinned to a hessian panel
+    caption: On the wall in Kochi
+  - image: /images/kochi-biennale/15-corner.jpg
+    alt: One end of the tackboard, with drawings, notes and showerhead parts
+  - image: /images/kochi-biennale/16-portion.jpg
+    alt: Overlapping drawings, cyanotypes and a showerhead pinned to hessian
+  - image: /images/kochi-biennale/17-cyanotype.jpg
+    alt: A cyanotype of a valve, pinned beneath a note about a bill of qualities
 - kind: text
   text: The display brought together the work of five of us, to show how design students think and make decisions about issues that affect everyday life.
-- kind: full
-  image: /images/kochi-biennale/06-board.jpg
-  alt: Large tackboard covered in drawings, prints, notes and small objects
-- kind: full
-  image: /images/kochi-biennale/07-panel.jpg
-  alt: One large drawing and seven small ones pinned to a hessian panel
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/06-board.jpg
+    alt: Large tackboard covered in drawings, prints, notes and small objects
+  - image: /images/kochi-biennale/18-wall.jpg
+    alt: The same tackboard on a white wall, seen from the front
 ---

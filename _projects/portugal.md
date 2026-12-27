@@ -33,11 +33,10 @@ sections:
 
 
     A desk that started in Porto, with [this drawing](/work/postcards-from-europe/), and moved up the Douro to its terraced vineyards. The drawers stack like layers of rock.'
-- kind: full
-  image: /images/portugal/05-strate.jpg
-  alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
 - kind: gallery
   images:
+  - image: /images/portugal/05-strate.jpg
+    alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
   - image: /images/portugal/07-strate-sketches.jpg
     alt: Sketches of stacked drawers and angled desktops
   - image: /images/portugal/06-strate-detail.jpg

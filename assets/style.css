@@ -520,6 +520,7 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .story{grid-column:1/-1}
 .story svg{display:none;width:100%;height:24rem;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
 .story.drawn svg{display:block}
+.story .stage{position:relative}
 .story .thick{stroke-width:1.8}
 .story .thin{stroke:#a8a8a8}
 .story .ghost{stroke:#b5b5b5;stroke-dasharray:3 4}

@@ -74,7 +74,7 @@ sections:
     So the same stone goes from person to person, for years.
 - kind: framed
   image: /images/etching/21-framed.jpg
-  caption: 'The same print, framed'
+  caption: 'House on the water / The same print, framed'
   alt: 'The blue etching in a pale wooden frame on a dark wall'
 - kind: framed
   image: /images/etching/22-window-brown.jpg

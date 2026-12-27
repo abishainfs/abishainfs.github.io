@@ -1,4 +1,4 @@
-# abishainfs.github.io
+# www.abishai.in
 
 Portfolio of Abishai Choragudi. To change anything, see [AGENTS.md](AGENTS.md).
 

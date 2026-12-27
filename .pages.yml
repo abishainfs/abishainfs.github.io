@@ -160,7 +160,7 @@ content:
     format: yaml
     list: true
     fields:
-      - { name: icon, label: 'Icon (email, linkedin, substack, behance, instagram)', type: string }
+      - { name: icon, label: 'Icon (email, linkedin, substack, instagram)', type: string }
       - { name: label, label: Label, type: string }
       - { name: handle, label: Name shown, type: string }
       - { name: link, label: Link, type: string }

@@ -1,4 +1,4 @@
-# The contact page. icon is a file in _includes/icons (email, linkedin, substack, behance, instagram).
+# The contact page. icon is a file in _includes/icons (email, linkedin, substack, instagram).
 - icon: email
   label: Email
   handle: abishainfs@gmail.com
@@ -11,7 +11,3 @@
   label: Substack
   handle: Abishai Choragudi
   link: https://abishaichoragudi398035.substack.com
-- icon: behance
-  label: Behance
-  handle: abishark
-  link: https://www.behance.net/abishark

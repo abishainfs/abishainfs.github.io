@@ -48,6 +48,9 @@ The ethos page is his own wording, in lowercase. Do not rewrite it. Never make r
 CV: `_data/cv.yml` and `_data/skills.yml`. Ethos: `_data/ethos.yml`.
 Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_includes/icons`. Year: `_config.yml`.
 
+## Old addresses
+`moved/` holds one small file per slug from his old Wix site, each forwarding to the new page. If you rename a project, update `to:` there and add one for the old name.
+
 ## Rules
 - This repository is public, including its history. Never commit raw files, patient or participant photos, or names without confirmed consent.
 - Casegoods and client work needs their permission, and credit to the studio and photographer.

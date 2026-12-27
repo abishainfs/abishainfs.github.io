@@ -5,6 +5,7 @@ title: Unsigned
 year: 2023
 image: /images/writing/03-unsigned.jpg
 alt: Students sitting on the lawn in front of a brick and concrete building, in black and white
+caption: "Image: Sangath"
 note: On B.V. Doshi. Published in The Spiral, Faculty of Design, CEPT University, March 2023
 ---
 The city of Ahmedabad has a long history of place-making, as anybody who’s done Hamid sir’s “Remodeling Residences” will readily agree. After the pols, the modernism that occurred on the other side of the Sabarmati marked the beginning of a new era – it was in this context that Doshi comes into the picture. The search for the “Indian Identity” that began with Mahatma Gandhi was a quest that he pursued through his work (Doshi, 2015) . One could almost use his buildings as illustrations for what Gandhiji talks about - they shared the modern spirit. He was just a man from humble beginnings and no background in design, driven only by his desire to make things that better the lives of people like him.

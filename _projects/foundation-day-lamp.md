@@ -5,7 +5,7 @@ year: 2022
 order: 22
 cover: /images/foundation-day-lamp/01-lamp-2022.jpg
 blurb: 'Every year the Faculty of Design makes a lamp for its Foundation Day. These are two of them.'
-goal: 'Make a lamp worth gathering around.'
+goal: "Design and make the lamp for Foundation Day."
 made: 'Worked on the models and drawings with the other students. In 2022 I also mentored students through it, along with Ansh, and wrote about it for the college magazine.'
 threads: false
 years: 2021–2022
@@ -13,7 +13,7 @@ facts:
 - label: For
   value: 'Foundation Day, Faculty of Design, CEPT University'
 - label: Made with
-  value: 'Students of the Faculty of Design'
+  value: 'Students of the Faculty of Design. Mentored with Ansh Ajmera in 2022'
 - label: Years
   value: '2021 and 2022'
 sections:
@@ -23,12 +23,12 @@ sections:
   caption: '2022'
 - kind: text
   text: |-
-    Every year the college turns a year older and the students make it a lamp. It has to hold diyas, survive the speeches, and look good in a circle of flowers.
+    Every year on Foundation Day, students of the Faculty of Design make a new lamp. The diyas are lit on it, and everybody gathers around.
 - kind: text
   text: |-
-    In 2022 we began with moving parts and big ideas. Then came the deadline. What stayed is a metal stem with plywood arms in layers, turning as they climb.
+    In 2022 we began with some very ambitious ideas, including moving parts. Then the deadline came closer. What stayed is a metal stem with plywood arms in layers, which turn as they go up.
 
-    By then I was one of the older ones, so Ansh and I mentored the students working on it.
+    I also mentored the students working on it, along with Ansh Ajmera.
 - kind: gallery
   images:
   - image: /images/foundation-day-lamp/06-study.jpg
@@ -43,7 +43,7 @@ sections:
   caption: 'Lit'
 - kind: text
   text: |-
-    The one from 2021 is bamboo. Every pole leans, and the lean is what holds it up.
+    The one from 2021 is made of bamboo. All the poles lean, and they hold each other up.
 - kind: full
   image: /images/foundation-day-lamp/04-lamp-2021.jpg
   alt: 'A twisting lamp of green bamboo poles standing in a ring of yellow and red petals'

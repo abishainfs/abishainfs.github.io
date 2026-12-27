@@ -18,7 +18,7 @@ facts:
 sections:
 - kind: full
   image: /images/casegoods/12-with-prototype.jpg
-  caption: 'Looking for trouble'
+  caption: 'Checking a prototype'
   alt: Abishai looking closely along the backrest of a chair prototype in the workshop
 - kind: text
   text: On paper I was a product designer and communications coordinator. In practice that meant developing furniture and bespoke projects, answering clients, talking to the workshop, and working out what on earth needed to happen next.
@@ -39,10 +39,10 @@ sections:
 
     Sketches, models and drawings; joinery, stability and finish. For the [Drift chair](/work/drift-series/), that meant comparing timbers and working with wood-bending specialists to see what the material would allow.'
 - kind: text
-  text: '**Between the client and the studio**
+  text: |-
+    **Between the client and the studio**
 
-
-    A client comes with a feeling. You send back dimensions, materials, options and a quotation they can say yes to. I handled the day-to-day, with senior oversight.'
+    Clients often come with a feeling, or a picture. My work was to help turn that into dimensions, materials, options and a quotation. I handled the day-to-day of this, with senior oversight.
 - kind: gallery
   images:
   - image: /images/casegoods/05-workshop.jpg
@@ -63,7 +63,7 @@ sections:
     caption: 'With the Drift chair'
     alt: Abishai standing behind the Drift chair at an exhibition, in black and white
   - image: /images/casegoods/11-carrying.jpg
-    caption: 'Also part of the job'
+    caption: 'Moving the chair'
     alt: Abishai carrying the Drift chair, smiling
   caption: India Design ID 2025
 - kind: text

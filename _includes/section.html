@@ -9,6 +9,8 @@
 <div class="words"><div>{{ s.text | markdownify }}</div></div>
 {%- elsif s.kind == "gallery" -%}
 {% include gallery.html images=s.images caption=s.caption %}
+{%- elsif s.kind == "justified" -%}
+{% include justified.html images=s.images height=s.height %}
 {%- elsif s.kind == "scroll" -%}
 {% include scroll.html drawing=s.drawing images=s.images caption=s.caption alt=s.alt %}
 {%- elsif s.kind == "pair" -%}

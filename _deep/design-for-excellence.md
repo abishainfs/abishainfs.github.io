@@ -1,6 +1,6 @@
 ---
 title: A Search for Excellence
-subtitle: The numbers, the mould, three factories and the price of a cup of tea.
+subtitle: "The questions, the numbers, the factory visits, and costing a cup of tea."
 cover: /images/showerhead/17-mould.jpg
 parts: [Three questions, How is it made?, How could it be made better?, Field trips, A cup of tea, What next?]
 sections:
@@ -8,18 +8,16 @@ sections:
   text: Three questions
 - kind: text
   text: |-
-    The whole semester hung on three questions.
+    The course asked us three questions, and I tried to answer each of them with the same showerhead.
 
     1. How are products made today, and why?
-    2. How can manufacturers make better products? Or: how can they make products, better?
+    2. How can manufacturers make better products? Or, how can they make products, better?
     3. What does the future of manufacturing look like?
-
-    The showerhead was just the thing I carried around while asking them.
 - kind: text
   text: |-
-    The first trick is learning to count. A **part** is a thing you have to draw. A **component** is a thing that ends up in the box.
+    The first thing I had to learn was the difference between a part and a component. This showerhead has 37 components, but only 8 different parts, since things like screws repeat.
 
-    This showerhead has 8 parts and 37 components, because the same small piece can turn up many times. So: eight drawings, at the very least. Mine came to fifteen sheets.
+    So you need at least 8 part drawings before anybody can make it. With the assemblies, mine came to 15 sheets.
 - kind: part
   text: How is it made?
 - kind: gallery
@@ -29,16 +27,18 @@ sections:
     caption: The head, assembled and exploded
   - image: /images/deep-dfx/07-drawing.jpg
     alt: Engineering drawing of the spout surface with the position of every nozzle
-    caption: The spout surface. Every nozzle has an address.
+    caption: The spout surface, with the position of every nozzle
   - image: /images/deep-dfx/08-drawing.jpg
     alt: Engineering drawing of the full showerhead with its arm and a section
     caption: The full assembly, with its arm
 - kind: text
   text: |-
-    The front cover is ABS, injection moulded. The spout surface is silicone, and it begins as quartzite: a rock that gets turned into rubber, pressed into a hot mould and cured until it stays that way.
+    The front cover is injection moulded in ABS. The spout surface is silicone, which begins its life as quartzite, and is then compression moulded and cured.
+
+    So the soft part of a showerhead actually starts as a rock!
 - kind: text
   text: |-
-    Then you plan for the ones that go wrong. Somebody orders 25,000 covers. If one in twenty comes out bad, you have to run 26,300.
+    Then come the numbers. If someone orders 25,000 covers and you expect 5% of them to be defective, you have to plan for 26,300.
 
     | The front cover | |
     |---|---|
@@ -47,69 +47,69 @@ sections:
     | Shot size | 20 cc |
     | Clamping force | 13 tonnes |
     | Injection pressure | 56 MPa |
-    | One cycle | 14.7 seconds |
-    | The die lasts | over 100,000 cycles |
+    | Cycle time | 14.7 seconds |
+    | Die life | over 100,000 cycles |
 
-    These come from a simulation, not a factory. My own report says it is not possible to estimate an accurate quote from them, and I stand by that.
+    These come from a simulation, so please take them as estimates. An accurate quote is not possible from this alone.
 - kind: full
   image: /images/deep-dfx/05-chart.jpg
   alt: Flowchart in yellow and orange, divided into columns, for moulding the head subassembly
-  caption: One of five process charts. This is the boring kind.
+  caption: One of the five process charts
 - kind: part
   text: How could it be made better?
 - kind: text
   text: |-
-    “Better” turned out to be four arrows. Cycle time down. Machine tonnage down. Injection pressure down. Part quality up.
+    For a manufacturer, better means something quite specific: a shorter cycle time, a smaller machine, less injection pressure, and better quality in the part.
 
-    The biggest lever was one small hole: the gate, where the plastic enters the mould.
+    A lot of this depends on the gate, which is the point where the plastic enters the mould.
 - kind: gallery
   images:
   - image: /images/showerhead/10-side-gate.jpg
     alt: Simulation of the plate filled from the side
-    caption: From the side. Look at the edges.
+    caption: Filled from the side
   - image: /images/showerhead/12-defects.jpg
     alt: Two close photographs of flawed edges on the moulded plate
-    caption: The real part. Same edges.
+    caption: The defects on the real part
   - image: /images/showerhead/11-centre-gate.jpg
     alt: Simulation of the plate filled from the centre
-    caption: From the centre
+    caption: Filled from the centre
 - kind: text
   text: |-
-    First I filled it from the side, and the computer made the same mistake as the factory. The simulation predicted a warped wall, right where the moulded part has its defects.
-- kind: text
-  text: |-
-    Then there is the water. The tests for a showerhead worry about more than how much comes out. They measure how hard it lands, and where. People dislike a spray that is hollow in the middle.
+    I first simulated filling it from the side. The results predicted a warpage in the wall, and this matched the defects that we could see in the actual moulded part.
 
-    Someone has a job measuring that. Good.
+    Filling from the centre was better on most counts, but it makes the mould much harder to build.
+- kind: text
+  text: |-
+    There are also tests for the water itself. They don't just measure how much of it comes out, but also how hard it lands and where. Apparently people really don't like a spray that is hollow in the middle!
 - kind: part
   text: Field trips
 - kind: text
   text: |-
-    We spent August and September in other people's factories, taking notes. I have left the names out.
+    We visited a few factories in August and September 2022, and I wrote a short report on each. I have left out the names of the companies here.
 - kind: text
   text: |-
     **A lighting factory**
 
-    They had built a machine for one job: it drills and taps fourteen holes in one go. It takes about two years to pay for itself, and after that it just keeps going. The aluminium scrap gets melted and comes round again.
+    They had a special-purpose machine that drills and taps fourteen holes at once. A machine like this takes around two years to pay for itself. The aluminium scrap is melted and used again.
 
-    Sadasivan Sir has a phrase for the other way of doing things: *kuch-khushi*. Make it however you please. The opposite of that is excellence.
+    Sadasivan Sir has a nice phrase for making things however one pleases, 'kuch-khushi', and he would contrast it with excellence.
 - kind: text
   text: |-
-    **A wire factory**
+    **A wire products factory**
 
-    They designed a kitchen tray that folds flat. Cheaper to pack, cheaper to send, clever in every way. It did not sell, because carpenters would not adopt it.
+    They had designed a tray that folds, which brought down the cost of packaging and logistics. It was a clever product, but it didn't sell, because the carpenters who had to install it didn't adopt it.
 
-    Raymond Loewy called this MAYA: most advanced, yet acceptable. The carpenter had not found it acceptable.
+    This is what Raymond Loewy called MAYA, most advanced yet acceptable.
 - kind: text
   text: |-
-    A plate rack from the same factory was fine, except that it was noisy. People said so. Now it is dipped in rubber.
+    They also had a plate rack that people found noisy, so now it is dip-coated in rubber.
 
-    From my notes: “Design with all stakeholders in mind (especially carpenters).”
+    What I wrote down at the end of this visit was, “Design with all stakeholders in mind (especially carpenters).”
 - kind: text
   text: |-
     **A tool room**
 
-    This is where the moulds themselves are made. Sparks eat steel into shape under liquid. We learnt to read a bad moulding backwards, from the mark on the plastic to the mistake in the metal.
+    This is where the tools and dies themselves are designed and made, by processes like EDM. We also learned how to troubleshoot moulding defects, going from the defect on the part back to its cause in the mould.
 - kind: gallery
   images:
   - image: /images/deep-dfx/03-mould-sketch.jpg
@@ -117,20 +117,20 @@ sections:
     caption: A mould, in two kinds of steel
   - image: /images/deep-dfx/02-bulb-sketch.jpg
     alt: Red and black section sketch of a rounded product with numbered parts and notes on moulding
-    caption: Working out how somebody else's product was moulded
+    caption: A sketch from class, looking at how a product was moulded
 - kind: part
   text: A cup of tea
 - kind: text
   text: |-
-    To learn costing, I costed a cup of tea.
+    We also learned costing, and one of the exercises was to cost a cup of tea.
 
-    | One cup | |
+    | One cup of tea | |
     |---|---|
     | Ingredients | about ₹4.50 |
     | Fifteen minutes of labour | about ₹5 |
-    | Gas | 9 paise |
+    | LPG | ₹0.09 |
 
-    The person making it costs more than everything in the cup.
+    So more than half of the cost is the person making it. This is easy to forget with a cup of tea, and even easier with a showerhead.
 - kind: note
   title: each object hides a network
   link: https://notes.abishai.in/people,-labour-and-systems
@@ -140,9 +140,7 @@ sections:
   text: What next?
 - kind: text
   text: |-
-    The third question had no part number. What does the future of manufacturing look like?
-
-    This is where the drawings stop being polite. I took my own engineering drawings and let them go wrong. The pipe became an assembly line. The body became a tank.
+    For the third question, about the future, I went back to my own engineering drawings and began drawing over them. The pipe became an assembly line, and the body became an electroplating tank.
 - kind: gallery
   images:
   - image: /images/etching/11-showerhead-patents.jpg
@@ -153,5 +151,5 @@ sections:
     caption: Lights Out
 - kind: text
   text: |-
-    They went to the [Students' Biennale in Kochi](/work/kochi-biennale/), which is an odd place for a showerhead to end up.
+    These drawings later went to the [Students' Biennale in Kochi](/work/kochi-biennale/).
 ---

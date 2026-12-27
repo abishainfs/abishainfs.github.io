@@ -55,6 +55,7 @@ content:
                 - { value: full, label: Image (one column) }
                 - { value: wide, label: Wide image (both columns) }
                 - { value: gallery, label: Gallery (images that fade into each other) }
+                - { value: justified, label: Justified gallery (even rows, nothing cropped) }
                 - { value: pair, label: Two images side by side }
                 - { value: note, label: Window onto a field note (title, text, link) }
                 - { value: part, label: Heading for a part (deep dives only) }
@@ -66,7 +67,7 @@ content:
                 - { value: video, label: Video }
           - { name: image, label: Image, type: image }
           - name: images
-            label: Gallery images (galleries only)
+            label: Pictures (galleries only)
             type: object
             list: true
             fields:
@@ -79,6 +80,7 @@ content:
           - { name: alt_2, label: Describe the second image, type: string }
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
+          - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
           - { name: title, label: Title (field notes only), type: string }
           - { name: link, label: Link (field notes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
@@ -108,6 +110,7 @@ content:
                 - { value: full, label: Image (one column) }
                 - { value: wide, label: Wide image (both columns) }
                 - { value: gallery, label: Gallery (images that fade into each other) }
+                - { value: justified, label: Justified gallery (even rows, nothing cropped) }
                 - { value: pair, label: Two images side by side }
                 - { value: note, label: Window onto a field note (title, text, link) }
                 - { value: part, label: Heading for a part (deep dives only) }
@@ -119,7 +122,7 @@ content:
                 - { value: video, label: Video }
           - { name: image, label: Image, type: image }
           - name: images
-            label: Gallery images (galleries only)
+            label: Pictures (galleries only)
             type: object
             list: true
             fields:
@@ -132,6 +135,7 @@ content:
           - { name: alt_2, label: Describe the second image, type: string }
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
+          - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
           - { name: title, label: Title (field notes only), type: string }
           - { name: link, label: Link (field notes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }

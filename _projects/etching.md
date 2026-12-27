@@ -1,12 +1,12 @@
 ---
 title: 'Etching and Lithography'
-subtitle: 'Learning to draw with acid, grease and stone'
+subtitle: "Kashmir summer school, 2022"
 year: 2022
 order: 9
 cover: /images/etching/01-house.jpg
-blurb: 'A summer of printmaking. It went on to become an important part of how I work and how I see things.'
+blurb: "An etching and some lithography from a summer school, and why it stayed with me."
 goal: 'Learn to draw the houses of Kashmir, then learn to print them.'
-made: 'Drew, etched and printed one plate, ground some stones, and never quite got over it.'
+made: "Drew the houses, etched and printed one plate, and learned some lithography."
 facts:
 - label: Context
   value: 'CEPT University, Summer School 2022, Drawing Workshop Regarding the Vernacular of Kashmir'
@@ -19,24 +19,24 @@ sections:
   caption: 'House on the water / Etching, 2022'
 - kind: text
   text: |-
-    We started with pencils, drawing timber houses until we understood how they stood up. Then we were handed a metal plate and told to do it backwards.
+    This was a summer school at CEPT on the vernacular architecture of Kashmir. We first spent time sketching the houses, to understand how they are put together, and then learned to etch them.
 
-    One error made early on amplifies into a blunder which can ruin the print. Etching has a long memory. Get one step wrong on Monday and it turns up on Friday.
+    What I found quite different from drawing on paper is that you can't really go back. One error made early on amplifies into a blunder which can ruin the print, and you only find out at the very end!
 - kind: full
   image: /images/etching/04-wall.jpg
   alt: 'Small drawings of houses, doors and windows pinned in rows to hessian'
-  caption: 'Everybody''s drawings, before anybody had met the acid'
+  caption: 'The whole group''s drawings, before etching'
 - kind: text
   text: |-
-    **How to make an etching**
+    **How it works**
 
-    1. Cover the plate in ground.
-    2. Transfer the drawing with red oxide.
+    1. Apply the ground to the metal plate.
+    2. Transfer the drawing onto it with red oxide.
     3. Draw through the ground with a needle.
-    4. Give it a bath in acid. The acid eats the line.
-    5. Clean the plate. Ink it. Wipe off nearly all of the ink.
-    6. Soak the paper, then blot it.
-    7. Press. Peel. Find out.
+    4. Put the plate in an acid bath. The acid only bites where you have drawn.
+    5. Clean the plate, ink it, and wipe it.
+    6. Soak the paper and blot it.
+    7. Print.
 - kind: gallery
   images:
   - image: /images/etching/03-transfer.jpg
@@ -50,11 +50,11 @@ sections:
     caption: 'The press'
 - kind: text
   text: |-
-    **And then, stones**
+    **Lithography**
 
-    Lithography is drawn on a slab of limestone. When you are done printing, you grind the drawing off, stone against stone, with grit and water, until it is blank again. Then somebody else draws on it.
+    Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and it can be used again.
 
-    The stones live under the table. They are heavier than they look, and they look heavy.
+    So the same stone goes from person to person, for years.
 - kind: gallery
   images:
   - image: /images/etching/07-grinding.jpg
@@ -62,17 +62,17 @@ sections:
     caption: 'Grinding one stone with another'
   - image: /images/etching/06-stone.jpg
     alt: 'Hands resting on a stack of two wet stones'
-    caption: 'Wet, slow and very satisfying'
+    caption: 'Two stones, before grinding'
   - image: /images/etching/08-stones-table.jpg
     alt: 'A glass-topped inking table with ink rollers, and rows of litho stones stored below'
     caption: 'The inking table, with the stones underneath'
 - kind: text
   text: |-
-    **What it did to me**
+    **Since then**
 
-    This turned into an important part of the way I work, and of the way I see things in general. You learn to look for the line that holds the drawing up. You learn that a process has an order, and that the order does not care about your deadline.
+    One lovely thing about CEPT was that you could go see an exhibition, and then go down to the workshop and actually learn to make a print yourself. I think you experience the art in a deeper way after that.
 
-    That same year I put two manta rays on film for a cyanotype. A few months later I did it to three old showerhead patents. Then I drew [a factory](/work/kochi-biennale/), entirely in black.
+    It has become quite an important part of how I work, and how I see things in general. There are two manta rays on film for a cyanotype from the same year, three old showerhead patents from a few months later, and then [the factory drawings](/work/kochi-biennale/) for Kochi. None of these are etchings, strictly speaking, but I do think they come from the same place.
 - kind: gallery
   images:
   - image: /images/etching/10-manta.jpg

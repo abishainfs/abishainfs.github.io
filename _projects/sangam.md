@@ -50,9 +50,9 @@ sections:
   caption: 'Sections through the inner lanes'
 - kind: text
   text: |-
-    Fewer people come through the inner lanes. They stay longer, though.
+    Fewer people come through the inner lanes, but they seem to stay longer.
 
-    And if you are wondering who made the poster this good: a great deal of that is Geetanjali.
+    A lot of the credit for this poster goes to Geetanjali. It would not look like this without her.
 - kind: wide
   image: /images/sangam/01-sheet.jpg
   alt: 'The full sheet with title, seven drawings and text'

@@ -1,6 +1,6 @@
 ---
-title: How to Sit on a Manta Ray
-subtitle: The animal, the beach, the angles and the bolts.
+title: "The Wing, in Detail"
+subtitle: "The animal, the beach, how people sit, and how it would be made."
 cover: /images/deep-wing/02-joints.jpg
 parts: [The animal, The beach, The sitting, The shape, The making of it]
 sections:
@@ -9,21 +9,21 @@ sections:
 - kind: full
   image: /images/deep-wing/02-joints.jpg
   alt: Blue watercolour studies of jointed bones and cartilage with handwritten notes
-  caption: Bone, cartilage, bone, cartilage
+  caption: How the bones and cartilage join
 - kind: text
   text: |-
-    Manta rays are harmless, curious and, by all accounts, up for a game. People call them the birds of the ocean. Illegal fishing is why there are fewer of them every year.
+    I chose the manta ray because they are such lovely animals. They are playful, they are harmless, and people call them the birds of the ocean. Their numbers have been declining, largely due to illegal fishing.
 
-    Their pups are born with their fins wrapped around them. Like a burrito!
+    Also, the pups are born with their fins wrapped around them, like a burrito!
 - kind: text
   text: |-
-    A manta swims with two waves at once. A big one runs from the root of the fin to its tip, about once a second, and does the pushing. A low one runs from front to back and keeps the water from dragging.
+    The wing moves with two waves. One travels from the root to the tip and gives most of the thrust, and the other is a low wave from front to back, which reduces the drag.
 
-    Inside the fin there are rows of small cartilage pieces, staggered and braced across each other. During motion, each one works like a beam held at one end and loaded at the other. That is a building. It just happens to be alive.
+    Inside, the cartilage is staggered and cross-braced, and during motion each bone functions as an end-loaded cantilevered beam.
 - kind: full
   image: /images/deep-wing/07-notes.jpg
   alt: Dotted notebook page titled Characteristics of Manta Rays, with diagrams of movement and bracing
-  caption: Notes. Stiff at the shoulder, loose at the tip.
+  caption: Notes on movement and bracing
 - kind: wide
   image: /images/deep-wing/08-locomotion.jpg
   alt: Three annotated sketches of a manta ray moving its fins through one stroke
@@ -31,10 +31,10 @@ sections:
 - kind: wide
   image: /images/deep-wing/03-motif.jpg
   alt: Six steps reducing a manta ray to a few curved blue strokes, beside the final motif
-  caption: Taking lines away until it was almost not a ray
+  caption: Arriving at the motif
 - kind: text
   text: |-
-    I kept drawing the ray with fewer and fewer lines. The one that was left became a motif, and the motif became a pattern, and the patterns taught me how the curves like to sit next to each other.
+    I drew the ray again and again until I had a motif, and used it to make patterns and textures. This helped me understand its curves before I began with any form.
 - kind: gallery
   images:
   - image: /images/deep-wing/06-patterns.jpg
@@ -42,7 +42,7 @@ sections:
     caption: Patterns from the motif
   - image: /images/deep-wing/05-essence.jpg
     alt: Five small diagrams, from curved and planar surfaces to mass and planar form transitions
-    caption: Five things worth stealing
+    caption: The principles I took from it
 - kind: part
   text: The beach
 - kind: full
@@ -51,27 +51,27 @@ sections:
   caption: Shivrajpur, from above
 - kind: text
   text: |-
-    Shivrajpur is near Dwarka, on the western edge of Gujarat. It has a Blue Flag, which means clean water, clean sand and a safe place to swim. It had very few places to sit, and all of them were bamboo.
+    Shivrajpur is a beach near Dwarka in Gujarat, and it has the Blue Flag certification. There were very few places to sit there, and all of them were made of bamboo. They didn't really respond to the water, the sand, or what makes the beach special.
 
-    So, a question: can a seat give people a good time, and slip in a word about the animal while they are on it?
+    So the question was, how can we provide a seating artefact which is joyful to use, and also subtly conveys the idea of marine conservation?
 - kind: part
   text: The sitting
 - kind: gallery
   images:
   - image: /images/deep-wing/11-posture.jpg
     alt: Pencil sketches of people lounging, hugging their knees and lying in a deckchair
-    caption: Nobody sits properly on a beach
+    caption: On the ground, and in a deckchair
   - image: /images/deep-wing/12-posture.jpg
     alt: Pencil sketches of people on chairs, stools and benches
-    caption: How they sit everywhere else
+    caption: On chairs and benches
   - image: /images/deep-wing/13-posture.jpg
     alt: Pencil sketches of people crouching, sliding and lying on slopes
-    caption: And what they do with a slope
+    caption: On a slope
 - kind: text
   text: |-
-    Before the form, I drew people. Slouching, squatting, pretending to read. Four angles between back and thigh cover most of it.
+    I sketched a lot of people sitting, because nobody sits on a beach the way they sit on a chair. From these I took four postures to design for.
 
-    | How you feel | Angle |
+    | Posture | Angle |
     |---|---|
     | Alert | 108° |
     | Casual | 116° |
@@ -81,9 +81,6 @@ sections:
   image: /images/deep-wing/09-angles.jpg
   alt: Four blue line figures at 108, 116, 123 and 144.7 degrees
   caption: From alert to carefree
-- kind: text
-  text: |-
-    The point seven was important to me at the time.
 - kind: part
   text: The shape
 - kind: gallery
@@ -96,10 +93,10 @@ sections:
     caption: Paper, curved
   - image: /images/deep-wing/04-aluminium.jpg
     alt: A small twisted form in sheet aluminium on a grey background
-    caption: Aluminium, persuaded by hand
+    caption: Aluminium sheet
 - kind: text
   text: |-
-    Paper is a good liar. It will hold any curve you like for as long as it takes to photograph it. Aluminium has its own opinion, so I tried that too.
+    I began with paper models, since they are quick and you can try many of them. After that I tried a small one in aluminium sheet.
 - kind: full
   image: /images/deep-wing/10-ideas.jpg
   alt: Grid of colour sketches, paper models and pencil drawings for the seat
@@ -107,22 +104,22 @@ sections:
 - kind: full
   image: /images/deep-wing/14-forms.jpg
   alt: Grid of digital models of the seat, from solid to ribbed to wire frame
-  caption: From solid, to ribs, to a frame you can see the sea through
+  caption: From a solid form, to ribs, to a frame
 - kind: part
   text: The making of it
 - kind: text
   text: |-
-    I scored each way of building it on form, strength, maintenance, how easy it is to make, weather and how easy it is to install. Steel, half-recycled plastic, solid aluminium, expanded mesh, investment casting.
+    I compared a few ways of building it on form, strength, maintenance, manufacturability, weather resistance and ease of installation. The options were steel, a mix of recycled and virgin plastic, aluminium, expanded mesh, investment casting and an aluminium frame.
 
-    The aluminium frame won.
+    The aluminium frame did the best overall, so I went ahead with that.
 - kind: full
   image: /images/deep-wing/15-matrix.jpg
   alt: Six radar charts comparing materials and manufacturing methods
-  caption: The shortlist, as spider webs
+  caption: Comparing materials and methods
 - kind: full
   image: /images/the-wing/10-exploded.jpg
   alt: Exploded drawing of the seat showing panels, joints, aluminium rods, sheets and anchors with material labels
-  caption: Everything, slightly apart
+  caption: The parts
 - kind: text
   text: |-
     - **Rods:** 12 mm 6063 aluminium, anodised in an iridescent blue
@@ -136,5 +133,5 @@ sections:
   caption: The Wing cradles a person at the confluence of land and sea.
 - kind: text
   text: |-
-    It stayed a concept. It also came second in a national award, and followed me into [a talk](/work/on-the-same-page/) years later. Not bad for something nobody has sat on.
+    It remained a concept. It was a runner-up at the Design Culture Award in 2022, and I also spoke about it in [a talk](/work/on-the-same-page/) at CEPT.
 ---

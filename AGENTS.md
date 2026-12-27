@@ -72,3 +72,14 @@ Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_include
 - **Every picture has a caption.** Don't show the same picture twice on a page.
 - Birdsafe and A Fractal Odyssey were removed at his request. Don't bring them back.
 - `_projects/portfolios.md` holds old portfolios. Leave out pages with contact details or photographs of him in CV layouts.
+
+## His voice (read this before writing anything)
+Read his two Substack posts and `Notes/` in his vault first. He writes the way he talks: full, slightly long sentences, first person, says where a thing came from and who taught him, brackets for asides, an exclamation mark when something delights him, "quite", "honestly", questions he leaves open. Indian English is fine.
+- **Never** write short clever closers ("Etching has a long memory."), fragments in a row, things that personify tools, or a joke at the end of every paragraph. He called this out twice.
+- Don't invent feelings. If he hasn't said he loved it, don't say so.
+- No em dashes.
+
+## Layout, 27 December 2026
+- Nothing gets cropped. If a picture doesn't fit, it gets smaller.
+- Section kind `justified` is a justified gallery: even rows, any shapes. `height` is the row height in rem. Odds and Ends uses it.
+- Keep the space around titles and subtitles.

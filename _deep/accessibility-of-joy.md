@@ -1,6 +1,6 @@
 ---
 title: Applying to Response_Able Futures
-subtitle: One news article, one poster, and a lot of thresholds.
+subtitle: "The poster I made for my master's application."
 cover: /images/accessibility-of-joy/02-city.jpg
 parts: [The brief, The city, The way there, What we tell ourselves, What to do about it]
 sections:
@@ -8,14 +8,14 @@ sections:
   text: The brief
 - kind: text
   text: |-
-    The application came with an exercise. Pick an article from the news. Read it from where you live. Then answer it with a design proposal that fits on one poster.
+    For the application, we had to read a news article, look at it from our own region, and respond to it with a design proposal in the form of a poster.
 
-    It also asked for 500 words on care, and a portfolio of three projects in six pages. I sent [GO](/work/go/), the [Drift chair](/work/drift-series/) and [ReThread](/work/rethread/).
+    Along with this there was a 500 word reflection on care, and a portfolio of three projects. I chose [GO](/work/go/), the [Drift Series](/work/drift-series/) and [ReThread](/work/rethread/).
 - kind: text
   text: |-
-    My article was about joyspan, Kerry Burnight's idea that a long life is not worth much without joy in it. It is written about ageing.
+    My article was about joyspan, from Kerry Burnight's work on ageing. The idea is that it's not only about how long we live, but also about how much joy there is in it.
 
-    I read it from India, and the question became who gets to take part in public life.
+    Reading this from India, I started thinking about public spaces, and who actually gets to enjoy them.
 - kind: part
   text: The city
 - kind: full
@@ -28,9 +28,9 @@ sections:
   caption: 02, an oasis, with traffic
 - kind: text
   text: |-
-    We keep building parts. A park here, a promenade there, a museum. Each one is lovely once you are inside it.
+    Cities in India are building a lot of public infrastructure now, like parks, promenades and museums, which is wonderful. But they are often built in isolation.
 
-    Nobody is in charge of the bit in between. So the good places turn into oases, and reaching one feels like a prize for surviving the road.
+    The way to get there is the blind spot. So these places become oases, almost as if a reward for traversing the treacherous paths that lead to them!
 - kind: part
   text: The way there
 - kind: gallery
@@ -46,25 +46,25 @@ sections:
     caption: Is the footpath predictable and safe?
 - kind: text
   text: |-
-    A threshold is any point where you quietly decide whether to carry on. A dark stretch. A broken footpath. A road that will not let you cross.
+    I called these points thresholds. Can I see where I'm going? Who's around me? Is the footpath predictable and safe?
 
-    Fail one, and you go home. Fail a few, and you stop going out. *Not going* slowly becomes *not growing*.
+    When the answer is no, people lose an opportunity to find joy. Over time, not going slowly becomes not growing.
 - kind: part
   text: What we tell ourselves
 - kind: full
   image: /images/deep-joy/01-iceberg.jpg
   alt: Iceberg diagram. Above the water, Access to joy exists, some people just don't show up. Below, lack of accessible transport, they have their own spaces, and assumed users and abilities
-  caption: 04, an iceberg of excuses
+  caption: 04, the iceberg
 - kind: text
   text: |-
-    Above the water is the sentence everybody says: the park is there, some people just don't show up. It gets mistaken for personal preference.
+    I used the iceberg model here. At the top is what we usually hear, that access to joy exists and some people just don't show up. This is often mistaken as personal preference.
 
-    Below it, there is no transport and no light. Below that, “they have their own spaces.” And right at the bottom, a picture of the user that nobody remembers drawing.
+    Below that there are patterns, like the lack of accessible transport or poorly lit surroundings, and then “they have their own spaces, this isn't for them.” At the very bottom are the assumptions we make about users and their abilities.
 - kind: text
   text: |-
     > Accessibility is for moments, not identities.
 
-    Someone who is fit today may need a walking stick tomorrow, for a month or for good. When design accounts for only one phase of life, it robs joy from everyone else.
+    Someone who's fit today may need a temporary walking aid, or a permanent one. When design accounts for only one phase of life, it robs joy from everyone else.
 - kind: full
   image: /images/deep-joy/03-moments.jpg
   alt: Drawing of legs walking over a step and a ramp, some with a walking stick, under the words Accessibility is for moments, not identities
@@ -81,14 +81,14 @@ sections:
     caption: Steps three and four
 - kind: text
   text: |-
-    1. **Find where people stop showing up.** Start with them and their everyday, not with the infrastructure.
-    2. **Look for the invisible culprits.** Spend time there. The reason is often a habit, a cue or an assumption, and nobody will put it on a form.
-    3. **Then pick the design.** It could be a light, a path or an edge to sit on. It could also be a programme, or a sign that says you are allowed.
-    4. **Teach it, and let it spread.** In India, things often take off when early users make them feel legitimate. Someone goes first, and then it is normal.
+    1. **Identifying and situating clusters.** Finding the areas or groups where participation in public life drops off, and starting with people and their everyday contexts.
+    2. **Looking for (in)visible culprits.** Spending time with them, to uncover the non-obvious cues, habits and assumptions that get in the way.
+    3. **Choosing relevant design approaches.** These may be spatial, like lighting and pathways, or social, like community programmes. They may also just be cues that legitimise someone's presence there.
+    4. **Teaching and legitimising use.** In India, impact often accelerates when early users legitimise an experience for others.
 - kind: text
   text: |-
-    The poster ends with [*Why Loiter?*](https://notes.abishai.in/why-loiter), by Shilpa Phadke, Sameera Khan and Shilpa Ranade. It argues for the right to be in public without a reason. My highlights from it are in my notes.
+    The poster ends with a quote from [*Why Loiter?*](https://notes.abishai.in/why-loiter) by Shilpa Phadke, Sameera Khan and Shilpa Ranade. My highlights from the book are in my notes.
 - kind: text
   text: |-
-    They let me in. [What I did next](/work/jessa-rego/).
+    And it worked! You can see [the first project from the master's here](/work/jessa-rego/).
 ---

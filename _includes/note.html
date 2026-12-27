@@ -1,2 +1,2 @@
 {%- comment %} A small window onto one of his public field notes. {% endcomment -%}
-<aside class="note"><p class="quiet"><span>from my field notes</span><span>{{ include.link | remove: "https://" | split: "/" | first }}</span></p><h2>{{ include.title | smartify }}</h2><div>{{ include.text | markdownify }}</div><p><a href="{{ include.link }}">keep reading</a></p></aside>
+<aside class="fieldnote"><p class="quiet"><span>from my field notes</span><span>{{ include.link | remove: "https://" | split: "/" | first }}</span></p><h2>{{ include.title | smartify }}</h2><div>{{ include.text | markdownify }}</div><p><a href="{{ include.link }}">keep reading</a></p></aside>

@@ -4,8 +4,8 @@ subtitle: 'A bunker above ground'
 year: 2022
 order: 16
 cover: /images/the-incision/02-panel.jpg
-blurb: 'A memorial for the war in Ukraine, made of a vault and the cuts in it.'
-goal: 'Make a memorial for a war that was still going on.'
+blurb: "A memorial for the war in Ukraine, thought of as a bunker above ground."
+goal: "Design a memorial for the war in Ukraine."
 made: 'Drew it in ink and watercolour, then modelled the vault to see where the light would land.'
 facts:
 - label: Context
@@ -21,23 +21,23 @@ sections:
   caption: 'Section, from the dark to the garden'
 - kind: text
   text: |-
-    Imagine a subway system where you don't need a board screaming the name of the place to know where you are. In Ukraine the stations have their own mosaics and their own identity.
+    Imagine a subway system where you don't need a board screaming the name of the place to know where you are. The stations in Ukraine are like this, each with its own mosaics and its own identity.
 
-    In 2022 they became bunkers.
+    In 2022, when the war began, people were using these same stations as bunkers.
 - kind: text
   text: |-
-    The Incision brings the bunker above ground. It is a vault with cuts in its roof, and the cuts are where the light gets in.
+    So I thought of the memorial as a bunker, but above the ground. It is a vaulted space with incisions in the roof that let the light in.
 
-    You come in for grief, or for liberation. Inside, you see what other people have left there.
+    People may enter it for grief, or for liberation, and once inside they see the belongings that others have left there. For me it was about the strength and fragility of the human spirit.
 - kind: wide
   image: /images/the-incision/01-panel.jpg
   alt: 'Pale ink and watercolour drawing of the vault from outside, with cuts in the wall and handwritten notes'
   caption: 'The first drawing'
 - kind: text
   text: |-
-    A yellow line runs through the wall. Is it Kintsugi? Is it the Ganga? Is it a bolt of lightning?
+    There is a yellow crack that runs through the wall. Is it Kintsugi? Is it the Ganga? Is it a bolt of lightning?
 
-    I left that one open.
+    It could be any of them, really.
 - kind: full
   image: /images/the-incision/03-vault.jpg
   alt: 'Bright watercolour of an open vault among trees, with coloured light falling through its roof onto people around a table'
@@ -52,9 +52,9 @@ sections:
     caption: 'From outside'
 - kind: text
   text: |-
-    **Warming up**
+    **Before this**
 
-    The course began closer to home. We took corners of the CEPT campus and gave them something to do. A brick wall became a skate park. An air-conditioning yard became somewhere to sit with a friend.
+    The course was about objects in architectural space, and we began on campus. We looked at corners of CEPT and imagined what else they could be. I drew one as a skate park, and another as a small private place to gather.
 
     Life is made of small memories in impactful spaces.
 - kind: gallery

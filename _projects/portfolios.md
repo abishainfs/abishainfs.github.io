@@ -1,20 +1,20 @@
 ---
-title: 'Portfolios, Previously'
-subtitle: 'The same person, six times'
+title: "Previous Portfolios"
+subtitle: "2020 to 2026"
 year: 2026
 years: 2020–2026
 order: 24
 cover: /images/portfolios/2023-a.jpg
-blurb: 'Old portfolios, kept as they were.'
+blurb: "My portfolios over the years, kept as they were."
 threads: false
 sections:
 - kind: text
   text: |-
-    Every portfolio is a picture of who you thought you were that year. These are mine, in order, uncorrected.
+    I have made a new portfolio almost every time I needed one, so there are a few now. I am keeping them here as they were, because it is quite nice to see what changed (and what didn't).
 
     **2020**
 
-    One project across eighteen pages. It is called [The House of Many Colours](/work/house-of-many-colours/), and the drawings are grey.
+    Just one project, [The House of Many Colours](/work/house-of-many-colours/), over eighteen pages.
 - kind: gallery
   images:
   - image: /images/portfolios/2020-a.jpg
@@ -30,7 +30,7 @@ sections:
   text: |-
     **2021**
 
-    Nine pages on [one seat](/work/the-wing/). The grid is made of triangles because the manta ray is, more or less, made of triangles. Nothing escaped the blue.
+    This one is only about [The Wing](/work/the-wing/). Everything is on a grid of triangles, which I took from the structure of the manta ray's fin.
 - kind: gallery
   images:
   - image: /images/portfolios/2021-a.jpg
@@ -46,7 +46,7 @@ sections:
   text: |-
     **March 2023**
 
-    Forty-eight pages. I discover the gradient.
+    The first proper one, with six projects over forty-eight pages. This is also where the gradients begin.
 - kind: gallery
   images:
   - image: /images/portfolios/2023-a.jpg
@@ -62,7 +62,7 @@ sections:
   text: |-
     **October 2023**
 
-    Half the size, all lowercase, and wearing a laser-cut jacket. I had taken a course in portfolio design and publication by then, and it shows.
+    The same cover, but half the size, and everything in lowercase. I made it during a course on portfolio design and publication, so it also has a laser-cut jacket.
 - kind: gallery
   images:
   - image: /images/portfolios/2023b-a.jpg
@@ -81,7 +81,7 @@ sections:
   text: |-
     **August 2024**
 
-    The [Casegoods](/work/casegoods/) internship. Big type, white page, get out of the furniture's way.
+    From my internship at [Casegoods](/work/casegoods/).
 - kind: gallery
   images:
   - image: /images/portfolios/2024-a.jpg
@@ -97,9 +97,7 @@ sections:
   text: |-
     **2026**
 
-    Three projects, six pages, no more allowed. The gradient survives as a banner. This is the one that went in with [the poster](/work/accessibility-of-joy/) and got me into the master's.
-
-    Then I made a website.
+    For the master's we could show three projects in six pages, so I chose GO, the Drift Series and ReThread. It went in along with [the poster](/work/accessibility-of-joy/).
 - kind: gallery
   images:
   - image: /images/portfolios/2026-a.jpg

@@ -7,7 +7,7 @@ layout: default
 {%- assign list = site.projects | where: "selected", true | sort: "order" %}
 {%- for p in list %}
 <a class="card" href="{{ p.url | relative_url }}" data-overlay>
-{%- if p.cover %}<span class="pic"><img src="{{ p.cover | relative_url }}" alt=""{% include srcset.html src=p.cover phone="45vw" %}{% if forloop.index > 2 %} loading="lazy"{% endif %}></span>{% else %}<span class="empty"></span>{% endif %}
+{%- if p.cover %}<span class="frame"><span class="pic"{% assign z = site.data.sizes[p.cover] %}{% if z %} style="--r:{{ z[0] }}/{{ z[1] }}"{% endif %}><img src="{{ p.cover | relative_url }}" alt=""{% include srcset.html src=p.cover phone="45vw" %}{% if forloop.index > 2 %} loading="lazy"{% endif %}></span></span>{% else %}<span class="empty"></span>{% endif %}
 <h2>{{ p.title }}</h2><p class="quiet">{{ p.subtitle }}</p></a>
 {%- endfor %}
 </div>

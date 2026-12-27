@@ -332,6 +332,8 @@
     if (zoomed.open) return;
     const live = e.target.closest('a[data-live]');
     if (live && !narrow.matches) { e.preventDefault(); return start(live); }
+    const drawing = e.target.closest('.stage:not(.on)'), three = drawing ? drawing.parentNode.querySelector('.start') : e.target.closest('.start[data-start]'); // a 3D model: nothing of it loads before this
+    if (three) { if (three.disabled) return; three.disabled = true; import(three.dataset.start).then(m => m.open(three.closest('.model'))).catch(() => { three.disabled = false; }); return; }
     if (e.target.closest('.about-toggle')) return focusAbout(!root.classList.contains('on-about'));
     if (about.contains(e.target)) { if (overlay.open) focusAbout(true); return; }
     focusAbout(false);

@@ -85,4 +85,25 @@ sections:
   text: I started out loving George Nakashima (a very obvious favourite, I know), and later I happened to be at [Casegoods](/work/casegoods/#nakashima) while the studio was working on a collection with his daughter, Mira Nakashima.
 - kind: slot
   caption: 'Render: the same mortise with three or four attachments, each holding its product'
+- kind: model
+  model: kieru-2
+  title: 'Kieru 2'
+  caption: 'A 2026 rework, in 3D, of the shelf from 2022. This one has not been built.'
+  alt: Pale 3D maquette of a display shelf with three levels held by two leaning posts, a diagonal brace and a long low base, with scarves and a few boxes and bowls on it
+  points:
+  - at: tenon
+    name: Loose tenon
+    text: 'One loose tenon goes through both posts and the beam between them, and a rosewood wedge at each end locks it there.'
+  - at: seat
+    name: Brace seat
+    text: 'The brace sits in a sloping housing cut into the base beam, after a Japanese joint called kashigi ōire, so its push goes straight into the wood.'
+  - at: curve
+    name: Lifted curve
+    text: 'I drew a long, shallow curve under the base beam, so its middle sits a little higher off the floor than its ends.'
+  - at: felt
+    name: Felt recess
+    text: 'The felt lies in a shallow recess, and I drew its edge to follow the live edge of the plank.'
+  - at: arm
+    name: Scarf arm
+    text: 'The scarf arm is turned in one piece with its tenon, which fits the same mortise as the shelf brackets.'
 ---

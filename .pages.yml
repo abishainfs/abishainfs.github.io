@@ -75,6 +75,7 @@ content:
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
+                - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -96,10 +97,19 @@ content:
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
-          - { name: title, label: Title (field notes only), type: string }
+          - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: model, label: 'File name of the model (3D models only)', type: string }
+          - name: points
+            label: Notes on the model (3D models only)
+            type: object
+            list: true
+            fields:
+              - { name: at, label: 'Place (tenon, seat, curve, felt or arm)', type: string }
+              - { name: name, label: Name, type: string }
+              - { name: text, label: One sentence, type: text }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: deep
     label: Deep dives (same file name as the project)
@@ -144,6 +154,7 @@ content:
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
+                - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -165,10 +176,19 @@ content:
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
-          - { name: title, label: Title (field notes only), type: string }
+          - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: model, label: 'File name of the model (3D models only)', type: string }
+          - name: points
+            label: Notes on the model (3D models only)
+            type: object
+            list: true
+            fields:
+              - { name: at, label: 'Place (tenon, seat, curve, felt or arm)', type: string }
+              - { name: name, label: Name, type: string }
+              - { name: text, label: One sentence, type: text }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: pieces
     label: Casegoods pieces (one page each)
@@ -212,6 +232,7 @@ content:
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
+                - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -233,10 +254,19 @@ content:
           - { name: text, label: Text (text blocks only), type: text }
           - { name: video, label: YouTube or Vimeo address, type: string }
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
-          - { name: title, label: Title (field notes only), type: string }
+          - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: model, label: 'File name of the model (3D models only)', type: string }
+          - name: points
+            label: Notes on the model (3D models only)
+            type: object
+            list: true
+            fields:
+              - { name: at, label: 'Place (tenon, seat, curve, felt or arm)', type: string }
+              - { name: name, label: Name, type: string }
+              - { name: text, label: One sentence, type: text }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: look
     label: 'Look: cards, typefaces, grain, gradient'

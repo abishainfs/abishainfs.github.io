@@ -1,0 +1,26 @@
+{%- comment %} A 3D model that can be turned around. Shows a line drawing until someone asks for it, then assets/model.js loads the rest. The drawing, the model and the places of the numbers are all made by one script; the words are in the page. {% endcomment -%}
+{%- assign m = site.data.models[include.s.model] -%}{%- assign s = include.s -%}
+{%- if m -%}
+<figure class="model" data-model="{{ s.model }}">
+<div class="see" style="--r:{{ m.aspect }}">
+<div class="stage">
+<img src="{{ '/assets/models/' | append: s.model | append: '.svg' | relative_url }}" alt="{{ s.alt | escape }}" width="1000" height="{{ 1000 | divided_by: m.aspect | round }}" loading="lazy">
+{%- for p in s.points %}{% assign at = m.points | where: "at", p.at | first %}{% if at %}<i class="spot" style="left:{{ at.x }}%;top:{{ at.y }}%" aria-hidden="true">{{ forloop.index }}</i>{% endif %}{% endfor %}
+</div>
+<div class="tools"><button type="button" class="start" data-start="{{ '/assets/model.js' | relative_url }}?v={{ site.time | date: '%s' }}"><span>turn it around in 3D</span> <small>{{ m.megabytes | plus: 0.3 | round: 1 }} MB</small></button>
+<p hidden><button type="button" class="apart" aria-pressed="false">take it apart</button><button type="button" class="home">whole view</button></p>
+<span class="sr" role="status"></span></div>
+</div>
+<div class="about-it">
+{%- if s.title %}<h2>{{ s.title | smartify }}</h2>{% endif %}
+{%- if s.caption %}<p class="what">{{ s.caption | smartify }}</p>{% endif %}
+<div class="points">
+{%- for p in s.points %}{% assign at = m.points | where: "at", p.at | first %}{% if at %}
+<details name="{{ s.model }}" data-at="{{ p.at }}"><summary><span>{{ forloop.index }}</span>{{ p.name | smartify }}</summary><p>{{ p.text | smartify }}</p></details>
+{%- endif %}{% endfor %}
+</div>
+<p class="hint"><span class="mouse">Once it is in 3D, drag to turn it, and pinch or hold ctrl while you scroll to come closer.</span><span class="touch">Once it is in 3D, swipe sideways to turn it, and pinch to come closer.</span> Each number goes to its joint.</p>
+</div>
+<script type="application/json">{"src":{{ '/assets/models/' | append: s.model | append: '.glb' | relative_url | append: '?v=' | append: m.stamp | jsonify }},"viewer":{{ '/assets/vendor/model-viewer.min.js' | relative_url | jsonify }},"decoder":{{ '/assets/vendor/meshopt_decoder.js' | relative_url | jsonify }},"m":{{ m | jsonify }}}</script>
+</figure>
+{%- endif -%}

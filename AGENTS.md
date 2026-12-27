@@ -32,6 +32,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `text` | `text` (Markdown) |
 | `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. On a phone it opens the site itself |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
+| `model` | a 3D model to turn around: `model` (the name of its files), `title`, `caption`, `alt`, and `points`: a list of `at`, `name`, `text` (one sentence each). A line drawing stands there until someone taps it |
 
 `image` also accepts a full `https://` address, so images can live elsewhere if the site nears GitHub Pages' 1 GB limit. Never put video files in this repository.
 
@@ -113,3 +114,6 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - `images/designing-for-one/17-foam-top.jpg` is his photo of the foam model, cut out and put on plain grey. The young person's own bed is only shown cropped, without personal things.
 - **Links that leave the site** get a small arrow from the stylesheet; don't type one. Links to abishai.in and notes.abishai.in don't.
 - **Nothing may jump while loading.** Give every new picture its size (the includes do it), and write what JavaScript would add, such as gallery arrows, into the HTML already.
+- **3D models.** Section kind `model`, always low on the page, because the drawings come first. `assets/models/<name>.glb` is the model, `<name>.svg` the line drawing that is shown first (made from the same geometry and camera, so the two lie exactly on top of each other), and `_data/models/<name>.json` the camera and the place of each note. All three are generated together, so never edit one by hand. The words are in the project, under `points`; `at` has to match a name in the JSON (for Kieru 2: tenon, seat, curve, felt, arm). Nothing but the drawing loads until someone asks for the model. The viewer is Google's model-viewer in `assets/vendor/`, with its licences; don't load it, or anything else, from another site.
+- He wants the model as a pale maquette: near white, a quiet grain that runs along each member, soft shading, and bare objects. No colours or finishes.
+- Kieru 2 is a rework from 2026 in 3D. It has not been built, and the page has to say so.

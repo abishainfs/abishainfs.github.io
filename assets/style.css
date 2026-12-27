@@ -638,3 +638,41 @@ html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;p
 .is-deep .live-site .handset{box-shadow:0 0 0 1px rgba(255,255,255,.2)}
 @media(max-width:760px){.live-site .handset{width:min(100%,62vw);margin-inline:auto}}
 @media print{.live-site .start{display:none}}
+
+/* A 3D model. A line drawing stands in its place until someone asks for the model, and the model starts from the same view. */
+.body>.model{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:2rem 3rem;align-items:start}
+.see{width:min(100%,calc(80vh*var(--r)))}
+.stage{position:relative;aspect-ratio:var(--r)}
+.stage:not(.on){cursor:pointer}
+.body figure.model:not(.gallery):not(.pair) .stage>img{position:absolute;inset:0;width:100%;height:100%;max-height:none;transition:opacity .9s ease}
+.stage model-viewer{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s ease;--poster-color:transparent;--progress-bar-color:transparent;background:none;-webkit-mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000),linear-gradient(#0000,#000 4%,#000 96%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000),linear-gradient(#0000,#000 4%,#000 96%,#0000);mask-composite:intersect}
+.stage.on model-viewer{opacity:1}
+.stage.on>img,.stage.on>.spot{opacity:0}
+.spot,.dot i{display:grid;place-items:center;width:1.55rem;height:1.55rem;border:1px solid var(--ink);border-radius:50%;background:#fff;color:#262626;font:400 .78rem/1 var(--sans);font-variant-numeric:tabular-nums}
+.spot{position:absolute;translate:-50% -50%;transition:opacity .9s ease;pointer-events:none}
+.dot{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;transition:opacity .4s,visibility .4s}
+.dot:not([data-visible]){opacity:0;visibility:hidden}
+.dot i{transition:width .5s ease,height .5s ease,color .3s,background-color .3s}
+.dot[aria-expanded=true] i{width:3.1rem;height:3.1rem;background:none;color:transparent;border-width:1.5px}
+.tools{height:44px;margin-top:.6rem}
+.tools p{display:flex;gap:1.4rem}
+.tools small{margin-left:.35rem;color:var(--quiet);font-weight:400;font-size:.82rem;font-variant-numeric:tabular-nums}
+.tools .start:disabled{color:var(--quiet);cursor:default}
+.tools [hidden]{display:none}
+.tools button{min-height:44px;padding:0;border:0;background:none;color:var(--link);font:650 .96rem/1.2 var(--sans);cursor:pointer}
+.tools .home{color:var(--quiet);font-weight:400}
+.about-it h2{font:400 1.7rem/1.15 var(--serif)}
+.about-it .what{margin-top:.6rem;color:var(--quiet);font-size:.88rem;line-height:1.5}
+.points{margin-top:1.4rem;border-top:1px solid var(--line)}
+.points details{border-bottom:1px solid var(--line)}
+.points summary{display:flex;align-items:center;gap:.8rem;min-height:44px;list-style:none;cursor:pointer}
+.points summary::-webkit-details-marker{display:none}
+.points summary span{width:1rem;color:var(--quiet);font-size:.82rem;font-variant-numeric:tabular-nums}
+.points [open] summary{font-weight:650}
+.points details p{padding:0 0 1rem 1.8rem;font-size:.92rem;line-height:1.5}
+.about-it .hint{margin-top:1rem}
+.text-serif :is(.points,.about-it .what){font-family:var(--serif);font-size:calc(.96rem*var(--up))}
+.text-serif .points details p{font-size:1em;line-height:1.42}
+.is-deep .stage{background:#f6f5f2}
+@media(max-width:760px){.body>.model{grid-template-columns:minmax(0,1fr);gap:1.4rem}.see{width:100%}}
+@media print{.tools,.points summary span{display:none}}

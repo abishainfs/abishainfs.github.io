@@ -15,6 +15,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
    - `cover` (shown cropped to 4:5), `blurb` (two sentences for the homepage)
    - `facts`: list of `label` and `value` (Role, Team, Partner, Material...). Values accept Markdown links
    - `goal` and `made`: one plain line each, for projects that are not selected
+   - `cover_alt`: what the cover shows, for people who can't see it. Only needed if the cover isn't also in `sections`
    - `wall: true` lays the page out as a loose wall of pictures; `threads: false` keeps it off the threads page
    - `published: false` keeps a finished page off the site
    - `sections`: the page itself, in order. Each has a `kind`:
@@ -29,6 +30,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `slot` | `caption`: what should go here one day. Never visible on the site. Replace it with `full` and an `image` |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
+| `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. On a phone it opens the site itself |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
 
 `image` also accepts a full `https://` address, so images can live elsewhere if the site nears GitHub Pages' 1 GB limit. Never put video files in this repository.
@@ -40,7 +42,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 - If you rename or delete a project file, update both data files.
 
 ## Layout, and why
-Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes phone-sized copies to `small/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are switched in `_data/look.yml`.
+Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes lighter copies, 1100 px wide in `small/` and 640 px wide in `tiny/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are switched in `_data/look.yml`.
 Aim for an image and its text next to each other.
 
 ## His voice
@@ -83,7 +85,7 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - Nothing gets cropped. If a picture doesn't fit, it gets smaller.
 - Section kind `justified` is a justified gallery: even rows, any shapes. `height` is the row height in rem. Odds and Ends uses it.
 - Keep the space around titles and subtitles.
-- **Typefaces and cards.** `_data/look.yml` sets the defaults: `cards` (vertical or horizontal), `text` (sans or serif paragraphs), `serif` (garamond or newsreader). In CSS always use `var(--serif)` and `var(--sans)`, never a font name. `switches: true` shows small grey switches at the bottom of every page so Abishai can compare; they only change his own browser. Choosing garamond or newsreader there sets titles and all running text, facts, captions and lists; the menu, tabs and small labels follow too. When he has chosen, set the defaults and turn `switches` off.
+- **Typefaces and cards.** `_data/look.yml` sets the defaults: `cards` (vertical or horizontal), `text` (sans or serif paragraphs), `serif` (garamond or newsreader). In CSS always use `var(--serif)` and `var(--sans)`, never a font name. `switches: true` puts the switches under "display +" at the bottom of every page so Abishai can compare; they only change his own browser. Choosing garamond or newsreader there sets titles and all running text, facts, captions and lists; the menu, tabs and small labels follow too. When he has chosen, set the defaults and turn `switches` off.
 - **The enquiry drawing (Casegoods).** Section kind `order`; every word is in `_data/enquiry.yml`. The enquiry is made up and says so. Never put real client names, wording, addresses, tax numbers, prices or credits in it. He prepared the information; accounts issued the invoices. Do not link the product code website or show how the codes are built. Black ink and one orange belong to this drawing, not to the rest of the site.
 - Running text is always one block. No CSS columns for paragraphs: he finds them hard to read.
 - **Directions for visitors.** `.hint` is a small grey line saying what can be clicked, dragged or scrolled (written for mouse and touch with `.mouse` and `.touch`). `_data/onward.yml` is the "next" line at the bottom of each main page. The drag cursor on the paper roll is `assets/drag.png`. Add a hint whenever something new can be moved.
@@ -107,5 +109,7 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - **The password switch (The Accessibility of Joy).** The page is open. To close it, set `password: true` in both `_projects/accessibility-of-joy.md` and `_deep/accessibility-of-joy.md` (or use the switch in Pages CMS). Visitors then see a blurred cover and a password box, and the page opens from the encrypted copy in `assets/locked/`. It keeps ordinary visitors out, but the pictures are still in this public repository. If the page has been edited since, run `python3 tools/lock.py` again to renew the encrypted copy. Never commit the password.
 - **All work.** `kinds` in a project (care, furniture, objects, spaces, drawings, posters) decides which filters on `/all/` show it. Farnsworth and The Incision were removed at his request. Posters live on one page, `_projects/posters.md`.
 - `clip` is a short silent video that plays while it can be seen: `clip: /assets/clips/name`, with `name.mp4` and a still `name.jpg`.
-- **Jessa and Designing for One come first.** They are the two projects for healthcare roles: keep the pages short, picture first, one idea per paragraph. The detail on Jessa lives in `_deep/jessa-rego.md`. The Hartreis screens are real screenshots; don't show the phone numbers page or link the site. No participation figures, no staff names or quotes, no patient stories.
+- **Jessa and Designing for One come first.** They are the two projects for healthcare roles: keep the pages short, picture first, one idea per paragraph. The detail on Jessa lives in `_deep/jessa-rego.md`. The Hartreis screens are real screenshots, and the working prototype is embedded at his request; keep the line that it is a student prototype and not medical advice, and keep the phone numbers page out of the screenshots. The two ReGo staff in the handover photo may be shown (he has their yes), but anyone in the background has to be blurred. Say that the staff "suggested" things, never that they "corrected" us. No participation figures, no staff names or quotes, no patient stories.
 - `images/designing-for-one/17-foam-top.jpg` is his photo of the foam model, cut out and put on plain grey. The young person's own bed is only shown cropped, without personal things.
+- **Links that leave the site** get a small arrow from the stylesheet; don't type one. Links to abishai.in and notes.abishai.in don't.
+- **Nothing may jump while loading.** Give every new picture its size (the includes do it), and write what JavaScript would add, such as gallery arrows, into the HTML already.

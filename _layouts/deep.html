@@ -18,7 +18,7 @@ layout: default
 </header>
 <div class="body">
 {%- if page.password %}{% include locked.html name=slug page="deep" text=page.locked %}{% endif %}
-{%- unless page.password %}{% for s in page.sections %}
+{%- unless page.password %}{% for s in page.sections %}{% assign eager = false %}
 {%- if s.kind == "part" %}
 <h2 class="part" id="{{ s.text | slugify }}">{{ s.text | smartify }}</h2>
 {%- else %}

@@ -18,24 +18,26 @@
 <link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/icon.png' | relative_url }}?2">
 <link rel="apple-touch-icon" href="{{ '/assets/icon-phone.png' | relative_url }}?2">
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {%- if site.data.look.switches %}
 <script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}}catch{}</script>
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches{display:none}</style></noscript>
 <script src="{{ '/assets/stories.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to the work</a>
-<aside class="about" id="about">
-  <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button><span class="quiet">{{ site.year }}</span></div>
+<aside class="about" id="about" aria-label="About">
+  <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button> <span class="quiet">{{ site.year }}</span></div>
   <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
   <div class="bio">{% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}</div>
-  <nav>
+  <nav aria-label="Main">
     <a href="{{ '/cv/' | relative_url }}"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
     <a href="{{ '/ethos/' | relative_url }}"{% if page.url == "/ethos/" %} aria-current="page"{% endif %}>ethos</a>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" or page.url == "/all/" %} aria-current="page"{% endif %}>work</a>
-    <a href="{{ '/threads/' | relative_url }}"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
+    <a href="{{ '/threads/' | relative_url }}" title="how these projects are tied to each other"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
     <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>writing</a>
     <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>contact</a>
   </nav>
@@ -47,16 +49,19 @@
 <p class="next onward"><span class="quiet">next</span> <a href="{{ on.to | relative_url }}">{{ on.name }}</a> <span class="quiet">{{ on.why | smartify }}</span></p>
 {%- endif %}
 {%- if site.data.look.switches %}
-<div class="switches" role="group" aria-label="How this site looks">
-{%- if page.url == "/" %}<div><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
-<div><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
-<div><button type="button" data-set="grain-images">grain</button><button type="button" data-set="grain-off">no grain</button></div>
-<div><button type="button" data-set="gradient-on">gradient</button><button type="button" data-set="gradient-off">no gradient</button></div>
-<div class="washes"><span>tint</span>{% for w in site.data.washes %}<button type="button" data-set="wash-{{ w.name }}" aria-label="{{ w.label }}" title="{{ w.label }}" style="--c:{{ w.colour }}"></button>{% endfor %}</div>
+<details class="switches">
+<summary>display</summary>
+<div class="sets">
+{%- if page.url == "/" %}<div role="group" aria-label="Cards"><span>cards</span><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
+<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
+<div role="group" aria-label="Grain on pictures"><span>grain</span><button type="button" data-set="grain-images">on</button><button type="button" data-set="grain-off">off</button></div>
+<div role="group" aria-label="Gradient in links"><span>gradient</span><button type="button" data-set="gradient-on">on</button><button type="button" data-set="gradient-off">off</button></div>
+<div class="washes" role="group" aria-label="Background tint"><span>tint</span>{% for w in site.data.washes %}<button type="button" data-set="wash-{{ w.name }}" aria-label="{{ w.label }}" title="{{ w.label }}" style="--c:{{ w.colour }}"></button>{% endfor %}</div>
 </div>
+</details>
 {%- endif %}
 </main>
 <dialog class="overlay" id="overlay" aria-label="Project"><button class="close" type="button">close</button><div class="overlay-body"></div></dialog>
-<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><img alt=""><p class="under"><span class="says"></span><span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></p><button class="close" type="button">close</button></dialog>
+<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><p class="under"><span class="says"></span><span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></p><button class="close" type="button">close</button></dialog>
 </body>
 </html>

@@ -1,6 +1,7 @@
 ---
 title: Casegoods
 subtitle: The work around the object
+blurb: I developed furniture here, but I also spoke to clients, wrote quotations and worked with the workshop until a piece was in somebody's home.
 year: 2026
 years: 2023–2026
 order: 7

@@ -6,6 +6,7 @@ order: 6.5
 kinds: [furniture]
 selected: true
 cover: /images/hunnarshala/01-deck.jpg
+cover_alt: A low table with a thin wooden top on leaning legs, standing on a wooden deck in front of a thatched roof
 blurb: A low table that a few of us made with a carpenter in Bhuj. I still have it.
 facts:
 - label: Where

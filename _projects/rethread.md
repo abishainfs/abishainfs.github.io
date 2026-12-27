@@ -10,7 +10,7 @@ facts:
 - label: Context
   value: Systems Design, CEPT University, Monsoon 2023
 - label: Team
-  value: Akshat, Archi, Dev, Kushani, Margi and Abishai
+  value: Akshat Shah, Archi Shah, Dev Prajapati, Kushani Mehta, Margi Sutaria and Abishai Choragudi
 - label: My part
   value: The circulation model, and turning what we learnt into diagrams
 - label: Their part

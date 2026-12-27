@@ -3,6 +3,8 @@
 <!-- space for: {{ s.caption | replace: "--", "-" }} -->
 {%- elsif s.kind == "framed" -%}
 {% include framed.html src=s.image alt=s.alt caption=s.caption clean=s.clean %}
+{%- elsif s.kind == "live" -%}
+{% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption %}
 {%- elsif s.kind == "note" -%}
 {% include note.html title=s.title text=s.text link=s.link %}
 {%- elsif s.kind == "story" -%}

@@ -31,6 +31,7 @@ content:
       - { name: locked, label: 'Line above the password box (locked pages only)', type: text }
       - { name: order, label: Order (1 is first), type: number, default: 50 }
       - { name: cover, label: Cover image, type: image }
+      - { name: cover_alt, label: Describe the cover for people who cannot see it (optional), type: string }
       - { name: blurb, label: Short text on the front page, type: text }
       - { name: goal, label: The goal (archive projects), type: text }
       - { name: made, label: What I did (archive projects), type: text }
@@ -72,6 +73,7 @@ content:
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
+                - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -96,6 +98,8 @@ content:
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
           - { name: title, label: Title (field notes only), type: string }
           - { name: link, label: Link (field notes only), type: string }
+          - { name: url, label: Address (working prototypes only), type: string }
+          - { name: name, label: Name (working prototypes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: deep
     label: Deep dives (same file name as the project)
@@ -138,6 +142,7 @@ content:
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
+                - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -162,6 +167,8 @@ content:
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
           - { name: title, label: Title (field notes only), type: string }
           - { name: link, label: Link (field notes only), type: string }
+          - { name: url, label: Address (working prototypes only), type: string }
+          - { name: name, label: Name (working prototypes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: pieces
     label: Casegoods pieces (one page each)
@@ -203,6 +210,7 @@ content:
                 - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
+                - { value: live, label: A working prototype in a phone frame }
                 - { value: video, label: Video }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -227,6 +235,8 @@ content:
           - { name: height, label: 'Row height (justified galleries only, 15 is normal, 9 is small)', type: number }
           - { name: title, label: Title (field notes only), type: string }
           - { name: link, label: Link (field notes only), type: string }
+          - { name: url, label: Address (working prototypes only), type: string }
+          - { name: name, label: Name (working prototypes only), type: string }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: look
     label: 'Look: cards, typefaces, grain, gradient'

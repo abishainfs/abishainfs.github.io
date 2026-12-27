@@ -7,7 +7,7 @@ order: 3
 kinds: [furniture]
 selected: true
 cover: /images/drift-series/02-dining.jpg
-blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, cut and carved by hand from three strips of ash.
+blurb: "Casegoods' first dining chair, which I worked on from concept to exhibition. The backrest and armrest are one continuous form, cut and carved by hand from three strips of ash."
 facts:
 - label: Studio
   value: '[Casegoods](https://casegoods.in), Mumbai'

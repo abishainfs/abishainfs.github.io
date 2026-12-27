@@ -1,8 +1,8 @@
 ---
 title: The Quiet Weeks
-subtitle: "The maps, the questions we asked, what the team corrected, and how a paper tube became a baton."
+subtitle: "The maps, the questions we asked, what the team suggested, and how a paper tube became a baton."
 cover: /images/deep-jessa/01-does-this-match.jpg
-parts: [Finding the spot, One object to send home, From a tube to a baton, What they corrected, What next?]
+parts: [Finding the spot, One object to send home, From a tube to a baton, What they suggested, What next?]
 sections:
 - kind: part
   text: Finding the spot
@@ -16,14 +16,14 @@ sections:
   caption: 'Our maps, redrawn. The questions in red are part what we heard, part what we guessed.'
 - kind: text
   text: |-
-    Then we took them back to people and asked to be corrected. At the top we wrote, "Does this match reality?", with our open questions underneath.
+    Then we took them back to people and asked what they thought. At the top we wrote, "Does this match reality?", with our open questions underneath.
 - kind: gallery
   images:
   - image: /images/deep-jessa/01-does-this-match.jpg
     caption: '"ReGo patient journey: does this match reality?"'
     alt: A finger pointing at a printed patient journey, with a photograph of a training room held above it
   - image: /images/deep-jessa/02-katherine.jpg
-    caption: 'Katherine, placing the photos where they belong'
+    caption: 'Katherine engaging with the participants during one of the sessions'
     alt: Katherine leaning over a table, placing photographs on a printed map
   - image: /images/jessa-rego/03-emotions.jpg
     caption: 'Emoji cards, for how each step feels'
@@ -63,8 +63,11 @@ sections:
     The baton itself began as a tube for paper. Patients get a lot of sheets when they leave, so I designed something to roll them up in. Then the band went inside, and it became less about the paper and more about the moment when somebody hands it to you.
 - kind: gallery
   images:
+  - image: /images/jessa-rego/15-at-rego.jpg
+    caption: 'The first print, at ReGo'
+    alt: A hand holding up a red baton embossed with the word ReGo, in front of the ReGo sign and a training room
   - image: /images/deep-jessa/06-baton-hands.jpg
-    caption: 'The first print, going from hand to hand'
+    caption: 'Going from hand to hand'
     alt: Three hands around a red baton, one of them pointing at the boxes marked on it
   - image: /images/jessa-rego/10-final.jpg
     caption: 'Later versions, at the final presentation'
@@ -73,27 +76,27 @@ sections:
   text: |-
     This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.
 - kind: part
-  text: What they corrected
+  text: What they suggested
 - kind: text
   text: |-
-    We tried the prototypes with the ReGo team and with the physios on the ward, and they corrected quite a few things. These are small changes, but they matter when somebody is reading this alone at home.
+    We tried the prototypes with the ReGo team and with the physios on the ward, and they had suggestions for quite a few things. These are small changes, but they matter when somebody is reading this alone at home.
 - kind: text
   text: |-
-    | We had written | They told us | Now it says |
+    | We had written | Their suggestion | Now it says |
     |---|---|---|
-    | "Can I take medication?" | If it's prescribed, of course you can | "Taking medication apart from what's prescribed" |
-    | Drink 1 to 2 litres of water | For some heart patients that's too much | Ask your care team how much you may drink |
-    | "Feeling better? Still go to ReGo" | It sounds like an advertisement | "Discover how you change during rehab" |
-    | Nothing about saunas | Patients ask them about this | Wait until you've talked to your cardiologist |
-    | A set of exercises | Not every exercise is for everybody | Your physio will tell you which ones suit you |
+    | "Can I take medication?" | Make it about medication that isn't prescribed | "Taking medication apart from what's prescribed" |
+    | Drink 1 to 2 litres of water | Leave the amount to the care team, since for some patients that's too much | Ask your care team how much you may drink |
+    | "Feeling better? Still go to ReGo" | Something less promotional | "Discover how you change during rehab" |
+    | Nothing about saunas | Add it, since patients ask them about this | Wait until you've talked to your cardiologist |
+    | A set of exercises | Let the physio say which ones are right for you | Your physio will tell you which ones suit you |
 - kind: wide
-  image: /images/deep-jessa/08-changed.jpg
+  image: /images/deep-jessa/09-suggested-screens.jpg
   clean: true
-  caption: 'Two of the screens they changed'
+  caption: 'Two of the screens, with their suggestions in'
   alt: 'Two phone screens. One shows a red traffic light for going to a sauna or spa, the other a list that says to ask your care team how much water you may drink'
 - kind: text
   text: |-
-    It's now in Dutch, English, French, Turkish and Arabic, since that was also something they asked for.
+    It's now in Dutch, English, French, Turkish and Arabic, which was also their suggestion.
 - kind: part
   text: What next?
 - kind: text

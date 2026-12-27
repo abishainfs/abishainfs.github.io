@@ -251,7 +251,8 @@
   }
 
   // Enlarged images: the picture grows from its place on the page, and arrows move through the rest.
-  const big = zoomed.querySelector('img'), ease = 'cubic-bezier(.2,.7,.2,1)';
+  const big = new Image(), ease = 'cubic-bezier(.2,.7,.2,1)';
+  zoomed.prepend(big);
   let set = [], here = 0;
   function put(i) {
     here = (i + set.length) % set.length;
@@ -273,6 +274,8 @@
   async function enlarge(a) {
     const scope = overlay.open ? body : main;
     set = [...scope.querySelectorAll('a.zoom')]; put(set.indexOf(a));
+    const was = root.style.overflow; root.style.overflow = 'hidden'; // the page behind stays where it is
+    zoomed.addEventListener('close', () => { if (!overlay.open) root.style.overflow = was; }, { once: true });
     zoomed.showModal();
     await big.decode().catch(() => {});
     zoomed.classList.add('up');
@@ -306,12 +309,29 @@
   zoomed.addEventListener('touchstart', e => sx = e.touches.length === 1 ? e.touches[0].clientX : null, { passive: true });
   zoomed.addEventListener('touchend', e => { const d = sx === null ? 0 : e.changedTouches[0].clientX - sx; if (Math.abs(d) > 50 && set.length > 1) { e.preventDefault(); turn(d < 0 ? 1 : -1); } });
 
-  const leave = () => steps ? history.go(-steps) : hide();
+  // Clicking around inside a live prototype adds to the browser history too, so counting steps back would no longer be right.
+  const leave = () => {
+    if (steps && body.querySelector('iframe[data-used]')) { hide(); history.pushState(null, '', homeUrl); }
+    else if (steps) history.go(-steps); else hide();
+  };
+  // A working prototype in a phone frame. It only loads once someone asks for it.
+  function start(a) {
+    const f = document.createElement('iframe');
+    f.src = a.href; f.title = a.dataset.live + ', a working prototype'; f.dataset.used = '';
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+    const box = document.createElement('div'); box.className = 'handset on'; box.append(f);
+    const fit = () => f.style.transform = `scale(${box.clientWidth / 390})`;
+    new ResizeObserver(fit).observe(box);
+    box.style.backgroundImage = `url("${a.querySelector('img').currentSrc}")`; // stays behind until the page has loaded
+    a.replaceWith(box); fit(); f.focus({ preventScroll: true });
+  }
 
   document.addEventListener('click', async e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
     const zoom = e.target.closest('a.zoom'), link = e.target.closest('a[data-overlay],a[href^="/work/"]:not([data-plain])');
     if (zoomed.open) return;
+    const live = e.target.closest('a[data-live]');
+    if (live && !narrow.matches) { e.preventDefault(); return start(live); }
     if (e.target.closest('.about-toggle')) return focusAbout(!root.classList.contains('on-about'));
     if (about.contains(e.target)) { if (overlay.open) focusAbout(true); return; }
     focusAbout(false);
@@ -525,17 +545,25 @@ const mark = () => document.querySelectorAll('.switches button').forEach(b => b.
 document.querySelectorAll('.switches button').forEach(b => b.addEventListener('click', () => {
   const sets = b.dataset.set.split(' ');
   const change = () => {
+    const at = b.getBoundingClientRect().top;
     sets.forEach(set => {
       [...root.classList].filter(c => c.startsWith(set.split('-')[0] + '-')).forEach(c => root.classList.remove(c));
       root.classList.add(set);
     });
     mark(); dispatchEvent(new Event('resize'));
-    b.scrollIntoView({ block: 'nearest' });
+    const hold = () => scrollBy({ top: b.getBoundingClientRect().top - at, behavior: 'instant' }); // the switch stays under your finger
+    hold(); document.fonts?.ready.then(hold);
   };
   try { const kept = JSON.parse(localStorage.look || '{}'); sets.forEach(set => kept[set.split('-')[0]] = set); localStorage.look = JSON.stringify(kept); } catch {}
-  document.startViewTransition && !still.matches ? document.startViewTransition(change) : change();
+  if (!document.startViewTransition || still.matches) return change();
+  root.classList.add('swap'); document.startViewTransition(change).finished.finally(() => root.classList.remove('swap'));
 }));
 mark();
+const drawer = document.querySelector('.switches'); // stays open from page to page, so that looks can be compared
+if (drawer) {
+  try { drawer.open = sessionStorage.drawer === '1'; } catch {}
+  drawer.addEventListener('toggle', () => { try { sessionStorage.drawer = drawer.open ? '1' : ''; } catch {} });
+}
 }
 
 // The list of all work: show one kind, or turn the order around. The choice is kept in the address, so /all/#posters can be shared.
@@ -550,6 +578,11 @@ mark();
     orders.forEach(b => b.onclick = () => { press(orders, b); const old = b.dataset.order === 'old'; rows.map((r, i) => [r, i]).sort((a, c) => old ? years[a[1]] - years[c[1]] || a[1] - c[1] : a[1] - c[1]).forEach(([r]) => list.append(r)); });
     const first = kinds.find(b => '#' + b.dataset.kind === location.hash); if (first) only(first);
     bar.hidden = false;
+    // The small picture under the about text is only fetched when a row is pointed at.
+    if (matchMedia('(hover:hover) and (min-width:761px) and (min-height:761px)').matches) rows.forEach(r => r.dataset.peek && r.addEventListener('pointerenter', () => {
+      const i = new Image(); i.className = 'peek'; i.alt = ''; i.src = r.dataset.peek;
+      i.decode().catch(() => {}).then(() => { r.append(i); i.getBoundingClientRect(); i.classList.add('in'); });
+    }, { once: true }));
   }
 }
 // Short silent clips play only while they can be seen, and not at all for people who prefer less motion.

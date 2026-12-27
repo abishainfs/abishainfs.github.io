@@ -85,7 +85,7 @@ sections:
 - kind: full
   image: /images/designing-for-one/01-layers.jpg
   clean: true
-  caption: 'Cushions, sheet, and any mattress'
+  caption: 'Cushions, sheet and any mattress'
   alt: 'Exploded view of three layers: removable cushions holding a mannequin, a blue sheet with raised connectors, and a mattress'
 - kind: full
   image: /images/designing-for-one/18-connectors-above.jpg

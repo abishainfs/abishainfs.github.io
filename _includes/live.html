@@ -1,0 +1,5 @@
+{%- comment %} A working prototype in a phone frame. Shows a picture until someone starts it. On a phone, or without JavaScript, the link simply opens it. {% endcomment -%}
+<figure class="live-site">
+<a class="handset" href="{{ include.url }}" data-live="{{ include.name | escape }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" width="390" height="844"{% include srcset.html src=include.src phone="60vw" desk="22vw" %} loading="lazy"><span class="start">try it</span></a>
+<figcaption>{{ include.caption | smartify }} <a href="{{ include.url }}" target="_blank" rel="noopener">Open {{ include.name }} on its own</a></figcaption>
+</figure>

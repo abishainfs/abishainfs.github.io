@@ -7,7 +7,7 @@ kinds: [objects]
 cover_clean: true
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true
-blurb: 'One ordinary showerhead, taken apart and re-planned: the drawings, the mould, the defects and the people on the factory floor.'
+blurb: 'I took an ordinary showerhead apart and planned it again: the drawings, the mould, the defects and the people on the factory floor.'
 facts:
 - label: Context
   value: CEPT University, Immersion in DFX

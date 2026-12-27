@@ -14,7 +14,9 @@ title: all work
 {%- for y in years %}
 {%- assign list = y.items | sort: "order" %}
 {%- for p in list %}
-<li data-kinds="{{ p.kinds | join: ' ' }}"><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span>{% if p.cover %}{% assign mini = p.cover | replace_first: "/images/", "/small/" | append: ".webp" %}<img class="peek" src="{% if site.data.sizes[mini] %}{{ mini | relative_url }}{% else %}{{ p.cover | relative_url }}{% endif %}" alt="" loading="lazy">{% endif %}</li>
+{%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
+{%- assign mini = face | replace_first: "/images/", "/tiny/" | append: ".webp" %}{% unless site.data.sizes[mini] %}{% assign mini = face | replace_first: "/images/", "/small/" | append: ".webp" %}{% endunless %}{% unless site.data.sizes[mini] %}{% assign mini = face %}{% endunless %}
+<li data-kinds="{{ p.kinds | join: ' ' }}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
 {%- endfor %}
 </ul>

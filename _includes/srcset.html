@@ -1,4 +1,5 @@
-{%- comment %} Offers phones a smaller copy, when tools/shrink.py has made one. {% endcomment -%}
+{%- comment %} Offers smaller copies (640 and 1100 px wide), when tools/shrink.py has made them. {% endcomment -%}
+{%- assign tiny_src = include.src | replace_first: "/images/", "/tiny/" | append: ".webp" -%}
 {%- assign small_src = include.src | replace_first: "/images/", "/small/" | append: ".webp" -%}
-{%- assign small_dim = site.data.sizes[small_src] -%}{%- assign full_dim = site.data.sizes[include.src] -%}
-{%- if small_dim %} srcset="{{ small_src | relative_url }} {{ small_dim[0] }}w, {{ include.src | relative_url }} {{ full_dim[0] }}w" sizes="(max-width:760px) {{ include.phone | default: '80vw' }}, {{ include.desk | default: '34vw' }}"{% endif -%}
+{%- assign tiny_dim = site.data.sizes[tiny_src] -%}{%- assign small_dim = site.data.sizes[small_src] -%}{%- assign full_dim = site.data.sizes[include.src] -%}
+{%- if small_dim or tiny_dim %} srcset="{% if tiny_dim %}{{ tiny_src | relative_url }} {{ tiny_dim[0] }}w, {% endif %}{% if small_dim %}{{ small_src | relative_url }} {{ small_dim[0] }}w{% endif %}{% unless small_dim and small_dim[0] == full_dim[0] %}{% if small_dim %}, {% endif %}{{ include.src | relative_url }} {{ full_dim[0] }}w{% endunless %}" sizes="(max-width:760px) {{ include.phone | default: '80vw' }}, {{ include.desk | default: '34vw' }}"{% endif -%}

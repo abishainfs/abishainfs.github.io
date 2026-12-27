@@ -3,14 +3,15 @@
 {%- assign w = 3 -%}{%- assign h = 2 -%}
 {%- if z %}{% assign w = z[0] %}{% assign h = z[1] %}{% endif -%}
 {%- assign box = w | times: 100 | divided_by: h -%}
-<figure class="gallery{% if box > 320 %} both{% endif %}" style="--r:{{ w }}/{{ h }}" role="group" aria-label="Gallery, {{ include.images | size }} images">
+{%- assign many = include.images | size -%}
+<figure class="gallery{% if box > 320 %} both{% endif %}{% if many > 1 %} live{% endif %}" style="--r:{{ w }}/{{ h }}" role="group" aria-label="Gallery, {{ include.images | size }} images">
 <div class="slides">
 {%- for i in include.images -%}
 {%- assign dim = site.data.sizes[i.image] -%}
 {%- assign fit = 0 -%}
 {%- if dim %}{% assign fit = dim[0] | times: 100 | divided_by: dim[1] | minus: box | abs %}{% endif -%}
-<a class="zoom{% if i.clean %} whole{% endif %}" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | smartify | escape }}"{% if dim %} style="--k:{{ dim[0] | times: 1.0 | divided_by: dim[1] | round: 4 }}"{% endif %}><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" {% include srcset.html src=i.image %} loading="lazy"></a>
+<a class="zoom{% if i.clean %} whole{% endif %}{% if forloop.first %} now{% endif %}" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | smartify | escape }}"{% if dim %} style="--k:{{ dim[0] | times: 1.0 | divided_by: dim[1] | round: 4 }}"{% endif %}><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" {% include srcset.html src=i.image %}{% if eager and forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></a>
 {%- endfor -%}
 </div>
-<figcaption><span class="says">{{ include.images[0].caption | default: include.caption | smartify }}</span><span class="steps" hidden><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></figcaption>
+<figcaption><span class="says">{{ include.images[0].caption | default: include.caption | smartify }}</span>{% if many > 1 %}<span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count">1/{{ many }}</span><button type="button" class="nxt" aria-label="Next image">→</button></span>{% endif %}</figcaption>
 </figure>

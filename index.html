@@ -6,8 +6,12 @@ layout: default
 <div class="grid">
 {%- assign list = site.projects | where: "selected", true | sort: "order" %}
 {%- for p in list %}
-<a class="card" href="{{ p.url | relative_url }}" data-overlay>
-{%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}{% if face %}<span class="frame"><span class="pic{% if p.cover_clean %} whole{% endif %}"{% assign z = site.data.sizes[face] %}{% if z %} style="--r:{{ z[0] }}/{{ z[1] }}"{% endif %}><img src="{{ face | relative_url }}" alt=""{% include srcset.html src=face phone="45vw" %}{% if forloop.index > 2 %} loading="lazy"{% endif %}></span></span>{% else %}<span class="empty"></span>{% endif %}
-<span class="when">{{ p.years | default: p.year }}</span><h2>{{ p.title }}</h2><p class="quiet">{{ p.subtitle }}</p><p class="long-line">{{ p.blurb | default: p.subtitle }}</p></a>
+{%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
+{%- assign alt = p.cover_alt %}
+{%- unless alt or p.password %}{% for x in p.sections %}{% if x.image == face and x.alt %}{% assign alt = x.alt %}{% break %}{% endif %}{% for y in x.images %}{% if y.image == face and y.alt %}{% assign alt = y.alt %}{% endif %}{% endfor %}{% if alt %}{% break %}{% endif %}{% endfor %}{% endunless %}
+{%- assign id = p.url | split: "/" | last %}
+<a class="card" href="{{ p.url | relative_url }}" data-overlay aria-labelledby="{{ id }}" aria-describedby="{{ id }}-about">
+{% if face %}{% assign z = site.data.sizes[face] %}<span class="frame"><span class="pic{% if p.cover_clean %} whole{% endif %}"{% if z %} style="--r:{{ z[0] }}/{{ z[1] }}"{% endif %}><img src="{{ face | relative_url }}" alt="{{ alt | escape }}"{% if z %} width="{{ z[0] }}" height="{{ z[1] }}"{% endif %}{% include srcset.html src=face phone="45vw" %} decoding="async"{% if forloop.first %} fetchpriority="high"{% elsif forloop.index > 2 %} loading="lazy"{% endif %}></span></span>{% else %}<span class="empty"></span>{% endif %}
+<span class="when">{{ p.years | default: p.year }}</span><h2 id="{{ id }}">{{ p.title }}</h2><p class="quiet" id="{{ id }}-about">{{ p.subtitle }}</p><p class="long-line">{{ p.blurb | default: p.subtitle }}</p></a>
 {%- endfor %}
 </div>

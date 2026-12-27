@@ -2,6 +2,14 @@
 # tint: true makes the pictures on the front page purple. Inside a project everything is in full colour.
 # grain: images, everywhere or off
 # gradient: true or false (purple text that shifts from blue to pink across the window)
+# cards: vertical or horizontal (the front page)
+# text: sans or serif (what paragraphs are set in; serif is a little larger)
+# serif: garamond or newsreader (titles, and paragraphs when text is serif)
+# switches: true shows the small grey switches at the bottom of every page, false takes them away
 tint: false
 grain: images
 gradient: true
+cards: vertical
+text: sans
+serif: garamond
+switches: true

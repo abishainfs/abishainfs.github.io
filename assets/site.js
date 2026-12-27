@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); arrive(body);
+      galleries(body); papers(body); orders(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -65,6 +65,83 @@
         if (!still.matches) run();
       };
       p.addEventListener('pointerup', drop); p.addEventListener('pointercancel', drop);
+    });
+  }
+  // One enquiry on the Casegoods page. Scrolling draws a thread from each phrase, through one person, to the team that needed it.
+  function orders(root) {
+    root.querySelectorAll('.order').forEach(box => {
+      if (still.matches) return;
+      const stage = box.querySelector('.stage'), svg = box.querySelector('.strings'), me = box.querySelector('.me');
+      const rows = [...box.querySelectorAll('.row')], says = [...box.querySelectorAll('.says li')], reply = box.querySelectorAll('.reply');
+      const NS = 'http://www.w3.org/2000/svg', add = (n, c) => { const e = document.createElementNS(NS, n); if (c) e.setAttribute('class', c); svg.append(e); return e; };
+      box.classList.add('runs');
+      const post = add('path', 'post');
+      const known = rows.filter(r => !r.dataset.ask), asked = rows.filter(r => r.dataset.ask);
+      const threads = rows.map(r => {
+        const ask = !!r.dataset.ask, i = (ask ? asked : known).indexOf(r), n = (ask ? asked : known).length;
+        return { r, ask, from: box.querySelector(`[data-p="${r.dataset.from}"]`), path: add('path', ask ? 'ask' : ''), dot: add('circle', ask ? 'ask' : ''),
+          at: ask ? .56 + i / n * .13 : .1 + i / n * .32, last: r.querySelector('.set'), open: r.querySelector('.open') };
+      });
+      const ease = (v, a, b) => { v = Math.max(0, Math.min(1, (v - a) / (b - a))); return v * v * (3 - 2 * v); };
+      function measure() {
+        const s = stage.getBoundingClientRect(), one = narrow.matches;
+        if (!s.width) return;
+        const c = box.querySelector('.client').getBoundingClientRect(), t = box.querySelector('.teams').getBoundingClientRect();
+        const x = one ? 0 : (c.right + t.left) / 2 - s.left, y = one ? (c.bottom + t.top) / 2 - s.top : 0;
+        const order = threads.map(k => { const q = [...k.from.getClientRects()]; return { k, q: one ? q[0] : q.at(-1), w: k.r.getBoundingClientRect() }; });
+        const gap = one ? 2.3 : 15, mid = (t.top + t.bottom) / 2 - s.top;
+        order.forEach(({ k, q, w }, i) => {
+          const ay = q.bottom - s.top - (one ? 0 : 1) + (i % 3) * (one ? 1.2 : 2), by = w.top + w.height / 2 - s.top;
+          if (one) {
+            const m = 2 + i * gap, a = q.right - s.left, b = w.left - s.left + 9;
+            k.d = `M${a} ${ay}H${m + 8}Q${m} ${ay} ${m} ${ay + 8}V${by - 8}Q${m} ${by} ${m + 8} ${by}H${b}`;
+            k.dot.setAttribute('cx', m); k.dot.setAttribute('cy', y);
+          } else {
+            const a = q.left - s.left, e = c.right - s.left + 6, m = mid + (i - (order.length - 1) / 2) * gap, b = w.left - s.left + 26, h = (x - e) * .55;
+            k.d = `M${a} ${ay}H${e}C${e + h} ${ay} ${x - h} ${m} ${x} ${m}C${x + h} ${m} ${t.left - s.left - h * .4} ${by} ${t.left - s.left} ${by}H${b}`;
+            k.dot.setAttribute('cx', x); k.dot.setAttribute('cy', m);
+          }
+          k.dot.setAttribute('r', one ? 1.9 : 2.6);
+          k.path.setAttribute('d', k.d); k.len = k.path.getTotalLength(); k.path.style.strokeDasharray = k.len;
+        });
+        const half = order.length * gap / 2 + 8;
+        post.setAttribute('d', one ? `M-3 ${y}H${order.length * gap + 6}` : `M${x} ${mid - half}V${mid + half}`);
+        me.style.left = (one ? order.length * gap + 36 : x) + 'px'; me.style.top = (one ? y - 11 : mid - half - 28) + 'px';
+        me.style.whiteSpace = 'nowrap';
+      }
+      let v = -1, due = 0;
+      function draw(p) {
+        threads.forEach(k => {
+          const on = ease(p, k.at, k.at + .12), back = ease(p, .76, .84);
+          // What was known runs from the client. What was missing runs back to them.
+          k.path.style.strokeDashoffset = k.ask ? -k.len * (1 - on) : k.len * (1 - on);
+          k.path.style.visibility = on > .002 ? '' : 'hidden';
+          k.dot.style.opacity = ease(on, .4, .6);
+          if (k.ask) { k.open.style.opacity = ease(p, .46, .53) * (1 - back); k.last.style.opacity = back; }
+          else k.last.style.opacity = ease(on, .75, 1);
+        });
+        stage.style.setProperty('--faded', (ease(p, .1, .3) * 100).toFixed(0) + '%');
+        reply.forEach(e => e.style.opacity = ease(p, .68, .76));
+        const stop = [0, .13, .48, .84, 9];
+        says.forEach((e, i) => e.style.opacity = (i ? ease(p, stop[i], stop[i] + .035) : 1) * (1 - ease(p, stop[i + 1] - .035, stop[i + 1])));
+      }
+      const top = () => parseFloat(getComputedStyle(stage).top) || 0;
+      const want = () => { const b = box.getBoundingClientRect(); return Math.max(0, Math.min(1, (top() - b.top) / Math.max(1, b.height - stage.offsetHeight))); };
+      function step() {
+        due = 0;
+        if (!box.isConnected) { off(); return; }
+        const w = want(); v = v < 0 ? w : v + (w - v) * .16;
+        if (Math.abs(w - v) < .0008) v = w;
+        draw(v);
+        if (v !== w) due = requestAnimationFrame(step);
+      }
+      const wake = () => due ||= requestAnimationFrame(step);
+      const again = () => { measure(); wake(); };
+      const watch = new ResizeObserver(again);
+      const off = () => { watch.disconnect(); removeEventListener('scroll', wake, true); };
+      addEventListener('scroll', wake, { passive: true, capture: true });
+      watch.observe(stage); measure(); wake();
+      if (document.fonts) document.fonts.ready.then(again);
     });
   }
   // Galleries: a slow cross-fade that rests while you point at it, and stops for good once you use the arrows.
@@ -192,7 +269,7 @@
       i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
     });
   }
-  galleries(document); papers(document); arrive(document);
+  galleries(document); papers(document); orders(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;
@@ -363,11 +440,28 @@ if (plumb) {
 }
 
 // Gradient text: line every link up with one gradient as wide as the window.
-if (document.documentElement.classList.contains('gradient')) {
+if (document.documentElement.classList.contains('gradient-on') || document.querySelector('.switches')) {
   let due = 0;
   const line = () => { due = 0; const all = [...document.querySelectorAll('a,.card h2,.threads button,.everything')], left = all.map(e => e.getBoundingClientRect().left); all.forEach((e, i) => e.style.setProperty('--gx', -Math.round(left[i]) + 'px')); };
   const soon = () => due ||= requestAnimationFrame(line);
   line(); soon(); addEventListener('load', soon); addEventListener('resize', soon);
   if (document.fonts) document.fonts.ready.then(soon);
   new MutationObserver(soon).observe(document.body, { childList: true, subtree: true });
+}
+
+// The small switches at the bottom of the page. The choice is remembered in this browser only.
+{
+const root = document.documentElement, still = matchMedia('(prefers-reduced-motion:reduce)');
+const mark = () => document.querySelectorAll('.switches button').forEach(b => b.setAttribute('aria-pressed', root.classList.contains(b.dataset.set)));
+document.querySelectorAll('.switches button').forEach(b => b.addEventListener('click', () => {
+  const [key] = b.dataset.set.split('-');
+  const change = () => {
+    [...root.classList].filter(c => c.startsWith(key + '-')).forEach(c => root.classList.remove(c));
+    root.classList.add(b.dataset.set); mark(); dispatchEvent(new Event('resize'));
+    b.scrollIntoView({ block: 'nearest' });
+  };
+  try { const kept = JSON.parse(localStorage.look || '{}'); kept[key] = b.dataset.set; localStorage.look = JSON.stringify(kept); } catch {}
+  document.startViewTransition && !still.matches ? document.startViewTransition(change) : change();
+}));
+mark();
 }

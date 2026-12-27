@@ -3,10 +3,14 @@
 @font-face{font-family:Inter;src:url(fonts/inter-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212;font-style:italic}
 @font-face{font-family:Garamond;src:url(fonts/eb-garamond-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
 @font-face{font-family:Garamond;src:url(fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
-:root{--bg:#fff;--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--link:#8a00eb;--gut:1.4rem}
+@font-face{font-family:Garamond;src:url(fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212;font-style:italic}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-wght-italic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212;font-style:italic}
+:root{--serif:Garamond,Georgia,serif;--sans:Inter,system-ui,sans-serif;--up:1.24;--bg:#fff;--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--link:#8a00eb;--gut:1.4rem}
 *{box-sizing:border-box}
 html{font-size:clamp(14px,.52vw + 7.6px,19px);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 .96rem/1.42 Inter,system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 .96rem/1.42 var(--sans)}
 h1,h2,p,ul,dl,dd,figure{margin:0;padding:0;font-size:inherit;font-weight:400}
 b,strong,nav a{font-weight:650}
 a{color:var(--link);text-decoration:none}
@@ -22,16 +26,16 @@ main{width:68.5vw;padding:1rem 0 5rem 1rem}
 .about{position:fixed;top:0;right:0;bottom:0;width:29.5vw;padding:1rem;overflow:auto}
 .bar{display:flex;justify-content:space-between;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
 .bar>a:last-child{font-weight:650}
-.name{margin-top:.7rem;font:400 2.5rem/1.05 Garamond,Georgia,serif}
+.name{margin-top:.7rem;font:400 2.5rem/1.05 var(--serif)}
 .name a{color:#666}
 .bio p{margin-top:1.3rem}
 .bio p+p{color:var(--quiet)}
 nav{display:flex;flex-wrap:wrap;gap:.65rem 1.15rem;margin-top:1.3rem;padding-bottom:1.3rem;border-bottom:1px solid var(--line)}
 nav a[aria-current]{color:var(--ink)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 2.4rem;padding-top:1rem}
-.brief{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.4rem;margin-top:1.4rem;font:400 1.22rem/1.32 Garamond,Georgia,serif}
+.brief{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.4rem;margin-top:1.4rem;font:400 1.22rem/1.32 var(--serif)}
 .brief p{max-width:30rem}
-.brief span{display:block;margin-bottom:.15rem;font:400 .82rem/1.35 Inter,system-ui,sans-serif}
+.brief span{display:block;margin-bottom:.15rem;font:400 .82rem/1.35 var(--sans)}
 .card{color:inherit}
 .card:hover{text-decoration:none}
 .card img,.card .empty{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;background:#eee;transition:opacity .3s}
@@ -41,7 +45,7 @@ nav a[aria-current]{color:var(--ink)}
 .index{list-style:none}
 .index li{display:grid;grid-template-columns:5.6rem 1fr 1.4fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .project header{padding:.7rem 0 1.4rem}
-.project h1{font:400 2.5rem/1.1 Garamond,Georgia,serif}
+.project h1{font:400 2.5rem/1.1 var(--serif)}
 .project dl{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gut);margin-top:1rem;border-top:1px solid var(--line);font-size:.82rem;line-height:1.35}
 .project dl div{display:grid;grid-template-columns:5.5rem 1fr;gap:.6rem;padding:.35rem 0;border-bottom:1px solid var(--line)}
 .project dt{color:var(--quiet)}
@@ -85,7 +89,7 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .threads button{padding:0;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
 .threads button:hover{text-decoration:underline;text-underline-offset:.2em}
 .threads button[aria-pressed=true]{color:var(--ink);font-weight:650}
-.question{min-height:1.9em;font:400 1.5rem/1.25 Garamond,Georgia,serif}
+.question{min-height:1.9em;font:400 1.5rem/1.25 var(--serif)}
 .map{position:relative;margin-top:.9rem;padding-left:26%}
 .map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .map path{fill:none;stroke:#b3b3b3;transition:stroke .2s,opacity .2s}
@@ -109,16 +113,16 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .sheet li+li{border-top:1px solid var(--line)}
 .sheet .skills{columns:2;column-gap:var(--gut)}
 .sheet .skills li{display:block;break-inside:avoid;border:0;padding:.15rem 0}
-.lead{padding:1.1rem 0 1.6rem;columns:2;column-gap:var(--gut);border-bottom:1px solid var(--line)}
+.lead{padding:1.1rem 0 1.6rem;border-bottom:1px solid var(--line)}
 .lead p+p{margin-top:1rem}
 .beliefs{margin:0;padding:0;list-style:none}
 .beliefs li{display:grid;grid-template-columns:2.6rem 1fr 1fr;gap:var(--gut);padding:1.3rem 0;border-bottom:1px solid var(--line)}
-.beliefs h2{font:400 2.1rem/1.08 Garamond,Georgia,serif;text-wrap:balance}
+.beliefs h2{font:400 2.1rem/1.08 var(--serif);text-wrap:balance}
 .covers{grid-template-columns:repeat(3,1fr);padding-top:1.6rem}
 .covers img{aspect-ratio:auto;border:1px solid var(--line)}
 .prose{max-width:36rem;padding:1.6rem 0 2rem}
 .prose p+p{margin-top:1rem}
-.prose blockquote{margin:1.6rem 0 1.6rem 1.4rem;font:400 1.3rem/1.35 Garamond,Georgia,serif}
+.prose blockquote{margin:1.6rem 0 1.6rem 1.4rem;font:400 1.3rem/1.35 var(--serif)}
 .prose h2{margin-top:2rem;color:var(--quiet)}
 .tabs{justify-content:flex-start;gap:1.3rem}
 .tabs a,.tabs a:last-child{font-weight:650}
@@ -128,8 +132,8 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .contact svg{width:1.15rem;height:1.15rem;fill:currentColor}
 .contact a:hover,.contact a:focus-visible{color:var(--ink);text-decoration:none}
 .reading-list{padding:2.2rem 0}
-.reading-list h2{font:400 2.1rem/1.08 Garamond,Georgia,serif}
-.reading-list blockquote{max-width:42rem;margin:1rem 0;font:400 1.35rem/1.38 Garamond,Georgia,serif}
+.reading-list h2{font:400 2.1rem/1.08 var(--serif)}
+.reading-list blockquote{max-width:42rem;margin:1rem 0;font:400 1.35rem/1.38 var(--serif)}
 .reading-list blockquote p+p{margin-top:1rem}
 .body.alone{display:block}
 .essay .prose{padding-top:0}
@@ -145,7 +149,7 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .under-leaf{position:sticky!important;left:0}
 .over-leaf{z-index:1;background:rgba(248,246,239,.86);box-shadow:-10px 0 22px -12px rgba(60,50,30,.35)}
 .lay svg{position:absolute;inset:0;margin:auto;width:auto;height:100%;max-width:100%}
-.leaf p{position:relative;max-width:12rem;font:italic 400 1.45rem/1.15 Garamond,Georgia,serif}
+.leaf p{position:relative;max-width:12rem;font:italic 400 1.45rem/1.15 var(--serif)}
 .over-leaf p{position:absolute;bottom:1rem}
 .long{z-index:2;background:#f8f6ef;box-shadow:-10px 0 22px -14px rgba(60,50,30,.35)}
 .long svg,.strip img{width:auto;height:100%;max-width:none}
@@ -160,12 +164,12 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .paper svg .baton{fill:#d0392b}
 .paper svg .cut{stroke:#f8f6ef}
 .paper svg .arrow{stroke:#d0392b}
-.paper text{font-family:Inter,sans-serif;fill:#35322b}
+.paper text{font-family:var(--sans);fill:#35322b}
 .paper .who{font-size:10.6px}
 .paper .who.red{fill:#d0392b;font-weight:600}
-.paper .step{font:400 22px Garamond,Georgia,serif}
+.paper .step{font:400 22px var(--serif)}
 .paper .what{font-size:11.5px;fill:#6b675c}
-.paper .ask,.paper .note{font:italic 400 16.5px Garamond,Georgia,serif;fill:#d0392b}
+.paper .ask,.paper .note{font:italic 400 16.5px var(--serif);fill:#d0392b}
 .scroll figcaption{display:flex;justify-content:space-between;gap:1rem}
 .next{margin-top:3rem;padding-top:.9rem;border-top:1px solid var(--line)}
 dialog{border:0;padding:0;color:inherit}
@@ -211,7 +215,7 @@ nav{flex-wrap:nowrap;justify-content:space-between;gap:.3rem;white-space:nowrap;
 .overlay{width:100vw;border:0}
 .overlay .close{left:auto;right:.6rem}
 .project dl{grid-template-columns:1fr}
-.connected ul,.lead{columns:1}
+.connected ul{columns:1}
 .sheet section{grid-template-columns:1fr;gap:.4rem}
 .sheet li{grid-template-columns:6.5rem 1fr}
 .beliefs li{grid-template-columns:1.6rem 1fr;gap:.4rem .6rem}
@@ -273,7 +277,7 @@ img.came{transition:opacity .5s ease}
 @media print{.grain-everywhere body::after,.peek{display:none}}
 /* Purple text is one gradient stretched across the window. site.js sets --gx, how far from the left each link sits. Switched in _data/look.yml. */
 @supports((-webkit-background-clip:text) or (background-clip:text)){
-.gradient :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything,.fieldnote a,.deeper a,.parts a){color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) var(--gx,0) 0/100vw 100%;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
+.gradient-on :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything,.fieldnote a,.deeper a,.parts a){color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) var(--gx,0) 0/100vw 100%;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
 }
 @media(forced-colors:active),print{.bio a,nav a,.tabs a,.bar>a,.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.sheet a,.map li a,.threads button,.everything,.fieldnote a,.deeper a,.parts a{color:inherit!important;background:none!important}}
 
@@ -364,8 +368,8 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .fieldnote{align-self:start;max-width:30rem;border:1px solid var(--line);background:#fffefb}
 .fieldnote>*{padding:0 1rem}
 .fieldnote>.quiet{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 1rem;border-bottom:1px solid var(--line);font-size:.78rem}
-.fieldnote h2{margin-top:.9rem;font:400 1.5rem/1.12 Garamond,Georgia,serif}
-.fieldnote div{margin-top:.6rem;font:400 1.12rem/1.4 Garamond,Georgia,serif}
+.fieldnote h2{margin-top:.9rem;font:400 1.5rem/1.12 var(--serif)}
+.fieldnote div{margin-top:.6rem;font:400 1.12rem/1.4 var(--serif)}
 .fieldnote div p+p{margin-top:.7rem}
 .fieldnote>p:last-child{padding-top:.7rem;padding-bottom:.9rem;font-size:.85rem}
 /* Deep dives. Paper that gets deeper as you scroll, and a plumb line that follows you down. */
@@ -385,12 +389,94 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .plumb path{stroke:var(--link)}
 @keyframes drop{from{transform:translateY(-9rem) rotate(0)}45%{transform:rotate(1.1deg)}70%{transform:rotate(-.6deg)}to{transform:none}}
 .parts{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:2rem 0 0;padding:0;list-style:none;font-size:.88rem}
-.part{grid-column:1/-1;margin:2.2rem 0 -2.6rem;padding-top:.7rem;border-top:1px solid var(--line);font:400 2rem/1.1 Garamond,Georgia,serif;scroll-margin-top:1rem}
+.part{grid-column:1/-1;margin:2.2rem 0 -2.6rem;padding-top:.7rem;border-top:1px solid var(--line);font:400 2rem/1.1 var(--serif);scroll-margin-top:1rem}
 .part:first-child{margin-top:0}
 @media(max-width:760px){.part{margin-bottom:-.9rem}}
 .words table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
 .words th{font-weight:400;color:var(--quiet);text-align:left}
 .words td,.words th{padding:.35rem .5rem .35rem 0;border-bottom:1px solid var(--line);vertical-align:top}
-.words blockquote{margin:0;font:400 1.35rem/1.3 Garamond,Georgia,serif}
+.words blockquote{margin:0;font:400 1.35rem/1.3 var(--serif)}
 @media(max-width:760px){.plumb{left:auto;right:7px;opacity:.35}.deeper{flex-direction:column;gap:.4rem}.part{font-size:1.7rem}}
 @media print{.plumb{display:none}}
+
+.lead p{max-width:36rem}
+/* Typefaces and cards. Defaults are in _data/look.yml; the small switches at the bottom of the page change them for one visitor. */
+.face-newsreader{--serif:Newsreader,Georgia,serif;--up:1.13}
+.text-serif :is(.bio,.words,.prose,.lead,.beliefs li>div){font-family:var(--serif);font-size:calc(.96rem*var(--up));line-height:1.45}
+.text-serif .prose{line-height:1.52}
+.text-serif :is(.card p,.project h1+p,.index li>:nth-child(3)){font-family:var(--serif);font-size:calc(.88rem*var(--up));line-height:1.4}
+.text-serif .words table{font-family:var(--sans);font-size:.88rem}
+.text-serif :is(b,strong){font-weight:600}
+.card .when,.card .long-line{display:none}
+.switches{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:7rem;color:var(--quiet);font-size:.78rem}
+.switches div{display:flex;gap:.75rem}
+.switches button{padding:.35rem 0;border:0;background:none;color:var(--quiet);font:inherit;cursor:pointer}
+.switches button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+@media(min-width:0){
+.cards-horizontal .grid:not(.covers){display:block;padding-top:0}
+.cards-horizontal .grid:not(.covers) .card{display:grid;grid-template-columns:1.15fr 1.25fr minmax(9rem,.72fr);grid-template-rows:1fr auto auto 1fr;column-gap:2.4rem;min-height:13rem;padding:2.2rem 0;border-bottom:1px solid var(--line)}
+.cards-horizontal .grid:not(.covers) .frame{grid-area:1/3/5/4;align-items:center;justify-content:flex-end;height:auto}
+.cards-horizontal .grid:not(.covers) .frame .pic{width:min(100%,calc(10rem*var(--r,1)))}
+.cards-horizontal .card .when{display:block;grid-area:2/1;color:var(--quiet);font-size:.78rem}
+.cards-horizontal .grid:not(.covers) .card h2{grid-area:3/1;margin-top:.35rem;padding:0 .1em .16em;margin-left:-.1em;font:400 2rem/1.14 var(--serif);text-wrap:balance}
+.cards-horizontal .grid:not(.covers) .card p{display:none}
+.cards-horizontal .grid:not(.covers) .card .long-line{display:block;grid-area:1/2/5/3;align-self:center;margin:0;max-width:25rem;font-size:.92rem;line-height:1.5;text-wrap:pretty}
+.cards-horizontal.text-serif .grid:not(.covers) .card .long-line{font-size:calc(.96rem*var(--up));line-height:1.4}
+}
+@media(max-width:760px){
+.switches{margin-top:4.5rem;gap:.3rem 1.6rem}.switches button{padding:.6rem 0}
+.cards-horizontal .grid:not(.covers) .card{grid-template-columns:1fr 34vw;grid-template-rows:auto auto 1fr;column-gap:1.1rem;min-height:0;padding:1.5rem 0}
+.cards-horizontal .grid:not(.covers) .frame{grid-area:1/2/4/3;align-items:flex-start}
+.cards-horizontal .grid:not(.covers) .frame .pic{width:min(100%,calc(46vw*var(--r,1)))}
+.cards-horizontal .card .when{grid-area:1/1}
+.cards-horizontal .grid:not(.covers) .card h2{grid-area:2/1;font-size:1.5rem}
+.cards-horizontal .grid:not(.covers) .card .long-line{grid-area:3/1;align-self:start;margin-top:.7rem;font-size:.85rem}
+.cards-horizontal.text-serif .grid:not(.covers) .card .long-line{font-size:calc(.86rem*var(--up))}
+}
+@media print{.switches{display:none}}
+/* Casegoods: one enquiry, passing through one person. Black ink and one orange. */
+.order{--hot:#f04a00;--hot-ink:#bd3a00;grid-column:1/-1}
+.order .stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-rows:auto 1fr auto;gap:0 9rem}
+.order .strings{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;fill:none;stroke:var(--ink);stroke-width:1.1}
+.order .strings .ask{stroke:var(--hot);stroke-width:1.5}
+.order .strings circle{fill:var(--ink);stroke:none}
+.order .strings circle.ask{fill:var(--hot);stroke:none}
+.order .strings .post{stroke-width:1.6}
+.order .label{color:var(--quiet);font-size:.78rem;line-height:1.4}
+.order .client{position:relative;grid-area:2/1;align-self:center}
+.order .client blockquote{margin:.5rem 0 0;font:400 1.42rem/1.86 var(--serif)}
+.order .client blockquote+.label{margin-top:1.6rem}
+.order .client p.reply{color:var(--hot-ink)}
+.order b{font-weight:inherit}
+.order .me{position:absolute;padding:.1rem .3rem;background:var(--bg);font-size:.82rem;font-weight:650;transform:translate(-50%,0)}
+.order .teams{position:relative;grid-area:2/2;align-self:center;margin:0;padding:0;list-style:none}
+.order .teams>li{display:grid;grid-template-columns:1fr auto;gap:.9rem;padding:.75rem 0;border-top:1px solid var(--line)}
+.order .teams>li:last-child{border-bottom:1px solid var(--line)}
+.order .teams>li>.label{order:2;padding-top:.3rem;text-align:right}
+.order .teams ul{margin:0;padding:0;list-style:none}
+.order .row{display:grid;padding:.2rem 0 .2rem 2.2rem;font-size:.9rem;line-height:1.4}
+.order .row>span{grid-area:1/1}
+.order .row .open{color:var(--hot-ink)}
+.order ol.says{display:grid;grid-area:3/1/4/3;margin:1.8rem 0 0;padding:0;list-style:none}
+.order .says li{max-width:34rem;font:400 1.3rem/1.35 var(--serif)}
+.order:not(.runs) :is(.open,.me,.strings){display:none}
+.order:not(.runs) .says li+li{margin-top:.5rem}
+.order.runs{height:330vh}
+.order.runs .stage{position:sticky;top:max(3.4rem,calc(50vh - 18rem));height:min(38rem,calc(100vh - 4.4rem))}
+.order .client blockquote{color:color-mix(in srgb,var(--ink),#a3a3a3 var(--faded,0%))}
+.order .client b{color:var(--ink)}
+.order .client .reply b{color:var(--hot-ink)}
+.order.runs .says li{grid-area:1/1}
+@media(max-width:760px){
+.order .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;align-content:start;gap:0}
+.order .client{grid-area:1/1;padding-left:2.1rem}
+.order .client blockquote{font-size:1.1rem;line-height:1.62;margin-top:.1rem}
+.order .client blockquote+.label{margin-top:.45rem}
+.order .teams{grid-area:2/1;margin:2.7rem 0 0;padding-left:2.1rem}
+.order .teams>li{gap:.4rem;padding:.35rem 0}
+.order .row{padding:.08rem 0 .08rem 1.1rem;font-size:.85rem}
+.order ol.says{grid-area:3/1;margin-top:1.1rem;padding-left:2.1rem}
+.order .says li{font-size:1.12rem;line-height:1.28}
+.order.runs .stage{top:4.6rem;height:auto}
+}
+@media print{.order.runs{height:auto}}

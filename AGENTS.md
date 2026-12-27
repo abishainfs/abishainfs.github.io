@@ -83,3 +83,6 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - Nothing gets cropped. If a picture doesn't fit, it gets smaller.
 - Section kind `justified` is a justified gallery: even rows, any shapes. `height` is the row height in rem. Odds and Ends uses it.
 - Keep the space around titles and subtitles.
+- **Typefaces and cards.** `_data/look.yml` sets the defaults: `cards` (vertical or horizontal), `text` (sans or serif paragraphs), `serif` (garamond or newsreader). In CSS always use `var(--serif)` and `var(--sans)`, never a font name. `switches: true` shows small grey switches at the bottom of every page so Abishai can compare; they only change his own browser. When he has chosen, set the defaults and turn `switches` off.
+- **The enquiry drawing (Casegoods).** Section kind `order`; every word is in `_data/enquiry.yml`. The enquiry is made up and says so. Never put real client names, wording, addresses, tax numbers, prices or credits in it. He prepared the information; accounts issued the invoices. Do not link the product code website or show how the codes are built. Black ink and one orange belong to this drawing, not to the rest of the site.
+- Running text is always one block. No CSS columns for paragraphs: he finds them hard to read.

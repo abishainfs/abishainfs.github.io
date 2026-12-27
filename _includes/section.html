@@ -5,6 +5,8 @@
 {% include framed.html src=s.image alt=s.alt caption=s.caption %}
 {%- elsif s.kind == "note" -%}
 {% include note.html title=s.title text=s.text link=s.link %}
+{%- elsif s.kind == "order" -%}
+{% include order.html %}
 {%- elsif s.kind == "text" -%}
 <div class="words"><div>{{ s.text | markdownify }}</div></div>
 {%- elsif s.kind == "gallery" -%}

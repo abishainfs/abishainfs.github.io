@@ -1,0 +1,35 @@
+# The scroll drawing on the Casegoods page. The enquiry is made up. Never put a real client's words, name, address or price in here.
+# In "message" and "reply", <b data-p="name"> marks a phrase. A row with the same "from" gets a thread from it.
+# A row with "ask" starts as an orange question and is answered by the reply.
+before: An enquiry (I made this one up)
+message: >-
+  hi! we saw <b data-p="shelf">the shelf with two bays</b> and love it. could we get <b data-p="two">two of them</b>,
+  <b data-p="wide">about two metres wide</b>, in <b data-p="silver">the silver one</b>? we're in <b data-p="berlin">berlin</b>.
+  <b data-p="much">how much would it be</b>, and could it be here <b data-p="march">before march</b>?
+between: And the answer to my questions
+reply: >-
+  oh, <b data-p="deep">the usual depth</b> is fine. please bill <b data-p="bill">my studio</b>, but send it to <b data-p="home">my home</b> :)
+teams:
+- name: Design
+  rows:
+  - { from: shelf, text: 'Hold Shelf, two bays' }
+  - { from: silver, text: 'aluminium, neutral anodised' }
+  - { from: deep, ask: 'how deep?', text: 'depth as standard' }
+- name: Workshop
+  rows:
+  - { from: wide, text: 'width 2,000 mm' }
+  - { from: march, text: 'lead time, 4 to 6 weeks' }
+- name: Accounts
+  rows:
+  - { from: two, text: 'quantity, 2' }
+  - { from: much, text: 'price in euros, without VAT' }
+  - { from: bill, ask: 'billed to whom?', text: 'billed to the studio' }
+- name: Shipping
+  rows:
+  - { from: berlin, text: 'crate, freight and duties, listed separately' }
+  - { from: home, ask: 'delivered where?', text: 'delivered to the home address' }
+says:
+- An enquiry could arrive as an email, a WhatsApp message, a photo or a drawing.
+- I'd read through it and work out which part of it each team needed.
+- Then I'd find out what was still missing, and go back and ask.
+- After that, accounts could prepare the invoice, and everybody was working from the same details.

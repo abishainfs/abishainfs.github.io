@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); orders(body); rooms(body); window.stories?.(body); arrive(body);
+      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -154,6 +154,38 @@
     });
   }
   // Galleries: a slow cross-fade that rests while you point at it, and stops for good once you use the arrows.
+  // A page behind a password. What's in assets/locked/ is encrypted, so the password never leaves the browser (see tools/lock.py).
+  function locks(root) {
+    root.querySelectorAll('form[data-lock]').forEach(f => {
+      const name = f.dataset.lock, note = f.querySelector('[role=status]'), input = f.querySelector('input'), button = f.querySelector('button');
+      async function open(word, quiet) {
+        button.disabled = true; note.textContent = quiet ? '' : 'Opening…';
+        try {
+          const res = await fetch(`/assets/locked/${name}.bin`); if (!res.ok) throw new Error('fetch');
+          const raw = new Uint8Array(await res.arrayBuffer()), s = crypto.subtle;
+          const base = await s.importKey('raw', new TextEncoder().encode(word.trim().toLowerCase()), 'PBKDF2', false, ['deriveKey']);
+          const key = await s.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: raw.slice(0, 16), iterations: 600000 }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+          const data = new Uint8Array(await s.decrypt({ name: 'AES-GCM', iv: raw.slice(16, 28) }, key, raw.slice(28)));
+          const n = new DataView(data.buffer).getUint32(0), head = JSON.parse(new TextDecoder().decode(data.slice(4, 4 + n))), at = {};
+          let o = 4 + n; head.files.forEach(x => { at[x.path] = URL.createObjectURL(new Blob([data.slice(o, o + x.size)], { type: x.type })); o += x.size; });
+          const box = f.parentNode; if (!box) return;
+          const t = document.createElement('template'); t.innerHTML = head.pages[f.dataset.page];
+          t.content.querySelectorAll('[data-href]').forEach(a => a.href = at[a.dataset.href]);
+          t.content.querySelectorAll('[data-src]').forEach(i => { i.src = at[i.dataset.src]; i.removeAttribute('loading'); });
+          box.replaceChildren(t.content); galleries(box); papers(box);
+          try { sessionStorage.setItem('lock-' + name, word); } catch {}
+          if (!quiet) { const first = box.querySelector('a.zoom'); first?.focus({ preventScroll: true }); }
+        } catch (e) {
+          button.disabled = false; if (quiet) return;
+          note.textContent = e.message === 'fetch' ? 'It didn’t load. Please try again.' : 'That’s not it. Try once more?'; input.select();
+        }
+      }
+      f.addEventListener('submit', e => { e.preventDefault(); if (input.value.trim()) open(input.value); });
+      let kept; try { kept = sessionStorage.getItem('lock-' + name); } catch {}
+      if (kept) open(kept, true);
+    });
+  }
+
   // The pencil drawing: the piece under the pointer gets darker, a click goes to its text.
   function rooms(root) {
     root.querySelectorAll('.room').forEach(r => {
@@ -306,7 +338,7 @@
       i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
     });
   }
-  galleries(document); papers(document); orders(document); rooms(document); window.stories?.(document); arrive(document);
+  galleries(document); papers(document); orders(document); rooms(document); locks(document); window.stories?.(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;

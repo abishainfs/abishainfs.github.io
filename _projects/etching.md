@@ -15,8 +15,10 @@ facts:
 sections:
 - kind: framed
   image: /images/etching/01-house.jpg
-  alt: 'Etching of a timber-framed house leaning over a river with small boats'
-  caption: 'House on the water / Etching, 2022'
+  alt: 'The plate in progress, a timber-framed house leaning over a river with small boats'
+  caption: 'House on the water / In process, 2022'
+- kind: slot
+  caption: 'The final print, in blue'
 - kind: text
   text: |-
     This was a summer school at CEPT on the vernacular architecture of Kashmir. We first spent time sketching the houses, to understand how they are put together, and then learned to etch them.

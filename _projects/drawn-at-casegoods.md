@@ -122,7 +122,9 @@ sections:
   text: |-
     **Art Light**
 
-    A small brass cylinder, cut at an angle at one end. That one cut is what lets the same light sit on a table, turn on a ceiling, lean off a wall or hang from its cord. I worked on this too.
+    A small brass cylinder, cut at an angle at one end. That one cut is what lets the same light sit on a table, turn on a ceiling, lean off a wall or hang from its cord.
+
+    There's also a smaller bespoke version, and that's the one I worked on. I remodelled it and refitted it for an LED housing, along with Raunaq Sandhu, Karan Dalal, Kenneth and Shailesh Pathre.
 - kind: text
   id: post
   text: |-

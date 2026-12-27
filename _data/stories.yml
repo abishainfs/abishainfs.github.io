@@ -43,17 +43,6 @@ mould:
   - The wall warped, and this matched the defects on the real part. (I've exaggerated it here, so that you can see it.)
   - So I tried it from the centre. It filled more evenly, needed less pressure, and was slightly faster.
   - But for this, somebody has to bore a hole through the full depth of the die, which is costly and hard to make. It's a better part, with a much more painful mould.
-joy:
-  colour: '#e9dc3f'
-  ink: '#1f6a5a'
-  stops: 0 .13 .43 .61 .75
-  alt: 'Twelve small figures leave a house and walk towards a park. At each of three questions along the way some of them stop, and only two arrive. When the questions are answered the way opens, and all twelve reach the park.'
-  says:
-  - Let's say twelve people set out for the same park.
-  - On the way there, they each have to answer a few questions. When the answer is no, they lose an opportunity to find joy.
-  - From the park, it only looks like some people just don't show up. This is often mistaken as personal preference.
-  - People don't stop going to public spaces; they stop crossing the thresholds that lead to them.
-  - So this is where the design work is, like in the lighting, the pathways, and the cues that legitimise someone's presence there. (The twelve people are made up, please don't quote them!)
 night:
   colour: '#2f62d9'
   ink: '#2450b5'

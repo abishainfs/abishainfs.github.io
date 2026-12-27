@@ -1,0 +1,7 @@
+<form class="lock" data-lock="{{ include.name }}" data-page="{{ include.page }}">
+<p>{{ include.text | smartify }}</p>
+<label for="pw-{{ include.page }}">Password</label>
+<div><input id="pw-{{ include.page }}" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required><button type="submit">open</button></div>
+<p class="quiet" role="status"></p>
+<noscript><p class="quiet">This needs JavaScript to open.</p></noscript>
+</form>

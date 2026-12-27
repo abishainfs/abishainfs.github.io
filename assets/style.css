@@ -561,3 +561,14 @@ figcaption{margin-top:.8rem;line-height:1.5}
 @media(max-width:760px){.people{grid-template-columns:1fr}.wide-paper{margin:0 -1rem;padding:0 1rem}.room ul{gap:.55rem 1.3rem}}
 @media(prefers-reduced-motion:reduce){.desk .layer{transition:none}}
 @media print{.desk{min-width:0}}
+
+/* A page behind a password */
+.lock{max-width:26rem;padding:1rem 0 4rem}
+.lock>p:first-child{margin-bottom:2rem}
+.lock label{display:block;margin-bottom:.5rem;color:var(--quiet);font-size:.82rem}
+.lock div{display:flex;gap:1.2rem;border-bottom:1px solid var(--ink)}
+.lock input{flex:1;min-width:0;padding:.5rem 0;border:0;outline:0;background:none;color:inherit;font:400 1.1rem/1.4 var(--sans)}
+.lock div:focus-within{box-shadow:0 1px 0 var(--ink)}
+.lock button{border:0;padding:.5rem 0;background:none;color:var(--ink);font:600 .95rem var(--sans);cursor:pointer}
+.lock button:disabled{color:var(--quiet)}
+.lock [role=status]{min-height:1.5em;margin-top:.7rem;font-size:.88rem}

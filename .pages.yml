@@ -26,6 +26,7 @@ content:
       - { name: years, label: 'Year as shown, if it is a range (2025–2026)', type: string }
       - { name: in_progress, label: In progress (listed but not open yet), type: boolean, default: false }
       - { name: selected, label: Show in selected work, type: boolean, default: false }
+      - { name: locked, label: 'Line above the password box (locked pages only)', type: text }
       - { name: order, label: Order (1 is first), type: number, default: 50 }
       - { name: cover, label: Cover image, type: image }
       - { name: blurb, label: Short text on the front page, type: text }

@@ -142,46 +142,6 @@
       });
     },
 
-    // Twelve people set out for the same park.
-    joy(add, W, H, small) {
-      const at = u => small ? [W * .3 + Math.sin(u * 5.2) * 13, mix(26, H - 62, u)] : [mix(46, W - 110, u), H * .52 + Math.sin(u * 5.2) * 26], gates = [.27, .5, .73];
-      const words = small ? [['Can I see where', 'I’m going?'], ['Who’s around me?'], ['Is the footpath', 'predictable and safe?']] : [['Can I see where I’m going?'], ['Who’s around me?'], ['Is the footpath', 'predictable and safe?']];
-      const path = add('path', 'road', { d: curve(Array.from({ length: 24 }, (_, i) => at(i / 23))) });
-      const [hx, hy] = at(0), home = add('path', '', { d: small ? `M${hx - 42} ${hy + 6}v-16l11 -9l11 9v16Z` : `M${hx - 40} ${hy - 26}v-20l14 -12l14 12v20Z` });
-      const [px, py] = at(1), park = [];
-      const tree = (x, y, r) => { park.push(add('circle', 'fill', { cx: x, cy: y - r * 1.7, r }), add('path', '', { d: `M${x} ${y}V${y - r * 1.5}` }), add('circle', '', { cx: x, cy: y - r * 1.7, r })); };
-      const pp = small ? [W * .3, H - 22] : [W - 74, H * .52 - 12], R = small ? .62 : 1;
-      park.push(add('ellipse', 'fill', { cx: pp[0] + (small ? 20 : 8), cy: pp[1] + (small ? 0 : 26), rx: (small ? 100 : 64), ry: small ? 20 : 58 }));
-      if (small) { tree(pp[0] + 88, pp[1] + 6, 15); tree(pp[0] + 112, pp[1] + 12, 11); tree(pp[0] - 62, pp[1] + 8, 13); } else { tree(pp[0] + 38, pp[1] - 4, 19); tree(pp[0] + 6, pp[1] - 26, 15); tree(pp[0] + 58, pp[1] + 34, 13); }
-      const gate = gates.map((u, i) => {
-        const [x, y] = at(u), d = small ? 34 : 64, g = { bar: add('path', 'thick'), light: add('path', 'fill'), x, y, d };
-        g.t = words[i].map((w, k) => add('text', '', small ? { x: x + d + 14, y: y + 4 + (k - (words[i].length - 1) / 2) * 16 } : { x, y: y - d - 22 - (words[i].length - 1 - k) * 18, 'text-anchor': 'middle' }, w));
-        return g;
-      });
-      const stops = [0, 1, 0, 2, 1, 3, 0, 2, 1, 3, 2, 0]; // which question stops each of them; 3 means none
-      const people = stops.map((stop, i) => ({ stop, i, e: add('path', 'person'), side: (i % 3 - 1) * (small ? 9 : 30), lag: i * .011 }));
-      const line1 = add('text', 'hot-ink', small ? { x: W - 4, y: H - 74, 'text-anchor': 'end' } : { x: pp[0] + 8, y: pp[1] - 112, 'text-anchor': 'middle' }, small ? 'some people just don’t show up' : 'some people');
-      const line2 = small ? null : add('text', 'hot-ink', { x: pp[0] + 8, y: pp[1] - 94, 'text-anchor': 'middle' }, 'just don’t show up');
-      return p => {
-        const dim = ease(p, .44, .5) * (1 - ease(p, .62, .67)), open = gates.map((_, i) => ease(p, .74 + i * .03, .8 + i * .03));
-        [path, home].forEach(e => show(e, 1 - dim * .86));
-        gate.forEach((g, i) => {
-          const o = open[i], seen = ease(p, .14 + i * .03, .2 + i * .03), k = g.d * (1 - o * .0), turn = o * (small ? 26 : 40);
-          g.bar.setAttribute('d', small ? `M${g.x - k} ${f(g.y)}L${f(g.x - k * (1 - .05) * (1 - o) - (g.x - (g.x - k)) * o * .72)} ${f(g.y + turn * .5)}M${g.x + k} ${f(g.y)}L${f(g.x + k * .72 * o + (1 - o) * 0)} ${f(g.y + turn * .5)}M${g.x - k} ${f(g.y)}H${f(mix(g.x + k, g.x - k * .72, o))}` : `M${g.x} ${f(g.y - k)}V${f(mix(g.y + k, g.y - k * .62, o))}M${g.x} ${f(g.y + k)}V${f(mix(g.y + k, g.y + k * .62, o))}`);
-          g.light.setAttribute('d', small ? `M${g.x - k} ${g.y - 13}h${2 * k}v26h${-2 * k}Z` : `M${g.x - 26} ${g.y - k}h52v${2 * k}h-52Z`);
-          show(g.light, o * .8); show(g.bar, seen * (1 - dim * .86)); g.t.forEach(e => show(e, seen * (1 - dim * .86)));
-        });
-        people.forEach(q => {
-          const goal = q.stop < 3 ? gates[q.stop] - .04 - (q.i % 4) * .024 : 1.0 + ((q.i % 4) - 1.5) * (small ? .018 : .03);
-          const u = mix(mix(.022 * (q.i % 4), goal, ease(p, .12 + q.lag, .4 + q.lag)), 1.0 + ((q.i % 4) - 1.5) * (small ? .018 : .03), q.stop < 3 ? ease(p, .8 + q.lag * .6, .93 + q.lag * .5) : 0);
-          const [x, y] = at(u), k = small ? .85 : 1.6, xx = x + (small ? q.side : 0), yy = y + (small ? 0 : q.side);
-          q.e.setAttribute('d', `M${f(xx)} ${f(yy - 13 * k)}a${2.9 * k} ${2.9 * k} 0 1 1 .01 0ZM${f(xx)} ${f(yy - 11 * k)}V${f(yy - 2 * k)}`);
-          show(q.e, q.stop < 3 ? 1 - dim * .9 : 1);
-        });
-        park.forEach(e => show(e, e.classList.contains('fill') ? .55 : 1)); show(line1, dim); if (line2) show(line2, dim);
-      };
-    },
-
     // Looking from the foot of the bed: a body, a mattress, and what holds the cushions.
     night(add, W, H, small) {
       const cx = W / 2, w = Math.min(W * .86, 620), y = H * .64, h = Math.min(H * .2, 96), k = w / 620;

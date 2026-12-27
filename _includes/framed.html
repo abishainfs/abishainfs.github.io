@@ -1,0 +1,3 @@
+{%- comment %} A picture on a white card, with its caption underneath. " / " in the caption becomes a wide slash. {% endcomment -%}
+{%- assign z = site.data.sizes[include.src] -%}
+<figure class="framed"{% if z %} style="--r:{{ z[0] }}/{{ z[1] }}"{% endif %}><a class="zoom" href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}"{% include srcset.html src=include.src %} loading="lazy"></a>{% if include.caption %}<figcaption>{{ include.caption | smartify | replace: " / ", "<i> / </i>" }}</figcaption>{% endif %}</figure>

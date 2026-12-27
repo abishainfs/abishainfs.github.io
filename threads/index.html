@@ -18,7 +18,7 @@ title: threads
 {%- for y in years %}
 {%- assign list = y.items | sort: "order" %}
 {%- for p in list %}
-{%- if p.in_progress != true %}
+{%- if p.in_progress != true and p.threads != false %}
 <li data-p="{{ p.url | remove: '/work/' | remove: '/' }}"><span class="quiet">{{ p.years | default: p.year }}</span><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet note">{{ p.subtitle }}</span></li>
 {%- endif %}
 {%- endfor %}

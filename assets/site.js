@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body);
+      galleries(body); papers(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -182,7 +182,17 @@
       e.preventDefault(); leave();
     }
   });
-  galleries(document); papers(document);
+  // Pictures that are still loading fade in once they arrive, instead of appearing with a jolt.
+  function arrive(root) {
+    if (still.matches) return;
+    root.querySelectorAll('main img, .overlay-body img, .project img').forEach(i => {
+      if (i.complete || i.closest('.slides') || i.classList.contains('peek')) return;
+      i.classList.add('wait');
+      const done = () => { i.classList.add('came'); i.classList.remove('wait'); };
+      i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
+    });
+  }
+  galleries(document); papers(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;

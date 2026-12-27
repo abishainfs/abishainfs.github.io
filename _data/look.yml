@@ -1,0 +1,5 @@
+# Switches for how the site looks. Change a word, save, and wait a minute.
+# grain: images, everywhere or off
+# gradient: true or false
+grain: images
+gradient: true

@@ -58,3 +58,7 @@
   to: drift-series
   pull: 1
   why: "Exhibit C in the talk."
+- from: sangam
+  to: postcards-from-europe
+  pull: 2
+  why: "Same pen, different river."

@@ -15,6 +15,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
    - `cover` (shown cropped to 4:5), `blurb` (two sentences for the homepage)
    - `facts`: list of `label` and `value` (Role, Team, Partner, Material...). Values accept Markdown links
    - `goal` and `made`: one plain line each, for projects that are not selected
+   - `wall: true` lays the page out as a loose wall of pictures; `threads: false` keeps it off the threads page
    - `published: false` keeps a finished page off the site
    - `sections`: the page itself, in order. Each has a `kind`:
 
@@ -24,6 +25,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `sketch` | same, on a black panel, for drawings |
 | `gallery` | `images`: a list of `image`, `alt`, `caption`. Cross-fades by itself. Portrait first image = half width |
 | `scroll` | a roll of tracing paper that scrolls sideways: `images` (same as gallery, laid edge to edge, all the same height) or `drawing` (a file in `_includes/scrolls/`), and `caption` |
+| `framed` | `image`, `alt`, `caption` such as `Title / Place, year`: a white card, no Photoshop needed. For pictures that stand alone (posters, prints, postcards), not for process photos |
 | `slot` | `caption`: what should go here one day. Never visible on the site. Replace it with `full` and an `image` |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
@@ -38,7 +40,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 - If you rename or delete a project file, update both data files.
 
 ## Layout, and why
-Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes phone-sized copies to `small/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are two marked rules in `assets/style.css`.
+Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes phone-sized copies to `small/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are switched in `_data/look.yml`.
 Aim for an image and its text next to each other.
 
 ## His voice

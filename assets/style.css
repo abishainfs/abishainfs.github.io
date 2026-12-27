@@ -32,8 +32,6 @@ nav a[aria-current]{color:var(--ink)}
 .brief{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.4rem;margin-top:1.4rem;font:400 1.22rem/1.32 Garamond,Georgia,serif}
 .brief p{max-width:30rem}
 .brief span{display:block;margin-bottom:.15rem;font:400 .82rem/1.35 Inter,system-ui,sans-serif}
-/* A little grain over everything. Delete this rule to remove it. */
-body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;background:url(grain.png) 0 0/170px;opacity:.68}
 .card{color:inherit}
 .card:hover{text-decoration:none}
 .card img,.card .empty{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;background:#eee;transition:opacity .3s}
@@ -51,9 +49,9 @@ body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;bac
 .body>*{min-width:0}
 .body>.both,.body>.pair,.body>.video{grid-column:1/-1}
 .body figure:not(.gallery):not(.pair) img{width:auto;max-width:100%;max-height:72vh}
-.body figure:not(.gallery):not(.pair) img[style]{width:min(100%,calc(72vh*var(--r)));aspect-ratio:var(--r)}
-.body>.both img[style]{width:min(100%,calc(80vh*var(--r)))!important}
-.body>.both img{max-height:80vh}
+.body figure[style]:not(.gallery):not(.pair) a{display:block;width:min(100%,calc(72vh*var(--r)))}
+.body>.both[style]:not(.gallery) a{width:min(100%,calc(80vh*var(--r)))!important}
+.body figure[style]:not(.gallery):not(.pair) img{width:100%;max-height:none;aspect-ratio:var(--r)}
 @media(min-width:761px){.body>.words{align-self:stretch}.words>div{position:sticky;top:4.4rem}}
 .words{max-width:30rem;text-wrap:pretty}
 .words>div>*+*{margin-top:1rem}
@@ -175,9 +173,9 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 dialog{border:0;padding:0;color:inherit}
 .overlay{position:fixed;inset:0 auto 0 0;margin:0;width:68.5vw;max-width:none;height:100dvh;max-height:none;padding:1rem 1rem 4rem;background:var(--bg);border-right:1px solid var(--line);overflow:auto;overscroll-behavior:contain}
 .overlay{z-index:5}
-.overlay[open]{animation:in .28s cubic-bezier(.2,.7,.2,1)}
+.overlay[open]{animation:in .5s cubic-bezier(.16,1,.3,1)}
 .overlay.closing{animation:out .26s ease forwards}
-@keyframes in{from{transform:translateX(-2.5rem);opacity:0}}
+@keyframes in{from{transform:translateX(-1.6rem);opacity:0}}
 @keyframes out{to{opacity:0}}
 .about>*,main{transition:opacity .28s}
 .about-toggle{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
@@ -236,15 +234,46 @@ nav a,.close,.blurb a{padding-block:.5rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:1ms!important;transition:none!important}}
 @media print{
-.overlay,.about nav,.about .bar,.bio p+p,.sheet~*,main>.bar a,body::after{display:none}
+.overlay,.about nav,.about .bar,.bio p+p,.sheet~*,main>.bar a{display:none}
 .about,main{position:static;width:auto;padding:0;overflow:visible}
 .about{padding-bottom:.6rem}
 html{font-size:10pt}
 a{color:inherit}
 .sheet section,.sheet li{break-inside:avoid}
 }
-/* Purple text is one gradient stretched across the window. Delete this block to go back to plain purple. */
+/* Grain. Switched in _data/look.yml: images, everywhere or off. */
+.zoom,.card .pic{position:relative}
+.grain-everywhere body::after,.grain-images .zoom:not(.whole)::after,.grain-images .pic::after{content:'';inset:0;pointer-events:none;background:url(grain.png) 0 0/170px;opacity:.6}
+.grain-images .zoom:not(.whole)::after,.grain-images .pic::after{position:absolute;z-index:1}
+.grain-everywhere body::after{position:fixed;z-index:60;opacity:.68}
+/* A picture on a white card, with its caption underneath. */
+.body .framed{--m:clamp(.45rem,1.2vw,.8rem);width:min(100%,calc(66vh*var(--r,1.4) + 2*var(--m)));padding:var(--m) var(--m) 0;background:#fff;box-shadow:0 0 0 1px rgba(40,30,20,.09),0 1px 2px rgba(40,30,20,.05),0 10px 28px -14px rgba(40,30,20,.22)}
+.body .framed a{width:100%!important}
+.framed figcaption{margin:0;padding:.62rem .05rem .7rem;color:var(--ink);font-size:.84rem;letter-spacing:.015em}
+.framed i{margin:0 .55em;font-style:normal}
+.wall{display:block;columns:2;column-gap:2.4rem}
+.wall>*{break-inside:avoid;margin-bottom:2.6rem}
+.wall .words{padding:.4rem 0}
+.wall .words>div{position:static}
+.wall .framed{width:100%}
+/* On the list of all work, a small picture appears under the about text. */
+.peek{position:fixed;right:1rem;bottom:1rem;width:calc(29.5vw - 2rem);height:34vh;object-fit:contain;object-position:right bottom;opacity:0;pointer-events:none;transition:opacity .35s ease}
+.index li:hover .peek,.index li:focus-within .peek{opacity:1}
+@media(max-width:760px),(max-height:760px),(hover:none){.peek{display:none}}
+@media(max-width:760px){.wall{columns:1}.wall>*{margin-bottom:1.6rem}}
+/* Motion. Pages fade into each other while the about column stays still. */
+@view-transition{navigation:auto}
+.about{view-transition-name:about}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:ease}
+.card .pic{display:block;overflow:hidden;background:#eee}
+.card .pic img{transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.card:hover .pic img{opacity:1;transform:scale(1.025)}
+img.wait{opacity:0}
+img.came{transition:opacity .5s ease}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.card:hover .pic img{transform:none}}
+@media print{.grain-everywhere body::after,.peek{display:none}}
+/* Purple text is one gradient stretched across the window. Switched in _data/look.yml. */
 @supports((-webkit-background-clip:text) or (background-clip:text)){
-.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything{color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) fixed;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
+.gradient :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything){color:transparent;background:linear-gradient(100deg,#4b2bff,#8a00eb 45%,#c0009a) fixed;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
 }
 @media(forced-colors:active),print{.bio a,nav a,.tabs a,.bar>a,.card h2,.index a,.words a,.project dl a,.connected a,.next a,.prose a,.sheet a,.map li a,.threads button,.everything{color:inherit!important;background:none!important}}

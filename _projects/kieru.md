@@ -83,8 +83,6 @@ sections:
   alt: Complete 1:5 scale model of the shelf with three levels, the top one clear
 - kind: text
   text: I started out loving George Nakashima (a very obvious favourite, I know), and later I happened to be at [Casegoods](/work/casegoods/#nakashima) while the studio was working on a collection with his daughter, Mira Nakashima.
-- kind: slot
-  caption: 'Render: the same mortise with three or four attachments, each holding its product'
 - kind: model
   model: kieru-2
   title: 'Kieru 2'
@@ -106,4 +104,6 @@ sections:
   - at: arm
     name: Scarf arm
     text: 'The scarf arm is turned in one piece with its tenon, which fits the same mortise as the shelf brackets.'
+- kind: slot
+  caption: 'Render: the same mortise with three or four attachments, each holding its product'
 ---

@@ -5,7 +5,7 @@ year: 2022
 order: 10
 kinds: [furniture]
 cover: /images/kieru/01-shelf.jpg
-blurb: A display shelf made only from wood, for the handicraft store Garvi Gurjari. No fasteners are used in any of the main loadbearing joints.
+blurb: A display shelf in wood for the handicraft store Garvi Gurjari. Keyed loose tenons hold the horizontal members to the leaning posts, so those joints need no bolts.
 goal: 'A display shelf for small crafts, using nothing but wood.'
 made: 'Studied the tree, then joints, then a structure that leans. Built a frame prototype and a complete 1:5 model.'
 facts:
@@ -22,51 +22,65 @@ facts:
 - label: More
   value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/explorations-in-wood-bd2010-spring-2022/a-search-for-the-traditional-contemporary-spring-2022-ug190029)'
 sections:
+- kind: wide
+  image: /images/kieru/05-store.jpg
+  clean: true
+  caption: 'Garvi Gurjari, re-imagined to see how users and staff alike would interact with the shelf'
+  alt: Section drawing through a store with customers around the shelf, which is stacked with folded cloth and seen from the front and from the side
 - kind: text
-  text: 'The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware. There was one constraint: it could only be made from wood.'
+  text: |-
+    The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware. There was one constraint: it could only be made from wood.
+
+    I wanted to understand the material before drawing the object, so the work moved from the tree, to joints, to a structure that leans.
+- kind: full
+  image: /images/kieru/02-tree.jpg
+  clean: true
+  caption: 'Starting with a tree'
+  alt: Pencil sheet with a tree, its crown and trunk labelled, and a cut log showing bark, sapwood, heartwood and pith
+- kind: wide
+  image: /images/kieru/03-leaning.jpg
+  clean: true
+  caption: 'Learning to lean'
+  alt: Sheet of pencil and pen studies, from shelves on two upright posts to shelves held by a single leaning post, with handwritten notes
+- kind: text
+  text: 'Seven members carry the load: three horizontal members, two leaning posts, one inclined support and one foot. Keyed loose tenons hold the horizontal members to the posts, so those joints need no bolts.'
+- kind: full
+  image: /images/kieru/06-exploded.jpg
+  clean: true
+  caption: 'Taken apart'
+  alt: Exploded line drawing of the shelf, with the posts, horizontal members, inclined support, foot, shelves, brackets, keys and bolts pulled apart
+- kind: wide
+  image: /images/kieru/04-elevations.jpg
+  clean: true
+  caption: 'Front and side, in millimetres'
+  alt: Front and side elevations of the shelf with three levels on a leaning post, 1800 mm high
+- kind: full
+  image: /images/kieru/09-tenon.jpg
+  clean: true
+  caption: 'Keyed loose tenon'
+  alt: Line drawing of a loose tenon passing through a horizontal member between two posts, with a flat key for each end
+- kind: full
+  image: /images/kieru/08-joint.jpg
+  caption: 'The same joint on the prototype'
+  alt: Close view of the tenon coming through the leaning post, held by a round wooden peg
+- kind: full
+  image: /images/kieru/10-bracket.jpg
+  clean: true
+  caption: 'Keyed bracket'
+  alt: Line drawing of a tapered bracket about to slide into one of a row of mortises
+- kind: full
+  image: /images/kieru/07-bracket.jpg
+  caption: 'A simple mortise takes different brackets, depending on what is on display.'
+  alt: A small wooden bracket held in a mortise under a shelf by a round wooden peg
 - kind: full
   image: /images/kieru/01-shelf.jpg
   caption: 'The prototype'
   alt: Wooden shelf prototype with one shelf resting on an inclined post, in front of a concrete wall
-- kind: gallery
-  images:
-  - image: /images/kieru/02-sketches.jpg
-    clean: true
-    caption: 'Starting with a tree'
-    alt: Sheet of early pen sketches, from a tree section to small shelf studies
-  - image: /images/kieru/03-development.jpg
-    clean: true
-    caption: 'Learning to lean'
-    alt: Sheet of sketches developing the inclined support and its joints
-- kind: text
-  text: I wanted to understand the material before drawing the object, so the work moved from the tree, to joints, to a structure that leans.
-- kind: pair
-  image: /images/kieru/09-bench.jpg
-  caption: 'Meeting the wood'
-  alt: A hand holding a chisel to a piece of bark-covered wood on a bench
-  image_2: /images/kieru/10-marking.jpg
-  alt_2: A notebook of joint sketches beside a marked-out length of timber
-- kind: full
-  image: /images/kieru/06-exploded.jpg
-  caption: 'Seven members and some pegs'
-  alt: Exploded line drawing of the shelf, separated into its wooden members and pegs
-- kind: text
-  text: 'Seven members carry the load: three horizontal members, two vertical posts, one inclined support and one foot. Not a single fastener is used in the main loadbearing joints.'
-- kind: pair
-  image: /images/kieru/08-joint.jpg
-  alt: Close view of a pegged joint where the inclined post crosses a shelf member
-  image_2: /images/kieru/07-bracket.jpg
-  alt_2: A small wooden bracket held in a mortise under a shelf
-  caption: A simple mortise takes different brackets, depending on what is on display.
-- kind: full
-  image: /images/kieru/04-elevations.jpg
-  clean: true
-  caption: 'Front and side'
-  alt: Front and side elevation drawings with dimensions
 - kind: full
   image: /images/kieru/12-model.jpg
-  alt: Complete 1:5 scale model of the shelf with four levels
-  caption: The full shelf at 1:5 scale
+  clean: true
+  caption: 'The full shelf at 1:5 scale. I was experimenting with glass surfaces, to show the structure.'
+  alt: Complete 1:5 scale model of the shelf with three levels, the top one clear
 - kind: slot
   caption: 'Render: the same mortise with three or four attachments, each holding its product'
 ---

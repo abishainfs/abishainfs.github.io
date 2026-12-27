@@ -132,6 +132,10 @@ sections:
     caption: 'Brass, in a cabinet'
     alt: Small polished brass vessels on a wooden shelf in a glazed cabinet
 - kind: text
+  id: nakashima
+  text: |-
+    George Nakashima was my favourite woodworker before I ever got to Casegoods (I know, he's everybody's favourite woodworker). Then, quite by chance, my time at the studio overlapped with its collaboration with his daughter, Mira Nakashima. The collection is out now, and it's in the [November-December 2026 issue of Architectural Digest India](https://www.zinio.com/gb/publications/architectural-digest-india/5361).
+- kind: text
   text: '*Read more:* [Iterative Craft](https://us.framacph.com/blogs/stories/casegoods-iterative-craft), Frama on how the studio works.'
 cover: /images/casegoods/12-with-prototype.jpg
 ---

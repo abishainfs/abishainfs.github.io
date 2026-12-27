@@ -153,9 +153,9 @@
         work.forEach(({ o, go, dist, P, F, end, lift }) => {
           const hot = 1 - ease(go, .94, 1), slab = o === seat, ink = slab ? sit : 1;
           o.ribs.forEach(r => {
-            if (r.d > dist - 1 || r.d < 1 || r.d > o.all - 1) return;
+            if ((go < 1 && r.d > dist - 9) || r.d < 1 || r.d > o.all - 1) return;
             const warm = r.ring ? 1 : clamp(1 - (dist - r.d) / o.tail) * hot, q = r.q.map(see); q.push(q[0]);
-            c.beginPath(); trace(q, 5); c.strokeStyle = css(warm); c.lineWidth = r.ring ? 1.5 : mix(.7, 1.1, warm); c.stroke();
+            c.beginPath(); trace(q, 3); c.strokeStyle = css(warm); c.lineWidth = r.ring ? 1.5 : mix(.7, 1.1, warm); c.stroke();
           });
           if (slab) { // two rims, 16 mm apart
             const drop = 90 * (1 - sit), l = o.L, side = [...l.map(e => e[0]), ...l.map(e => e[o.K / 2]).reverse()]; side.push(side[0]);
@@ -167,7 +167,6 @@
             for (let i = 0; i < end; i++) { if (F[i][k] !== F[i][(k + o.K - 1) % o.K]) { if (!run.length) run.push(P[i][k]); run.push(P[i + 1][k]); } else if (run.length) { trace(run, 6); run = []; } }
             if (run.length) trace(run, 6);
           }
-          for (let i = 1; i < end; i++) for (let k = 0; k < o.K; k++) if (F[i][k] !== F[i - 1][k]) trace([P[i][k], P[i][(k + 1) % o.K]], 6);
           if (!slab) { const q = [...P[0], P[0][0]]; trace(q, 5); if (go > .999) trace([...P[end], P[end][0]], 5); }
           c.globalAlpha = ink; c.strokeStyle = '#3a3835'; c.lineWidth = 1; c.stroke(); c.globalAlpha = 1;
           if (hot > .01 && go < 1) { c.beginPath(); const q = P[end]; if (o !== back) { trace([...q, q[0]], 5); c.strokeStyle = css(1); c.lineWidth = 1.6 * hot; c.stroke(); return; } const m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.moveTo(...m(q.at(-1), q[0])); q.forEach((v, i) => c.quadraticCurveTo(v[0], v[1], ...m(v, q[(i + 1) % q.length]))); c.closePath(); c.globalAlpha = hot; c.strokeStyle = css(1); c.lineWidth = 1.6; c.stroke(); c.globalAlpha = 1; }

@@ -405,7 +405,12 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .text-serif :is(.bio,.words,.prose,.lead,.beliefs li>div){font-family:var(--serif);font-size:calc(.96rem*var(--up));line-height:1.45}
 .text-serif .prose{line-height:1.52}
 .text-serif :is(.card p,.project h1+p,.index li>:nth-child(3)){font-family:var(--serif);font-size:calc(.88rem*var(--up));line-height:1.4}
-.text-serif .words table{font-family:var(--sans);font-size:.88rem}
+.text-serif :is(.index,.contact,.map li,.sheet){font-family:var(--serif);font-size:calc(.96rem*var(--up));line-height:1.4}
+.text-serif :is(.project dl,.words table,.order .row,.deeper){font-family:var(--serif);font-size:calc(.88rem*var(--up));line-height:1.4}
+.text-serif :is(figcaption,.connected,.reading-list>.quiet,.under .says){font-family:var(--serif);font-size:calc(.82rem*var(--up));line-height:1.45}
+.text-serif .steps{font-family:var(--sans);font-size:.82rem}
+.text-serif .card h2{font-family:var(--serif);font-size:calc(1.02rem*var(--up));line-height:1.3}
+@media(min-width:761px){.text-serif .sheet li{grid-template-columns:11rem 1fr}}
 .text-serif :is(b,strong){font-weight:600}
 .card .when,.card .long-line{display:none}
 .switches{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:7rem;color:var(--quiet);font-size:.78rem}

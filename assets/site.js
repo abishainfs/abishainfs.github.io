@@ -452,15 +452,18 @@ if (document.documentElement.classList.contains('gradient-on') || document.query
 // The small switches at the bottom of the page. The choice is remembered in this browser only.
 {
 const root = document.documentElement, still = matchMedia('(prefers-reduced-motion:reduce)');
-const mark = () => document.querySelectorAll('.switches button').forEach(b => b.setAttribute('aria-pressed', root.classList.contains(b.dataset.set)));
+const mark = () => document.querySelectorAll('.switches button').forEach(b => b.setAttribute('aria-pressed', b.dataset.set.split(' ').every(c => root.classList.contains(c))));
 document.querySelectorAll('.switches button').forEach(b => b.addEventListener('click', () => {
-  const [key] = b.dataset.set.split('-');
+  const sets = b.dataset.set.split(' ');
   const change = () => {
-    [...root.classList].filter(c => c.startsWith(key + '-')).forEach(c => root.classList.remove(c));
-    root.classList.add(b.dataset.set); mark(); dispatchEvent(new Event('resize'));
+    sets.forEach(set => {
+      [...root.classList].filter(c => c.startsWith(set.split('-')[0] + '-')).forEach(c => root.classList.remove(c));
+      root.classList.add(set);
+    });
+    mark(); dispatchEvent(new Event('resize'));
     b.scrollIntoView({ block: 'nearest' });
   };
-  try { const kept = JSON.parse(localStorage.look || '{}'); kept[key] = b.dataset.set; localStorage.look = JSON.stringify(kept); } catch {}
+  try { const kept = JSON.parse(localStorage.look || '{}'); sets.forEach(set => kept[set.split('-')[0]] = set); localStorage.look = JSON.stringify(kept); } catch {}
   document.startViewTransition && !still.matches ? document.startViewTransition(change) : change();
 }));
 mark();

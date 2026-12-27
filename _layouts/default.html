@@ -18,7 +18,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4' fill='%238a00eb'/></svg>">
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {%- if site.data.look.switches %}
-<script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}}catch{}</script>
+<script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}}catch{}</script>
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
@@ -43,8 +43,7 @@
 {%- if site.data.look.switches %}
 <div class="switches" role="group" aria-label="How this site looks">
 {%- if page.url == "/" %}<div><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
-<div><button type="button" data-set="text-sans">sans</button><button type="button" data-set="text-serif">serif</button></div>
-<div><button type="button" data-set="face-garamond">garamond</button><button type="button" data-set="face-newsreader">newsreader</button></div>
+<div><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
 <div><button type="button" data-set="grain-images">grain</button><button type="button" data-set="grain-off">no grain</button></div>
 <div><button type="button" data-set="gradient-on">gradient</button><button type="button" data-set="gradient-off">no gradient</button></div>
 </div>

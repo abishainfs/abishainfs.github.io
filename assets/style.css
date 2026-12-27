@@ -103,6 +103,12 @@ figcaption{margin-top:.45rem;color:var(--quiet);font-size:.82rem;line-height:1.3
 .beliefs{margin:0;padding:0;list-style:none}
 .beliefs li{display:grid;grid-template-columns:2.6rem 1fr 1fr;gap:var(--gut);padding:1.3rem 0;border-bottom:1px solid var(--line)}
 .beliefs h2{font:400 2.1rem/1.08 Garamond,Georgia,serif;text-wrap:balance}
+.covers{padding-top:1.6rem}
+.covers img{aspect-ratio:auto;border:1px solid var(--line)}
+.prose{max-width:36rem;padding:1.6rem 0 2rem}
+.prose p+p{margin-top:1rem}
+.prose blockquote{margin:1.6rem 0 1.6rem 1.4rem;font:400 1.3rem/1.35 Garamond,Georgia,serif}
+.prose h2{margin-top:2rem;color:var(--quiet)}
 .next{margin-top:3rem;padding-top:.9rem;border-top:1px solid var(--line)}
 dialog{border:0;padding:0;color:inherit}
 .overlay{position:fixed;inset:0 auto 0 0;margin:0;width:68.5vw;max-width:none;height:100dvh;max-height:none;padding:1rem 1rem 4rem;background:var(--bg);border-right:1px solid var(--line);overflow:auto;overscroll-behavior:contain}

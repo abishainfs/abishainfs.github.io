@@ -1,0 +1,15 @@
+# The writing page. A link to a page, a PDF in assets/writing/, or another site. "cover" is optional: entries with one show it underneath the list.
+- title: Unsigned
+  year: 2023
+  note: On B.V. Doshi, for The Spiral
+  link: /writing/unsigned/
+- title: The Division Bell
+  year: 2020
+  note: Reading Objects, Writing Craft, booklet two
+  link: /assets/writing/the-division-bell.pdf
+  cover: /images/writing/01-the-division-bell.jpg
+- title: The Final Cut
+  year: 2019
+  note: Reading Objects, Writing Craft, booklet one
+  link: /assets/writing/the-final-cut.pdf
+  cover: /images/writing/02-the-final-cut.jpg

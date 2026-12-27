@@ -132,6 +132,18 @@ content:
         fields:
           - { name: line, label: Belief, type: string }
           - { name: note, label: Note, type: text }
+  - name: writing
+    label: Writing list
+    type: file
+    path: _data/writing.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: year, label: Year, type: number }
+      - { name: note, label: Note, type: string }
+      - { name: link, label: Link, type: string }
+      - { name: cover, label: Cover, type: image }
   - name: about
     label: About text
     type: file

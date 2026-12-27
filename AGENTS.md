@@ -40,6 +40,9 @@ Aim for an image and its text next to each other.
 ## His voice
 The ethos page is his own wording, in lowercase. Do not rewrite it. Never make renders or generated images for him: ask him to make them.
 
+## Writing
+`_data/writing.yml` lists it. An essay is a page in `writing/` with `layout: writing` and a `permalink`; a booklet is its original PDF in `assets/writing/`, linked as it is. Never edit his published text.
+
 ## Other content
 CV: `_data/cv.yml` and `_data/skills.yml`. Ethos: `_data/ethos.yml`.
 Bio: `_includes/about.md`. Email, CV, year and extra links: `_config.yml`.

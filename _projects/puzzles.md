@@ -2,8 +2,10 @@
 title: A Journey Through Puzzles
 subtitle: A maze made of wire, a kebab made of mazes
 year: 2024
-order: 15
+order: 12
 cover: /images/puzzles/01-wire-maze.jpg
+goal: 'Make puzzles people want to pick up.'
+made: 'A maze in galvanised wire and a 3D-printed stacking puzzle, tested with people. One of them came out close to unsolvable.'
 facts:
 - label: Context
   value: CEPT University, Puzzle Paradise, summer 2024
@@ -29,4 +31,6 @@ sections:
   alt_2: The 3D-printed puzzle in four white parts on a wooden table
 - kind: text
   text: In testing, people understood what to do, but not how far each piece should go. Small printing errors made it close to unsolvable.
+- kind: slot
+  caption: 'Scan: the redrawn puzzle sketches'
 ---

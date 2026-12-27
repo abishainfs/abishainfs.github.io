@@ -2,7 +2,7 @@
 title: Designing for One
 subtitle: A bed that grows with a child
 year: 2026
-order: 5
+order: 2
 selected: true
 cover: /images/designing-for-one/07-foam-model.jpg
 blurb: Some children sleep in a mattress shaped to their body, and it has to be remade as they grow. We looked for a way to let an ordinary bed adapt instead.
@@ -55,4 +55,8 @@ sections:
   text: We moved the connection out of the mattress and onto a sheet. Low-friction fabric carries raised connectors, and each cushion presses down over them. The mattress itself does not change. As the child grows, the layout can move too.
 - kind: text
   text: Next, it needs testing with the people it was designed with, and refining with the people who make orthoses.
+- kind: slot
+  caption: 'Hand drawing: how a cushion presses onto the sheet, in section, with the connectors'
+- kind: slot
+  caption: 'Photo: the foam model in daylight on a plain background'
 ---

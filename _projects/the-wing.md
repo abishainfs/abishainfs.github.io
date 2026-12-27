@@ -2,10 +2,11 @@
 title: The Wing
 subtitle: A Seating Artefact for a Beach
 year: 2021
-order: 4
-selected: true
+order: 10
 cover: /images/the-wing/01-beach.jpg
 blurb: Public seating for Shivrajpur beach, drawn from the way a manta ray moves. Runner-up, Design Culture Award 2022.
+goal: 'Public seating for a beach, using what I could learn from a manta ray.'
+made: 'Studied the animal, made paper models, and designed a frame of aluminium rod and sheet with moulded panels. It stayed a concept.'
 facts:
 - label: Context
   value: CEPT University, Nature and Form

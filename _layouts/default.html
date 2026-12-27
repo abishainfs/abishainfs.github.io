@@ -7,9 +7,7 @@
 <meta name="description" content="{{ page.blurb | default: page.subtitle | default: site.description | escape }}">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ page.blurb | default: page.subtitle | default: site.description | escape }}">
-{%- if page.cover %}
-<meta property="og:image" content="{{ site.url }}{{ page.cover | relative_url }}">
-{%- endif %}
+<meta property="og:image" content="{{ site.url }}{{ page.cover | default: page.image | default: site.cover | relative_url }}">
 {%- if page.in_progress %}
 <meta name="robots" content="noindex">
 {%- endif %}

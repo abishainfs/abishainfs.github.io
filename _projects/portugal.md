@@ -2,8 +2,10 @@
 title: Three Objects from Portugal
 subtitle: A holder, a desk and a hanger
 year: 2023
-order: 10
+order: 11
 cover: /images/portugal/01-chhotu.jpg
+goal: 'Make three useful things in three different materials.'
+made: 'Pressed veneer in a mould for the holder, built a scale model of the desk, and cut and folded the hanger from one small sheet.'
 facts:
 - label: Context
   value: Exchange semester, Instituto Politécnico de Castelo Branco

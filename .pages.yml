@@ -29,6 +29,8 @@ content:
       - { name: order, label: Order (1 is first), type: number, default: 50 }
       - { name: cover, label: Cover image, type: image }
       - { name: blurb, label: Short text on the front page, type: text }
+      - { name: goal, label: The goal (archive projects), type: text }
+      - { name: made, label: What I did (archive projects), type: text }
       - name: facts
         label: Facts
         type: object
@@ -55,6 +57,7 @@ content:
                 - { value: gallery, label: Gallery (images that fade into each other) }
                 - { value: pair, label: Two images side by side }
                 - { value: scroll, label: Long roll of drawings (scrolls sideways) }
+                - { value: slot, label: Space for a drawing or photo (hidden on the site) }
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: video, label: Video }

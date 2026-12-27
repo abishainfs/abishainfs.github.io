@@ -86,4 +86,10 @@ sections:
     This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.
 
     The real test is at discharge, with and without the baton: who goes on to start rehabilitation?
+- kind: slot
+  caption: 'Hand drawing: the baton changing hands, nurse to patient, as a three-frame strip'
+- kind: slot
+  caption: 'Photo: every baton version in one row, same light, plain paper'
+- kind: slot
+  caption: 'Render: the same baton in PLA, aluminium, bamboo, moulded ply and veneer'
 ---

@@ -2,10 +2,11 @@
 title: Kieru
 subtitle: Shelving for a Handicraft Store in Gujarat
 year: 2022
-order: 3
-selected: true
+order: 8
 cover: /images/kieru/01-shelf.jpg
 blurb: A display shelf made only from wood, for the handicraft store Garvi Gurjari. No fasteners are used in any of the main loadbearing joints.
+goal: 'A display shelf for small crafts, using nothing but wood.'
+made: 'Studied the tree, then joints, then a structure that leans. Built a frame prototype and a complete 1:5 model.'
 facts:
 - label: Context
   value: CEPT University, Exploration in Wood
@@ -56,4 +57,6 @@ sections:
   image: /images/kieru/12-model.jpg
   alt: Complete 1:5 scale model of the shelf with four levels
   caption: The full shelf at 1:5 scale
+- kind: slot
+  caption: 'Render: the same mortise with three or four attachments, each holding its product'
 ---

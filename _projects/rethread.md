@@ -2,8 +2,10 @@
 title: ReThread
 subtitle: Why do we keep buying clothes?
 year: 2023
-order: 12
+order: 13
 cover: /images/rethread/02-causal-loops.jpg
+goal: 'Work out why we keep buying clothes, and find somewhere to step in.'
+made: 'Six of us mapped the system and proposed a clothing subscription. I led the circulation model and structured the insights.'
 facts:
 - label: Context
   value: CEPT University, Systems Design, team of six

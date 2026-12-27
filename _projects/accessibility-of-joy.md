@@ -2,9 +2,10 @@
 title: The Accessibility of Joy
 subtitle: Who gets to take part in public life?
 year: 2026
-order: 8
-cover: /images/accessibility-of-joy/03-oases.jpg
+order: 6
+cover: /images/accessibility-of-joy/00-cover.jpg
 blurb: A poster on how the everyday infrastructure of a city decides who gets to take part in it.
+selected: true
 facts:
 - label: For
   value: Application to [Response_Able Futures](https://www.response-able-futures.eu/)

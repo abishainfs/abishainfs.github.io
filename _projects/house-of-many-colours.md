@@ -4,6 +4,8 @@ subtitle: Residential Interior Design
 year: 2020
 order: 14
 cover: /images/house-of-many-colours/01-street.jpg
+goal: 'Rework a house in the old city around one family, and keep everyone''s privacy intact.'
+made: 'Zoning, plans, a section and visualisations.'
 facts:
 - label: Context
   value: CEPT University, Remodelling Residences

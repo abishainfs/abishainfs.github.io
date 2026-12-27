@@ -2,8 +2,9 @@
 title: Design for Excellence
 subtitle: Re-engineering a Showerhead
 year: 2022
-order: 11
+order: 4
 cover: /images/showerhead/16-hephaestus.jpg
+selected: true
 facts:
 - label: Context
   value: CEPT University, Immersion in DFX
@@ -77,4 +78,6 @@ sections:
     caption: Lake of Fire
 - kind: text
   text: The same drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
+- kind: slot
+  caption: 'Hand drawing: plastic filling the mould, from the side and from the centre, next to each other'
 ---

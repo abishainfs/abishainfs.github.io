@@ -13,6 +13,9 @@ layout: default
 {%- endfor %}
 </dl>
 {%- endif %}
+{%- if page.goal %}
+<div class="brief"><p><span class="quiet">The goal</span>{{ page.goal }}</p><p><span class="quiet">What I did</span>{{ page.made }}</p></div>
+{%- endif %}
 </header>
 <div class="body">
 {{ content }}

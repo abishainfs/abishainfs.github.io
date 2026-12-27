@@ -4,6 +4,8 @@ subtitle: The work around the object
 year: 2026
 years: 2023–2026
 order: 7
+goal: 'Get a piece of furniture from a conversation to somebody''s home.'
+made: 'Developed furniture and bespoke pieces, made drawings and prototypes with the workshop, wrote quotations, and looked after clients.'
 facts:
 - label: Studio
   value: '[Casegoods](https://casegoods.in/pages/about), Mumbai'

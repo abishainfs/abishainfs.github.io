@@ -3,7 +3,7 @@ title: Drift Series
 subtitle: Collection of Furniture in White Ash
 year: 2026
 years: 2025–2026
-order: 2
+order: 3
 selected: true
 cover: /images/drift-series/02-dining.jpg
 blurb: Casegoods' first dining chair, taken from concept to exhibition. The backrest and armrest became one continuous form, which led us to steam-bent ash.
@@ -90,4 +90,6 @@ sections:
   caption: India Design ID 2025
 - kind: text
   text: 'Three variants came out of the project: dining, lounge and bar. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
+- kind: slot
+  caption: 'Hand drawing: a body in the fitting rig, with the measurements that mattered'
 ---

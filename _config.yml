@@ -6,6 +6,7 @@ baseurl: ""
 lang: en-GB
 email: abishainfs@gmail.com
 year: 2026
+cover: /images/jessa-rego/01-baton.jpg   # shown when someone shares a page without its own cover
 
 markdown: kramdown
 collections:

@@ -2,8 +2,9 @@
 title: GO
 subtitle: Getting to know a new city
 year: 2023
-order: 9
+order: 5
 cover: /images/go/01-in-hand.jpg
+selected: true
 facts:
 - label: Context
   value: CEPT University, Phygital Products, group project
@@ -70,4 +71,6 @@ sections:
   - image: /images/go/poster-research-3.jpg
     alt: Part 3 of the research poster for GO
   caption: The two exhibition posters
+- kind: slot
+  caption: 'Hand drawing: someone new in a city, holding GO Mate, over one afternoon'
 ---

@@ -14,6 +14,8 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
    - `in_progress: true` lists it without a link. Remove or set to false to open the page
    - `cover` (shown cropped to 4:5), `blurb` (two sentences for the homepage)
    - `facts`: list of `label` and `value` (Role, Team, Partner, Material...). Values accept Markdown links
+   - `goal` and `made`: one plain line each, for projects that are not selected
+   - `published: false` keeps a finished page off the site
    - `sections`: the page itself, in order. Each has a `kind`:
 
 | kind | uses |
@@ -22,6 +24,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `sketch` | same, on a black panel, for drawings |
 | `gallery` | `images`: a list of `image`, `alt`, `caption`. Cross-fades by itself. Portrait first image = half width |
 | `scroll` | a roll of tracing paper that scrolls sideways: `images` (same as gallery, laid edge to edge, all the same height) or `drawing` (a file in `_includes/scrolls/`), and `caption` |
+| `slot` | `caption`: what should go here one day. Never visible on the site. Replace it with `full` and an `image` |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |

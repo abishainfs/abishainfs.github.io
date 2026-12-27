@@ -1,5 +1,7 @@
 {%- assign s = include.s -%}
-{%- if s.kind == "text" -%}
+{%- if s.kind == "slot" -%}
+<!-- space for: {{ s.caption | replace: "--", "-" }} -->
+{%- elsif s.kind == "text" -%}
 <div class="words"><div>{{ s.text | markdownify }}</div></div>
 {%- elsif s.kind == "gallery" -%}
 {% include gallery.html images=s.images caption=s.caption %}

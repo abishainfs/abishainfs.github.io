@@ -4,6 +4,8 @@ subtitle: A talk at my old college
 year: 2025
 order: 17
 cover: /images/on-the-same-page/01-title.jpg
+goal: 'Tell students at my old college what design asks of you.'
+made: 'A talk in three parts, using three of my own projects.'
 facts:
 - label: Event
   value: On the same PAGE, Design Edition 2025

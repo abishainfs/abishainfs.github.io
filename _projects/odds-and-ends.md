@@ -10,8 +10,7 @@ years: 2018–2022
 threads: false
 sections:
 - kind: text
-  text: |-
-    Trees, mostly. Some of these are from before design college, and some are just from a weekend at Thol with a pen.
+  text: 'These are mostly trees. Some are from before design college, and some are just from a weekend at Thol with a pen.'
 - kind: justified
   height: 17
   images:

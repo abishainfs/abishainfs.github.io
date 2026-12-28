@@ -1,6 +1,6 @@
 ---
 title: The Quiet Weeks
-subtitle: "The maps, the questions we asked, what the team suggested, and how a paper tube became a baton."
+subtitle: 'How we got to the baton, and what the ReGo team suggested along the way.'
 cover: /images/deep-jessa/01-does-this-match.jpg
 parts:
 - 'Finding the spot'
@@ -12,13 +12,10 @@ sections:
 - kind: part
   text: Finding the spot
 - kind: text
-  text: |-
-    I went in thinking that we would design a product. Something useful for the staff or the patients, and preferably revolutionary.
-
-    It turned out that the job was to find the right spot first. So Katherine and I mapped, a lot: who is involved, what a patient goes through, and what happens behind the scenes at ReGo.
+  text: 'I went in thinking that we would design a product, something useful for the staff or the patients, and preferably revolutionary. But we first had to find the right spot for it, so Katherine and I did a lot of mapping: who is involved, what a patient goes through, and what happens behind the scenes at ReGo.'
 - kind: scroll
   drawing: jessa
-  caption: 'Our maps, redrawn. The questions in red are part what we heard, part what we guessed.'
+  caption: 'Our maps, redrawn. The questions in red are partly what we heard and partly what we guessed.'
 - kind: text
   text: |-
     Then we took them back to people and asked what they thought. At the top we wrote, "Does this match reality?", with our open questions underneath.
@@ -35,9 +32,9 @@ sections:
     alt: A hand points at a printed patient journey surrounded by emoji cards and photographs
 - kind: text
   text: |-
-    The same gap kept coming up. On the ward there are people around you, and at ReGo there's a whole team. In between, there's hardly anyone.
+    The same gap kept coming up: there are people around you on the ward, and a whole team at ReGo, but hardly anyone in between.
 
-    Some of the patients we spoke to knew that there was rehab. They just didn't think it was for them. That's when we dropped the revolutionary idea, and started looking for moments we could nudge.
+    Some of the patients we spoke to knew that there was rehab, they just didn't think it was for them. So we dropped the revolutionary idea, and started looking for moments that we could nudge.
 - kind: part
   text: One object to send home
 - kind: text
@@ -65,7 +62,7 @@ sections:
   text: |-
     Before the baton we had a few other ideas. One was a trail of drawings on the walls, leading patients from the ward to ReGo, which is right next door. Another was a calendar with an exercise to tear off every day.
 
-    The baton itself began as a tube for paper. Patients get a lot of sheets when they leave, so I designed something to roll them up in. Then the band went inside, and it became less about the paper and more about the moment when somebody hands it to you.
+    The baton itself began as a tube for paper. Patients get a lot of sheets when they leave, so I designed something to roll them up in. Then the band went inside, and we started to care more about the moment when somebody hands it to you than about the paper.
 - kind: gallery
   images:
   - image: /images/jessa-rego/15-at-rego.jpg
@@ -78,13 +75,11 @@ sections:
     caption: 'Later versions, at the final presentation'
     alt: Abishai and Katherine talking to a visitor between large printed posters, with two batons standing in front
 - kind: text
-  text: |-
-    This one is printed in PLA, and we proposed aluminium for the final. But the baton is really an idea. It could be bamboo, or moulded ply, or veneer. We also made versions that double as a resistance band.
+  text: 'This one is printed in PLA, and we proposed aluminium for the final, but it could also be bamboo, moulded ply or veneer. We also made versions that double as a resistance band.'
 - kind: part
   text: What they suggested
 - kind: text
-  text: |-
-    We tried the prototypes with the ReGo team and with the physios on the ward, and they had suggestions for quite a few things. These are small changes, but they matter when somebody is reading this alone at home.
+  text: 'We tried the prototypes with the ReGo team and with the physios on the ward, and they had suggestions for quite a few things.'
 - kind: text
   text: |-
     | We had written | Their suggestion | Now it says |

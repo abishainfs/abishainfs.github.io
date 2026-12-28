@@ -1,6 +1,6 @@
 ---
 title: A Search for Excellence
-subtitle: "The questions, the numbers, the factory visits, and costing a cup of tea."
+subtitle: 'More on how a showerhead is made, and what we saw on the factory visits.'
 cover: /images/showerhead/17-mould.jpg
 parts:
 - 'Three questions'
@@ -47,7 +47,7 @@ sections:
     So the soft part of a showerhead actually starts as a rock!
 - kind: text
   text: |-
-    Then come the numbers. If someone orders 25,000 covers and you expect 5% of them to be defective, you have to plan for 26,300.
+    If someone orders 25,000 covers and you expect 5% of them to be defective, you have to plan for 26,300.
 
     | The front cover | |
     |---|---|
@@ -92,8 +92,7 @@ sections:
 
     Filling from the centre was better on most counts, but it makes the mould much harder to build.
 - kind: text
-  text: |-
-    There are also tests for the water itself. They don't just measure how much of it comes out, but also how hard it lands and where. Apparently people really don't like a spray that is hollow in the middle!
+  text: 'There are also tests for the water itself: how much of it comes out, how hard it lands, and where. Apparently people really don''t like a spray that is hollow in the middle!'
 - kind: part
   text: Field trips
 - kind: text
@@ -145,7 +144,7 @@ sections:
     | Fifteen minutes of labour | about ₹5 |
     | LPG | ₹0.09 |
 
-    So more than half of the cost is the person making it. This is easy to forget with a cup of tea, and even easier with a showerhead.
+    So more than half of the cost is the person making it.
 - kind: note
   title: each object hides a network
   link: https://notes.abishai.in/people,-labour-and-systems

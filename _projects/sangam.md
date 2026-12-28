@@ -6,8 +6,6 @@ order: 17
 kinds: [spaces, drawings]
 cover: /images/sangam/04-lane.jpg
 blurb: 'Ink and watercolour drawings of three street junctions in Varanasi, moving away from the river.'
-goal: 'See how street life changes as you walk away from the river.'
-made: 'Walked, watched and drew with Geetanjali, then put it all on one sheet.'
 facts:
 - label: Context
   value: 'CEPT University, first year'
@@ -24,13 +22,9 @@ sections:
   alt: 'Watercolour of a busy market street with a tree, crowds and old buildings'
   caption: 'The first junction, near the ghat'
 - kind: text
-  text: |-
-    Come up the steps from the river and Varanasi closes in on you. People, scooters, cows, all fighting for the same two metres of street.
-
-    We picked three junctions, each one further from the water, and drew what people were doing there.
+  text: 'We picked three street junctions in Varanasi, each one further from the river, and drew what people were doing there.'
 - kind: text
-  text: |-
-    Near the ghat they sell incense, brass and samosas. One street in, it is tea and Benarasi saris. Further in still, the lanes are barely wide enough for two people, and the shops are for whoever lives there.
+  text: 'Near the ghat they sell incense, brass and samosas, and one street in it''s tea and Benarasi saris. The inner lanes are barely wide enough for two people, and the shops are for whoever lives there.'
 - kind: gallery
   images:
   - image: /images/sangam/04-lane.jpg
@@ -59,7 +53,7 @@ sections:
   text: |-
     Fewer people come through the inner lanes, but they seem to stay longer.
 
-    A lot of the credit for this poster goes to Geetanjali. It would not look like this without her.
+    A lot of the credit for this poster goes to Geetanjali, it would not look like this without her.
 - kind: wide
   image: /images/sangam/01-sheet.jpg
   clean: true

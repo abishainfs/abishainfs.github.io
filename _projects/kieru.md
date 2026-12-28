@@ -6,8 +6,6 @@ order: 10
 kinds: [furniture]
 cover: /images/kieru/01-shelf.jpg
 blurb: A display shelf in wood for the handicraft store Garvi Gurjari. Keyed loose tenons hold the horizontal members to the leaning posts, so those joints need no bolts.
-goal: 'A display shelf for small crafts, using nothing but wood.'
-made: 'Studied the tree, then joints, then a structure that leans. Built a frame prototype and a complete 1:5 model.'
 facts:
 - label: Context
   value: CEPT University, Exploration in Wood
@@ -28,10 +26,7 @@ sections:
   caption: 'Garvi Gurjari, re-imagined to see how users and staff alike would interact with the shelf'
   alt: Section drawing through a store with customers around the shelf, which is stacked with folded cloth and seen from the front and from the side
 - kind: text
-  text: |-
-    The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware. There was one constraint: it could only be made from wood.
-
-    I wanted to understand the material before drawing the object, so the work moved from the tree, to joints, to a structure that leans.
+  text: 'The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware, and it could only be made from wood. I wanted to understand the material before drawing anything, so I studied the tree first, and then the joints.'
 - kind: full
   image: /images/kieru/02-tree.jpg
   clean: true
@@ -40,14 +35,14 @@ sections:
 - kind: wide
   image: /images/kieru/03-leaning.jpg
   clean: true
-  caption: 'Learning to lean'
+  caption: 'Working out the lean'
   alt: Sheet of pencil and pen studies, from shelves on two upright posts to shelves held by a single leaning post, with handwritten notes
 - kind: text
   text: 'Seven members carry the load: three horizontal members, two leaning posts, one inclined support and one foot. Keyed loose tenons hold the horizontal members to the posts, so those joints need no bolts.'
 - kind: full
   image: /images/kieru/06-exploded.jpg
   clean: true
-  caption: 'Taken apart'
+  caption: 'Exploded view'
   alt: Exploded line drawing of the shelf, with the posts, horizontal members, inclined support, foot, shelves, brackets, keys and bolts pulled apart
 - kind: wide
   image: /images/kieru/04-elevations.jpg

@@ -82,7 +82,7 @@ sections:
   - image: /images/portfolios/2023b-c.jpg
     clean: true
     alt: 'Page with one photograph of a wooden shelf model'
-    caption: 'October 2023, one picture and some air'
+    caption: 'October 2023, a spread'
   - image: /images/portfolios/2023b-d.jpg
     clean: true
     alt: 'Flat drawing of a book jacket with red cutting lines and the year 2023'

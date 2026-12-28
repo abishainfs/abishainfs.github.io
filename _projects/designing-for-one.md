@@ -27,9 +27,9 @@ sections:
   alt: 'Drawing of a wooden care bed with side rails. A body lies on it between blue cushions. One cushion is lifted at the foot end, with two red foam anchors on a strip of Velcro beside it'
 - kind: text
   text: |-
-    Some children at Sint Gerardus sleep in a lying orthosis, a mattress made to the shape of their body. It holds them in a healthy position through the night. But when the child grows, the whole thing has to be made again.
+    Some children at Sint Gerardus sleep in a lying orthosis, which is a mattress made to the shape of their body, to hold them in a healthy position through the night. When the child grows, the whole thing has to be made again.
 
-    How might we turn an ordinary bed into one, and let it grow with the child?
+    So we wanted to see how we might turn an ordinary bed into one, and let it grow with the child.
 - kind: gallery
   images:
   - image: /images/designing-for-one/19-fin.jpg
@@ -42,8 +42,7 @@ sections:
     caption: 'A long cushion, from below'
     alt: The underside of a long cushion, with two clear fins along its length
 - kind: text
-  text: |-
-    We spent two weeks there, mostly watching and asking. Some of the young people are lifted into bed with a sling, and the cushions have to come off so that the sling can go in and out. Then they go back in. The fins get stuck, and mornings are a rush.
+  text: 'We spent two weeks there, mostly watching and asking. Some of the young people are lifted into bed with a sling, and the cushions have to come off so that the sling can go in and out. The fins get stuck when the cushions go back in, and all of this has to happen in the morning, when everyone is getting ready for school.'
 - kind: clip
   clip: /assets/clips/night-mattress
   wide: true
@@ -51,10 +50,7 @@ sections:
   caption: 'How it goes together, and how it moves along when the child grows'
   alt: 'Pencil drawing of a care bed. The side rail slides down and the mattress lifts, a fitted sheet with strips of Velcro on it falls over and tucks underneath, and the mattress goes back. Red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. The rail goes up. Then everything comes off again.'
 - kind: text
-  text: |-
-    So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a pill-shaped hollow underneath that presses down over them.
-
-    When the child grows, you move them along. When the sheet needs a wash, it all peels off.
+  text: 'So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a pill-shaped hollow underneath that presses down over them. You can move the anchors along as the child grows, and peel them off when the sheet needs a wash.'
 - kind: gallery
   images:
   - image: /images/designing-for-one/17-foam-top.jpg
@@ -68,8 +64,7 @@ sections:
     caption: 'Katherine and Başak, over the drawings'
     alt: Two people at a table covered in sketches, one of them drawing
 - kind: text
-  text: |-
-    We haven't tested it in a real bed yet, and we haven't solved the straps that some of the children need. It won't replace the mattress they have. But for a sleepover, or a weekend at somebody's house, I think it could be quite handy.
+  text: 'We haven''t tested it in a real bed yet, and we haven''t solved the straps that some of the children need, so it won''t replace the mattress they have. But for a sleepover, or going to visit a relative, I think it could really come in handy.'
 - kind: wide
   image: /images/designing-for-one/00-group.jpg
   caption: 'All of us outside Sint Gerardus'

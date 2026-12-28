@@ -5,8 +5,6 @@ year: 2021
 order: 19
 kinds: [objects]
 cover: /images/future-collection/01-contours.jpg
-goal: 'Have something worth looking at in a design week that happened on a screen.'
-made: 'Conceptual products and furniture, modelled and visualised during my internship at the Odisha Design Council.'
 facts:
 - label: For
   value: Odisha Design Council
@@ -16,20 +14,20 @@ facts:
   value: Concepts and visualisation
 sections:
 - kind: text
-  text: How can we celebrate materials and modernity through objects? And how do you show them at a design week that happens on a screen?
+  text: 'How can we celebrate materials and modernity in the form of design objects, and represent them for a digital design week?'
 - kind: framed
   image: /images/future-collection/01-contours.jpg
   caption: 'Future Contours / Odisha Design Week, 2021'
   alt: Poster titled Future Contours showing a sculptural form with a white shell over a gold ribbed frame
 - kind: text
-  text: I designed a line of conceptual products and furniture around modern manufacturing and parametric design. None of it had to stand up in real life, so the pictures had to do all the work.
+  text: 'I designed a line of conceptual products and furniture for this, around modern manufacturing and parametric design.'
 - kind: gallery
   images:
   - image: /images/future-collection/05-forms.jpg
-    caption: 'Four relatives'
+    caption: 'Studies of the form'
     alt: Four glossy turquoise digital models exploring related curved forms
 - kind: text
-  text: Some of the objects began with letters and typography.
+  text: 'Some of the objects were inspired by typography.'
 - kind: framed
   image: /images/future-collection/04-odw.jpg
   clean: true
@@ -43,6 +41,6 @@ sections:
     alt: Colour sketch of a round red table and stepped seating on a yellow background
   - image: /images/future-collection/06-lamp-sketch.jpg
     clean: true
-    caption: 'A lamp that leans'
+    caption: 'A leaning lamp'
     alt: Pen sketches of a leaning lamp from two angles
 ---

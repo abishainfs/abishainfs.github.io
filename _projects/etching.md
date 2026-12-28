@@ -6,8 +6,6 @@ order: 9
 kinds: [drawings]
 cover: /images/etching/20-house-blue.jpg
 blurb: "An etching and some lithography from a summer school, and why it stayed with me."
-goal: 'Learn to draw the houses of Kashmir, then learn to print them.'
-made: "Drew the houses, etched and printed one plate, and learned some lithography."
 facts:
 - label: Context
   value: 'CEPT University, Summer School 2022, Drawing Workshop Regarding the Vernacular of Kashmir'
@@ -69,9 +67,7 @@ sections:
   text: |-
     **Lithography**
 
-    Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and it can be used again.
-
-    So the same stone goes from person to person, for years.
+    Here you draw on a slab of limestone instead. Once the printing is done, the stone is ground down with another stone, some grit and water, until the old drawing is gone and somebody else can use it.
 - kind: framed
   image: /images/etching/21-framed.jpg
   caption: 'House on the water / The same print, framed'

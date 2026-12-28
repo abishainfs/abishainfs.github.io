@@ -17,7 +17,7 @@ layout: default
 <div class="brief"><p><span class="quiet">The goal</span>{{ page.goal | smartify }}</p><p><span class="quiet">What I did</span>{{ page.made | smartify }}</p></div>
 {%- endif %}
 </header>
-{% unless page.password %}<p class="hint"><span class="mouse">Click</span><span class="touch">Tap</span> any picture to see it larger.{% assign many = page.sections | where: "kind", "gallery" %}{% if many.size > 0 %} The arrows under a picture mean there are more behind it.{% endif %}</p>{% endunless %}
+{% unless page.password %}<p class="hint"><span class="mouse">Click</span><span class="touch">Tap</span> any picture to see it larger.</p>{% endunless %}
 <div class="body{% if page.wall %} wall{% endif %}">
 {{ content }}
 {%- if page.password %}{% assign key = page.url | split: "/" | last %}{% capture words %}{{ page.locked | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endcapture %}{% include locked.html name=key page="work" text=words %}{% endif %}

@@ -1,12 +1,10 @@
 ---
 title: A Journey Through Puzzles
-subtitle: A maze made of wire, a kebab made of mazes
+subtitle: 'Two puzzles from a summer course'
 year: 2024
 order: 13
 kinds: [objects]
 cover: /images/puzzles/01-wire-maze.jpg
-goal: 'Make puzzles people want to pick up.'
-made: 'A maze in galvanised wire and a 3D-printed stacking puzzle, tested with people. One of them came out close to unsolvable.'
 facts:
 - label: Context
   value: CEPT University, Puzzle Paradise, summer 2024
@@ -24,10 +22,10 @@ sections:
 - kind: full
   image: /images/puzzles/03-sketches.jpg
   clean: true
-  caption: 'Mazes, before they were mazes'
+  caption: 'Sketches for the mazes'
   alt: Sketches of gridded blocks and maze paths
 - kind: text
-  text: '**The Kebab** looks simple: put the pieces back on the skewer. Each piece hides its own path inside.'
+  text: 'In **The Kebab** you have to put the pieces back on the skewer, but each piece hides its own path inside.'
 - kind: pair
   image: /images/puzzles/04-kebab.jpg
   clean: true
@@ -36,7 +34,7 @@ sections:
   image_2: /images/puzzles/02-kebab-parts.jpg
   alt_2: The 3D-printed puzzle in four white parts on a wooden table
 - kind: text
-  text: In testing, people understood what to do, but not how far each piece should go. Small printing errors made it close to unsolvable.
+  text: 'In testing, people understood what to do, but not how far each piece should go, and small printing errors made it close to unsolvable.'
 - kind: slot
   caption: 'Scan: the redrawn puzzle sketches'
 ---

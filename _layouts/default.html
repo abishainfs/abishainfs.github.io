@@ -47,7 +47,7 @@
 {{ content }}
 {%- assign on = site.data.onward | where: "from", page.url | first %}
 {%- if on %}
-<p class="next onward"><span class="quiet">next</span> <a href="{{ on.to | relative_url }}">{{ on.name }}</a> <span class="quiet">{{ on.why | smartify }}</span></p>
+<p class="next onward"><span class="quiet">next</span> <a href="{{ on.to | relative_url }}">{{ on.name }}</a>{% if on.why %} <span class="quiet">{{ on.why | smartify }}</span>{% endif %}</p>
 {%- endif %}
 {%- if site.data.look.switches %}
 <details class="switches">

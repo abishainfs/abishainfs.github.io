@@ -1,13 +1,11 @@
 ---
 title: 'Mouse Case'
-subtitle: "Vacuum-formed, eventually"
+subtitle: 'My first try at vacuum forming'
 year: 2022
 order: 18
 kinds: [objects]
 cover: /images/mouse-case/05-open.jpg
 blurb: "A vacuum-formed case for my computer mouse, made to learn how vacuum forming works."
-goal: 'Carry a mouse in a bag.'
-made: 'Measured the mouse, modelled the case, milled the mould and formed the plastic.'
 facts:
 - label: Context
   value: 'CEPT University, Technical Product Analysis'
@@ -46,7 +44,7 @@ sections:
 
     For vacuum forming you need a mould to pull the plastic over. I made mine from layers of 12 mm MDF, sandwiched together and milled on the CNC.
 
-    It did not go to plan. I had made the block too low, and then the part slipped, so it was milled wrong as well. A lot of sanding later, it worked.
+    It did not go to plan, because I had made the block too low, and then the part slipped, so it was milled wrong as well. It took a lot of sanding, but it worked.
 - kind: full
   image: /images/mouse-case/02-mould.jpg
   alt: 'Layered MDF blocks milled into a sloping form under the brushes of a CNC machine'
@@ -57,7 +55,7 @@ sections:
   caption: 'Both halves in the vacuum former'
 - kind: text
   text: |-
-    The rest is milling, sanding, greasing and forming. Grease is important, or the plastic does not come off the mould.
+    After that you grease the mould (this is important, or the plastic does not come off) and form it.
 
     Finally an elegant solution to carry my mouse around!
 - kind: framed

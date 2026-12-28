@@ -1,6 +1,6 @@
 ---
 title: From Capsule to Drift
-subtitle: "The modelling, the clay, the three boards, and how it all comes together."
+subtitle: 'More on the modelling, the joints and the prototypes.'
 cover: /images/deep-drift/05-three-boards.jpg
 parts:
 - 'The capsule'
@@ -109,8 +109,7 @@ sections:
   alt: A piece of ash lying on a full size drawing, with the shapes of the corner and two capsules sketched over the photo in yellow, red and blue
   caption: The same corner in ash, on its own drawing
 - kind: text
-  text: |-
-    But a surface that looks right on the screen doesn't always feel right in your hand. So we also printed parts of the corner, filled in the rest with clay, and held them up against the actual chair.
+  text: 'A surface that looks right on the screen doesn''t always feel right in your hand, so we also printed parts of the corner, filled in the rest with clay, and held them up against the actual chair.'
 - kind: gallery
   images:
   - image: /images/deep-drift/12-print-clay.jpg
@@ -125,7 +124,7 @@ sections:
 - kind: full
   image: /images/deep-drift/11-corner-ash.jpg
   alt: The corner in pale ash on a workbench, with the back sweeping down into the arm
-  caption: And then in wood
+  caption: 'The corner, in ash'
 - kind: part
   text: Sitting in it
 - kind: full

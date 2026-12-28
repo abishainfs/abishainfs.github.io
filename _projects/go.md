@@ -1,7 +1,7 @@
 ---
 title: GO
 subtitle: Getting to know a new city
-blurb: An app and a small device for people who have just moved to a city and have no friends there yet. I worked on GO Mate, the part you hold.
+blurb: 'An app and a small device for people who have just moved to a city and have no friends there yet. I worked on GO Mate, the device.'
 year: 2023
 order: 5
 kinds: [objects]
@@ -52,13 +52,10 @@ sections:
     alt: Notebook page of red and black form sketches for a round device
   - image: /images/go/04-sketches.jpg
     clean: true
-    caption: 'Lights, and how it sits in a hand'
+    caption: 'The lights, and how you hold it'
     alt: Notebook page showing a dot pattern and the device held in a hand
 - kind: text
-  text: 'I worked on GO Mate, the part you hold. It guides with light and touch.
-
-
-    I also developed Memoryscapes, a feature for returning to the sights and sounds of a trip.'
+  text: 'I worked on GO Mate, the device, which guides you with light and touch. I also developed Memoryscapes, a feature for going back to the sights and sounds of a trip.'
 - kind: gallery
   images:
   - image: /images/go/slide-43.jpg

@@ -6,8 +6,6 @@ order: 8
 kinds: [drawings, posters]
 cover: /images/kochi-biennale/03-jhula.jpg
 blurb: 'Drawings that turn the parts of a showerhead into a factory. Shown at the Students'' Biennale in Kochi, in the group show Agents: Glimpses of a Studio Process.'
-goal: 'Ask what a factory turns into when efficiency is all that matters.'
-made: 'One large graphite drawing and seven small ones, taken from my own engineering drawings of a showerhead, and pinned up with the work of four classmates.'
 facts:
 - label: Shown at
   value: Students' Biennale, Kochi, 2022
@@ -29,7 +27,7 @@ sections:
   alt: Shaded section drawing of a vast factory interior beneath a sloping roof
   caption: Welcome to the Machine / Graphite, 2022
 - kind: text
-  text: I took my own engineering drawings of a showerhead and reimagined them as parts of a factory. The pipe became an assembly line. The body became an electroplating tank.
+  text: 'I''ve reimagined my own engineering drawings of a [showerhead](/work/design-for-excellence/) as parts of a factory, so the pipe is an assembly line and the body is an electroplating tank.'
 - kind: gallery
   images:
   - image: /images/kochi-biennale/08-nozzle.jpg
@@ -88,7 +86,7 @@ sections:
     caption: 'A cyanotype of a valve'
     alt: A cyanotype of a valve, pinned beneath a note about a bill of qualities
 - kind: text
-  text: The display brought together the work of five of us, to show how design students think and make decisions about issues that affect everyday life.
+  text: 'The installation brought together the work of five of us. It shows the general public how designers think and make decisions about issues that affect them every day, and so builds an accountability between the two.'
 - kind: gallery
   images:
   - image: /images/kochi-biennale/06-board.jpg

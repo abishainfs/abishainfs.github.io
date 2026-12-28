@@ -1,6 +1,6 @@
 ---
 title: On a Bedsheet
-subtitle: "Two ways of being lifted, a bed that had already been changed, and the ideas that got in the way of the sling."
+subtitle: 'How we ended up with a bedsheet, and the ideas that did not work.'
 cover: /images/deep-designing-for-one/09-layers.jpg
 parts:
 - 'Being lifted'
@@ -50,7 +50,7 @@ sections:
   text: |-
     We thought of pulling the bed away from the wall, to make some space on both sides. One of the carers was already doing that!
 
-    So we looked at the fins instead. There's a lot of friction, they have to go in carefully, and in the morning all the children have to be ready for school at the same time.
+    So we looked at the fins instead. There's a lot of friction, so they have to go in carefully, and in the morning all the children have to be ready for school at the same time.
 - kind: part
   text: Where the beds come from
 - kind: text
@@ -129,8 +129,6 @@ sections:
     - If the anchors hold when somebody pushes against them.
     - What to do about the straps. Some children need them, and we never got to that.
     - If it's good for the skin and the hips. That's for the physios and Vigo to say.
-
-    Until then it's only a model in foam.
 - kind: text
   text: |-
     Other people have been here before us. [Symmetrisleep](https://www.sunrisemedical.com/seating-positioning/helping-hand/sleep-positioning/symmetrisleep) also builds cushions up on a Velcro sheet, with brackets, and it's a real product that you can get. Our small twist is the anchor inside the cushion. And [SlingOn](https://etac.com/en-gb/products/manual-transfer/special-solutions/immedia-slingon) slides a sling under somebody between two slippery sheets, which is the thing we were hinting at in our first sketches. I was thrilled to see how they'd solved it.

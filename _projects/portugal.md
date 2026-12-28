@@ -5,8 +5,6 @@ year: 2023
 order: 12
 kinds: [furniture, objects]
 cover: /images/portugal/01-chhotu.jpg
-goal: 'Make three useful things in three different materials.'
-made: 'Pressed veneer in a mould for the holder, built a scale model of the desk, and cut and folded the hanger from one small sheet.'
 facts:
 - label: Context
   value: Exchange semester, Instituto Politécnico de Castelo Branco
@@ -35,10 +33,10 @@ sections:
   alt: The raw bent veneer beside its blue two-part mould
   caption: Straight from the mould, before cutting
 - kind: text
-  text: '**Strate**
+  text: |-
+    **Strate**
 
-
-    A desk that started in Porto, with [this drawing](/work/postcards-from-europe/), and moved up the Douro to its terraced vineyards. The drawers stack like layers of rock.'
+    This desk started in Porto, with [this drawing](/work/postcards-from-europe/), and then with the terraced vineyards further up the Douro. The drawers stack like layers of rock.
 - kind: gallery
   images:
   - image: /images/portugal/05-strate.jpg
@@ -52,10 +50,10 @@ sections:
     caption: 'Terraces'
     alt: Close view of the stacked wooden layers
 - kind: text
-  text: '**Boomerang**
+  text: |-
+    **Boomerang**
 
-
-    A wall hanger cut from one small sheet. The shape came from fitting in more hooks, and only then did it look like a boomerang.'
+    A wall hanger, cut from one small sheet. I was trying to fit in more hooks, and it ended up looking like a boomerang.
 - kind: full
   image: /images/portugal/08-boomerang.jpg
   caption: 'Boomerang'

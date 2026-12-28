@@ -5,7 +5,7 @@
 - from: design-for-excellence
   to: kochi-biennale
   pull: 3
-  why: "The same showerhead. I wasn't done with it."
+  why: 'It''s the same showerhead, I wasn''t done with it yet.'
 - from: portugal
   to: postcards-from-europe
   pull: 3
@@ -13,11 +13,11 @@
 - from: drift-series
   to: casegoods
   pull: 3
-  why: "Same studio, same sawdust."
+  why: 'The chair was made at Casegoods.'
 - from: casegoods
   to: drawn-at-casegoods
   pull: 3
-  why: "The other half of the same job."
+  why: 'Both are from my time at Casegoods.'
 - from: drift-series
   to: drawn-at-casegoods
   pull: 3
@@ -25,7 +25,7 @@
 - from: jessa-rego
   to: designing-for-one
   pull: 2
-  why: "Both from my first semester of designing for care. Furniture only half prepared me."
+  why: 'Both are from my first semester of designing for care.'
 - from: accessibility-of-joy
   to: jessa-rego
   pull: 2
@@ -33,43 +33,43 @@
 - from: jessa-rego
   to: casegoods
   pull: 2
-  why: "Nobody tells you how much of design is handing things over."
+  why: 'There''s a lot of handing things over in both.'
 - from: drift-series
   to: kieru
   pull: 2
-  why: "I can't leave wood alone."
+  why: 'I had to understand the wood first, in both of these.'
 - from: drift-series
   to: portugal
   pull: 1
-  why: "More wood, bent against its will."
+  why: 'There''s bent wood in both.'
 - from: the-wing
   to: portugal
   pull: 1
-  why: "I stole from a manta ray, then from a river valley."
+  why: 'I borrowed from a manta ray first, and later from a river valley.'
 - from: jessa-rego
   to: go
   pull: 1
-  why: "A thing in your hand, and a phone that has to keep up."
+  why: 'Both are something you hold, along with a phone.'
 - from: accessibility-of-joy
   to: go
   pull: 1
-  why: "Going out should not be this hard."
+  why: 'Both are about going out in a city, and what gets in the way.'
 - from: on-the-same-page
   to: the-wing
   pull: 1
-  why: "Exhibit A in the talk."
+  why: 'I spoke about this one in the talk.'
 - from: on-the-same-page
   to: design-for-excellence
   pull: 1
-  why: "Exhibit B in the talk."
+  why: 'I spoke about this one in the talk.'
 - from: on-the-same-page
   to: drift-series
   pull: 1
-  why: "Exhibit C in the talk."
+  why: 'I spoke about this one in the talk.'
 - from: sangam
   to: postcards-from-europe
   pull: 2
-  why: "Same pen, different river."
+  why: 'More drawing by a river.'
 - from: etching
   to: kochi-biennale
   pull: 3

@@ -1,7 +1,7 @@
 # The line at the bottom of each main page that says where to go next.
-- { from: /, to: /all/, name: all the work, why: 'every project, from hospital wards to wire mazes' }
+- { from: /, to: /all/, name: all the work }
 - { from: /all/, to: /threads/, name: threads, why: 'how these projects are tied to each other' }
-- { from: /threads/, to: /writing/, name: writing, why: 'essays, talks and booklets' }
-- { from: /writing/, to: /ethos/, name: ethos, why: "what I believe about design, and what I'm reading" }
-- { from: /ethos/, to: /cv/, name: CV, why: "where I've studied and worked" }
-- { from: /cv/, to: /contact/, name: contact, why: 'how to reach me' }
+- { from: /threads/, to: /writing/, name: writing }
+- { from: /writing/, to: /ethos/, name: ethos }
+- { from: /ethos/, to: /cv/, name: CV }
+- { from: /cv/, to: /contact/, name: contact }

@@ -14,7 +14,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
    - `in_progress: true` lists it without a link. Remove or set to false to open the page
    - `cover` (shown cropped to 4:5), `blurb` (two sentences for the homepage)
    - `facts`: list of `label` and `value` (Role, Team, Partner, Material...). Values accept Markdown links
-   - `goal` and `made`: one plain line each, for projects that are not selected
+   - `goal` and `made`: leave these out, the page says it (removed everywhere on 28 December 2026)
    - `cover_alt`: what the cover shows, for people who can't see it. Only needed if the cover isn't also in `sections`
    - `wall: true` lays the page out as a loose wall of pictures; `threads: false` keeps it off the threads page
    - `published: false` keeps a finished page off the site
@@ -48,10 +48,6 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 Two columns. Every section (image, gallery or text) takes one column, left to right in the order of the list, and a text block stays in its own column. Only `kind: wide`, pairs, videos and very wide images cross both. Images are never taller than most of the window. `_data/sizes.json` is written by `tools/shrink.py`, so run that after adding images. It also writes lighter copies, 1100 px wide in `small/` and 640 px wide in `tiny/` (never edit those by hand; the originals open when you enlarge). Grain and the purple gradient are switched in `_data/look.yml`.
 Aim for an image and its text next to each other.
 
-## His voice
-Plain, first person, warm, a bit cheeky. Short sentences. No matched pairs ("one does this, the other does that"), no lists of three for rhythm, no "not just X but Y", no summing-up line at the end. Read his Substack before writing anything for him.
-The ethos page is his own wording, in lowercase. Do not rewrite it. Never make renders or generated images for him: ask him to make them.
-
 ## Writing
 `_data/writing.yml` lists it. An essay is a page in `writing/` with `layout: writing` and a `permalink`; a booklet is its original PDF in `assets/writing/`, linked as it is. Never edit his published text.
 
@@ -79,10 +75,28 @@ Bio: `_includes/about.md`. Contact list: `_data/contact.yml`, icons in `_include
 - `_projects/portfolios.md` holds old portfolios. Leave out pages with contact details or photographs of him in CV layouts.
 
 ## His voice (read this before writing anything)
-Read his two Substack posts and `Notes/` in his vault first. He writes the way he talks: full, slightly long sentences, first person, says where a thing came from and who taught him, brackets for asides, an exclamation mark when something delights him, "quite", "honestly", questions he leaves open. Indian English is fine.
-- **Never** write short clever closers ("Etching has a long memory."), fragments in a row, things that personify tools, or a joke at the end of every paragraph. He called this out twice.
-- Don't invent feelings. If he hasn't said he loved it, don't say so.
-- No em dashes.
+**First ask if the text is needed at all.** If the picture, the caption, the facts or the paragraph next to it already say it, leave it out. No "goal" and "made" lines that repeat the page, no taglines, no line that sells the next page.
+
+**Then look for his own words** (his old portfolios, `Notes/` in his vault, his two Substack posts, his voice notes) and use those, with the spelling fixed. Only write something new when there is nothing.
+
+How he writes:
+- Full, running sentences that carry a reason: "so", "because", "since", "which", "and then". One thought often gets the whole sentence, with the qualification inside it.
+- He says where a thing came from, who made it and who taught him.
+- Asides in brackets. An exclamation mark when something delights him. "Quite", "really", "honestly", "I suppose", but not in every paragraph.
+- Formal and casual in the same breath: "negotiating the needs and desires", and then a burrito.
+- Blunt about what went wrong, and about what he doesn't know. Questions can stay open.
+- Indian and British English are both fine.
+
+Never:
+- Two or more short sentences in a row for effect ("Same pen, different river." "Better part, painful mould.").
+- A closing line that sums up, or lands a joke.
+- Matched pairs ("one does this, the other does that"), "not X but Y", threes for rhythm, a colon before a reveal.
+- Subtitles that are lists ("The maps, the questions, and how..."). Say what the page is.
+- Cute captions. A caption says what is in the picture.
+- Tools or materials with feelings, and feelings he hasn't told you about.
+- Em or en dashes in running text.
+
+If a page needs a memory, an opinion or a feeling, ask him for it. Don't write it for him.
 
 ## Layout, 27 December 2026
 - Nothing gets cropped. If a picture doesn't fit, it gets smaller.

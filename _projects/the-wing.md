@@ -6,8 +6,6 @@ order: 11
 kinds: [furniture]
 cover: /images/the-wing/01-beach.jpg
 blurb: Public seating for Shivrajpur beach, drawn from the way a manta ray moves. Runner-up, Design Culture Award 2022.
-goal: 'Public seating for a beach, using what I could learn from a manta ray.'
-made: 'Studied the animal, made paper models, and designed a frame of aluminium rod and sheet with moulded panels. It stayed a concept.'
 facts:
 - label: Context
   value: CEPT University, Nature and Form
@@ -25,7 +23,7 @@ sections:
   caption: 'Shivrajpur, in the evening'
   alt: Render of a long curved wire-frame seat with blue, pink and orange panels on a beach, with silhouetted people around a fire
 - kind: text
-  text: 'How can we read an animal''s form and biology, and use what we learn to design something people sit on? I looked at the manta ray. Two things shaped the design: what people on a beach need and want, and the principles I could draw from the ray.'
+  text: 'How can we decipher an animal''s form and biology, and use it to design something people sit on? I looked at the manta ray, and the design came out of negotiating what people on a beach need and want with the principles I could draw from the ray.'
 - kind: full
   image: /images/the-wing/05-movement.jpg
   clean: true
@@ -34,7 +32,7 @@ sections:
 - kind: story
   story: wing
 - kind: text
-  text: Paper models helped turn abstract qualities such as motion, structure and movement into form.
+  text: 'I used paper models to translate abstract qualities, such as motion, structure and movement, into form.'
 - kind: gallery
   images:
   - image: /images/the-wing/06-model-folded.jpg
@@ -52,7 +50,7 @@ sections:
     alt: Wire-frame version of the seat with grey figures
     caption: As a frame
 - kind: text
-  text: The chosen version is a frame of aluminium rod and sheet, with moulded panels where people sit and lie down.
+  text: 'The final one is a frame of aluminium rod and sheet, with moulded panels where people sit and lie down.'
 - kind: gallery
   images:
   - image: /images/the-wing/10-exploded.jpg

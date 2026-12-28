@@ -1,14 +1,12 @@
 ---
 title: Casegoods
-subtitle: The work around the object
+subtitle: 'Furniture, clients and the workshop'
 blurb: I developed furniture here, but I also spoke to clients, wrote quotations and worked with the workshop until a piece was in somebody's home.
 year: 2026
 years: 2023–2026
 order: 7
 selected: true
 kinds: [furniture]
-goal: 'Get a piece of furniture from a conversation to somebody''s home.'
-made: 'Developed furniture and bespoke pieces, made drawings and prototypes with the workshop, wrote quotations, and looked after clients.'
 facts:
 - label: Studio
   value: '[Casegoods](https://casegoods.in/pages/about), Mumbai'
@@ -42,16 +40,15 @@ sections:
   alt: Line drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
   caption: 'Some of the pieces I drew there, all at the same scale'
 - kind: text
-  text: '**Between the drawing and the workshop**
+  text: |-
+    **With the workshop**
 
+    I made sketches, models and drawings, and worked on the joinery, stability and finish. For the [Drift chair](/work/drift-series/), we compared timbers and worked with wood-bending specialists to see what the material would allow.
 
-    Sketches, models and drawings; joinery, stability and finish. For the [Drift chair](/work/drift-series/), that meant comparing timbers and working with wood-bending specialists to see what the material would allow.
-
-
-    The rest of the pieces and the drawings are in [Drawn at Casegoods](/work/drawn-at-casegoods/).'
+    The rest of the pieces and the drawings are in [Drawn at Casegoods](/work/drawn-at-casegoods/).
 - kind: text
   text: |-
-    **Between the client and the studio**
+    **With clients**
 
     Clients often come with a feeling, or a picture, and that isn't something accounts or the workshop can start from yet. So a good part of my job was turning it into dimensions, materials, finishes, quantities and a delivery address, asking about whatever was missing, and passing each part on to the people who needed it. I handled the day-to-day of this, with senior oversight, and accounts made the formal invoices.
 - kind: text
@@ -84,17 +81,14 @@ sections:
     alt: Abishai carrying the Drift chair, smiling
   caption: India Design ID 2025
 - kind: text
-  text: '**After the object leaves**
-
-
-    Dispatch, loans, care and repair. The chair isn''t finished when it leaves the workshop.'
+  text: 'Even after a piece leaves the workshop, there''s dispatch, loans, care and repair to look after.'
 - kind: note
   title: when are things “finished”?
   link: https://notes.abishai.in/when-are-things-%22finished%22
   text: |-
     the chair is not finished when the drawing is finished
 - kind: text
-  text: "A piece of furniture may pass through ten or twenty people's hands before it reaches a room: carpenter, polisher, packer, driver, accounts. The cleaner it looks, the easier it is to forget them. That is a big part of why I wandered off towards services and care, and [Jessa / ReGo](/work/jessa-rego/)."
+  text: 'A piece of furniture may pass through ten or twenty people''s hands before it reaches a room: carpenter, polisher, packer, driver, accounts. The cleaner it looks, the easier it is to forget them, and this is a big part of why I wandered off towards services and care, and [Jessa / ReGo](/work/jessa-rego/).'
 - kind: note
   title: communication is infrastructure
   link: https://notes.abishai.in/people,-labour-and-systems

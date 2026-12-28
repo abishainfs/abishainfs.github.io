@@ -7,7 +7,7 @@ kinds: [objects]
 cover_clean: true
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true
-blurb: 'I took an ordinary showerhead apart and planned it again: the drawings, the mould, the defects and the people on the factory floor.'
+blurb: 'I took an ordinary showerhead, left its shape alone, and worked on how it could be made better.'
 facts:
 - label: Context
   value: CEPT University, Immersion in DFX
@@ -19,37 +19,29 @@ facts:
   value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/df-x-an-immersion-bd3003-monsoon-2022/a-search-for-excellence-monsoon-2022-ug190029)'
 sections:
 - kind: text
-  text: |-
-    What does it take to make an ordinary object well?
-
-    This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects. So I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.
+  text: 'This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects, so I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.'
 - kind: full
   image: /images/showerhead/15-parts.jpg
   clean: true
   alt: Exploded drawing of the showerhead with a numbered parts list
-  caption: Eight parts. Thirty-seven components, once you count every screw and washer.
+  caption: 'Eight parts, or thirty-seven components if you count every screw and washer'
 - kind: gallery
   images:
   - image: /images/showerhead/03-measure.jpg
     clean: true
     alt: Hand sketches measuring the parts of the showerhead
-    caption: Taking it apart with a pen
+    caption: 'Sketching and measuring the parts'
   - image: /images/showerhead/01-drawing.jpg
     clean: true
     alt: Engineering drawing of the showerhead cover plate with sections, details and notes
-    caption: The cover plate, ready for somebody else to make
+    caption: 'Drawing of the cover plate'
 - kind: text
   text: |-
-    Before modelling anything, I sketched and measured the part. It helped me understand its construction and notice details.
+    Before modelling it, sketching and measuring the part helped me understand its construction and notice details.
 
-    Each drawing had to answer three questions: what am I trying to communicate, who is it for, and what will help them read it?
+    Each drawing also had to be purposeful: what am I trying to communicate, who is it meant for, and what can help them read it?
 - kind: text
-  text: |-
-    **Finding the fault**
-
-    The face plate had small defects along its edge. I simulated how plastic fills the mould from the side, and the result warped in the same places as the real part.
-
-    Filling it from the centre was more even, needed less pressure and was slightly faster. It also meant boring a hole through the full depth of the die, which is costly and hard to make. Better part, painful mould.
+  text: 'The face plate had small defects along its edge, so I simulated how the plastic fills the mould.'
 - kind: story
   story: mould
 - kind: gallery
@@ -72,17 +64,9 @@ sections:
   alt: Illustrated chart following a showerhead from raw material to packaging
   caption: The secret life of a showerhead
 - kind: text
-  text: |-
-    **The secret life of a showerhead**
-
-    Engineering process charts are boring! They are hard to understand, for workers on the factory floor and for shareholders in the boardroom. I redrew them as something you would want to read.
+  text: 'Engineering process charts are boring! They are hard to understand, both for the workers on the factory floor and the shareholders in the boardroom, so I redrew them as something you would want to read.'
 - kind: text
-  text: |-
-    **The factories**
-
-    The studio visited factories too: injection moulding, press tools and machining. I drew what they felt like.
-
-    The same drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
+  text: 'As a studio we also visited factories, for injection moulding, press tools and machining, and I drew what they felt like. These drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).'
 - kind: gallery
   images:
   - image: /images/showerhead/16-hephaestus.jpg

@@ -1,6 +1,6 @@
 ---
 title: "The Wing, in Detail"
-subtitle: "The animal, the beach, how people sit, and how it would be made."
+subtitle: 'More on the animal, the beach, and how it would be made.'
 cover: /images/deep-wing/02-joints.jpg
 parts:
 - 'The animal'
@@ -18,7 +18,7 @@ sections:
   caption: How the bones and cartilage join
 - kind: text
   text: |-
-    I chose the manta ray because they are such lovely animals. They are playful, they are harmless, and people call them the birds of the ocean. Their numbers have been declining, largely due to illegal fishing.
+    I chose the manta ray because they are such lovely animals. They are playful and harmless, and people call them the birds of the ocean. Their numbers have been declining, largely due to illegal fishing.
 
     Also, the pups are born with their fins wrapped around them, like a burrito!
 - kind: text
@@ -83,7 +83,7 @@ sections:
     caption: On a slope
 - kind: text
   text: |-
-    I sketched a lot of people sitting, because nobody sits on a beach the way they sit on a chair. From these I took four postures to design for.
+    I sketched a lot of people sitting, and from these I took four postures to design for.
 
     | Posture | Angle |
     |---|---|
@@ -110,8 +110,7 @@ sections:
     alt: A small twisted form in sheet aluminium on a grey background
     caption: Aluminium sheet
 - kind: text
-  text: |-
-    I began with paper models, since they are quick and you can try many of them. After that I tried a small one in aluminium sheet.
+  text: 'I began with paper models, and after that I tried a small one in aluminium sheet.'
 - kind: full
   image: /images/deep-wing/10-ideas.jpg
   clean: true

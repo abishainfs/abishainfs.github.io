@@ -35,14 +35,14 @@ sections:
     caption: 'Where the back meets the leg'
     alt: The backrest seen from behind, where it meets the rear leg
 - kind: text
-  text: 'Casegoods set out to design its first dining chair: something with a clear formal identity, responsibly sourced material, and a construction method suited to batch production. I worked on it with Kenneth Rodrigues from concept to exhibition.'
+  text: 'This is the first dining chair that Casegoods designed, and I worked on it with Kenneth Rodrigues from concept to exhibition. We wanted it to have a form of its own, use responsibly sourced wood, and be suited to batch production.'
 - kind: note
   title: The Capsule Story
   link: https://notes.abishai.in/the-capsule-story
   text: |-
     So the Drift chair started long ago as a project that Kenneth Rodrigues called the capsule chair…
 - kind: text
-  text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form. For the exhibition it was cut and carved by hand from three strips, and after that we moved on to steam-bending it.'
+  text: 'We first studied ash, to understand its structure, grain and moisture content, and how far it would bend. We wanted the backrest and the armrest to read as one continuous form. For the exhibition it was cut and carved by hand from three strips, and after that we moved on to steam-bending it.'
 - kind: drawing
   drawing: drift-family
   caption: 'There are four of them now, all at the same scale'
@@ -71,11 +71,11 @@ sections:
     caption: 'Adjusting the armrest'
     alt: Another person resting an arm on the rig's stacked battens
   - image: /images/drift-series/17-rig-second.jpg
-    caption: 'Another body, another height'
+    caption: 'Somebody else, at another height'
     alt: A third person seated in the rig at a table
   caption: The fitting rig
 - kind: text
-  text: An adjustable ergonomic rig let us test seat height, depth, armrest position and back curvature with people in the studio. Those findings directly informed the chair's proportions.
+  text: 'We also made an adjustable rig, and got people in the studio to sit in it, so that we could test the seat height, the depth, the armrest and the curve of the back. The proportions of the chair come from this.'
 - kind: gallery
   images:
   - image: /images/drift-series/20-drawing-hands.jpg
@@ -111,7 +111,7 @@ sections:
     caption: 'The first finished chair'
     alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
-  text: The chair was shaped through close, day-to-day work with Deviji, the carpenter who built it with us – or should I say, for us. Drawing details together, discussing failure points and adjusting decisions in real time taught me how design intent can be challenged and refined.
+  text: 'Deviji is the carpenter who built it with us (or should I say, for us). We would draw details together, talk about where it might fail, and change our decisions right there, and this taught me how a design can be challenged and made better.'
 - kind: note
   title: Ways of Making
   link: https://notes.abishai.in/ways-of-making
@@ -127,14 +127,13 @@ sections:
     alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
   caption: India Design ID 2025
 - kind: text
-  text: 'The first three were the dining chair, the lounge and the bar stool. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
+  text: 'The first three were the dining chair, the lounge and the bar stool, and we finished them over three months, in time for the exhibition. I also helped with the printed material, the scenography and the setup there.'
 - kind: wide
   image: /images/drift-series/50-three-models.jpg
   caption: 'Scale models, April 2026'
   alt: 'Three small chairs in a row on grey paper: an orange one and a white one with arms, and a white one without'
 - kind: text
-  text: |-
-    And now there's one without arms too! We made small scale models of both first, and then built it full size in the workshop.
+  text: 'Now there''s one without arms too, so I call them the well-rested one and the restless one. We made small scale models of both first, and then built it full size in the workshop.'
 - kind: gallery
   images:
   - image: /images/drift-series/51-armless-model.jpg
@@ -170,7 +169,7 @@ sections:
     alt: 'Black and white photo of a dark and a white small chair, close together'
 - kind: full
   image: /images/drift-series/60-armless-build.jpg
-  caption: 'And then the real one, June 2026'
+  caption: 'Building it full size, June 2026'
   alt: 'A carpenter kneeling on the workshop floor, drilling into the seat of a chair without arms'
 - kind: gallery
   images:

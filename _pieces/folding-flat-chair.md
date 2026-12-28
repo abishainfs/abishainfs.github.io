@@ -25,7 +25,7 @@ sections:
   text: |-
     Frama sells the chair in Europe. The whole technical package was looked at again and updated to suit how they manufacture, and another one was tuned for our own production in India.
 
-    The hardware for export was made by Indian vendors, so there was a lot of back and forth on the nitty-gritties of making metal parts in high volumes. It was a great learning experience.
+    The hardware for export was made by Indian vendors, so there was a lot of back and forth on the nitty-gritties of making metal parts in high volumes.
 - kind: full
   image: /images/casegoods-pieces/ffc-parts.jpg
   caption: 'The chair and its parts, from the drawing set'

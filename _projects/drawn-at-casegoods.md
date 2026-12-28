@@ -89,13 +89,13 @@ sections:
     image: /images/casegoods-pieces/pack-engraved.jpg
     alt: 'A red wooden block with a small engraved logo in dappled light'
     caption: Packaging and Engraving
-    text: 'A script that draws the boxes, and a very small logo.'
+    text: 'A script that draws the boxes, and engraving the logo.'
   - id: drift
     page: /work/drift-series/
     image: /images/drift-series/02-dining.jpg
     alt: The Drift dining chair in pale ash
     caption: Drift
-    text: 'The big one! It has [its own page](/work/drift-series/).'
+    text: 'This one has [its own page](/work/drift-series/).'
 - kind: slot
   caption: 'A canvas of drawings, from the AutoCAD exports'
 - kind: people

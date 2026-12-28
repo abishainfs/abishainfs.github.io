@@ -5,8 +5,6 @@ year: 2020
 order: 15
 kinds: [spaces]
 cover: /images/house-of-many-colours/01-street.jpg
-goal: 'Rework a house in the old city around one family, and keep everyone''s privacy intact.'
-made: 'Zoning, plans, a section and visualisations.'
 facts:
 - label: Context
   value: CEPT University, Remodelling Residences
@@ -26,11 +24,11 @@ sections:
   caption: 'From the street'
   alt: Painterly render of a three-storey house with arched windows and tiled eaves under a cloudy sky
 - kind: text
-  text: Three questions guided it. Which connections, and which separations, will be meaningful? How do I make them while being sensitive to privacy? And can a space do more than I intend it to?
+  text: 'What connections or disconnections will be meaningful? How do I make them, while being sensitive to privacy? And can a space do more than I intend it to?'
 - kind: full
   image: /images/house-of-many-colours/02-spaces.jpg
   clean: true
-  caption: 'Who gets which room'
+  caption: 'Organisation of the spaces'
   alt: Colour-coded diagram of four floors showing private rooms, programmatic spaces, gathering spaces and circulation
 - kind: pair
   image: /images/house-of-many-colours/03-plans-a.jpg

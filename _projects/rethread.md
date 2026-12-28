@@ -62,7 +62,7 @@ sections:
   text: |-
     Shopping for something new was where many of these loops met. So that's where we stepped in, with a clothing subscription. You get clothes for a while (a month, or half a year), wear them, and send them back.
 
-    My part was how the clothes go round. Everything returns to one shared inventory.
+    My part was how the clothes go round, since everything returns to one shared inventory.
 - kind: full
   image: /images/rethread/01-circulation.jpg
   clean: true

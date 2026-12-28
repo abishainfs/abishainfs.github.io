@@ -22,7 +22,7 @@ sections:
     Along with this there was a 500 word reflection on care, and a portfolio of three projects. I chose [GO](/work/go/), the [Drift Series](/work/drift-series/) and [ReThread](/work/rethread/).
 - kind: text
   text: |-
-    My article was about joyspan, from Kerry Burnight's work on ageing. The idea is that it's not only about how long we live, but also about how much joy there is in it.
+    My article was about joyspan, from Kerry Burnight's work on ageing, which looks at how much joy there is in a life, along with how long it is.
 
     Reading this from India, I started thinking about public spaces, and who actually gets to enjoy them.
 - kind: part

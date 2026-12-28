@@ -460,7 +460,7 @@
     const on = new Set([p]), why = {};
     links.forEach(l => { const o = l.from === p ? l.to : l.to === p ? l.from : null; if (o) { on.add(o); why[o] = l.why; } });
     light(on, l => l.from === p || l.to === p, why);
-    if (on.size === 1) question.textContent = 'Not tied to anything. That’s okay.';
+    if (on.size === 1) question.textContent = 'This one isn’t tied to anything, and that’s okay.';
     else question.textContent = picked ? 'Tap it again to open it.' : prompt;
   }
   function press(b) {

@@ -1,6 +1,6 @@
 ---
 title: Posters
-subtitle: For events, classes and nobody in particular
+subtitle: 'Mostly from college'
 year: 2023
 years: 2018–2023
 order: 13.5
@@ -29,7 +29,7 @@ sections:
     alt: 'Poster of a narrow street in Varanasi in dark green, with the words remember remember the 9th of december'
   - image: /images/posters/04-drown-or-burn.jpg
     caption: 'Drown or Burn'
-    text: 'Varanasi again.'
+    text: 'Also from Varanasi.'
     alt: 'Poster split into teal and red, looking up between buildings, with the words Drown or Burn'
   - image: /images/posters/05-stapler.jpg
     caption: 'A stapler, taken apart'
@@ -38,7 +38,7 @@ sections:
     clean: true
   - image: /images/odds-and-ends/01-design-is-dead.jpg
     caption: 'Design Is Dead'
-    text: 'From 2018. I still went to design college.'
+    text: 'From 2018, before design college.'
     alt: 'Hand-drawn poster reading Design is dead, with jagged black shapes'
     clean: true
   - image: /images/posters/06-fuller.jpg

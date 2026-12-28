@@ -5,8 +5,6 @@ year: 2022
 order: 20
 kinds: [drawings]
 cover: /images/postcards-from-europe/04-belem.jpg
-goal: 'Draw the places that made me stop.'
-made: 'Pencil and pen drawings, printed as postcards.'
 facts:
 - label: Medium
   value: Pencil and pen, printed as postcards

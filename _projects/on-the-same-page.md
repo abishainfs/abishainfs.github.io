@@ -4,8 +4,6 @@ subtitle: A talk at my old college
 year: 2025
 order: 21
 cover: /images/on-the-same-page/01-title.jpg
-goal: 'Tell students at my old college what design asks of you.'
-made: 'A talk in three parts, using three of my own projects.'
 facts:
 - label: Event
   value: On the same PAGE, Design Edition 2025
@@ -22,9 +20,7 @@ sections:
   caption: 'The first slide'
   alt: Title slide reading LXBXD, length x breadth x depth
 - kind: text
-  text: I went back to talk about design through three dimensions.
-- kind: text
-  text: '**Length** is how much of yourself you are willing to give a project. **Breadth** is who and what you can draw on, because things are rarely built in a silo. **Depth** is what comes out of all of it. It can''t be planned, but it keeps you going.'
+  text: 'I spoke about design through three dimensions. **Length** is how much of yourself you are willing to give a project. **Breadth** is who and what you can draw on, because things are rarely built in a silo. **Depth** is what comes out of all of it, and it can''t be planned, but it keeps you going.'
 - kind: full
   image: /images/on-the-same-page/02-dimensions.jpg
   clean: true

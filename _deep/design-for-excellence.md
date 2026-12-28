@@ -23,23 +23,9 @@ sections:
   text: |-
     The first thing I had to learn was the difference between a part and a component. This showerhead has 37 components, but only 8 different parts, since things like screws repeat.
 
-    So you need at least 8 part drawings before anybody can make it. With the assemblies, mine came to 15 sheets.
+    So you need at least 8 part drawings before anybody can make it. With the assemblies, mine came to 15 sheets. (They're all on [the main page](/work/design-for-excellence/).)
 - kind: part
   text: How is it made?
-- kind: gallery
-  images:
-  - image: /images/deep-dfx/06-drawing.jpg
-    clean: true
-    alt: Engineering drawing of the showerhead's head subassembly with an exploded view and parts list
-    caption: The head, assembled and exploded
-  - image: /images/deep-dfx/07-drawing.jpg
-    clean: true
-    alt: Engineering drawing of the spout surface with the position of every nozzle
-    caption: The spout surface, with the position of every nozzle
-  - image: /images/deep-dfx/08-drawing.jpg
-    clean: true
-    alt: Engineering drawing of the full showerhead with its arm and a section
-    caption: The full assembly, with its arm
 - kind: text
   text: |-
     The front cover is injection moulded in ABS. The spout surface is silicone, which begins its life as quartzite, and is then compression moulded and cured.

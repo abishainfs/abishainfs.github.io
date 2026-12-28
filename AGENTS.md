@@ -122,7 +122,7 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **Software.** He uses Autodesk Fusion, Rhino and AutoCAD. Name only these.
 - **Deep dives are dark**: a grey gradient that gets darker as you go down. All colours come from the variables on `.is-deep`.
 - **Connected to** is a footnote: one small run-on paragraph. Keep it that small.
-- **Tint.** The dots at the bottom lay one sheet of colour over the site (`_data/washes.yml`), because some people find tinted pages easier to read.
+- **Purple.** `purple` in `_data/look.yml`, dots at the bottom to compare (`_data/purples.yml`). The default is Obsidian's accent colour, a hair darker for readability. He finds too much purple tiring: only titles that open work or writing, and links inside a text, are purple. Menus, buttons, facts, the CV and footnotes are ink. The background tint is gone at his request; the purple filter stays.
 - A `text` section can have an `id`, so that something can link to it. A picture in a `justified` gallery can be `clean: true`.
 - **The password switch (The Accessibility of Joy).** The page is open. To close it, set `password: true` in both `_projects/accessibility-of-joy.md` and `_deep/accessibility-of-joy.md` (or use the switch in Pages CMS). Visitors then see a blurred cover and a password box, and the page opens from the encrypted copy in `assets/locked/`. It keeps ordinary visitors out, but the pictures are still in this public repository. If the page has been edited since, run `python3 tools/lock.py` again to renew the encrypted copy. Never commit the password.
 - **All work.** `kinds` in a project (care, furniture, objects, spaces, drawings, posters) decides which filters on `/all/` show it. Farnsworth and The Incision were removed at his request. Posters live on one page, `_projects/posters.md`.
@@ -158,3 +158,4 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **GO.** The crops come from the two exhibition posters, and the film from the scenes the team animated. The table is counted from the survey answers of the 13 people who had moved to Ahmedabad. Never publish the answers themselves: they hold phone numbers and email addresses.
 - **Foundation Day lamp.** 2021 is his. The lamp of 2022 was made by his seniors, and in 2023 he and Ansh Ajmera mentored the juniors (the posters are from then).
 - `pace` in `_data/stories.yml` makes a scroll drawing shorter (.55 is about half the scrolling).
+- **Design for Excellence.** All fifteen sheets of the showerhead are in one gallery (the A4 ones in pairs), from `Showerhead v.24.11.1.pdf`. The notes on the lock drawing are his, from 2022.

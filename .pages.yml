@@ -326,7 +326,7 @@ content:
               - { name: text, label: One sentence, type: text }
       - { name: body, label: Extra text, type: text, hidden: true }
   - name: look
-    label: 'Look: cards, typefaces, grain, gradient'
+    label: 'Look: cards, typefaces, grain, purple'
     type: file
     path: _data/look.yml
     format: yaml
@@ -337,10 +337,9 @@ content:
         type: select
         options:
           values: [images, everywhere, 'off']
-      - { name: gradient, label: Purple gradient on links, type: boolean }
+      - { name: purple, label: Which purple, type: select, options: { values: [obsidian, violet, aubergine, periwinkle, shift, ink] } }
       - { name: filter, label: Purple filter over the whole site, type: select, options: { values: [none, overlay, soft, lighten] } }
       - { name: cv, label: Where the CV opens (on the side or its own page), type: select, options: { values: [side, page] } }
-      - { name: wash, label: Tint over the whole site, type: select, options: { values: [none, cream, rose, sky, lilac] } }
       - { name: cards, label: Front page cards, type: select, options: { values: [vertical, horizontal] } }
       - { name: text, label: Paragraphs in, type: select, options: { values: [sans, serif] } }
       - { name: serif, label: Serif typeface, type: select, options: { values: [garamond, newsreader] } }

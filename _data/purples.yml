@@ -1,0 +1,7 @@
+# The dots at the bottom of the page: which purple the site uses. The colours are repeated in assets/style.css as .hue-<name>.
+- {name: obsidian, label: 'Obsidian purple', colour: '#8555f4'}
+- {name: violet, label: 'Violet, the one from before', colour: '#8a00eb'}
+- {name: aubergine, label: 'Aubergine', colour: '#5a2a82'}
+- {name: periwinkle, label: 'Periwinkle', colour: '#5b5bd6'}
+- {name: shift, label: 'Blue to pink, across the page', colour: 'linear-gradient(100deg,#4b2bff 25%,#c0009a 75%)'}
+- {name: ink, label: 'No purple at all', colour: '#262626'}

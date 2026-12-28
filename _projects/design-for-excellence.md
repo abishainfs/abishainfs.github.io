@@ -21,32 +21,94 @@ sections:
 - kind: text
   text: 'This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects, so I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.'
 - kind: full
-  image: /images/showerhead/15-parts.jpg
+  image: /images/showerhead/03-measure.jpg
   clean: true
-  alt: Exploded drawing of the showerhead with a numbered parts list
-  caption: 'Eight parts, or thirty-seven components if you count every screw and washer'
+  caption: 'Sketching and measuring the parts'
+  alt: Hand sketches measuring the parts of the showerhead
+- kind: text
+  text: |-
+    We started by analysing a lot of products around us, such as a tower bolt, the studio stool, the tack board, and the table at the campus café. (This one was a bit of a personal vendetta.)
+
+    Then we drew them. On the lock I wrote down whatever didn't make sense to me, like punched holes that seem to have no function, or a pointed edge that saves material but adds another machining step.
+- kind: gallery
+  images:
+  - image: /images/dfx-sheets/20-lock-questions.jpg
+    clean: true
+    caption: 'A lock, with my questions on it'
+    alt: 'Drawing of a folded sheet metal lock body with written notes asking why the holes and cutouts are there'
+  - image: /images/dfx-sheets/21-lock-redesign.jpg
+    clean: true
+    caption: 'The lock redesigned, with a slot in place of a hole, so that it takes different types of locks'
+    alt: 'Drawing of a simpler lock with an exploded view and notes on the handle, the slot and the bending'
+  - image: /images/dfx-sheets/22-stool.jpg
+    clean: true
+    caption: 'The studio stool, taken apart'
+    alt: 'Assembly drawing of a round metal stool with a parts list'
+  - image: /images/dfx-sheets/23-stool-welding.jpg
+    clean: true
+    caption: 'And how it has to be welded, in which order'
+    alt: 'Weld schedule for the stool with sections, enlarged joints and four notes'
 - kind: text
   text: |-
     Before modelling it, sketching and measuring the part helped me understand its construction and notice details.
 
-    Each drawing also had to be purposeful: what am I trying to communicate, who is it meant for, and what can help them read it?
+    The showerhead took fifteen sheets, and each drawing had to be purposeful: what am I trying to communicate, who is it meant for, and what can help them read it?
 - kind: gallery
   images:
-  - image: /images/showerhead/03-measure.jpg
+  - image: /images/dfx-sheets/01-parts.jpg
     clean: true
-    alt: Hand sketches measuring the parts of the showerhead
-    caption: 'Sketching and measuring the parts'
-  - image: /images/showerhead/01-drawing.jpg
+    caption: 'Eight parts, or thirty-seven components if you count every screw and washer'
+    alt: 'Exploded drawing of the showerhead with a numbered parts list'
+  - image: /images/dfx-sheets/02-assembly.jpg
     clean: true
-    alt: Engineering drawing of the showerhead cover plate with sections, details and notes
-    caption: 'Drawing of the cover plate'
+    caption: 'All of it together, cut open to show how the ball joint sits in the arm'
+    alt: 'Full assembly drawing with a section through the head and the arm'
+  - image: /images/dfx-sheets/03-head.jpg
+    clean: true
+    caption: 'The head, in the order in which it goes together'
+    alt: 'Section and exploded view of the head with six numbered parts'
+  - image: /images/dfx-sheets/04-front.jpg
+    clean: true
+    caption: 'The front cover. The face is blasted to a matt finish and everything else is polished, so each has its own note. The tolerances are left open, to be settled with the tool and die designer'
+    alt: 'Drawing of the front cover plate with sections, an enlarged detail and notes on the finish'
+  - image: /images/dfx-sheets/05-outlet.jpg
+    clean: true
+    caption: 'The plate that the water comes through'
+    alt: 'Drawing of the water outlet plate with a section and three enlarged details'
+  - image: /images/dfx-sheets/06-back.jpg
+    clean: true
+    caption: 'The back cover. The chrome layer is left out of the drawing, and there is a note to say so'
+    alt: 'Drawing of the curved back cover with a section and two enlarged details'
+  - image: /images/dfx-sheets/07-back-construction.jpg
+    clean: true
+    caption: 'The back cover again, only to show how its curves are constructed'
+    alt: 'Drawing of the back cover with construction lines and radii'
+  - image: /images/dfx-sheets/08-spout.jpg
+    clean: true
+    caption: 'The spout surface, with the nozzles in four rings'
+    alt: 'Drawing of the spout surface with every nozzle placed in four rings and a section'
+  - image: /images/dfx-sheets/09-arm.jpg
+    clean: true
+    caption: 'The arm, with its sockets'
+    alt: 'Assembly drawing of the bent arm with a section and four numbered parts'
+  - image: /images/dfx-sheets/10-shafts.jpg
+    clean: true
+    caption: 'The two pipes, cut at an angle so that they meet in the bend. They only get their finish once they are joined'
+    alt: 'Two sheets with drawings of the straight pipe and the short angled pipe'
+  - image: /images/dfx-sheets/11-sockets.jpg
+    clean: true
+    caption: 'The ball socket and its cap'
+    alt: 'Two sheets with sections of the ball socket and the threaded cap'
+  - image: /images/dfx-sheets/12-rings.jpg
+    clean: true
+    caption: 'The ring and the gasket'
+    alt: 'Two sheets with drawings of the holder ring and the rubber gasket'
 - kind: text
   text: |-
     The face plate had small defects along its edge, so I simulated how the plastic fills the mould.
 - kind: story
   story: mould
-- kind: justified
-  height: 15
+- kind: gallery
   images:
   - image: /images/showerhead/10-side-gate.jpg
     clean: true
@@ -56,6 +118,11 @@ sections:
     clean: true
     caption: 'And filled from the centre'
     alt: 'Simulation of the plate filled from the centre, with more even colour'
+- kind: full
+  image: /images/showerhead/12-defects.jpg
+  clean: true
+  caption: 'The same edge, on the real part'
+  alt: Two close photographs of flawed edges on a moulded showerhead plate
 - kind: drawing
   drawing: moulding-chart
   caption: 'One of my five process charts, for injection moulding'

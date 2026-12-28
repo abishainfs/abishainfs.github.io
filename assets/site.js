@@ -334,7 +334,7 @@
       const sheet = new DOMParser().parseFromString(await (await fetch(a.href)).text(), 'text/html').querySelector('.sheet');
       if (!sheet || about.querySelector('.beside')) return;
       const box = document.createElement('div'); box.className = 'beside';
-      box.innerHTML = `<p class="bar"><a href="${a.getAttribute('href')}">open as a page</a><button type="button">close</button></p>`;
+      box.innerHTML = `<p class="bar"><a class="small" href="${a.getAttribute('href')}">open as a page</a><button type="button">close</button></p>`;
       box.querySelector('button').onclick = () => { box.remove(); a.removeAttribute('aria-expanded'); a.focus({ preventScroll: true }); };
       box.append(sheet); about.append(box); a.setAttribute('aria-expanded', 'true');
       box.scrollIntoView({ block: 'nearest' }); about.scrollTo({ top: box.offsetTop - 90, behavior: still.matches ? 'auto' : 'smooth' });
@@ -554,7 +554,7 @@ if (plumb) {
 }
 
 // Gradient text: line every link up with one gradient as wide as the window.
-if (document.documentElement.classList.contains('gradient-on') || document.querySelector('.switches')) {
+if (document.documentElement.classList.contains('hue-shift') || document.querySelector('.switches')) {
   let due = 0;
   const line = () => { due = 0; const all = [...document.querySelectorAll('a,.card h2,.threads button,.everything')], left = all.map(e => e.getBoundingClientRect().left); all.forEach((e, i) => e.style.setProperty('--gx', -Math.round(left[i]) + 'px')); };
   const soon = () => due ||= requestAnimationFrame(line);

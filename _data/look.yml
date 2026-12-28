@@ -1,21 +1,19 @@
 # Switches for how the site looks. Change a word, save, and wait a minute.
 # tint: true makes the pictures on the front page purple. Inside a project everything is in full colour.
 # grain: images, everywhere or off
-# gradient: true or false (purple text that shifts from blue to pink across the window)
+# purple: obsidian, violet, aubergine, periwinkle, shift (blue to pink across the page) or ink (none), see _data/purples.yml
 # cards: vertical or horizontal (the front page)
 # text: sans or serif (what paragraphs are set in; serif is a little larger)
 # serif: garamond or newsreader (titles, and paragraphs when text is serif)
-# wash: none, cream, rose, sky or lilac (a sheet of colour over the whole site, see _data/washes.yml)
 # filter: none, overlay, soft or lighten (the whole site in one purple, like the colour filter in Cargo)
 # cv: side (it opens in the about column) or page (a page of its own)
 # switches: true shows the small grey switches at the bottom of every page, false takes them away
 tint: false
 grain: images
-gradient: true
+purple: obsidian
 cards: vertical
 text: sans
 serif: garamond
 switches: true
-wash: none
 filter: none
 cv: side

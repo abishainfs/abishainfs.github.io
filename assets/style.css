@@ -7,7 +7,7 @@
 @font-face{font-family:Newsreader;src:url(fonts/newsreader-extra-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0107,U+010C,U+010D,U+0112,U+0113,U+011E,U+011F,U+012A,U+012B,U+0130,U+0131,U+0141-0144,U+014C,U+014D,U+0152,U+0153,U+015E-0161,U+016A,U+016B,U+017D,U+017E,U+20AC,U+20B9}
 @font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
 @font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-wght-italic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212;font-style:italic}
-:root{--serif:Garamond,Georgia,serif;--sans:Inter,system-ui,sans-serif;--up:1.24;--bg:#fff;--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--link:#8a00eb;--gut:1.4rem}
+:root{--serif:Garamond,Georgia,serif;--sans:Inter,system-ui,sans-serif;--up:1.24;--bg:#fff;--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--purple:#8555f4;--link:var(--purple);--gut:1.4rem}
 *{box-sizing:border-box}
 html{font-size:clamp(14px,.52vw + 7.6px,19px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 .96rem/1.42 var(--sans)}
@@ -280,7 +280,7 @@ img.came{transition:opacity .5s ease}
 @media print{.grain-everywhere body::after,.peek{display:none}}
 /* Purple text is one gradient stretched across the window. site.js sets --gx, how far from the left each link sits. Switched in _data/look.yml. */
 @supports((-webkit-background-clip:text) or (background-clip:text)){
-.gradient-on :is(.bio a,nav a:not([aria-current]),.tabs a:not([aria-current]),.bar>a:not([aria-current]),.card h2,.index a,.words a,.project dl a,.piece header a,.framed figcaption a:not(.out),.connected a,.next a,.prose a,.lead a,.sheet a,.reading-list a,.beliefs a,.map li a,.threads button:not([aria-pressed=true]),.everything,.fieldnote a,.deeper a,.parts a){color:transparent;background:linear-gradient(100deg,var(--g1,#4b2bff),var(--g2,#8a00eb) 45%,var(--g3,#c0009a)) var(--gx,0) 0/100vw 100%;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
+.hue-shift :is(.bio a,.card h2,.index a,.words a,.framed figcaption a:not(.out),.next a,.prose a,.lead a,.reading-list a,.beliefs a,.map li a,.deeper a,.parts a){color:transparent;background:linear-gradient(100deg,var(--g1,#4b2bff),var(--g2,#8a00eb) 45%,var(--g3,#c0009a)) var(--gx,0) 0/100vw 100%;-webkit-background-clip:text;background-clip:text;text-decoration-color:var(--link)}
 }
 @media(forced-colors:active),print{.bio a,nav a,.tabs a,.bar>a,.card h2,.index a,.words a,.project dl a,.piece header a,.framed figcaption a:not(.out),.connected a,.next a,.prose a,.sheet a,.map li a,.threads button,.everything,.fieldnote a,.deeper a,.parts a{color:inherit!important;background:none!important}}
 
@@ -383,14 +383,14 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .deeper i{position:relative;width:1px;height:1.5rem;margin-bottom:.5rem;background:var(--link);transition:height .7s cubic-bezier(.16,1,.3,1),margin .7s cubic-bezier(.16,1,.3,1)}
 .deeper i::after{content:'';position:absolute;left:-2.5px;top:100%;border:3px solid transparent;border-top:8px solid var(--link);border-bottom:0}
 .deeper a:hover i,.deeper a:focus-visible i{height:2.6rem;margin-bottom:-.6rem}
-.is-deep{--ink:#ebe8e3;--quiet:#aca8a2;--line:#57565a;--link:#cbb2ff;--bg:#333336;--g1:#aebcff;--g2:#d0b3ff;--g3:#ffb0dc;background:#454549;color-scheme:dark}
+.is-deep{--ink:#ebe8e3;--quiet:#aca8a2;--line:#57565a;--link:var(--purple);--bg:#333336;--g1:#aebcff;--g2:#d0b3ff;--g3:#ffb0dc;background:#454549;color-scheme:dark}
 .is-deep body{background:linear-gradient(#454549,#353538 30%,#242426 68%,#151516);min-height:100vh}
 .is-deep .slides a{background:none!important}
 .is-deep .name a{color:#b9b5af}
 .is-deep .close{background:none}
 .is-deep .zoomed::backdrop{background:#1c1c1e}
 .is-deep .zoomed{color:#ebe8e3}
-.is-deep :is(.overlay,.framed,.fieldnote){--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--link:#8a00eb;--bg:#fff;--g1:#4b2bff;--g2:#8a00eb;--g3:#c0009a;color:var(--ink);color-scheme:light}
+.is-deep :is(.overlay,.framed,.fieldnote){--ink:#262626;--quiet:#6e6e6e;--line:#d4d4d4;--link:#8555f4;--bg:#fff;--g1:#4b2bff;--g2:#8a00eb;--g3:#c0009a;color:var(--ink);color-scheme:light}
 @media print{.is-deep,.is-deep body{--ink:#000;--quiet:#555;--line:#ccc;background:#fff}}
 .plumb{position:fixed;z-index:1;top:0;left:69.25vw;height:calc(2.5rem + (100vh - 6.5rem)*var(--down,0));width:1px;background:var(--link);opacity:.55;pointer-events:none;transform-origin:top;animation:drop 1.5s cubic-bezier(.3,1.35,.5,1) both}
 .plumb i{position:absolute;top:100%;left:-6px;width:13px}
@@ -605,15 +605,14 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .piece header p{margin-top:.85rem}
 .piece .body>.words{max-width:36rem}
 .piece .body{gap:3.6rem 3rem}
-/* A sheet of colour over the whole site. The colours are listed in _data/washes.yml. */
-.wash-cream{--wash:#fdf2da}.wash-rose{--wash:#fde8e3}.wash-sky{--wash:#e4f0fc}.wash-lilac{--wash:#eee7fd}
-html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;pointer-events:none;background:var(--wash);mix-blend-mode:multiply}
-.sets .washes{align-items:center;gap:.2rem}
-.washes span{margin-right:.45rem}
-.washes button{width:1.7rem;height:1.7rem;padding:0;display:grid;place-items:center}
-.washes button::before{content:'';width:.85rem;height:.85rem;border:1px solid #8f8b86;border-radius:50%;background:var(--c)}
-.washes button[aria-pressed=true]::before{box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--ink)}
-@media print{html:not(.wash-none) body::before{display:none}}
+/* The purples. Which one is used is in _data/look.yml, the list is in _data/purples.yml. The first is Obsidian's, a hair darker so that small text stays readable on white. */
+.hue-violet{--purple:#8a00eb}.hue-aubergine{--purple:#5a2a82}.hue-periwinkle{--purple:#5b5bd6}.hue-ink{--purple:#262626}
+.is-deep{--purple:#cbb2ff}.is-deep.hue-aubergine{--purple:#d9b8f0}.is-deep.hue-periwinkle{--purple:#b9bcff}.is-deep.hue-ink{--purple:#ebe8e3}
+.sets .dots{align-items:center;gap:.2rem}
+.dots span{margin-right:.45rem}
+.dots button{width:1.7rem;height:1.7rem;padding:0;display:grid;place-items:center}
+.dots button::before{content:'';width:.9rem;height:.9rem;border-radius:50%;background:var(--c)}
+.dots button[aria-pressed=true]::before{box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--ink)}
 
 /* Choosing what the list of all work shows */
 .sorts{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;padding:1.6rem 0 .4rem;font-size:.86rem}
@@ -795,3 +794,12 @@ html:not(.filter-none):not(.is-deep) .whole img{mix-blend-mode:multiply}
 html:not(.filter-none) .about{view-transition-name:none}
 @media print{html::before,html::after{display:none!important}}
 .words span[lang]{white-space:nowrap}
+/* Purple is for what opens a piece of work or writing: titles in the lists and links inside a text. Everything you steer with is ink. */
+:is(nav a,.tabs a,.bar>a,.close,.steps button,.threads button,.everything,.project dl a,.piece header a,.connected a,.fieldnote a,.sheet a,.tally button,.beside button,.under button){color:var(--ink)}
+:is(.project dl a,.piece header a,.connected a,.fieldnote a,.sheet a){text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.22em}
+.threads button[aria-pressed=true]{text-decoration:underline;text-underline-offset:.3em}
+.connected a{color:inherit}
+.beside .small{color:var(--quiet);font-weight:400;font-size:.72rem}
+.beside button{font-weight:400;font-size:.72rem;color:var(--quiet)}
+.beside{font-size:.8rem}.text-serif .beside .sheet{font-size:calc(.8rem*var(--up))}
+main .sheet{font-size:.86rem}.text-serif main .sheet{font-size:calc(.86rem*var(--up))}

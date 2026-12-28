@@ -1,7 +1,0 @@
-# The small colour dots at the bottom of the page. Each one lays a sheet of colour over the whole site, which some people find easier to read through.
-# The colours are repeated in assets/style.css as .wash-<name>.
-- {name: none, label: No tint, colour: '#ffffff'}
-- {name: cream, label: Cream tint, colour: '#fbeccb'}
-- {name: rose, label: Rose tint, colour: '#fbdcd6'}
-- {name: sky, label: Sky tint, colour: '#d8e9fa'}
-- {name: lilac, label: Lilac tint, colour: '#e6dcfb'}

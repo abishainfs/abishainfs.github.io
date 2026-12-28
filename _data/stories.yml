@@ -45,3 +45,15 @@ table:
   - Then the frame goes around them, cut at 45° in the corners. One side is in a darker wood.
   - The legs come up through the two slots.
   - And then it's a table.
+corner:
+  colour: '#8555f4'
+  ink: '#6b3fd4'
+  stops: 0 .19 .35 .51 .67 .83
+  alt: 'The corner of the Drift chair, where the armrest becomes the backrest, drawn line by line in purple: from above over a grid, from the front, from the side with the back cut through, at an angle, and in three sections. At the end all of them are together on one sheet.'
+  says:
+  - This is the same corner, the way we drew it for the workshop. Here you're looking at it from above.
+  - From the front, the capsule of the armrest is on the left, and the back goes up from it.
+  - From the side you can see how much the back leans.
+  - And this is all of it at once.
+  - The section keeps changing on its way up, so we cut it in three places.
+  - A big part of what I did here was drawing. I spent a lot of time and energy on formatting everything just the way it needed to be, and on printing it for the team.

@@ -1,4 +1,4 @@
-// The Drift drawing file, as line work that you can move around in (section kind "dwg"). The lines come out of his DWG with a script and are kept in assets/drift-dwg.json; the stops and their words are in _data/dwg.yml.
+// The Drift drawing file, as line work that you can move around in (section kind "dwg"). The lines come out of his DWG. They are only in assets/locked/drift-dwg.bin, encrypted, and open with the password at /drawing-file/; the stops and their words are in _data/dwg.yml.
 (() => {
   const still = matchMedia('(prefers-reduced-motion:reduce)'), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const inks = { line: '#ece0c8', hatch: '#4fcf9c', hidden: '#a99f8c', centre: '#767167', thin: '#8a8372', frame: '#d9b95c', dims: '#8fc4d6', floor: '#e0506e' }, order = ['centre', 'thin', 'hatch', 'hidden', 'floor', 'dims', 'frame', 'line'];
@@ -22,7 +22,7 @@
 
   async function open(fig) {
     const stage = fig.querySelector('.sheetview'), cv = stage.querySelector('canvas'), c = cv.getContext('2d'), stops = JSON.parse(fig.querySelector('script').textContent), at = fig.querySelector('.where'), says = fig.querySelector('.stop'), count = fig.querySelector('.n');
-    const data = await (await fetch(fig.dataset.src)).json(), layers = build(data), off = new Set(), box = data.box;
+    const data = await (await fetch(fig.dataset.lines)).json(), layers = build(data), off = new Set(), box = data.box;
     let W = 0, H = 0, D = 1, v = null, to = null, n = 0, due = 0, mouse = null, run = 0;
     const fit = ([a, b, c2, d], pad = .92) => ({ x: (a + c2) / 2, y: (b + d) / 2, s: Math.min(W / (c2 - a), H / (d - b)) * pad });
     const least = () => fit(box, .96).s, most = 9;

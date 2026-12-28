@@ -172,7 +172,8 @@
           const t = document.createElement('template'); t.innerHTML = head.pages[f.dataset.page];
           t.content.querySelectorAll('[data-href]').forEach(a => a.href = at[a.dataset.href]);
           t.content.querySelectorAll('[data-src]').forEach(i => { i.src = at[i.dataset.src]; i.removeAttribute('loading'); });
-          box.replaceChildren(t.content); galleries(box); papers(box);
+          t.content.querySelectorAll('[data-file]').forEach(x => x.dataset.lines = at[x.dataset.file]);
+          box.replaceChildren(t.content); galleries(box); papers(box); window.dwgs?.(box);
           try { sessionStorage.setItem('lock-' + name, word); } catch {}
           if (!quiet) { const first = box.querySelector('a.zoom'); first?.focus({ preventScroll: true }); }
         } catch (e) {

@@ -209,6 +209,40 @@
       }); };
     },
 
+    // The corner of the Drift chair, from his drawing sheet. Every view draws itself line by line, and at the end the whole sheet is there. The lines are in assets/corner.json: no dimensions and no real scale, on purpose.
+    corner(add, W, H, small, data, svg) {
+      const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.max(2, Math.min(3, devicePixelRatio || 1));
+      const cv = stage.querySelector('canvas') || stage.insertBefore(document.createElement('canvas'), svg), c = cv.getContext('2d');
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.setAttribute('aria-hidden', 'true');
+      cv.style.cssText = `position:absolute;pointer-events:none;left:${box.left - home.left}px;top:${box.top - home.top}px;width:${W}px;height:${H}px`;
+      const how = { grid: [.2, .8], line: [1, 1.7], thin: [.45, .9], hidden: [.6, .9], hatch: [.5, .9] };
+      const views = data.map(v => ({ box: v.box, lines: v.lines.map(([kind, ...l]) => { const at = [0]; for (let i = 2; i < l.length; i += 2) at.push(at.at(-1) + Math.hypot(l[i] - l[i - 2], l[i + 1] - l[i - 1])); return { kind, l, at, all: at.at(-1) }; }) }));
+      const fit = ([a, b, d, e], pad) => ({ x: (a + d) / 2, y: (b + e) / 2, s: Math.min(W / (d - a), H / (e - b)) * pad });
+      const whole = fit([Math.min(...views.map(v => v.box[0])), Math.min(...views.map(v => v.box[1])), Math.max(...views.map(v => v.box[2])), Math.max(...views.map(v => v.box[3]))], .97);
+      const stops = [0, .19, .35, .51, .67, .83], cams = [...views.map(v => { const g = fit(v.box, small ? .94 : .8); return { ...g, s: Math.min(g.s, whole.s * (small ? 4 : 2.6)) }; }), whole];
+      c.lineJoin = c.lineCap = 'round';
+      return p => {
+        let i = 0; while (i < stops.length - 1 && p >= stops[i + 1] - .035) i++;
+        const a = cams[Math.max(0, i - 1)], b = cams[i], t = i ? ease(p, stops[i] - .035, stops[i] + (i === 5 ? .09 : .045)) : 1, s = Math.exp(mix(Math.log(a.s), Math.log(b.s), t)), x = mix(a.x, b.x, t), y = mix(a.y, b.y, t);
+        const purple = getComputedStyle(svg).getPropertyValue('--purple').trim() || '#8555f4';
+        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.strokeStyle = purple;
+        views.forEach((v, k) => {
+          const g = clamp((p - stops[k] + (k ? 0 : .02)) / .135), n = v.lines.length, here = i === 5 ? (k === 4 ? 1 : t) : k === i ? 1 : k === i - 1 ? 1 - t : 0; if (g <= 0 || here <= 0) return;
+          v.lines.forEach((q, j) => {
+            const d = clamp((g - .72 * j / n) / .28) * q.all; if (d <= 0) return;
+            const [alpha, w] = how[q.kind]; c.globalAlpha = alpha * here; c.lineWidth = w; c.setLineDash(q.kind === 'hidden' ? [4, 4] : []); c.beginPath();
+            for (let m = 0; m < q.at.length; m++) {
+              let X = q.l[m * 2], Y = q.l[m * 2 + 1]; const past = q.at[m] > d;
+              if (past) { const u = (d - q.at[m - 1]) / (q.at[m] - q.at[m - 1] || 1); X = mix(q.l[m * 2 - 2], X, u); Y = mix(q.l[m * 2 - 1], Y, u); }
+              c[m ? 'lineTo' : 'moveTo'](W / 2 + (X - x) * s, H / 2 + (Y - y) * s); if (past) break;
+            }
+            c.stroke();
+          });
+        });
+        c.globalAlpha = 1;
+      };
+    },
+
     // One table top, photographed from above while it was being made. Every photo is lined up on the same boards, so the table stays still and everything around it changes.
     table(add, W, H, small, data) {
       const k = Math.min(W / 1200, H / 800), all = data.map(m => add('image', '', { href: m.src, width: 1200 * k, height: 800 * k, x: 0, y: (H - 800 * k) / 2 }));
@@ -220,6 +254,7 @@
   };
 
   const needs = {
+    corner: async () => (await fetch('/assets/corner.json?1')).json(),
     drift: async () => (await fetch('/assets/drift.json?6')).json(),
     table: () => Promise.all(Array.from({ length: 11 }, async (_, i) => { const m = new Image(); m.src = `/assets/frames/table/${String(i).padStart(2, '0')}.webp`; await m.decode(); return m; }))
   };

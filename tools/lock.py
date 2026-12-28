@@ -15,7 +15,7 @@ from cryptography.hazmat.primitives.hashes import SHA256
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 ROUNDS = 600_000
 REPO = Path(__file__).resolve().parent.parent
-TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".json": "application/json"}
 key = lambda pw, salt: PBKDF2HMAC(SHA256(), 32, salt, ROUNDS).derive(pw.strip().lower().encode())
 def unpack(raw, pw):
     data = AESGCM(key(pw, raw[:16])).decrypt(raw[16:28], raw[28:], None)
@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as t:
         f = t / "out" / kind / name / "index.html"
         if not f.exists(): continue
         s = f.read_text(); a = s.index('<div class="body'); a = s.index(">", a) + 1
-        b = min(x for x in (s.find('<p class="deeper"', a), s.find('<section class="connected"', a), s.find('<p class="next"', a)) if x > 0)
+        b = min(x for x in (s.find('<p class="deeper"', a), s.find('<section class="connected"', a), s.find('<p class="next"', a), s.find('</article>', a)) if x > 0)
         s = s[a:s.rindex("</div>", a, b)]
         s = re.sub(r'\s(srcset|sizes)="[^"]*"', "", s)
         own = {"/" + p.relative_to(src).as_posix() for p in src.rglob("*") if p.suffix.lower() in TYPES}
@@ -43,7 +43,7 @@ with tempfile.TemporaryDirectory() as t:
             if f'"{u}"' in s:
                 if u not in [x["path"] for x in files]:
                     d = (t / "site" / u[1:]).read_bytes(); files.append({"path": u, "type": TYPES[Path(u).suffix.lower()], "size": len(d)}); blob += d
-                s = s.replace(f'href="{u}"', f'data-href="{u}"').replace(f'src="{u}"', f'data-src="{u}"')
+                s = s.replace(f'data-lines="{u}"', f'data-file="{u}"').replace(f'href="{u}"', f'data-href="{u}"').replace(f'src="{u}"', f'data-src="{u}"')
         pages[kind] = s
 z = io.BytesIO()
 with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as q:

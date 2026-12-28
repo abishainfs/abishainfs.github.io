@@ -80,6 +80,8 @@ sections:
   caption: The fitting rig
 - kind: text
   text: 'We also made an adjustable rig, and got people in the studio to sit in it, so that we could test the seat height, the depth, the armrest and the curve of the back. The proportions of the chair come from this.'
+- kind: story
+  story: corner
 - kind: gallery
   images:
   - image: /images/drift-series/20-drawing-hands.jpg

@@ -1,0 +1,9 @@
+{%- comment %} The big Kochi drawing with the lights off. Words and places: _data/machine.yml. Behaviour: assets/machine.js. Without scripts it is simply the drawing. {% endcomment -%}
+{%- assign m = site.data.machine -%}
+<section class="machine" aria-label="Welcome to the Machine" data-idle="{{ m.idle | smartify | escape }}" data-end="{{ m.end | smartify | escape }}">
+<div class="floor"><img src="{{ m.image | relative_url }}" {% include srcset.html src=m.image %} alt="{{ include.s.alt | escape }}" loading="lazy">
+<svg viewBox="0 0 2000 1500" aria-hidden="true">{% for p in m.parts %}{% if p.hose %}<path pathLength="1" d="{{ p.hose }}"/>{% else %}<path d=""/>{% endif %}{% endfor %}</svg><i class="dark" aria-hidden="true"></i>
+{% for p in m.parts %}<button type="button" class="switch" data-look="{{ p.look | join: ' ' }}" aria-pressed="false" aria-label="Switch {{ p.letter }}, {{ p.name }}" style="left:{{ p.at[0] | divided_by: 20.0 }}%;top:{{ p.at[1] | divided_by: 15.0 }}%">{{ p.letter }}</button>{% endfor %}</div>
+<div class="says"><p aria-live="polite">{{ m.start | smartify }}</p><button type="button" class="lights" aria-pressed="false">lights on</button></div>
+<div class="slips">{% for p in m.parts %}<figure><a class="zoom" href="{{ p.image | relative_url }}" data-caption="{{ p.name | escape }}"><img src="{{ p.image | relative_url }}" {% include srcset.html src=p.image %} alt="{{ p.alt | escape }}" loading="lazy"></a><figcaption><b>{{ p.letter }}</b> {{ p.name }}<span>{{ p.text | smartify }}</span></figcaption></figure>{% endfor %}</div>
+</section>

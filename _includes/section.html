@@ -10,6 +10,10 @@
 <dl class="terms" lang="{{ s.lang }}">{% for w in s.words %}<div><dt>{{ w.word }}</dt><dd lang="en-GB"><i>{{ w.say }}</i> {{ w.means | smartify }}</dd></div>{% endfor %}</dl>
 {%- elsif s.kind == "live" -%}
 {% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption %}
+{%- elsif s.kind == "dwg" -%}
+{% include dwg.html s=s %}
+{%- elsif s.kind == "machine" -%}
+{% include machine.html s=s %}
 {%- elsif s.kind == "model" -%}
 {% include model.html s=s %}
 {%- elsif s.kind == "note" -%}

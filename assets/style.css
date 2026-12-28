@@ -794,12 +794,55 @@ html:not(.filter-none):not(.is-deep) .whole img{mix-blend-mode:multiply}
 html:not(.filter-none) .about{view-transition-name:none}
 @media print{html::before,html::after{display:none!important}}
 .words span[lang]{white-space:nowrap}
-/* Purple is for what opens a piece of work or writing: titles in the lists and links inside a text. Everything you steer with is ink. */
-:is(nav a,.tabs a,.bar>a,.close,.steps button,.threads button,.everything,.project dl a,.piece header a,.connected a,.fieldnote a,.sheet a,.tally button,.beside button,.under button){color:var(--ink)}
-:is(.project dl a,.piece header a,.connected a,.fieldnote a,.sheet a){text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.22em}
+/* Purple, about two thirds of what it once was: the title of a project, the menu, links and the small arrows. What only closes, switches or repeats is ink. */
+.project h1,.piece h1{color:var(--link)}
+:is(.bar>a,.close,.threads button,.everything,.sheet a,.tally button,.beside button,.dwgbar .layers button,.machine .lights){color:var(--ink)}
+.sheet a{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.22em}
 .threads button[aria-pressed=true]{text-decoration:underline;text-underline-offset:.3em}
-.connected a{color:inherit}
 .beside .small{color:var(--quiet);font-weight:400;font-size:.72rem}
 .beside button{font-weight:400;font-size:.72rem;color:var(--quiet)}
 .beside{font-size:.8rem}.text-serif .beside .sheet{font-size:calc(.8rem*var(--up))}
 main .sheet{font-size:.86rem}.text-serif main .sheet{font-size:calc(.86rem*var(--up))}
+
+/* His drawing file */
+.body>.dwg{grid-column:1/-1}
+.sheetview{position:relative;overflow:hidden;aspect-ratio:16/10;background:#3b3b3e}
+.sheetview img,.sheetview canvas{position:absolute;inset:0;width:100%;height:100%}
+.body .dwg .sheetview>img{object-fit:cover;max-height:none}
+.sheetview canvas{opacity:0;transition:opacity .5s;cursor:none;touch-action:pan-y}
+.dwg.on canvas{opacity:1}.sheetview canvas:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.where{position:absolute;left:.7rem;bottom:.5rem;color:#c9c5bc;font:400 .7rem/1 var(--sans);font-variant-numeric:tabular-nums;pointer-events:none}
+.dwgbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.3rem 1.2rem;align-items:baseline;margin-top:.6rem;font-size:.85rem}
+.dwgbar .stop{min-height:2.7em;max-width:30rem}
+.layers{display:flex;flex-wrap:wrap;gap:0 .1rem;align-items:baseline}
+.layers .quiet{margin:0 .2rem 0 .8rem}
+.layers button{border:0;background:none;font:inherit;padding:.4rem .45rem;margin:-.4rem 0;cursor:pointer}
+.layers button[aria-pressed=false]{color:var(--quiet);text-decoration:line-through}
+.dwg:fullscreen{display:flex;flex-direction:column;background:var(--bg);padding:0 1rem 1rem}.dwg:fullscreen .sheetview{flex:1;aspect-ratio:auto;margin:0 -1rem}
+.dwg.flat .dwgbar{display:none}
+@media(max-width:760px){.sheetview{aspect-ratio:4/5}.dwgbar{grid-template-columns:auto minmax(0,1fr)}.layers{grid-column:1/-1}.dwgbar .stop{min-height:4.1em}}
+@media print{.dwg canvas,.dwgbar{display:none}}
+
+/* Welcome to the Machine */
+.body>.machine{grid-column:1/-1}
+.floor{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e4e3e4}
+.body .machine .floor>img,.floor svg,.dark{position:absolute;inset:0;width:100%;height:100%;max-height:none}
+.dark{background:#131117;opacity:0;transition:opacity 1.1s;pointer-events:none;--x:12%;--y:30%;--r:160px;-webkit-mask:radial-gradient(circle at var(--x) var(--y),#0000 0,#0000 calc(var(--r)*.45),#0008 calc(var(--r)*.8),#000 calc(var(--r)*1.15));mask:radial-gradient(circle at var(--x) var(--y),#0000 0,#0000 calc(var(--r)*.45),#0008 calc(var(--r)*.8),#000 calc(var(--r)*1.15))}
+.machine.off .dark{opacity:.965}
+.floor path{fill:none;stroke:var(--purple);stroke-width:11;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0 2;opacity:0;transition:opacity .6s}
+.floor path.flows{opacity:.85;animation:flow 2.6s ease-in-out forwards}
+@keyframes flow{from{stroke-dasharray:0 2}to{stroke-dasharray:1 2}}
+.machine.off svg{z-index:1}.machine.off .floor svg{mix-blend-mode:normal}
+.switch{position:absolute;z-index:2;width:2.5rem;height:2.5rem;margin:-1.25rem 0 0 -1.25rem;padding:0;border:1.5px solid var(--purple);border-radius:50%;background:#fff;color:var(--purple);font:600 1.05rem/1 var(--serif);cursor:pointer;transition:background .3s,color .3s}
+.switch.done{background:var(--purple);color:#fff}.switch[aria-pressed=true]{box-shadow:0 0 0 5px color-mix(in srgb,var(--purple) 35%,transparent)}
+.machine:not(.runs) :is(.switch,.dark,.says){display:none}
+.machine>.says{display:flex;justify-content:space-between;gap:1.4rem;align-items:baseline;margin-top:.7rem;min-height:2.8em}
+.lights{flex:none;border:0;background:none;font:inherit;font-weight:600;padding:.4rem 0;cursor:pointer}
+.slips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4rem;margin-top:1rem;align-items:start}
+.machine.runs .slips figure{opacity:.18;transition:opacity .7s}.machine.runs .slips figure.seen{opacity:1}
+.machine.runs .slips figure:not(.now):has(a:focus-visible){opacity:1}
+.body .slips img{width:100%;height:11rem;max-height:none;object-fit:contain;object-position:left bottom}
+.slips figcaption b{color:var(--link)}.slips figcaption span{display:block;margin-top:.2rem;color:var(--ink)}
+@media(max-width:760px){.switch{width:2rem;height:2rem;margin:-1rem 0 0 -1rem;font-size:.9rem}.slips{grid-template-columns:1fr}.machine.runs .slips figure{display:none}.machine.runs .slips figure.now{display:block}.body .slips img{height:auto}.machine>.says{min-height:5.2em}}
+@media(prefers-reduced-motion:reduce){.floor path.flows{animation:none;stroke-dasharray:none}}
+@media print{.machine.off .dark,.switch,.machine>.says{display:none}.machine.runs .slips figure{opacity:1}}

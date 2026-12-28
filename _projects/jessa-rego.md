@@ -52,7 +52,7 @@ sections:
   - image: /images/jessa-rego/04-session.jpg
     caption: 'Adding one more'
     alt: 'Hands writing on a yellow note above a gridded sheet covered in coloured notes'
-- kind: wide
+- kind: full
   clean: true
   image: /images/jessa-rego/05-hartreis.jpg
   caption: 'What we proposed, on the ward and at home'

@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); window.clips?.(body); arrive(body);
+      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); window.dwgs?.(body); window.machines?.(body); window.clips?.(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -379,7 +379,7 @@
       i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
     });
   }
-  galleries(document); papers(document); orders(document); rooms(document); locks(document); window.stories?.(document); arrive(document);
+  galleries(document); papers(document); orders(document); rooms(document); locks(document); window.stories?.(document); window.dwgs?.(document); window.machines?.(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;

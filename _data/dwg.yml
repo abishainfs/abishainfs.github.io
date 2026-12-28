@@ -1,0 +1,10 @@
+# The stops in the Drift drawing file (assets/dwg.js), in order. "box" is left, bottom, right, top, in millimetres as in the DWG.
+drift:
+- {text: 'This is the whole file. Every yellow frame is a sheet, and a lot of them were printed for the team.', box: [1480, -15700, 38900, 7200]}
+- {text: 'The dining chair.', box: [23150, -700, 26450, 3300]}
+- {text: 'The front leg and the back leg.', box: [5400, 850, 6860, 2150]}
+- {text: 'The backrest and the armrest, over a grid.', box: [6850, 920, 8340, 2080]}
+- {text: 'And its corner, with a section at every point where the shape changes.', box: [6860, -1790, 7620, -1190]}
+- {text: 'The same backrest again, and the pieces it could be made from.', box: [30000, 1000, 38700, 2650]}
+- {text: 'The lounge.', box: [30600, -6550, 33350, -4500]}
+- {text: 'And the bar stool.', box: [13500, -12700, 18400, -9650]}

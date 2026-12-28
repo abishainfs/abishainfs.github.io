@@ -83,6 +83,8 @@ content:
                 - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
                 - { value: model, label: A 3D model to turn around }
+                - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
+                - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -179,6 +181,8 @@ content:
                 - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
                 - { value: model, label: A 3D model to turn around }
+                - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
+                - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -274,6 +278,8 @@ content:
                 - { value: video, label: Video }
                 - { value: clip, label: Short silent animation }
                 - { value: model, label: A 3D model to turn around }
+                - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
+                - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }

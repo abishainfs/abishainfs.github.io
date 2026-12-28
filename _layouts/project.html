@@ -8,9 +8,14 @@ layout: default
 <p>{{ page.subtitle | smartify }}</p>
 {%- if page.facts %}
 <dl>
-{%- for f in page.facts %}
-<div><dt>{{ f.label }}</dt><dd>{{ f.value | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
-{%- endfor %}
+{%- comment %} The people come first. {% endcomment %}
+{%- assign crew = "Team,With,Made with,Drawn with,Mentored with,Guide,Guides,Guided by,Curators" | split: "," %}
+{%- for f in page.facts %}{% if crew contains f.label %}
+<div><dt>{{ f.label }}</dt><dd>{% include who.html text=f.value %}</dd></div>
+{%- endif %}{% endfor %}
+{%- for f in page.facts %}{% unless crew contains f.label %}
+<div><dt>{{ f.label }}</dt><dd>{% include who.html text=f.value %}</dd></div>
+{%- endunless %}{% endfor %}
 </dl>
 {%- endif %}
 {%- if page.goal %}

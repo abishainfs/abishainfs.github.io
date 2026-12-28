@@ -15,6 +15,8 @@ facts:
   value: Wood
 - label: Made
   value: Frame prototype and 1:5 model
+- label: Drawn with
+  value: G Geetanjali Reddy, Hamsa Gajjala
 - label: Guides
   value: Kaulav Bhagat, Manasa Mahalaxmi
 - label: More
@@ -32,6 +34,30 @@ sections:
   clean: true
   caption: 'Starting with a tree'
   alt: Pencil sheet with a tree, its crown and trunk labelled, and a cut log showing bark, sapwood, heartwood and pith
+- kind: gallery
+  images:
+  - image: /images/kieru/20-full-size.jpg
+    clean: true
+    caption: 'The folding lounge chair, drawn at 1:1'
+    alt: 'Pencil drawing of a folding lounge chair with side view, half front view and half plan on top of each other'
+  - image: /images/kieru/24-notes.jpg
+    clean: true
+    caption: 'Measuring it, with Tejomay'
+    alt: 'Two notebook pages with the curved legs of the chair, measured and noted in black and green ink'
+  - image: /images/kieru/21-folding.jpg
+    clean: true
+    caption: 'Working out how it folds'
+    alt: 'Pencil sketch of the chair from the corner, with its back drawn in two positions'
+  - image: /images/kieru/22-exploded.jpg
+    clean: true
+    caption: 'Taken apart'
+    alt: 'Exploded pencil drawing of the chair'
+  - image: /images/kieru/23-bench.jpg
+    clean: true
+    caption: 'A traditional bench, drawn by Hamsa Gajjala'
+    alt: 'Pencil drawing of a carved wooden bench, with side view and half front view on top of each other'
+- kind: text
+  text: 'Before designing anything, we measured old pieces of furniture at Shanti Sadan and drew them by hand at 1:1. Mine was a folding lounge chair.'
 - kind: wide
   image: /images/kieru/03-leaning.jpg
   clean: true

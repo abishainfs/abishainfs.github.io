@@ -14,7 +14,7 @@ facts:
 - label: My part
   value: The circulation model, and turning what we learnt into diagrams
 - label: Their part
-  value: Garment design and prototyping
+  value: Garment design, sketches and prototyping
 - label: Guided by
   value: Dinesh Korjan and Adarsh
 sections:
@@ -80,7 +80,7 @@ sections:
     8. **Reconditioning.** Wash, repair or upcycle, and back to the inventory.
 - kind: text
   text: |-
-    But for clothes to be shared, they have to fit more than one body. The others in the team worked on this: ties, laces, elastic, buttons in more than one place.
+    But for clothes to be shared, they have to fit more than one body. The others in the team worked on this: ties, laces, elastic, buttons in more than one place. Kushani Mehta worked on these sketches.
 - kind: justified
   height: 15
   images:

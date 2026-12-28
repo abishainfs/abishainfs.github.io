@@ -1,0 +1,46 @@
+# Welcome to the Machine, on the Kochi page (section kind "machine", assets/machine.js). Five switches at the five letters of the drawing.
+# "at" is where the letter is, and "hose" is the line that the water takes, both on a drawing of 2000 by 1500. "look" is where the lamp goes. The words are his own, from the notes on the small drawings.
+image: /images/kochi-biennale/20-machine.jpg
+start: 'Lights out! Rationing of photons, as required, no more, no less. There are five switches.'
+idle: 'The SIR is watching. (Sensor of Imaging Rays, i.e. light.)'
+end: 'All five are done. May be true, but check!'
+parts:
+- letter: α
+  at: [688, 155]
+  look: [250, 480]
+  hose: 'M686 505C682 560 655 615 575 655M68 652C140 600 200 570 300 573S560 628 690 628'
+  name: The Nozzle Shall Decide
+  image: /images/kochi-biennale/08-nozzle.jpg
+  alt: Engineering drawing of a spout, scribbled over in blue hatching and pink marker
+  text: 'An actual inlet and outlet valve for material, ideas and workers.'
+- letter: β
+  at: [890, 157]
+  look: [230, 790]
+  hose: 'M893 535C880 590 800 625 690 628S430 573 300 573S140 600 68 652'
+  name: (An)notations
+  image: /images/kochi-biennale/21-annotations.jpg
+  alt: Two sections of a rubber seal, each with small figures standing on either side of it, with notes in green and blue
+  text: 'Sealing off, so that workers don''t need to see or interact with each other.'
+- letter: γ
+  at: [1092, 157]
+  look: [900, 900]
+  hose: 'M1098 578C1094 640 1060 688 975 697C880 700 770 712 758 768C760 815 850 800 895 762C920 735 905 705 880 690'
+  name: The Assembly (Pipe)Line
+  image: /images/kochi-biennale/22-assembly-line.jpg
+  alt: Section through a bent pipe with a pink conveyor and a small figure inside it, labelled the assembly line
+  text: 'The pipe of the showerhead, as the assembly line.'
+- letter: δ
+  at: [1293, 156]
+  look: [1300, 640]
+  name: Uncomfortables
+  image: /images/kochi-biennale/11-uncomfortables.jpg
+  alt: Marked-up drawing of a figure sitting on a machine, with a yellow note reading model
+  text: 'Folly handles. The thought of caring. May not be functional. (This one isn''t connected to anything.)'
+- letter: ε
+  at: [1493, 156]
+  look: [1300, 1010]
+  hose: 'M1505 648C1482 700 1500 752 1552 782C1598 815 1590 890 1540 928C1510 948 1480 952 1446 950L1345 950L1310 890'
+  name: Bill of Qualities
+  image: /images/kochi-biennale/09-bill-of-qualities.jpg
+  alt: A bill of materials table with one row rewritten by hand, pinned under orange and white notes
+  text: 'Empathy modulator, for humanising. Its value is infinite, the operator is unpaid, and it is unused.'

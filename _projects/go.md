@@ -10,6 +10,8 @@ selected: true
 facts:
 - label: Context
   value: CEPT University, Phygital Products, group project
+- label: Team
+  value: Archi Shah, Dev Prajapati, Abishai Choragudi
 - label: My role
   value: 'GO Mate, the physical device: form, modelling and visualisation; the Memoryscapes feature'
 - label: Methods

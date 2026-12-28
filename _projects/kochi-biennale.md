@@ -22,36 +22,37 @@ facts:
 sections:
 - kind: text
   text: If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go. [°](/almirah/#crystal-palace){:.knob}
-- kind: framed
-  image: /images/kochi-biennale/01-welcome-to-the-machine.jpg
-  alt: Shaded section drawing of a vast factory interior beneath a sloping roof
-  caption: Welcome to the Machine / Graphite, 2022
+- kind: machine
+  alt: Shaded section drawing of a vast factory interior beneath a sloping roof, with five nozzles in the roof, hoses, small figures and an underground tank
 - kind: text
   text: 'I''ve reimagined my own engineering drawings of a [showerhead](/work/design-for-excellence/) as parts of a factory, so the pipe is an assembly line and the body is an electroplating tank.'
-- kind: gallery
-  images:
-  - image: /images/kochi-biennale/08-nozzle.jpg
-    alt: Engineering drawing of a spout, scribbled over in blue hatching and pink marker
-    caption: The Nozzle Shall Decide
-  - image: /images/kochi-biennale/11-uncomfortables.jpg
-    alt: Marked-up drawing of a figure sitting on a machine, with a yellow note reading model
-    caption: Uncomfortables
-  - image: /images/kochi-biennale/10-exploded-men.jpg
-    alt: Exploded showerhead assembly drawing covered in red handwritten notes
-    caption: Exploded Men
-  - image: /images/kochi-biennale/09-bill-of-qualities.jpg
-    alt: A bill of materials table with one row rewritten by hand, pinned under orange and white notes
-    caption: Bill of Qualities
 - kind: framed
   image: /images/kochi-biennale/03-jhula.jpg
   alt: Drawing of a showerhead face crossed by jagged lines, with a small figure looking over a section below
   caption: Jhula / 2022
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/23-forge.jpg
+    alt: Sketch in black and orange pen of a forging hammer several storeys high, with sparks flying out from under it
+    caption: 'A forging hammer'
+  - image: /images/kochi-biennale/24-mould.jpg
+    alt: Sketch in black and orange pen of a furnace in flames between a robot arm and a person, with small figures hanging upside down above it
+    caption: 'Mould'
+  - image: /images/kochi-biennale/25-lake-of-fire.jpg
+    alt: Sketch in black and orange pen of a deep tank in the ground, with a crane above it and a small orange figure at its edge
+    caption: 'Lake of fire'
+- kind: text
+  text: 'It was also the time in which we were visiting a lot of factories, and my sketchbook started to fill up with them.'
 - kind: framed
   image: /images/kochi-biennale/04-notation.jpg
   alt: Drawing of a screw detail with small figures standing beneath it
   caption: Notation / 2022
 - kind: text
   text: Inside this ecosystem, machines boss humans around and punish them.
+- kind: full
+  image: /images/kochi-biennale/10-exploded-men.jpg
+  alt: Exploded showerhead assembly drawing covered in red handwritten notes, with small men between the parts
+  caption: 'Exploded Men, searching for the truth'
 - kind: gallery
   images:
   - image: /images/kochi-biennale/02-lights-out.jpg
@@ -85,6 +86,17 @@ sections:
   - image: /images/kochi-biennale/17-cyanotype.jpg
     caption: 'A cyanotype of a valve'
     alt: A cyanotype of a valve, pinned beneath a note about a bill of qualities
+- kind: gallery
+  images:
+  - image: /images/kochi-biennale/27-with-board.jpg
+    alt: Abishai and a teammate sitting on the floor under the finished board, smiling
+    caption: 'All of it up on the wall, December 2022'
+  - image: /images/kochi-biennale/26-putting-up.jpg
+    alt: A person pinning drawings to a half-empty hessian board in a white room
+    caption: 'Putting it up'
+  - image: /images/kochi-biennale/28-aspinwall.jpg
+    alt: Abishai standing in front of a wall that says In our veins flow ink and fire, in English and Malayalam
+    caption: 'At Aspinwall House'
 - kind: text
   text: 'The installation brought together the work of five of us. It shows the general public how designers think and make decisions about issues that affect them every day, and so builds an accountability between the two.'
 - kind: gallery

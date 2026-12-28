@@ -9,6 +9,8 @@ blurb: "An etching and some lithography from a summer school, and why it stayed 
 facts:
 - label: Context
   value: 'CEPT University, Summer School 2022, Drawing Workshop Regarding the Vernacular of Kashmir'
+- label: With
+  value: "Ryan Abreu, Walter D'Souza and Veer Munshi"
 - label: Medium
   value: 'Intaglio etching, stone lithography'
 sections:
@@ -20,7 +22,26 @@ sections:
   text: |-
     This was a summer school at CEPT on the vernacular architecture of Kashmir. We first spent time sketching the houses, to understand how they are put together, and then learned to etch them.
 
-    What I found quite different from drawing on paper is that you can't really go back. One error made early on amplifies into a blunder which can ruin the print, and you only find out at the very end!
+    What I found quite different from drawing on paper is that you can't really go back. One move made early on amplifies, and you only find out at the very end! Bob Ross calls these happy accidents, and one of them happened to me.
+- kind: gallery
+  images:
+  - image: /images/etching/30-roof.jpg
+    alt: 'Close view of the dark blue roof, where a lighter triangle of uneven tone cuts across it'
+    caption: 'The failed aquatint, on the roof'
+  - image: /images/etching/31-right.jpg
+    alt: 'Close view of the right edge of the print, where the tone behind the house changes in flat patches'
+    caption: 'And on the right side of the plate'
+  - image: /images/etching/32-water.jpg
+    alt: 'Close view of the water, with a robe and other small things floating in it'
+    caption: 'Things in the water'
+  - image: /images/etching/33-shikara.jpg
+    alt: 'Close view of a small covered boat on the water, with patterned cloth'
+    caption: 'A shikara'
+- kind: text
+  text: |-
+    Some of the aquatint didn't come out as planned, and you can see it on the roof and on the right side of the plate. I really loved this plate and wanted to keep working on it, so I stayed back for a few more weeks and put in more layers of aquatint. A lot of the richness and depth in the print comes from that, and I'm so grateful for it, because it was during this time that I learned so much.
+
+    You can also spot small Kashmiri motifs and objects in the water. I felt something very profound about this once I read the chapters on Kashmir in Ramachandra Guha's India After Gandhi. They gave me a different perspective on my own work.
 - kind: gallery
   images:
   - image: /images/etching/01-house.jpg
@@ -80,6 +101,11 @@ sections:
   image: /images/etching/23-window-black.jpg
   caption: 'Another window / Black ink'
   alt: 'Small etching in black ink of a latticed window and a wooden railing'
+- kind: text
+  text: |-
+    **Ryan, Walter and Veer Munshi**
+
+    Ryan and Walter have been big influences on me. I really enjoy working with Ryan especially, and he has taught me a lot just by being there in the workshop.
 - kind: text
   text: |-
     **Ever since**

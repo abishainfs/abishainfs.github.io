@@ -1,5 +1,5 @@
 # The people who made the biggest difference to him at Casegoods. Keep it to one line each, and keep it short: he asked for that.
-# No links to anyone's site. Don't add people or praise he hasn't given.
+# Names that are in _data/collaborators.yml become links. Don't add people or praise he hasn't given.
 title: Thank you
 people:
 - name: Raunaq Sandhu

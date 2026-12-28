@@ -36,6 +36,10 @@ sections:
     alt: The backrest seen from behind, where it meets the rear leg
 - kind: text
   text: 'This is the first dining chair that Casegoods designed, and I worked on it with Kenneth Rodrigues from concept to exhibition. We wanted it to have a form of its own, use responsibly sourced wood, and be suited to batch production.'
+- kind: full
+  image: /images/casegoods/12-with-prototype.jpg
+  caption: 'Looking along the backrest of a prototype'
+  alt: Abishai looking closely along the backrest of a chair prototype in the workshop, with a small white model on the table
 - kind: note
   title: The Capsule Story
   link: https://notes.abishai.in/the-capsule-story

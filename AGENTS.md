@@ -159,3 +159,5 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **Foundation Day lamp.** 2021 is his. The lamp of 2022 was made by his seniors, and in 2023 he and Ansh Ajmera mentored the juniors (the posters are from then).
 - `pace` in `_data/stories.yml` makes a scroll drawing shorter (.55 is about half the scrolling).
 - **Design for Excellence.** All fifteen sheets of the showerhead are in one gallery (the A4 ones in pairs), from `Showerhead v.24.11.1.pdf`. The notes on the lock drawing are his, from 2022.
+- **Drift drawing.** Everything stays loose capsules (back, then the four legs) until the frame and the seat come in; only then does it turn solid, once. He asked for this, so don't bring back a solid chair earlier. The front legs end inside the armrest.
+- **The photo of him looking along the backrest** (`images/casegoods/12-with-prototype.jpg`) stays on the Drift page and on Casegoods. He asked for it by name.

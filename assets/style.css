@@ -711,25 +711,54 @@ a.knob::after{width:.42rem!important;height:.42rem!important;margin:0!important;
 .tally{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin-top:2.4rem;color:var(--quiet);font-size:.85rem}
 .tally button{padding:0;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
 .tally button:hover{text-decoration:underline;text-underline-offset:.2em}
-.almirah{display:grid;grid-template-columns:repeat(3,1fr);margin:1rem 0 0;padding:0;list-style:none;border:1px solid #9a968f;box-shadow:0 0 0 .5rem var(--bg),0 0 0 calc(.5rem + 1px) #9a968f;margin-inline:.6rem}
-.almirah li{position:relative;min-height:13.5rem;border:solid #9a968f;border-width:0 1px 1px 0;margin:0 -1px -1px 0;perspective:1100px;scroll-margin-top:6rem}
-.thing{padding:1.2rem 1.25rem 1.3rem}
+.almirah{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:2.2rem 3.9rem;margin:2.2rem 0 0;padding:0 1.9rem;list-style:none}
+.almirah li{--a:#d9ccff;--b:#ffe3d3;--c:#fff8ec;scroll-margin-top:4rem}
+.almirah li:nth-child(5n+2){--a:#bfdcff;--b:#e9dcff;--c:#fbf7ff}
+.almirah li:nth-child(5n+3){--a:#ffc9c2;--b:#ffe9c9;--c:#fffaf0}
+.almirah li:nth-child(5n+4){--a:#c3e8d8;--b:#e4f0ff;--c:#f8fcff}
+.almirah li:nth-child(5n){--a:#f5c6ea;--b:#e2d8ff;--c:#fbf8ff}
+.almirah .way{position:relative;aspect-ratio:100/160;perspective:1300px}
+/* Light that falls out onto the floor */
+.almirah .way::before{content:'';position:absolute;inset:auto 4% -1.5rem;height:3rem;border-radius:50%;background:radial-gradient(closest-side,var(--a),transparent);opacity:.35;filter:blur(6px);transition:opacity 1.2s ease}
+.almirah .open .way::before{opacity:1}
+.almirah .inside{position:absolute;inset:0;background:radial-gradient(38% 23% at 50% 20%,#fff 0,#fff 30%,transparent 100%),linear-gradient(180deg,var(--a),var(--b) 42%,var(--c) 80%)}
+.almirah .inside .no{position:absolute;inset:14.5% 0 auto;color:#3a3150;font:400 2rem/1 Rasa,serif;text-align:center}
+.almirah .jamb,.almirah .leaf svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible;fill:none;stroke:#7d7689;stroke-width:.42}
+.almirah .jamb{pointer-events:none}
+.almirah .leaf{position:absolute;inset:0 auto 0 0;width:50%;overflow:hidden;transform-origin:0 50%;transition:transform 1.5s cubic-bezier(.22,.8,.24,1);pointer-events:none}
+.almirah .leaf.r{inset:0 0 0 auto;transform-origin:100% 50%}
+.almirah .leaf .wood{fill:color-mix(in srgb,var(--a) 13%,#fdfcfb)}
+.almirah .leaf .panel{stroke:#b9b3c2}
+.almirah .leaf .ring{fill:#fff;stroke:#6c6578}
+.almirah .open .leaf.l{transform:rotateY(-98deg)}.almirah .open .leaf.r{transform:rotateY(98deg)}
+.almirah .plate{position:absolute;left:50%;top:44%;width:2.3rem;height:2.3rem;translate:-50% -50%;display:grid;place-items:center;padding-top:.2rem;border:1px solid #8d8797;border-radius:50%;background:#fff;color:#4b4359;font:400 1.4rem/1 Rasa,serif;pointer-events:none;transition:opacity .3s,scale .3s}
+.almirah .open .plate{opacity:0;scale:.7}
+.almirah .push{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer}
+.almirah .stuck{min-height:3.2em;margin-top:.9rem;font-size:.82rem;line-height:1.45;color:var(--quiet);text-align:center;text-wrap:balance}
+.almirah .thing{position:absolute;inset:30% 10% 4%;color:#262626;text-align:center}
+.almirah .thing .quiet{color:#5f5a68}
 :is(.thing,.peekaboo) h2{font:400 1.45rem/1.15 var(--serif);text-wrap:balance}
 :is(.thing,.peekaboo) .quiet{margin-top:.25rem;font-size:.8rem}
 :is(.thing,.peekaboo) p:not(.quiet){margin-top:.75rem;font-size:.88rem;line-height:1.5;text-wrap:pretty}
 :is(.thing,.peekaboo) img{float:right;width:5.4rem;height:auto;margin:.2rem 0 .4rem .9rem}
-.thing::after{content:'';display:block;clear:both}
-.has-doors .thing{opacity:0;transition:opacity .5s ease .15s}
-.has-doors .open .thing{opacity:1}
-.door{--wood:color-mix(in srgb,var(--ink) 3.5%,var(--bg));position:absolute;inset:0;background:var(--wood);box-shadow:inset 0 0 0 .55rem var(--wood),inset 0 0 0 calc(.55rem + 1px) color-mix(in srgb,var(--ink) 16%,var(--bg));transform-origin:0 50%;transition:transform 1s cubic-bezier(.3,.9,.3,1),opacity .4s ease .55s}
-.open .door{transform:rotateY(-86deg);opacity:0;pointer-events:none}
-.door button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer}
-.door i{position:absolute;right:1.3rem;top:50%;width:.72rem;height:.72rem;margin-top:-.36rem;border:1px solid #6f6b65;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9d5cf)}
-.door p{position:absolute;left:1.5rem;right:3rem;bottom:1.35rem;font-size:.85rem;color:var(--quiet);pointer-events:none}
-.door p a{pointer-events:auto}
+.almirah .thing img{float:none;width:4.6rem;margin:.7rem auto 0}
+.has-doors .thing,.has-doors .no{opacity:0;transition:opacity .8s ease .45s}
+.has-doors .open :is(.thing,.no){opacity:1}
 .rest{margin-top:2.6rem;font-size:.88rem;color:var(--quiet)}
-@media(max-width:1100px){.almirah{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.almirah li{min-height:11.5rem}.thing{padding:1rem}:is(.thing) h2{font-size:1.2rem}.door p{left:1.2rem;right:1.2rem;bottom:1rem;font-size:.8rem}.door i{top:38%}.motto .quiet{display:block;margin:.4rem 0 0}}
-@media print{.door,.tally,.peekaboo,a[href*="/almirah/#"]::after{display:none}}
+/* On a phone the doors stand in a corridor, one after the other. */
+@media(max-width:760px){.almirah{grid:auto/auto-flow 74vw;gap:2.2rem;margin-inline:-1rem;padding:.5rem 13vw 1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.almirah li{scroll-snap-align:center}.motto .quiet{display:block;margin:.4rem 0 0}}
+@media print{.leaf,.plate,.tally,.peekaboo,a[href*="/almirah/#"]::after{display:none}}
 .hide{margin-top:1.6rem}
 .hide .knob{padding:.8rem}
+
+/* One purple over the whole site, like the colour filter in Cargo: first everything turns grey, then the purple is blended in. An enlarged picture stays in full colour. */
+html:not(.filter-none)::before,html:not(.filter-none)::after{content:'';position:fixed;z-index:80;inset:0;pointer-events:none}
+html:not(.filter-none)::before{background:#808080;mix-blend-mode:saturation}
+html:not(.filter-none)::after{z-index:81;background:#7268ee;mix-blend-mode:overlay}
+html.filter-soft::after{mix-blend-mode:soft-light}
+html.filter-lighten:not(.is-deep)::after{mix-blend-mode:lighten}
+html:not(.filter-none):not(.is-deep){--bg:#f3f3f3}
+html:not(.filter-none):not(.is-deep) .whole img{mix-blend-mode:multiply}
+html:not(.filter-none) .about{view-transition-name:none}
+@media print{html::before,html::after{display:none!important}}
+.words span[lang]{white-space:nowrap}

@@ -62,15 +62,18 @@
     tally.querySelector('span').textContent = n === doors.length ? 'That’s all of them!' : n ? `${n} of ${doors.length} found` : `None of the ${doors.length} found yet`;
     tally.querySelector('button').hidden = n === doors.length;
   }
-  function swing(d) { d.classList.add('open'); d.querySelector('.thing').inert = false; const b = d.querySelector('.door'); b.setAttribute('aria-hidden', 'true'); b.inert = true; }
+  function swing(d) { d.classList.add('open'); d.querySelector('.thing').inert = false; d.querySelector('.stuck').textContent = ''; d.querySelector('.push')?.remove(); }
   doors.forEach((d, i) => {
-    const b = document.createElement('div'); b.className = 'door';
-    b.innerHTML = '<button type="button"><i aria-hidden="true"></i></button><p hidden></p>';
-    const k = b.querySelector('button'), p = b.querySelector('p');
-    k.setAttribute('aria-label', `Door ${i + 1}, closed`);
-    p.innerHTML = `It’s stuck. Try <a href="${d.dataset.where}">${d.dataset.hint}</a>.`;
-    k.onclick = () => { p.hidden = false; k.setAttribute('aria-label', `Door ${i + 1}, stuck. Try ${d.dataset.hint}`); if (!still.matches) b.animate({ transform: ['none', 'rotateY(-5deg)', 'rotateY(0)', 'rotateY(-3deg)', 'none'] }, { duration: 420, easing: 'ease-out' }); };
-    d.append(b); d.querySelector('.thing').inert = true;
+    const way = d.querySelector('.way'), n = d.dataset.arch, no = d.querySelector('.no').textContent;
+    // Two leaves, each showing half of the same drawing
+    ['l', 'r'].forEach((side, x) => way.insertAdjacentHTML('beforeend', `<div class="leaf ${side}" aria-hidden="true"><svg viewBox="${x * 50} 0 50 160"><use class="wood" href="#arch${n}"/><use class="panel" href="#front${n}"/><path d="M50 4.5V160"/><circle class="ring" cx="${x ? 54.6 : 45.4}" cy="101.5" r="1.7"/></svg></div>`));
+    way.insertAdjacentHTML('beforeend', `<span class="plate" lang="gu" aria-hidden="true">${no}</span><button type="button" class="push" aria-label="Door ${i + 1}, closed"></button>`);
+    d.insertAdjacentHTML('beforeend', '<p class="stuck" aria-live="polite"></p>');
+    way.querySelector('.push').onclick = () => {
+      d.querySelector('.stuck').innerHTML = `It’s stuck. Try <a href="${d.dataset.where}">${d.dataset.hint}</a>.`;
+      if (!still.matches) way.querySelectorAll('.leaf').forEach((l, x) => { const s = x ? 1 : -1; l.animate({ transform: ['none', `rotateY(${s * 7}deg)`, 'none', `rotateY(${s * 4}deg)`, 'none'] }, { duration: 460, easing: 'ease-out' }); });
+    };
+    d.querySelector('.thing').inert = true;
   });
   shelf.classList.add('has-doors');
   const mine = doors.filter(d => got().includes(d.id));

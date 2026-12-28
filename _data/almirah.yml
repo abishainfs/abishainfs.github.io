@@ -21,6 +21,14 @@ things:
   hint: with the bridge, by the river
   link: https://artsandculture.google.com/asset/gandhi-ghat-habib-rahman/zQFjlOWVOxKGVQ
   link_name: a photograph
+- id: kolumba
+  name: Kolumba
+  by: Peter Zumthor, Cologne, 2007
+  text: The doors are so heavy that you have to really mean it when you open one. I opened the wrong one, into the cemetery, and the guard told me that was not cool. I also found my favourite chair there, and almost wanted to carry it with me.
+  where: /work/hunnarshala/
+  hint: on the word for a table that's hard to lift
+  link: https://www.kolumba.de/
+  link_name: the museum
 - id: nakashima
   name: George Nakashima
   by: Woodworker

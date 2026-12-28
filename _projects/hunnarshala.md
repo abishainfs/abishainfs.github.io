@@ -14,7 +14,7 @@ facts:
 - label: When
   value: October 2021
 - label: Made with
-  value: Harshavi Patel, Shiyani Mittal, other classmates from CEPT, and a karigar at Hunnarshala
+  value: Harshavi Patel, Shiyani Mittal, other classmates from CEPT, and Harilal D. Umraniya, a karigar at Hunnarshala
 - label: Height
   value: 280 mm, so you sit on the floor to use it
 sections:
@@ -22,7 +22,7 @@ sections:
   story: table
 - kind: text
   text: |-
-    This is a low table that a few of us made at Hunnarshala, in Bhuj, with one of the karigars there. It was a workshop, and the point of it was really to get us immersed in the process of making. We drew it, and then we sat on the floor and made it.
+    This is a low table that a few of us made at Hunnarshala, in Bhuj, with a karigar called Harilal D. Umraniya. It was a workshop, and the point of it was really to get us immersed in the process of making. We drew it, and then we sat on the floor and made it.
 - kind: text
   text: |-
     **Hunnarshala** started after the earthquake of 2001, when so much of Kutch had to be built again, and it has worked with the karigars of the region ever since. It also has a Karigarshala, where young people learn carpentry and masonry.
@@ -55,11 +55,20 @@ sections:
   text: |-
     **Speaking with karigars.** This is where we learnt how important it is to actually speak with them.
 
+    We made the table with Harilal D. Umraniya, or <span lang="gu">હરીલાલ ડી. ઉમરાણીયા</span>. I loved his demeanour, his attitude and his karigari, so I requested him to kindly sign my notebook.
+- kind: full
+  clean: true
+  image: /images/hunnarshala/39-harilal.jpg
+  caption: 'Harilal''s signature, right in the middle of the drawings'
+  alt: 'Notebook page with green and black drawings of the table and its sizes, signed in Gujarati by Harilal D. Umraniya'
+- kind: text
+  text: |-
     I had to learn Gujarati when I was in Gujarat, by the way, and I can speak it fairly decently! So here are a few words from the workshop.
 - kind: terms
   lang: gu
   words:
   - { word: કારીગર, say: karigar, means: 'a craftsperson' }
+  - { word: કારીગરી, say: karigari, means: 'craftsmanship' }
   - { word: હુન્નર, say: hunnar, means: 'skill' }
   - { word: શાળા, say: shala, means: 'a school (so hunnar + shala)' }
   - { word: લાકડું, say: lakdu, means: 'wood' }
@@ -142,11 +151,11 @@ sections:
     clean: true
 - kind: framed
   image: /images/hunnarshala/11-all-of-us.jpg
-  caption: 'All of us, with the table / Bhuj, 2021'
+  caption: 'All of us with Harilal, and the table / Bhuj, 2021'
   alt: Five students and a carpenter sitting around a low wooden table in an open workshop
 - kind: text
   text: |-
-    **Afterlife.** It's a heavy table, and we hadn't really considered that at all. But it's beautiful, and it goes so well with your life.
+    **Afterlife.** It's a [heavy](/almirah/#kolumba) table, and we hadn't really considered that at all. But it's beautiful, and it goes so well with your life.
 
     When I shared a room in Ahmedabad with Vishnu, a good friend of mine, it became a very important part of my life. We ate on it, and painted on it. I still have it!
 - kind: justified

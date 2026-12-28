@@ -317,6 +317,7 @@ content:
         options:
           values: [images, everywhere, 'off']
       - { name: gradient, label: Purple gradient on links, type: boolean }
+      - { name: filter, label: Purple filter over the whole site, type: select, options: { values: [none, overlay, soft, lighten] } }
       - { name: wash, label: Tint over the whole site, type: select, options: { values: [none, cream, rose, sky, lilac] } }
       - { name: cards, label: Front page cards, type: select, options: { values: [vertical, horizontal] } }
       - { name: text, label: Paragraphs in, type: select, options: { values: [sans, serif] } }

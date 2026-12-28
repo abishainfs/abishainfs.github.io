@@ -55,7 +55,7 @@ sections:
   text: Where the beds come from
 - kind: text
   text: |-
-    Every week, the people who make these mattresses come to Sint Gerardus. Product designers and orthopaedic professionals sit together with the physios, and work out what each young person needs. I don't know of anything else like it, and I really enjoyed watching them. They took casts, got the measuring tape out, and made notes on the foam and on the wheelchairs.
+    The mattresses are made by [Vigo](https://www.vigogroup.eu/), and every week they come to Sint Gerardus. Product designers and orthopaedic professionals sit together with the physios, and work out what each young person needs. I don't know of anything else like it, and I really enjoyed watching them. They took casts, got the measuring tape out, and made notes on the foam and on the wheelchairs.
 - kind: gallery
   images:
   - image: /images/deep-designing-for-one/03-fabrics.jpg
@@ -66,7 +66,7 @@ sections:
     alt: A hand on an open folder showing small drawings and football club badges
 - kind: text
   text: |-
-    As we understood it, a child gets a new mattress every two years, and the price is fixed, because it's reimbursed. So a change has to fit inside that price, or it won't happen. So we looked for something small.
+    A child gets a new mattress every two years. In between, the one they have needs to keep up, so we looked for something small.
 - kind: part
   text: What got in the way
 - kind: text
@@ -108,8 +108,8 @@ sections:
 - kind: full
   image: /images/deep-designing-for-one/09-layers.jpg
   clean: true
-  caption: 'The same thing, drawn again properly'
-  alt: 'Drawing of the layers one above the other: cushions, foam anchors, a fitted sheet with Velcro, any mattress and any bed'
+  caption: 'The same thing, drawn again. The Velcro only sits under the cushions, so it never touches the child'
+  alt: 'Drawing of a wooden care bed with the cushions floating above it. One is turned over to show two pill-shaped hollows. Red foam anchors sit on strips of Velcro on a fitted sheet'
 - kind: text
   text: |-
     The anchors don't have to move all that often. But they're the bulky part when you fold everything up, and you can't really wash the sheet with them on, so they peel off.
@@ -128,7 +128,7 @@ sections:
     - What it's like for a real person, in a real bed, for a whole night.
     - If the anchors hold when somebody pushes against them.
     - What to do about the straps. Some children need them, and we never got to that.
-    - If it's good for the skin and the hips. That's for the physios and the people who make the mattresses to say.
+    - If it's good for the skin and the hips. That's for the physios and Vigo to say.
 
     Until then it's only a model in foam.
 - kind: text

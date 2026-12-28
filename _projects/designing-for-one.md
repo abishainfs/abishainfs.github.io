@@ -5,7 +5,7 @@ year: 2026
 order: 2
 kinds: [care]
 selected: true
-cover: /images/designing-for-one/17-foam-top.jpg
+cover: /images/designing-for-one/21-cover.jpg
 cover_clean: true
 blurb: Some children sleep in a mattress shaped to their body, and it has to be remade as they grow. We looked for a way to let an ordinary bed adapt instead.
 facts:
@@ -21,10 +21,10 @@ facts:
   value: Prototype, not yet tested in use
 sections:
 - kind: full
-  image: /images/designing-for-one/17-foam-top.jpg
+  image: /images/designing-for-one/21-cover.jpg
   clean: true
-  caption: 'Our foam model, from above'
-  alt: 'White foam model of a mattress from above, with the outline of a body drawn in red and raised cushions along the legs and sides'
+  caption: 'One of the cushions, on its way down'
+  alt: 'Drawing of a wooden care bed on yellow paper. A body lies on it between blue cushions. One of the cushions is in the air, turned over, with two pill-shaped hollows in its underside and a red foam anchor below it'
 - kind: text
   text: |-
     Some children at Sint Gerardus sleep in a lying orthosis, a mattress made to the shape of their body. It holds them in a healthy position through the night. But when the child grows, the whole thing has to be made again.
@@ -52,11 +52,15 @@ sections:
   alt: 'Line drawing of a bed. A fitted sheet with strips of Velcro comes down over the mattress, red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. Then everything comes off again.'
 - kind: text
   text: |-
-    So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a hollow underneath that presses down over them.
+    So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a pill-shaped hollow underneath that presses down over them.
 
     When the child grows, you move them along. When the sheet needs a wash, it all peels off.
 - kind: gallery
   images:
+  - image: /images/designing-for-one/17-foam-top.jpg
+    clean: true
+    caption: 'Our foam model, from above'
+    alt: 'White foam model of a mattress from above, with the outline of a body drawn in red and raised cushions along the legs and sides'
   - image: /images/designing-for-one/06-cutting-foam.jpg
     caption: 'Cutting the foam'
     alt: Abishai cutting a block of white foam with a hand saw

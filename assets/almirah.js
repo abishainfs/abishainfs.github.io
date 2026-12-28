@@ -62,23 +62,17 @@
     tally.querySelector('span').textContent = n === doors.length ? 'That’s all of them!' : n ? `${n} of ${doors.length} found` : `None of the ${doors.length} found yet`;
     tally.querySelector('button').hidden = n === doors.length;
   }
-  // Every door turns on a pivot and stays inside its own frame. Once found, it can be closed and opened again.
-  function turn(d, on) {
-    d.classList.toggle('open', on); d.querySelector('.thing').inert = !on;
-    d.querySelector('.push').setAttribute('aria-label', `${on ? 'Close' : 'Open'} the door: ${d.querySelector('h2').textContent}`);
-  }
-  function swing(d) { d.classList.add('mine'); d.querySelector('.stuck').textContent = ''; turn(d, true); }
+  function swing(d) { d.classList.add('mine'); d.querySelector('.thing').inert = false; const b = d.querySelector('.door'); b.setAttribute('aria-hidden', 'true'); b.inert = true; }
   doors.forEach((d, i) => {
-    const way = d.querySelector('.way'), no = d.querySelector('.no').textContent;
-    way.insertAdjacentHTML('beforeend', `<div class="leaf" aria-hidden="true"><i></i><i></i><b></b><span class="plate" lang="gu">${no}</span></div><button type="button" class="push" aria-label="Door ${i + 1}, closed"></button>`);
-    d.insertAdjacentHTML('beforeend', '<p class="stuck" aria-live="polite"></p>');
-    way.querySelector('.push').onclick = () => {
-      if (d.classList.contains('mine')) return turn(d, !d.classList.contains('open'));
-      d.querySelector('.stuck').innerHTML = `It’s stuck. Try <a href="${d.dataset.where}">${d.dataset.hint}</a>.`;
-      const r = d.classList.contains('top') ? a => `rotateX(${-a}deg)` : d.classList.contains('right') ? a => `rotateY(${-a}deg)` : a => `rotateY(${a}deg)`;
-      if (!still.matches) way.querySelector('.leaf').animate({ transform: ['none', r(8), 'none', r(4), 'none'] }, { duration: 460, easing: 'ease-out' });
+    const b = document.createElement('div'); b.className = 'door';
+    b.innerHTML = '<button type="button"><i aria-hidden="true"></i></button><p aria-live="polite"></p>';
+    const k = b.querySelector('button');
+    k.setAttribute('aria-label', `Locker ${i + 1}, closed`);
+    k.onclick = () => {
+      b.querySelector('p').innerHTML = `It’s stuck. Try <a href="${d.dataset.where}">${d.dataset.hint}</a>.`;
+      if (!still.matches) b.animate({ transform: ['none', 'translateX(3px)', 'translateX(-2px)', 'none'] }, { duration: 260 });
     };
-    d.querySelector('.thing').inert = true;
+    d.append(b); d.querySelector('.thing').inert = true;
   });
   shelf.classList.add('has-doors');
   const mine = doors.filter(d => got().includes(d.id));

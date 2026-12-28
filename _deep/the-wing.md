@@ -2,7 +2,12 @@
 title: "The Wing, in Detail"
 subtitle: "The animal, the beach, how people sit, and how it would be made."
 cover: /images/deep-wing/02-joints.jpg
-parts: [The animal, The beach, The sitting, The shape, The making of it]
+parts:
+- 'The animal'
+- 'The beach'
+- 'The sitting'
+- 'The shape'
+- 'The making of it'
 sections:
 - kind: part
   text: The animal

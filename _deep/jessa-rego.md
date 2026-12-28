@@ -2,7 +2,12 @@
 title: The Quiet Weeks
 subtitle: "The maps, the questions we asked, what the team suggested, and how a paper tube became a baton."
 cover: /images/deep-jessa/01-does-this-match.jpg
-parts: [Finding the spot, One object to send home, From a tube to a baton, What they suggested, What next?]
+parts:
+- 'Finding the spot'
+- 'One object to send home'
+- 'From a tube to a baton'
+- 'What they suggested'
+- 'What next?'
 sections:
 - kind: part
   text: Finding the spot

@@ -33,6 +33,10 @@ content:
       - { name: cover, label: Cover image, type: image }
       - { name: cover_alt, label: Describe the cover for people who cannot see it (optional), type: string }
       - { name: blurb, label: Short text on the front page, type: text }
+      - { name: cover_clean, label: No grain on the cover, type: boolean }
+      - { name: cover_locked, label: 'Cover while locked (locked pages only)', type: image }
+      - { name: threads, label: Show on the threads page, type: boolean, default: true }
+      - { name: published, label: Published (off hides the page), type: boolean, default: true }
       - { name: goal, label: The goal (archive projects), type: text }
       - { name: made, label: What I did (archive projects), type: text }
       - name: facts
@@ -91,6 +95,8 @@ content:
               - { name: text, label: One line under the caption (cards only), type: string }
               - { name: id, label: Name to link to (cards only), type: string }
               - { name: clean, label: No grain, type: boolean }
+              - { name: page, label: Its own page (cards only), type: string }
+              - { name: link, label: 'The product, on the site of its maker (cards only)', type: string }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
           - { name: caption, label: Caption, type: string }
@@ -103,6 +109,7 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }
           - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
           - name: words
@@ -132,6 +139,8 @@ content:
       - { name: title, label: Title, type: string }
       - { name: subtitle, label: Subtitle, type: string }
       - { name: cover, label: Cover image (for sharing), type: image }
+      - { name: locked, label: 'Line above the password box (locked pages only)', type: text }
+      - { name: cover_locked, label: 'Cover while locked (locked pages only)', type: image }
       - { name: parts, label: Parts (listed at the top), type: string, list: true }
       - name: sections
         label: Page (drag to reorder)
@@ -182,6 +191,8 @@ content:
               - { name: text, label: One line under the caption (cards only), type: string }
               - { name: id, label: Name to link to (cards only), type: string }
               - { name: clean, label: No grain, type: boolean }
+              - { name: page, label: Its own page (cards only), type: string }
+              - { name: link, label: 'The product, on the site of its maker (cards only)', type: string }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
           - { name: caption, label: Caption, type: string }
@@ -194,6 +205,7 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }
           - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
           - name: words
@@ -220,6 +232,7 @@ content:
     path: _pieces
     fields:
       - { name: title, label: Title, type: string }
+      - { name: subtitle, label: Subtitle, type: string }
       - { name: product, label: Its page on casegoods.in, type: string }
       - { name: mine, label: My part in it (one line), type: string }
       - { name: published, label: Show this page, type: boolean, default: true }
@@ -258,6 +271,7 @@ content:
                 - { value: terms, label: A list of words in another language }
                 - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
+                - { value: clip, label: Short silent animation }
                 - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -272,8 +286,11 @@ content:
               - { name: text, label: One line under the caption (cards only), type: string }
               - { name: id, label: Name to link to (cards only), type: string }
               - { name: clean, label: No grain, type: boolean }
+              - { name: page, label: Its own page (cards only), type: string }
+              - { name: link, label: 'The product, on the site of its maker (cards only)', type: string }
               - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: image_2, label: Second image (pairs only), type: image }
+          - { name: clip, label: 'Animation file, without its ending (/assets/clips/...)', type: string }
           - { name: caption, label: Caption, type: string }
           - { name: alt, label: Describe the image for people who cannot see it, type: string }
           - { name: alt_2, label: Describe the second image, type: string }
@@ -284,6 +301,7 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }
           - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
           - name: words
@@ -419,3 +437,41 @@ content:
     type: file
     path: _includes/about.md
     format: raw
+  - name: people
+    label: Thank yous (Casegoods)
+    type: file
+    path: _data/people.yml
+    fields:
+      - { name: title, label: Title, type: string }
+      - name: people
+        label: People
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: line, label: One line, type: text }
+  - name: almirah
+    label: 'Almirah (then put a link to /almirah/#name on the page where you hide it)'
+    type: file
+    path: _data/almirah.yml
+    fields:
+      - { name: motto, label: Quote at the top, type: string }
+      - { name: motto_by, label: Who said it, type: string }
+      - name: things
+        label: Things
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {name}'
+        fields:
+          - { name: id, label: 'Short name for the link, no spaces (alamillo)', type: string }
+          - { name: name, label: Name, type: string }
+          - { name: by, label: 'Who, where, when', type: string }
+          - { name: text, label: Why you love it, type: text }
+          - { name: where, label: 'Page it is hidden on (/work/hunnarshala/)', type: string }
+          - { name: hint, label: Hint, type: string }
+          - { name: link, label: Link (optional), type: string }
+          - { name: link_name, label: Words for the link, type: string }
+          - { name: image, label: Picture (optional), type: image }
+          - { name: alt, label: Describe the picture, type: string }

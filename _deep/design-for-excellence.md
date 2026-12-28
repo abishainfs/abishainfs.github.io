@@ -2,7 +2,13 @@
 title: A Search for Excellence
 subtitle: "The questions, the numbers, the factory visits, and costing a cup of tea."
 cover: /images/showerhead/17-mould.jpg
-parts: [Three questions, How is it made?, How could it be made better?, Field trips, A cup of tea, What next?]
+parts:
+- 'Three questions'
+- 'How is it made?'
+- 'How could it be made better?'
+- 'Field trips'
+- 'A cup of tea'
+- 'What next?'
 sections:
 - kind: part
   text: Three questions

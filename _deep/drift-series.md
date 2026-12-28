@@ -2,7 +2,12 @@
 title: From Capsule to Drift
 subtitle: "The modelling, the clay, the three boards, and how it all comes together."
 cover: /images/deep-drift/05-three-boards.jpg
-parts: [The capsule, On the screen, Three boards, The corner, Sitting in it]
+parts:
+- 'The capsule'
+- 'On the screen'
+- 'Three boards'
+- 'The corner'
+- 'Sitting in it'
 sections:
 - kind: part
   text: The capsule

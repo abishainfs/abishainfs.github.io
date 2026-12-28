@@ -2,7 +2,12 @@
 title: Applying to Response_Able Futures
 subtitle: "The poster I made for my master's application."
 cover: /images/accessibility-of-joy/02-city.jpg
-parts: [The brief, The city, The way there, What we tell ourselves, What to do about it]
+parts:
+- 'The brief'
+- 'The city'
+- 'The way there'
+- 'What we tell ourselves'
+- 'What to do about it'
 # Change this to true to put the page behind its password (see AGENTS.md).
 password: false
 cover_locked: /images/locked/accessibility-of-joy.jpg

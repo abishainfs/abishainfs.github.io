@@ -697,6 +697,21 @@ html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;p
 .lean-pair p{margin-top:.6rem;color:var(--quiet);font-size:.82rem}
 .drawn figcaption{margin-top:1.1rem}
 @media(max-width:760px){.lean-pair{grid-template-columns:1fr}.lean-pair text{font-size:26px}}
+/* The four Drift chairs. The radio buttons turn all of them, without any script. */
+.family{margin:0;padding:0;border:0;min-width:0}
+.turn{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;margin-bottom:1.6rem;font-size:.9rem}
+.turn label{position:relative;padding:.35rem 0;cursor:pointer;color:var(--quiet)}
+.turn input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.turn input:checked+span{color:var(--ink);border-bottom:1px solid}
+.turn input:focus-visible+span{outline:2px solid currentColor;outline-offset:4px}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem 2rem}
+.four svg{display:block;width:100%;height:auto;fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.four .t{stroke-width:1.5;opacity:.45}
+.four p{margin-top:.8rem;color:var(--quiet);font-size:.82rem;text-align:center}
+.four g{opacity:0;transition:opacity .4s ease}
+.family:has([value=angle]:checked) .angle,.family:has([value=front]:checked) .front,.family:has([value=side]:checked) .side,.family:has([value=top]:checked) .top{opacity:1}
+@media(max-width:760px){.four{grid-template-columns:1fr 1fr}.four svg{stroke-width:4}}
+@media print{.turn{display:none}}
 /* The almirah: a small ring after a word means there is something in it. */
 a[href*="/almirah/#"]::after{content:'';display:inline-block;width:.36em;height:.36em;margin:0 .08em 0 .22em;border:1px solid var(--link);border-radius:50%;vertical-align:.55em}
 a[href*="/almirah/#"].found::after{background:var(--link)}

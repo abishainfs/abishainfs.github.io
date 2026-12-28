@@ -51,9 +51,9 @@ sections:
     caption: Truncated Pyramid Table
     text: 'Raunaq was the main designer, along with Sam and Kenneth. I helped with the modelling.'
   - id: post
-    image: /images/casegoods-drawn/41-post.jpg
-    clean: true
-    alt: Pencil drawing of a floor lamp, a small dome on a long thin post
+    page: /work/piece/post-lamp/
+    image: /images/casegoods-pieces/post-brass.jpg
+    alt: 'Several brass table lamps, each with a small dome on a thin post'
     caption: Post Lamp
     text: 'Raunaq was the main designer here too, and I was part of the team.'
   - id: front

@@ -43,6 +43,9 @@ sections:
     So the Drift chair started long ago as a project that Kenneth Rodrigues called the capsule chair…
 - kind: text
   text: 'We began by studying ash: its structural behaviour, grain, moisture content and how far it would bend. We wanted the backrest and armrest to read as a single, continuous form. For the exhibition it was cut and carved by hand from three strips, and after that we moved on to steam-bending it.'
+- kind: drawing
+  drawing: drift-family
+  caption: 'There are four of them now, all at the same scale'
 - kind: story
   story: drift
 - kind: gallery
@@ -81,12 +84,18 @@ sections:
   - image: /images/drift-series/21-joint-drawing.jpg
     caption: 'Ash on top of its own drawing'
     alt: Two pieces of ash laid over the drawing of the joint they form
+  - image: /images/drift-series/62-template.jpg
+    caption: 'A paper template, on ash'
+    alt: 'Two hands holding a white paper template of the arm and its corner over an ash board, next to a hammer'
   - image: /images/drift-series/22-dowel.jpg
     caption: 'A dowel in the backrest'
     alt: A dark dowel standing in a drilled hole in the backrest
   - image: /images/drift-series/23-straps.jpg
     caption: 'The bar stool, waiting for glue'
     alt: A bar stool frame held together with blue ratchet straps while the glue sets
+  - image: /images/drift-series/63-stool-up.jpg
+    caption: 'The bar stool, seen from below'
+    alt: 'A tall person in the workshop holding an unfinished bar stool upside down above his shoulder'
 - kind: gallery
   images:
   - image: /images/drift-series/24-shaping.jpg
@@ -118,9 +127,56 @@ sections:
     alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
   caption: India Design ID 2025
 - kind: text
-  text: 'Three variants came out of the project: dining, lounge and bar. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
+  text: 'The first three were the dining chair, the lounge and the bar stool. They were completed over three months, in time for the exhibition, where I also helped with printed collateral, scenography and setup.'
+- kind: wide
+  image: /images/drift-series/50-three-models.jpg
+  caption: 'Scale models, April 2026'
+  alt: 'Three small chairs in a row on grey paper: an orange one and a white one with arms, and a white one without'
+- kind: text
+  text: |-
+    And now there's one without arms too! We made small scale models of both first, and then built it full size in the workshop.
 - kind: gallery
   images:
+  - image: /images/drift-series/51-armless-model.jpg
+    caption: 'Without arms'
+    alt: 'Small white model of the chair without arms, on a wooden table'
+  - image: /images/drift-series/52-pair.jpg
+    caption: 'Both of them'
+    alt: 'Two small white chairs next to each other, one without arms and one with'
+  - image: /images/drift-series/53-pair-side.jpg
+    caption: 'Back to back'
+    alt: 'The two small white chairs from the side, with their backrests almost touching'
+- kind: gallery
+  images:
+  - image: /images/drift-series/57-model-making.jpg
+    caption: 'Putting a small one together'
+    alt: 'A person in a green shirt gluing a small white chair on a table covered in drawings'
+  - image: /images/drift-series/59-models-table.jpg
+    caption: 'A small one among the test pieces'
+    alt: 'A small white chair on a wooden table, with a blue one, foam blocks and a wooden corner piece around it'
+  - image: /images/drift-series/58-talking.jpg
+    caption: 'Small ones on the table, a big one behind'
+    alt: 'Two people talking over the small white chairs, with a full size chair between them'
+- kind: gallery
+  images:
+  - image: /images/drift-series/54-model-front.jpg
+    caption: 'The small one, up close'
+    alt: 'Black and white photo of a small chair with arms, seen from the front corner'
+  - image: /images/drift-series/55-model-back.jpg
+    caption: 'From the back'
+    alt: 'Black and white photo of the same small chair from behind'
+  - image: /images/drift-series/56-models-close.jpg
+    caption: 'Two of them'
+    alt: 'Black and white photo of a dark and a white small chair, close together'
+- kind: full
+  image: /images/drift-series/60-armless-build.jpg
+  caption: 'And then the real one, June 2026'
+  alt: 'A carpenter kneeling on the workshop floor, drilling into the seat of a chair without arms'
+- kind: gallery
+  images:
+  - image: /images/drift-series/61-ash.jpg
+    caption: 'The dining chair in ash, 2025'
+    alt: 'The Drift dining chair in pale ash from behind, with the arm sweeping up into the backrest, in front of a dark table'
   - image: /images/drift-series/40-dark.jpg
     caption: 'The dining chair in a darker wood, 2026'
     alt: The Drift dining chair in a dark reddish wood with a tan seat, on a grey stone floor

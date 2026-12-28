@@ -711,31 +711,40 @@ a.knob::after{width:.42rem!important;height:.42rem!important;margin:0!important;
 .tally{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin-top:2.4rem;color:var(--quiet);font-size:.85rem}
 .tally button{padding:0;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
 .tally button:hover{text-decoration:underline;text-underline-offset:.2em}
-.almirah{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:2.2rem 3.9rem;margin:2.2rem 0 0;padding:0 1.9rem;list-style:none}
+.almirah{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:2rem 2.2rem;margin:2.2rem 0 0;padding:0;list-style:none}
+.almirah .left{--x:56.5%}.almirah .right{--x:43.5%}.almirah .top{--y:25%}
 .almirah li{--a:#d9ccff;--b:#ffe3d3;--c:#fff8ec;scroll-margin-top:4rem}
 .almirah li:nth-child(5n+2){--a:#bfdcff;--b:#e9dcff;--c:#fbf7ff}
 .almirah li:nth-child(5n+3){--a:#ffc9c2;--b:#ffe9c9;--c:#fffaf0}
 .almirah li:nth-child(5n+4){--a:#c3e8d8;--b:#e4f0ff;--c:#f8fcff}
 .almirah li:nth-child(5n){--a:#f5c6ea;--b:#e2d8ff;--c:#fbf8ff}
-.almirah .way{position:relative;aspect-ratio:100/160;perspective:1300px}
+.almirah .way{position:relative;aspect-ratio:10/17;perspective:1300px}
 /* Light that falls out onto the floor */
 .almirah .way::before{content:'';position:absolute;inset:auto 4% -1.5rem;height:3rem;border-radius:50%;background:radial-gradient(closest-side,var(--a),transparent);opacity:.35;filter:blur(6px);transition:opacity 1.2s ease}
 .almirah .open .way::before{opacity:1}
-.almirah .inside{position:absolute;inset:0;background:radial-gradient(38% 23% at 50% 20%,#fff 0,#fff 30%,transparent 100%),linear-gradient(180deg,var(--a),var(--b) 42%,var(--c) 80%)}
-.almirah .inside .no{position:absolute;inset:14.5% 0 auto;color:#3a3150;font:400 2rem/1 Rasa,serif;text-align:center}
-.almirah .jamb,.almirah .leaf svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible;fill:none;stroke:#7d7689;stroke-width:.42}
-.almirah .jamb{pointer-events:none}
-.almirah .leaf{position:absolute;inset:0 auto 0 0;width:50%;overflow:hidden;transform-origin:0 50%;transition:transform 1.5s cubic-bezier(.22,.8,.24,1);pointer-events:none}
-.almirah .leaf.r{inset:0 0 0 auto;transform-origin:100% 50%}
-.almirah .leaf .wood{fill:color-mix(in srgb,var(--a) 13%,#fdfcfb)}
-.almirah .leaf .panel{stroke:#b9b3c2}
-.almirah .leaf .ring{fill:#fff;stroke:#6c6578}
-.almirah .open .leaf.l{transform:rotateY(-98deg)}.almirah .open .leaf.r{transform:rotateY(98deg)}
-.almirah .plate{position:absolute;left:50%;top:44%;width:2.3rem;height:2.3rem;translate:-50% -50%;display:grid;place-items:center;padding-top:.2rem;border:1px solid #8d8797;border-radius:50%;background:#fff;color:#4b4359;font:400 1.4rem/1 Rasa,serif;pointer-events:none;transition:opacity .3s,scale .3s}
-.almirah .open .plate{opacity:0;scale:.7}
-.almirah .push{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer}
+.almirah .inside{position:absolute;inset:0;border:1px solid #7d7689;background:radial-gradient(40% 21% at var(--x,50%) var(--y,19%),#fff 0,#fff 30%,transparent 100%),linear-gradient(180deg,var(--a),var(--b) 42%,var(--c) 80%)}
+.almirah .inside .no{position:absolute;inset:16% 0 auto;color:#3a3150;font:400 2rem/1 Rasa,serif;text-align:center}
+.almirah .leaf{position:absolute;inset:0;border:1px solid #7d7689;background:color-mix(in srgb,var(--a) 13%,#fdfcfb);transform-origin:12% 50%;transform:translateZ(0) rotateY(0);transition:transform 1.3s cubic-bezier(.3,.75,.25,1);pointer-events:none}
+.almirah .right .leaf{transform-origin:88% 50%}
+.almirah .top .leaf{transform-origin:50% 8%;transform:translateZ(0) rotateX(0)}
+.almirah .open .leaf{transform:translateZ(-3rem) rotateY(90deg)}
+.almirah .open.right .leaf{transform:translateZ(-3rem) rotateY(-90deg)}
+.almirah .open.top .leaf{transform:translateZ(-3rem) rotateX(-90deg)}
+.almirah .leaf i{position:absolute;inset:5% 9% 42%;border:1px solid #b9b3c2;outline:1px solid #cfcad6;outline-offset:-.55rem}
+.almirah .leaf i+i{inset:64% 9% 5%}
+.almirah .leaf b{position:absolute;right:4%;top:60%;width:.7rem;height:.7rem;border:1px solid #6c6578;border-radius:50%;background:#fff}
+.almirah .right .leaf b{right:auto;left:4%}
+.almirah .top .leaf b{right:calc(50% - .35rem);top:auto;bottom:1.4%}
+.almirah .plate{position:absolute;left:50%;top:31%;width:2.4rem;height:2.4rem;translate:-50% -50%;display:grid;place-items:center;padding-top:.2rem;border:1px solid #8d8797;border-radius:50%;background:#fff;color:#4b4359;font:400 1.4rem/1 Rasa,serif}
+.almirah .push{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;cursor:pointer}
+.almirah .open .push{right:auto;width:21%}
+.almirah .open.right .push{right:0;left:auto}
+.almirah .open.top .push{width:100%;height:17%}
 .almirah .stuck{min-height:3.2em;margin-top:.9rem;font-size:.82rem;line-height:1.45;color:var(--quiet);text-align:center;text-wrap:balance}
-.almirah .thing{position:absolute;inset:30% 10% 4%;color:#262626;text-align:center}
+.almirah .thing{position:absolute;inset:32% 8% 3% 21%;color:#262626;text-align:center}
+.almirah .right .thing{inset:32% 21% 3% 8%}
+.almirah .top .thing{inset:32% 11% 3%}
+.almirah .left .no{left:13%}.almirah .right .no{right:13%}.almirah .top .no{top:23%}
 .almirah .thing .quiet{color:#5f5a68}
 :is(.thing,.peekaboo) h2{font:400 1.45rem/1.15 var(--serif);text-wrap:balance}
 :is(.thing,.peekaboo) .quiet{margin-top:.25rem;font-size:.8rem}

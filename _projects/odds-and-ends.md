@@ -1,6 +1,7 @@
 ---
 title: 'Odds and Ends'
 subtitle: 'A few drawings'
+undated: true
 year: 2022
 order: 25
 kinds: [drawings]

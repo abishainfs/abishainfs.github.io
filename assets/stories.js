@@ -194,7 +194,9 @@
         cut.push(label);
         return { x, y, far, g, box, hole, flow, rings, was, edge, gate, name, cut, bore, n, from: n ? [x + s / 2, yy] : [x, m], end };
       });
-      return p => plates.forEach(q => {
+      // The real part, next to the side of the mould that bends.
+      const a = plates[0], room = H - (a.y + s) - (small ? 50 : 56), wide = Math.min(2 * s + gap, room / .428), real = [add('image', '', { href: '/images/showerhead/12-defects.jpg', x: a.x, y: a.y + s + (small ? 44 : 50), width: wide, height: wide * .428 }), add('text', 'hot-ink', { x: a.x, y: a.y + s + (small ? 36 : 40) }, 'the same edge, on the real part')], note = add('text', 'hot-ink', { x: a.x + s, y: a.y - 14, 'text-anchor': 'end' }, 'exaggerated');
+      return p => { const seen = ease(p, .33, .4) * (1 - ease(p, .68, .73)); real.forEach(e => show(e, seen)); show(note, ease(p, .33, .4)); plates.forEach(q => {
         const on = q.n ? ease(p, .48, .53) : 1, fill = q.n ? ease(p, .54, .7) : ease(p, .08, .3), bow = q.n ? 0 : ease(p, .32, .42);
         q.hole.setAttribute('d', q.box(bow)); q.edge.setAttribute('d', q.box(bow)); show(q.was, bow);
         q.flow.setAttribute('r', fill * q.far); show(q.flow, .3 * (fill > 0));
@@ -202,7 +204,7 @@
         const cut = ease(p, .74, .8); q.cut.forEach(e => show(e, cut));
         const b = ease(p, .82, q.n ? .94 : .86); q.bore.setAttribute('d', line([q.from, [mix(q.from[0], q.end[0], b), mix(q.from[1], q.end[1], b)]])); show(q.bore, b > 0 ? 1 : 0);
         q.edge.style.opacity = q.n ? mix(.35, 1, on) : 1;
-      });
+      }); };
     },
 
     // One table top, photographed from above while it was being made. Every photo is lined up on the same boards, so the table stays still and everything around it changes.

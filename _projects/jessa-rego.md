@@ -1,5 +1,5 @@
 ---
-title: Jessa / ReGo
+title: Passing the Baton
 subtitle: The quiet weeks after the hospital
 year: 2026
 order: 1
@@ -9,7 +9,7 @@ cover: /images/jessa-rego/01-baton.jpg
 blurb: 'A baton for heart patients, handed over as they leave the hospital, for the two to three weeks at home before rehab begins.'
 facts:
 - label: Partner
-  value: '[Jessa Hospital](https://www.jessazh.be), Hasselt, with ReGo'
+  value: 'ReGo, the heart rehabilitation centre at [Jessa Ziekenhuis](https://www.jessazh.be), Hasselt'
 - label: Context
   value: Caring Context, a 10-week service-learning module at [LUCA School of Arts](https://www.luca-arts.be/en/about-luca-school-arts)
 - label: Team
@@ -29,15 +29,29 @@ sections:
   images:
   - image: /images/jessa-rego/12-table.jpg
     caption: 'The patient''s journey, with photos and emoji cards for the parts that are hard to say'
-    alt: A table from above, covered with a printed patient journey, photographs of places, and emoji cards
+    alt: 'A table from above, covered with a printed patient journey, photographs of places, and emoji cards'
   - image: /images/jessa-rego/02-journey-map.jpg
-    alt: Hands pointing at a large printed journey map on a table
     caption: 'Going through it, step by step'
-  - image: /images/jessa-rego/04-session.jpg
-    alt: Hands writing on a yellow note above a gridded sheet covered in coloured notes
-    caption: 'A co-creation session with the ReGo team'
+    alt: 'Hands pointing at a large printed journey map on a table'
 - kind: text
-  text: 'We drew up the patient''s journey with the ReGo team, made things with them, and also talked to patients. People do leave with good information, but it''s too much to take in on that day, and once they''re at home nobody really has a way to keep them going.'
+  text: |-
+    We drew up the patient's journey and took it to the ReGo team, to ask them if it matched reality. We also talked to patients. People do leave with good information, but it's too much to take in on that day, and once they're at home nobody really has a way to keep them going.
+- kind: text
+  text: |-
+    Then we did a co-creation session with them, which we called the Jessa Design Lab. We only had about 45 minutes, so it was a sheet of paper, sticky notes, a few board game pieces and four questions. The last one was, if you could send 1 object home with the patient, what would it be?
+
+    They said a bicycle, a small robot that is gentle and motivating, and a mirror, to remind you to take good care of yourself first.
+- kind: gallery
+  images:
+  - image: /images/jessa-rego/18-design-lab.jpg
+    caption: 'The Jessa Design Lab, with the ReGo team'
+    alt: 'A hand writing on a green sticky note on a gridded sheet, under a yellow strip that says welcome to the Jessa Design Lab'
+  - image: /images/jessa-rego/19-answers.jpg
+    caption: 'Going over the answers'
+    alt: 'Hands pointing with a pen at blue, pink and yellow notes on a gridded sheet'
+  - image: /images/jessa-rego/04-session.jpg
+    caption: 'Adding one more'
+    alt: 'Hands writing on a yellow note above a gridded sheet covered in coloured notes'
 - kind: wide
   clean: true
   image: /images/jessa-rego/05-hartreis.jpg
@@ -80,11 +94,17 @@ sections:
     caption: 'With boxes for your name and the appointment'
     alt: The red baton held at an angle, with boxes marked on it for a name and an appointment date
 - kind: text
-  text: 'So far we have only tested it with the staff. The real test would be at discharge, with and without the baton, to see who goes on to start rehab.'
+  text: |-
+    We tried it out with the ReGo team and the physios on the ward, and they had suggestions for quite a few things. For example, we had written that patients should drink 1 to 2 litres of water, and they suggested leaving the amount to the care team, since for some patients that's too much.
 - kind: wide
   image: /images/jessa-rego/09-presenting.jpg
   caption: 'Katherine and I at the final presentation, in the hospital'
-  alt: Katherine and Abishai beside their poster, Abishai holding the resistance band
+  alt: 'Katherine gesturing at a tall red and white poster while Abishai shows the website on a phone, with a few batons on a chair in front'
+- kind: text
+  text: |-
+    **What next?**
+
+    So far we have only tested it with the staff. The real test would be at discharge, with and without the baton, to see who goes on to start rehab. The exercises on the band also have to be gone through once more with the physios, and the hospital needs a way to keep the website up to date by themselves.
 - kind: slot
   caption: 'Photo: every baton version in one row, same light, plain paper'
 - kind: slot

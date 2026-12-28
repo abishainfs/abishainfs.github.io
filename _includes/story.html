@@ -1,5 +1,5 @@
 {%- assign t = site.data.stories[include.name] -%}
-<div class="story" data-story="{{ include.name }}" data-stops="{{ t.stops }}" style="--hot:{{ t.colour }};--hot-ink:{{ t.ink }};--n:{{ t.says | size }}"><div class="stage">
+<div class="story" data-story="{{ include.name }}" data-stops="{{ t.stops }}" style="--hot:{{ t.colour }};--hot-ink:{{ t.ink }};--n:{% assign pace = t.pace | default: 1 %}{{ t.says | size | times: pace }}"><div class="stage">
 <svg role="img" aria-label="{{ t.alt | escape }}"></svg>
 <ol class="says">{% for l in t.says %}<li>{{ l | smartify }}{% if forloop.first %}<span class="hint">Keep scrolling, slowly.</span>{% endif %}</li>{% endfor %}</ol>
 </div></div>

@@ -326,6 +326,21 @@
     a.replaceWith(box); fit(); f.focus({ preventScroll: true });
   }
 
+  // The CV can open in the about column, so that the work stays where it is. On a phone it is always a page.
+  async function beside(a) {
+    const was = about.querySelector('.beside');
+    if (was) { was.remove(); a.removeAttribute('aria-expanded'); return; }
+    try {
+      const sheet = new DOMParser().parseFromString(await (await fetch(a.href)).text(), 'text/html').querySelector('.sheet');
+      if (!sheet || about.querySelector('.beside')) return;
+      const box = document.createElement('div'); box.className = 'beside';
+      box.innerHTML = `<p class="bar"><a href="${a.getAttribute('href')}">open as a page</a><button type="button">close</button></p>`;
+      box.querySelector('button').onclick = () => { box.remove(); a.removeAttribute('aria-expanded'); a.focus({ preventScroll: true }); };
+      box.append(sheet); about.append(box); a.setAttribute('aria-expanded', 'true');
+      box.scrollIntoView({ block: 'nearest' }); about.scrollTo({ top: box.offsetTop - 90, behavior: still.matches ? 'auto' : 'smooth' });
+    } catch { location.href = a.href; }
+  }
+
   document.addEventListener('click', async e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
     const zoom = e.target.closest('a.zoom'), link = e.target.closest('a[data-overlay],a[href^="/work/"]:not([data-plain])');
@@ -335,7 +350,9 @@
     const drawing = e.target.closest('.stage:not(.on)'), three = drawing ? drawing.parentNode.querySelector('.start') : e.target.closest('.start[data-start]'); // a 3D model: nothing of it loads before this
     if (three) { if (three.disabled) return; three.disabled = true; import(three.dataset.start).then(m => m.open(three.closest('.model'))).catch(() => { three.disabled = false; }); return; }
     if (e.target.closest('.about-toggle')) return focusAbout(!root.classList.contains('on-about'));
-    if (about.contains(e.target)) { if (overlay.open) focusAbout(true); return; }
+    const cv = e.target.closest('.about nav a[href$="/cv/"]');
+    if (cv && !narrow.matches && root.classList.contains('cv-side') && !document.querySelector('main .sheet')) { e.preventDefault(); if (overlay.open) focusAbout(true); return beside(cv); }
+    if (about.contains(e.target) && !link) { if (overlay.open) focusAbout(true); return; } // projects named in the about column open on top, like everywhere else
     focusAbout(false);
     if (zoom) {
       e.preventDefault();
@@ -345,7 +362,9 @@
       if (!overlay.open && document.querySelector('main .project')) return;
       e.preventDefault();
       if (!overlay.open) opener = link;
-      if (await show(link.href)) { steps++; history.pushState({ steps }, '', link.href); }
+      // "Next" takes the place of the project you were in, so that one step back closes it. A link inside a text can be stepped back from.
+      const on = overlay.open && steps && link.closest('.next');
+      if (await show(link.href)) { if (!on) steps++; history[on ? 'replaceState' : 'pushState']({ steps }, '', link.href); }
     } else if (overlay.open && e.target.closest('.overlay .close, .overlay .back')) {
       e.preventDefault(); leave();
     }
@@ -367,10 +386,14 @@
     if (root.classList.contains('on-about')) focusAbout(false);
     else if (overlay.open) leave();
   });
+  let ignore = false;
+  const bare = u => u.split('#')[0];
   addEventListener('popstate', async e => {
-    if (location.hash && !e.state) return;
-    if (zoomed.open) shrink();
+    if (ignore) { ignore = false; return; }
+    if (zoomed.open) { shrink(); ignore = true; history.forward(); return; } // back only closes the picture, and the project stays
     if (e.state && e.state.steps) { steps = e.state.steps; await show(location.href); }
+    else if (overlay.open && bare(location.href) === bare(homeUrl)) hide();
+    else if (location.hash) return;
     else if (location.href === homeUrl) hide();
     else location.reload();
   });
@@ -572,12 +595,12 @@ if (drawer) {
 {
   const bar = document.querySelector('.sorts'), list = document.querySelector('.index');
   if (bar && list) {
-    const rows = [...list.children], years = rows.map(r => +r.firstElementChild.textContent.trim().slice(-4)); // the list comes sorted, newest first
+    const loose = document.querySelector('.index.loose'), dated = [...list.children], rows = [...dated, ...(loose ? loose.children : [])], years = dated.map(r => +r.firstElementChild.textContent.trim().slice(-4)); // the list comes sorted, newest first
     const press = (set, on) => set.forEach(b => b.setAttribute('aria-pressed', b === on));
     const kinds = [...bar.querySelectorAll('[data-kind]')], orders = [...bar.querySelectorAll('[data-order]')];
-    const only = b => { press(kinds, b); rows.forEach(r => r.hidden = b.dataset.kind !== 'everything' && !r.dataset.kinds.split(' ').includes(b.dataset.kind)); };
+    const only = b => { press(kinds, b); rows.forEach(r => r.hidden = b.dataset.kind !== 'everything' && !r.dataset.kinds.split(' ').includes(b.dataset.kind)); if (loose) loose.hidden = loose.previousElementSibling.hidden = [...loose.children].every(r => r.hidden); };
     kinds.forEach(b => b.onclick = () => { only(b); history.replaceState(history.state, '', b.dataset.kind === 'everything' ? location.pathname : '#' + b.dataset.kind); });
-    orders.forEach(b => b.onclick = () => { press(orders, b); const old = b.dataset.order === 'old'; rows.map((r, i) => [r, i]).sort((a, c) => old ? years[a[1]] - years[c[1]] || a[1] - c[1] : a[1] - c[1]).forEach(([r]) => list.append(r)); });
+    orders.forEach(b => b.onclick = () => { press(orders, b); const old = b.dataset.order === 'old'; dated.map((r, i) => [r, i]).sort((a, c) => old ? years[a[1]] - years[c[1]] || a[1] - c[1] : a[1] - c[1]).forEach(([r]) => list.append(r)); });
     const first = kinds.find(b => '#' + b.dataset.kind === location.hash); if (first) only(first);
     bar.hidden = false;
     // The small picture under the about text is only fetched when a row is pointed at.

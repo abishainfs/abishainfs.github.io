@@ -7,6 +7,7 @@
 # serif: garamond or newsreader (titles, and paragraphs when text is serif)
 # wash: none, cream, rose, sky or lilac (a sheet of colour over the whole site, see _data/washes.yml)
 # filter: none, overlay, soft or lighten (the whole site in one purple, like the colour filter in Cargo)
+# cv: side (it opens in the about column) or page (a page of its own)
 # switches: true shows the small grey switches at the bottom of every page, false takes them away
 tint: false
 grain: images
@@ -17,3 +18,4 @@ serif: garamond
 switches: true
 wash: none
 filter: none
+cv: side

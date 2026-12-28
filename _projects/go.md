@@ -19,83 +19,110 @@ facts:
 sections:
 - kind: full
   image: /images/go/01-in-hand.jpg
-  alt: One hand holds a phone and the other a round, dark device with small orange lights
-  caption: Visualisation
+  caption: 'The app and GO Mate (a visualisation)'
+  alt: 'One hand holds a phone and the other a round, dark device with small orange lights'
 - kind: text
-  text: People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore.
+  text: |-
+    People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore. We designed it for Ahmedabad.
+- kind: clip
+  clip: /assets/clips/go-app
+  wide: true
+  ratio: 16/9
+  caption: 'The app, in scenes we animated for the exhibition'
+  alt: 'A silent film of the app: curated plans, making your own plan, an itinerary, what you see during a trip, memories, and friends'
 - kind: text
-  text: We asked 33 people how they find places. They told us there was no single place to look, that they trust a friend's suggestion over any media, and that they only go when it feels worth it.
+  text: |-
+    We surveyed 33 people, locals and newcomers. 13 of them had moved to Ahmedabad, mostly to study, and we asked how they find places to go. (They could pick more than one.)
+
+    | Where they look | of the 13 |
+    |---|---|
+    | Social media | 13 |
+    | Friends and family | 10 |
+    | Map apps | 10 |
+    | Event apps | 6 |
+    | Posters and hoardings | 6 |
+    | WhatsApp and other groups | 5 |
 - kind: gallery
   images:
-  - image: /images/go/slide-19.jpg
+  - image: /images/go/p-behaviour.jpg
     clean: true
-    caption: 'A map of what a newcomer does'
-    alt: Slide with a behavioural map of someone new to a city
-  - image: /images/go/slide-15.jpg
+    caption: 'What somebody new to a city is dealing with'
+    alt: 'A map of what a newcomer does and needs: making friends, new experiences, suggestions, free time, networking'
+  - image: /images/go/p-people.jpg
     clean: true
-    caption: 'What people told us'
-    alt: 'Slide listing survey findings: lack of a platform, trust is king, intrinsic motivation'
-  - image: /images/go/slide-25.jpg
+    caption: 'Two people we designed for (they are made up)'
+    alt: 'Two personas side by side: Shravan, a data scientist of 31, and Rahul, a biology student of 19, with their pain points and goals'
+  - image: /images/go/p-brainstorm.jpg
     clean: true
-    caption: 'Sorting ideas'
-    alt: Slide with columns of ideas, one group circled
-  - image: /images/go/slide-08.jpg
+    caption: 'Ideas, and what they have to do with each other'
+    alt: 'A brainstorming map with groups such as about the city, trip planning, gamified and post visit'
+  - image: /images/go/p-structure.jpg
     clean: true
-    caption: 'The problem'
-    alt: Slide with the problem statement about floating populations in a city
-  caption: From the jury presentation
+    caption: 'How the app is organised'
+    alt: 'A diagram of the screens of the app: home page, make, activity, lists and GO Mate'
+- kind: text
+  text: |-
+    So there was no single place to look. People also told us that they trust a friend's suggestion over any media, and that they only go when they feel it's worth it, whatever the discount.
+- kind: gallery
+  images:
+  - image: /images/go/p-plans.jpg
+    clean: true
+    caption: 'Plans that are ready to go, sorted by time, budget and interest'
+    alt: 'Five cards with plans such as a Sunday heritage morning and a pol mural trail, and a phone showing one of them'
+  - image: /images/go/p-craft.jpg
+    clean: true
+    caption: 'Or you make your own, by answering a few questions'
+    alt: 'Six screens that ask what you would like to do, when, with whom, how much you will spend and how you will travel, next to a finished plan'
+- kind: text
+  text: |-
+    I worked on GO Mate, the device. It connects to the app and guides you with light and touch, so that you can keep your phone in your pocket. The dots on top are a matrix of LEDs, which show you the way.
+- kind: full
+  image: /images/go/p-mate.jpg
+  clean: true
+  caption: 'GO Mate, opened'
+  alt: 'An orange round device in two halves, one with a dotted face of lights and one with a glowing ring'
 - kind: gallery
   images:
   - image: /images/go/03-sketches.jpg
     clean: true
     caption: 'Looking for the shape'
-    alt: Notebook page of red and black form sketches for a round device
+    alt: 'Notebook page of red and black form sketches for a round device'
   - image: /images/go/04-sketches.jpg
     clean: true
     caption: 'The lights, and how you hold it'
-    alt: Notebook page showing a dot pattern and the device held in a hand
+    alt: 'Notebook page showing a dot pattern and the device held in a hand'
+- kind: clip
+  clip: /assets/clips/go-mate
+  ratio: 606/1080
+  caption: 'On a desk, with its lights (a visualisation)'
+  alt: 'A round dark device on a desk, with coloured light glowing from its sides'
+- kind: full
+  image: /images/go/p-trip.jpg
+  clean: true
+  caption: 'During the trip, it plays you stories about where you are'
+  alt: 'The orange device held in a hand in an old street, next to a phone with a page about Dhobi ni Pol'
+- kind: full
+  image: /images/go/02-street.jpg
+  caption: 'In Ahmedabad (a visualisation)'
+  alt: 'The round device held up in front of a wide street in Ahmedabad'
 - kind: text
-  text: 'I worked on GO Mate, the device, which guides you with light and touch. I also developed Memoryscapes, a feature for going back to the sights and sounds of a trip.'
-- kind: gallery
+  text: |-
+    I also developed Memoryscapes, for going back to a trip through its sounds. GO Mate records what's around you, and the app then puts these pieces together into a soundscape that you can listen to again.
+- kind: full
+  image: /images/go/p-memories.jpg
+  clean: true
+  caption: 'Memoryscapes'
+  alt: 'The orange device glowing in many colours, next to two screens with memories to play back'
+- kind: cards
   images:
-  - image: /images/go/slide-43.jpg
-    caption: 'GO Mate, opened'
-    alt: Slide introducing GO Mate, a dark round device opened in two halves
-  - image: /images/go/02-street.jpg
-    alt: The round device held up in front of a wide street in Ahmedabad
-    caption: Visualisation
-  - image: /images/go/slide-49.jpg
+  - image: /images/go/poster-research.jpg
     clean: true
-    caption: 'The device and the app'
-    alt: Slide showing the device on a desk beside the app
-  - image: /images/go/slide-53.jpg
+    caption: 'The research poster / 2023'
+    alt: 'Tall poster about the research for GO, in cream and orange'
+  - image: /images/go/poster-product.jpg
     clean: true
-    caption: 'Screens from the app'
-    alt: Slide with many screens of the finished app
-- kind: gallery
-  images:
-  - image: /images/go/poster-product-1.jpg
-    caption: 'The product poster, 1 of 3'
-    alt: Part 1 of the product poster for GO, in cream and orange
-  - image: /images/go/poster-product-2.jpg
-    caption: 'The product poster, 2 of 3'
-    alt: Part 2 of the product poster for GO, in cream and orange
-  - image: /images/go/poster-product-3.jpg
-    caption: 'The product poster, 3 of 3'
-    alt: Part 3 of the product poster for GO, in cream and orange
-  - image: /images/go/poster-research-1.jpg
-    clean: true
-    caption: 'The research poster, 1 of 3'
-    alt: Part 1 of the research poster for GO
-  - image: /images/go/poster-research-2.jpg
-    clean: true
-    caption: 'The research poster, 2 of 3'
-    alt: Part 2 of the research poster for GO
-  - image: /images/go/poster-research-3.jpg
-    clean: true
-    caption: 'The research poster, 3 of 3'
-    alt: Part 3 of the research poster for GO
-  caption: The two exhibition posters
+    caption: 'The product poster / 2023'
+    alt: 'Tall poster about the app and GO Mate, in cream and orange'
 - kind: slot
   caption: 'Hand drawing: someone new in a city, holding GO Mate, over one afternoon'
 ---

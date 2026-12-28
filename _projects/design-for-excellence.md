@@ -25,6 +25,11 @@ sections:
   clean: true
   alt: Exploded drawing of the showerhead with a numbered parts list
   caption: 'Eight parts, or thirty-seven components if you count every screw and washer'
+- kind: text
+  text: |-
+    Before modelling it, sketching and measuring the part helped me understand its construction and notice details.
+
+    Each drawing also had to be purposeful: what am I trying to communicate, who is it meant for, and what can help them read it?
 - kind: gallery
   images:
   - image: /images/showerhead/03-measure.jpg
@@ -37,34 +42,31 @@ sections:
     caption: 'Drawing of the cover plate'
 - kind: text
   text: |-
-    Before modelling it, sketching and measuring the part helped me understand its construction and notice details.
-
-    Each drawing also had to be purposeful: what am I trying to communicate, who is it meant for, and what can help them read it?
-- kind: text
-  text: 'The face plate had small defects along its edge, so I simulated how the plastic fills the mould.'
+    The face plate had small defects along its edge, so I simulated how the plastic fills the mould.
 - kind: story
   story: mould
-- kind: gallery
+- kind: justified
+  height: 15
   images:
-  - image: /images/showerhead/12-defects.jpg
-    clean: true
-    alt: Two close photographs of flawed edges on a moulded showerhead plate
-    caption: Defects on the real part
   - image: /images/showerhead/10-side-gate.jpg
     clean: true
-    alt: Simulation of the plate filled from the side, with uneven colour near the edge
-    caption: Filled from the side
+    caption: 'The simulation, filled from the side'
+    alt: 'Simulation of the plate filled from the side, with uneven colour near the edge'
   - image: /images/showerhead/11-centre-gate.jpg
     clean: true
-    alt: Simulation of the plate filled from the centre, with more even colour
-    caption: Filled from the centre
-- kind: full
+    caption: 'And filled from the centre'
+    alt: 'Simulation of the plate filled from the centre, with more even colour'
+- kind: drawing
+  drawing: moulding-chart
+  caption: 'One of my five process charts, for injection moulding'
+- kind: text
+  text: |-
+    Engineering process charts are boring! They are hard to understand, both for the workers on the factory floor and the shareholders in the boardroom, so I redrew them as something you would want to read.
+- kind: framed
   image: /images/showerhead/13-secret-life.jpg
   clean: true
-  alt: Illustrated chart following a showerhead from raw material to packaging
-  caption: The secret life of a showerhead
-- kind: text
-  text: 'Engineering process charts are boring! They are hard to understand, both for the workers on the factory floor and the shareholders in the boardroom, so I redrew them as something you would want to read.'
+  caption: 'The Secret Life of a Showerhead / 2022'
+  alt: 'Illustrated chart following a showerhead from raw material to packaging'
 - kind: text
   text: 'As a studio we also visited factories, for injection moulding, press tools and machining, and I drew what they felt like. These drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).'
 - kind: gallery

@@ -8,6 +8,7 @@ parts:
 - 'Three boards'
 - 'The corner'
 - 'Sitting in it'
+- 'Small ones'
 sections:
 - kind: part
   text: The capsule
@@ -81,6 +82,10 @@ sections:
 
     (It's the same chair that Kennedy and Nixon sat in for their debate in 1960!)
 - kind: full
+  image: /images/deep-drift/20-debate.jpg
+  caption: 'Not a real photograph! I made it with Gemini: the 1960 debate, with the Drift chair in place of the Round Chair'
+  alt: 'An AI-made version of a black and white photograph of the Kennedy and Nixon television debate, in which the chairs have been replaced with the Drift chair'
+- kind: full
   image: /images/deep-drift/08-boards-clamped.jpg
   alt: Close view of the stacked boards of the backrest, with their end grain showing, clamped to a leg
   caption: The strips, before carving. This one is for the lounge
@@ -141,4 +146,18 @@ sections:
     After this first version we moved on to steam-bending it, where the wood takes the curve itself, instead of the curve being cut out of it.
 - kind: slot
   caption: 'Photos: steam-bending the back'
+- kind: part
+  text: Small ones
+- kind: full
+  image: /images/drift-series/56-models-close.jpg
+  caption: 'The one on the left is a version that never came to be'
+  alt: 'Black and white photo of a dark and a white small chair, close together, seen from behind'
+- kind: gallery
+  images:
+  - image: /images/deep-drift/21-orange-model.jpg
+    caption: 'The same version in orange, which was a bit of a digression'
+    alt: 'A small orange chair with arms, on grey paper'
+  - image: /images/drift-series/55-model-back.jpg
+    caption: 'From the back'
+    alt: 'Black and white photo of the same small chair from behind'
 ---

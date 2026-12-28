@@ -26,6 +26,7 @@ content:
       - { name: subtitle, label: Subtitle, type: string }
       - { name: year, label: Year (used for sorting), type: number }
       - { name: years, label: 'Year as shown, if it is a range (2025–2026)', type: string }
+      - { name: undated, label: 'Undated (at the bottom of all work, without a year)', type: boolean, default: false }
       - { name: in_progress, label: In progress (listed but not open yet), type: boolean, default: false }
       - { name: selected, label: Show in selected work, type: boolean, default: false }
       - { name: locked, label: 'Line above the password box (locked pages only)', type: text }
@@ -338,6 +339,7 @@ content:
           values: [images, everywhere, 'off']
       - { name: gradient, label: Purple gradient on links, type: boolean }
       - { name: filter, label: Purple filter over the whole site, type: select, options: { values: [none, overlay, soft, lighten] } }
+      - { name: cv, label: Where the CV opens (on the side or its own page), type: select, options: { values: [side, page] } }
       - { name: wash, label: Tint over the whole site, type: select, options: { values: [none, cream, rose, sky, lilac] } }
       - { name: cards, label: Front page cards, type: select, options: { values: [vertical, horizontal] } }
       - { name: text, label: Paragraphs in, type: select, options: { values: [sans, serif] } }
@@ -422,6 +424,7 @@ content:
       - { name: year, label: Year, type: number }
       - { name: note, label: Note, type: string }
       - { name: link, label: Link, type: string }
+      - { name: about, label: 'Short description, shown under the cover', type: text }
       - { name: cover, label: Cover, type: image }
   - name: contact
     label: Contact list

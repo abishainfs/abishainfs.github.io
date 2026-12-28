@@ -24,15 +24,15 @@ sections:
   images:
   - image: /images/drift-series/02-dining.jpg
     alt: The Drift dining chair in pale ash, on a pink plinth
-    caption: Dining
+    caption: 'Dining. Photo: Kenneth Rodrigues, for Casegoods'
   - image: /images/drift-series/03-lounge.jpg
     alt: The Drift lounge chair, lower and wider, with a green leather seat pad
-    caption: Lounge
+    caption: 'Lounge. Photo: Kenneth Rodrigues, for Casegoods'
   - image: /images/drift-series/04-arm.jpg
-    caption: 'The arm'
+    caption: 'The arm. Photo: Kenneth Rodrigues, for Casegoods'
     alt: The arm and backrest seen from the front corner
   - image: /images/drift-series/05-back.jpg
-    caption: 'Where the back meets the leg'
+    caption: 'Where the back meets the leg. Photo: Kenneth Rodrigues, for Casegoods'
     alt: The backrest seen from behind, where it meets the rear leg
 - kind: text
   text: 'This is the first dining chair that Casegoods designed, and I worked on it with Kenneth Rodrigues from concept to exhibition. We wanted it to have a form of its own, use responsibly sourced wood, and be suited to batch production.'
@@ -120,18 +120,14 @@ sections:
 - kind: gallery
   images:
   - image: /images/drift-series/08-with-chair.jpg
-    caption: 'India Design ID 2025'
+    caption: 'India Design ID 2025. Photo: Kenneth Rodrigues'
     alt: Abishai kneeling beside the finished Drift chair
   - image: /images/drift-series/06-stand.jpg
-    caption: 'The Casegoods stand, India Design ID 2025'
+    caption: 'The Casegoods stand, India Design ID 2025. Image courtesy Casegoods'
     alt: The Casegoods stand at the exhibition, with chairs, lights and shelves on low pink plinths
   caption: India Design ID 2025
 - kind: text
   text: 'The first three were the dining chair, the lounge and the bar stool, and we finished them over three months, in time for the exhibition. I also helped with the printed material, the scenography and the setup there.'
-- kind: wide
-  image: /images/drift-series/50-three-models.jpg
-  caption: 'Scale models, April 2026'
-  alt: 'Three small chairs in a row on grey paper: an orange one and a white one with arms, and a white one without'
 - kind: text
   text: 'Now there''s one without arms too, so I call them the well-rested one and the restless one. We made small scale models of both first, and then built it full size in the workshop.'
 - kind: gallery
@@ -156,32 +152,21 @@ sections:
   - image: /images/drift-series/58-talking.jpg
     caption: 'Small ones on the table, a big one behind'
     alt: 'Two people talking over the small white chairs, with a full size chair between them'
-- kind: gallery
-  images:
-  - image: /images/drift-series/54-model-front.jpg
-    caption: 'The small one, up close'
-    alt: 'Black and white photo of a small chair with arms, seen from the front corner'
-  - image: /images/drift-series/55-model-back.jpg
-    caption: 'From the back'
-    alt: 'Black and white photo of the same small chair from behind'
-  - image: /images/drift-series/56-models-close.jpg
-    caption: 'Two of them'
-    alt: 'Black and white photo of a dark and a white small chair, close together'
+- kind: text
+  text: |-
+    Bhuraramji took over the prototyping towards the end of my time at Casegoods, and he did a lovely job with it.
 - kind: full
   image: /images/drift-series/60-armless-build.jpg
-  caption: 'Building it full size, June 2026'
+  caption: 'Bhuraramji building it full size, June 2026'
   alt: 'A carpenter kneeling on the workshop floor, drilling into the seat of a chair without arms'
 - kind: gallery
   images:
-  - image: /images/drift-series/61-ash.jpg
-    caption: 'The dining chair in ash, 2025'
-    alt: 'The Drift dining chair in pale ash from behind, with the arm sweeping up into the backrest, in front of a dark table'
   - image: /images/drift-series/40-dark.jpg
-    caption: 'The dining chair in a darker wood, 2026'
-    alt: The Drift dining chair in a dark reddish wood with a tan seat, on a grey stone floor
+    caption: 'The dining chair in teak, 2026. Image courtesy Casegoods'
+    alt: The Drift dining chair in teak, with a tan seat, on a grey stone floor
   - image: /images/drift-series/41-dark-arm.jpg
-    caption: 'Its arm and back'
-    alt: Close view of the arm meeting the backrest and the rear leg, in dark reddish wood
+    caption: 'Its arm and back. Image courtesy Casegoods'
+    alt: Close view of the arm meeting the backrest and the rear leg, in teak
 - kind: slot
   caption: 'Hand drawing: a body in the fitting rig, with the measurements that mattered'
 ---

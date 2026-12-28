@@ -13,10 +13,19 @@ title: all work
 {%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
 {%- for y in years %}
 {%- assign list = y.items | sort: "order" %}
-{%- for p in list %}
+{%- for p in list %}{% if p.undated %}{% continue %}{% endif %}
 {%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
 {%- assign mini = face | replace_first: "/images/", "/tiny/" | append: ".webp" %}{% unless site.data.sizes[mini] %}{% assign mini = face | replace_first: "/images/", "/small/" | append: ".webp" %}{% endunless %}{% unless site.data.sizes[mini] %}{% assign mini = face %}{% endunless %}
 <li data-kinds="{{ p.kinds | join: ' ' }}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
+{%- endfor %}
+</ul>
+<h2 class="undated">undated</h2>
+<ul class="index loose">
+{%- assign list = site.projects | where: "undated", true | sort: "order" %}
+{%- for p in list %}
+{%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
+{%- assign mini = face | replace_first: "/images/", "/tiny/" | append: ".webp" %}{% unless site.data.sizes[mini] %}{% assign mini = face | replace_first: "/images/", "/small/" | append: ".webp" %}{% endunless %}{% unless site.data.sizes[mini] %}{% assign mini = face %}{% endunless %}
+<li data-kinds="{{ p.kinds | join: ' ' }}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet"></span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
 </ul>

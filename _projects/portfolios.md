@@ -1,6 +1,7 @@
 ---
 title: "Previous Portfolios"
 subtitle: "2020 to 2026"
+undated: true
 year: 2026
 years: 2020–2026
 order: 24

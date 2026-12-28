@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }} gradient-{% if site.data.look.gradient %}on{% else %}off{% endif %} cards-{{ site.data.look.cards }} text-{{ site.data.look.text }} face-{{ site.data.look.serif }} wash-{{ site.data.look.wash | default: "none" }} filter-{{ site.data.look.filter | default: "none" }}{% if site.data.look.tint %} tint{% endif %}{% if page.collection == "deep" %} is-deep{% endif %}">
+<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }} gradient-{% if site.data.look.gradient %}on{% else %}off{% endif %} cards-{{ site.data.look.cards }} text-{{ site.data.look.text }} face-{{ site.data.look.serif }} wash-{{ site.data.look.wash | default: "none" }} filter-{{ site.data.look.filter | default: "none" }} cv-{{ site.data.look.cv | default: "side" }}{% if site.data.look.tint %} tint{% endif %}{% if page.collection == "deep" %} is-deep{% endif %}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -54,6 +54,7 @@
 <summary>display</summary>
 <div class="sets">
 {%- if page.url == "/" %}<div role="group" aria-label="Cards"><span>cards</span><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
+<div role="group" aria-label="Where the CV opens"><span>CV</span><button type="button" data-set="cv-side">on the side</button><button type="button" data-set="cv-page">its own page</button></div>
 <div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button><a href="{{ '/almirah/' | relative_url }}#rotis">rotis?</a></div>
 <div role="group" aria-label="Grain on pictures"><span>grain</span><button type="button" data-set="grain-images">on</button><button type="button" data-set="grain-off">off</button></div>
 <div role="group" aria-label="Gradient in links"><span>gradient</span><button type="button" data-set="gradient-on">on</button><button type="button" data-set="gradient-off">off</button></div>

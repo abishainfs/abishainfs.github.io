@@ -26,11 +26,12 @@ drift:
 mould:
   colour: '#f04a00'
   ink: '#bd3a00'
-  stops: 0 .32 .48 .73
+  stops: 0 .32 .5 .73
+  pace: .55
   alt: 'Two outlines of the same face plate. The first fills with plastic from its left side and its walls bow outwards. The second fills evenly from the centre. Underneath, the two moulds are cut open, and the second one needs a hole through the whole upper half.'
   says:
   - The face plate is moulded in plastic, and somebody has to decide where the plastic goes in. I first simulated it from the side.
-  - The wall warped, and this matched the defects on the real part. (I've exaggerated it here, so that you can see it.)
+  - The wall warped, and this matched the defects on the real part. (The bend is exaggerated here, or you wouldn't see it.)
   - So I tried it from the centre. It filled more evenly, needed less pressure, and was slightly faster.
   - But for this, somebody has to bore a hole through the full depth of the die, which is costly and hard to make. It's a better part, with a much more painful mould.
 table:

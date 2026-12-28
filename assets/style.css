@@ -623,6 +623,7 @@ html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;p
 .index li[hidden]{display:none}
 .text-serif .sorts{font-family:var(--serif);font-size:calc(.88rem*var(--up))}
 .clip video{width:min(100%,24rem);background:#b7b8b0}
+.clip.both video{display:block;width:100%;height:auto;max-height:86vh;background:#f7f7f7}
 @media(max-width:760px){.sorts button{padding:.45rem 0}}
 @media print{.sorts{display:none}}
 

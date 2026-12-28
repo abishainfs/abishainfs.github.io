@@ -43,62 +43,29 @@ sections:
     alt: The underside of a long cushion, with two clear fins along its length
 - kind: text
   text: |-
-    We spent two weeks with one young person and the carers around them. The cushions have to come off for the hoist, and then go back in. The fins get stuck, and mornings are a rush.
-- kind: justified
-  height: 22
-  images:
-  - image: /images/designing-for-one/14-hoist-sketch.jpg
-    clean: true
-    caption: 'Our first idea was a turning aid. The sling got in the way'
-    alt: 'Pencil sketch of a carer at a bed with a hoist, with notes underneath'
-  - image: /images/designing-for-one/11-sling.jpg
-    caption: 'Trying out the hoist sling myself'
-    alt: 'Abishai lying back on a blue bed on top of a grey hoist sling with yellow straps'
-- kind: justified
-  height: 28
-  images:
-  - image: /images/designing-for-one/04-sketch-a.jpg
-    clean: true
-    caption: 'Where the cushions go'
-    alt: Drawing of a figure lying on a bed between shaded cushions
-  - image: /images/designing-for-one/16-sketch-d.jpg
-    clean: true
-    caption: 'Which ones come off'
-    alt: Drawing of the figure with cushion shapes and a cross-section below
-  - image: /images/designing-for-one/05-sketch-b.jpg
-    clean: true
-    caption: 'And how they could hold on'
-    alt: Drawing of the same figure with cushion sections and connector ideas around it
+    We spent two weeks there, mostly watching and asking. Some of the young people are lifted into bed with a sling, and the cushions have to come off so that the sling can go in and out. Then they go back in. The fins get stuck, and mornings are a rush.
+- kind: clip
+  clip: /assets/clips/night-mattress
+  wide: true
+  ratio: 4 / 3
+  caption: 'How it goes together, and how it moves along when the child grows'
+  alt: 'Line drawing of a bed. A fitted sheet with strips of Velcro comes down over the mattress, red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. Then everything comes off again.'
+- kind: text
+  text: |-
+    So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a hollow underneath that presses down over them.
+
+    When the child grows, you move them along. When the sheet needs a wash, it all peels off.
 - kind: gallery
   images:
-  - image: /images/designing-for-one/12-drawing-together.jpg
-    caption: 'Katherine and Başak, over the drawings'
-    alt: Two people at a table covered in sketches, one of them drawing
   - image: /images/designing-for-one/06-cutting-foam.jpg
     caption: 'Cutting the foam'
     alt: Abishai cutting a block of white foam with a hand saw
+  - image: /images/designing-for-one/12-drawing-together.jpg
+    caption: 'Katherine and Başak, over the drawings'
+    alt: Two people at a table covered in sketches, one of them drawing
 - kind: text
   text: |-
-    So we left the mattress alone, and moved the connection onto a sheet. The sheet has raised connectors, and every cushion has one or two holes that press down over them.
-
-    When the child grows, you move the cushions.
-- kind: full
-  image: /images/designing-for-one/01-layers.jpg
-  clean: true
-  caption: 'Cushions, sheet and any mattress'
-  alt: 'Exploded view of three layers: removable cushions holding a mannequin, a blue sheet with raised connectors, and a mattress'
-- kind: full
-  image: /images/designing-for-one/18-connectors-above.jpg
-  clean: true
-  caption: 'Each cushion, next to the connector it presses onto'
-  alt: 'From above: a blue sheet with dark blue round and long connectors, and white cushions with matching holes lying beside them'
-- kind: slot
-  caption: 'Hand drawing: how a cushion presses onto the sheet, in section, with the connectors'
-- kind: text
-  text: |-
-    We haven't tested it in a real bed yet. That comes next, with the young person and the carers, and then with the people who make orthoses.
-- kind: slot
-  caption: 'Video or three photos: pressing a foam cushion onto its connector, one hand, plain background'
+    We haven't tested it in a real bed yet, and we haven't solved the straps that some of the children need. It won't replace the mattress they have. But for a sleepover, or a weekend at somebody's house, I think it could be quite handy.
 - kind: wide
   image: /images/designing-for-one/00-group.jpg
   caption: 'All of us outside Sint Gerardus'

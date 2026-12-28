@@ -88,7 +88,7 @@ sections:
   text: |-
     **Ever since**
 
-    One lovely thing about CEPT was that you could go see an exhibition, and then go down to the workshop and actually learn to make a print yourself. I think you experience the art in a deeper way after that.
+    One lovely thing about CEPT was that you could go see an exhibition, and then go down to the workshop and actually learn to make a print yourself. I think you experience the art in a deeper way after that. [°](/almirah/#little-dancer){:.knob}
 
     It has become quite an important part of how I work, and how I see things in general. There are two manta rays on film for a cyanotype from the same year, three old showerhead patents from a few months later, and then [the factory drawings](/work/kochi-biennale/) for Kochi. None of these are etchings, strictly speaking, but I do think they come from the same place.
 - kind: framed

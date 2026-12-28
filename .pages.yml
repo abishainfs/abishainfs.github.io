@@ -74,6 +74,8 @@ content:
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
+                - { value: terms, label: A list of words in another language }
+                - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
                 - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
@@ -101,6 +103,16 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: drawing, label: Which drawing (line drawings only), type: string }
+          - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
+          - name: words
+            label: Words (lists of words only)
+            type: object
+            list: true
+            fields:
+              - { name: word, label: Word, type: string }
+              - { name: say, label: How you say it, type: string }
+              - { name: means, label: What it means, type: string }
           - { name: model, label: 'File name of the model (3D models only)', type: string }
           - name: points
             label: Notes on the model (3D models only)
@@ -153,6 +165,8 @@ content:
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
+                - { value: terms, label: A list of words in another language }
+                - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
                 - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
@@ -180,6 +194,16 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: drawing, label: Which drawing (line drawings only), type: string }
+          - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
+          - name: words
+            label: Words (lists of words only)
+            type: object
+            list: true
+            fields:
+              - { name: word, label: Word, type: string }
+              - { name: say, label: How you say it, type: string }
+              - { name: means, label: What it means, type: string }
           - { name: model, label: 'File name of the model (3D models only)', type: string }
           - name: points
             label: Notes on the model (3D models only)
@@ -231,6 +255,8 @@ content:
                 - { value: sketch, label: Sketch on black }
                 - { value: text, label: Text }
                 - { value: live, label: A working prototype in a phone frame }
+                - { value: terms, label: A list of words in another language }
+                - { value: drawing, label: A small line drawing (a file in _includes/drawings) }
                 - { value: video, label: Video }
                 - { value: model, label: A 3D model to turn around }
           - { name: id, label: Name to link to (optional), type: string }
@@ -258,6 +284,16 @@ content:
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
           - { name: name, label: Name (working prototypes only), type: string }
+          - { name: drawing, label: Which drawing (line drawings only), type: string }
+          - { name: lang, label: 'Language code (lists of words only, gu is Gujarati)', type: string }
+          - name: words
+            label: Words (lists of words only)
+            type: object
+            list: true
+            fields:
+              - { name: word, label: Word, type: string }
+              - { name: say, label: How you say it, type: string }
+              - { name: means, label: What it means, type: string }
           - { name: model, label: 'File name of the model (3D models only)', type: string }
           - name: points
             label: Notes on the model (3D models only)

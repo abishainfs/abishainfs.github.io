@@ -9,6 +9,7 @@ title: writing
 <li><span class="quiet">{{ w.year }}</span><span><a href="{{ w.link | relative_url }}">{{ w.title }}</a></span><span class="quiet">{{ w.note }}{% if w.link contains ".pdf" %} (PDF){% endif %}</span></li>
 {%- endfor %}
 </ul>
+<p class="hide"><a class="knob" href="{{ '/almirah/' | relative_url }}#rams"><span>°</span></a></p>
 <div class="grid covers">
 {%- for w in site.data.writing %}{% if w.cover %}
 <a class="card" href="{{ w.link | relative_url }}"><img src="{{ w.cover | relative_url }}" alt="Cover of {{ w.title }}"></a>

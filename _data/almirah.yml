@@ -1,0 +1,141 @@
+# The almirah (a cupboard): things Abishai loves and takes from. Page: /almirah/.
+# Each thing is hidden somewhere on the site as a link to /almirah/#id, for example [Alamillo Bridge](/almirah/#alamillo). Following it puts that thing in the visitor's almirah.
+# "hint" finishes the sentence "it's ...", and "where" is the page it is hidden on. Words come from him: his notes, his pages or what he said. Don't add feelings or claims he hasn't given.
+# To add one: write it here, then put the link somewhere on the page named in "where". tools/almirah.py checks that nothing is missing.
+motto: "Chase down every reference."
+motto_by: Austin Kleon, Steal Like an Artist
+things:
+- id: alamillo
+  name: Puente del Alamillo
+  by: Santiago Calatrava, Seville, 1992
+  text: One leaning pylon, 142 metres tall, holds up the whole bridge, and nothing pulls it back from behind. I've been excited by his work since I was a young boy. Our table leans because of it!
+  where: /work/hunnarshala/
+  hint: on the page about a heavy table
+  link: https://calatrava.com/projects/alamillo-bridge-cartuja-viaduct-seville.html
+  link_name: the bridge
+- id: gandhi-ghat
+  name: Gandhi Ghat
+  by: Habib Rahman, Barrackpore, 1949
+  text: It stands on the banks of the Hooghly, where some of Gandhi's ashes were immersed. This one is for the table too.
+  where: /work/hunnarshala/
+  hint: with the bridge, by the river
+  link: https://artsandculture.google.com/asset/gandhi-ghat-habib-rahman/zQFjlOWVOxKGVQ
+  link_name: a photograph
+- id: nakashima
+  name: George Nakashima
+  by: Woodworker
+  text: My favourite woodworker. (I know, he's everybody's favourite woodworker.) One of his grass-seated chairs was at CEPT, and I wrote about it in my first year.
+  where: /work/kieru/
+  hint: near a shelf that leans
+  link: /assets/writing/the-division-bell.pdf
+  link_name: the booklet (PDF)
+- id: kenya-hara
+  name: Kenya Hara
+  by: Designer, art director of Muji
+  text: He came to CEPT to give a talk in 2023. I got to meet him, and he gave me his autograph!
+  where: /work/the-spiral/
+  hint: in a student newsletter
+  image: /images/the-spiral/03-hara-autograph.jpg
+  alt: A signed Muji card lying on a white copy of Designing Design
+- id: round-chair
+  name: The Round Chair
+  by: Hans J. Wegner, 1949
+  text: He hadn't quite figured out the joint between the arms and the back, so he wrapped it in cane. The year after, he worked out a zigzag joint, took the cane off, and displayed it to the whole world.
+  where: /deep/drift-series/
+  hint: at the bottom of a chair
+  link: https://www.moma.org/collection/works/4041
+  link_name: at MoMA
+- id: juhl-vodder
+  name: Finn Juhl and Niels Vodder
+  by: The designer and the cabinetmaker
+  text: They remind me a lot of our time at Casegoods. Kenneth would sketch something, and by the evening Deviji would already have a rough mockup of it in solid wood.
+  where: /work/drawn-at-casegoods/
+  hint: in a thank you
+  link: https://notes.abishai.in/ways-of-making
+  link_name: from my field notes
+- id: pallasmaa
+  name: A folded piece of paper
+  by: Juhani Pallasmaa
+  text: In 2019 I found it lying on the grass in a garden in Hyderabad. I unfolded it, and it was his essay on what makes a home. I had no idea about architecture then, and I think my respect for it started there.
+  where: /work/house-of-many-colours/
+  hint: in somebody's house
+  link: https://notes.abishai.in/juhani-pallasmaa
+  link_name: the paper
+- id: vitruvius
+  name: Of a Designer
+  by: Vitruvius, more or less
+  text: He wrote "architect". I swapped it for "designer", haha.
+  where: /ethos/
+  hint: next to what I believe
+  link: /assets/writing/of-a-designer.pdf
+  link_name: the whole page (PDF)
+- id: rotis
+  name: Rotis
+  by: Otl Aicher, 1988
+  text: I love Rotis, but I don't have a licence for it. Otherwise you might be reading it right now.
+  where: /
+  hint: behind a switch, at the very bottom of any page
+  link: https://notes.abishai.in/the-world-as-design
+  link_name: what I marked in his book
+- id: doshi
+  name: B.V. Doshi
+  by: Architect of the CEPT campus
+  text: If Ahmedabad was an essay, his work would be an adjective.
+  where: /writing/unsigned/
+  hint: in an essay without a signature
+  link: /writing/unsigned/
+  link_name: the essay
+- id: loiter
+  name: Why Loiter?
+  by: Shilpa Phadke, Sameera Khan and Shilpa Ranade, 2011
+  text: On who gets to hang around in Bombay for no reason at all. The poster I applied to the master's with ends with a quote from it.
+  where: /deep/accessibility-of-joy/
+  hint: at the end of a poster
+  link: https://notes.abishai.in/why-loiter
+  link_name: my highlights
+- id: cloud-gate
+  name: Cloud Gate
+  by: Anish Kapoor, Chicago, 2006
+  text: It brings the sky down, almost close enough to touch. I wrote about it at CEPT without ever having seen it in person.
+  where: /contact/
+  hint: where you'd write to me
+  link: https://notes.abishai.in/cloud-gate,-a-reflection-into-the-soul
+  link_name: what I wrote
+- id: little-dancer
+  name: Little Dancer Aged Fourteen
+  by: Edgar Degas
+  text: She's taking a short pause, before she goes back into the ballet.
+  where: /work/etching/
+  hint: down in the print workshop
+  link: https://notes.abishai.in/the-little-dancer-aged-fourteen
+  link_name: what I wrote
+- id: typewriter
+  name: The Godrej typewriter
+  by: Godrej, Bombay, 1955
+  text: The first typewriter made in India. For most people it was an equaliser. (They also make almirahs.)
+  where: /cv/
+  hint: on something you'd have typed, once
+  link: https://notes.abishai.in/a-stroke-of-independence
+  link_name: what I wrote
+- id: crystal-palace
+  name: The Crystal Palace
+  by: Joseph Paxton, London, 1851
+  text: He knew how to build greenhouses for plants, so he built a giant one for things. I called it a cultural greenhouse.
+  where: /work/kochi-biennale/
+  hint: inside a factory
+  link: https://notes.abishai.in/learnings-from-the-great-exhibition
+  link_name: what I wrote
+- id: rams
+  name: Dieter Rams
+  by: Braun, mostly
+  text: He took everyday products and made what I believe are the best versions of them. I wrote about him in my first year.
+  where: /writing/
+  hint: between two booklets
+  link: /assets/writing/the-division-bell.pdf
+  link_name: the booklet (PDF)
+- id: loud
+  name: Guns N' Roses, and Need for Speed Most Wanted
+  by: Not designers
+  text: On my own map of influences, they are right there with the modernists.
+  where: /404.html
+  hint: on a page that doesn't exist

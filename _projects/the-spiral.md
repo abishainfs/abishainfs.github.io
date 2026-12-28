@@ -33,7 +33,7 @@ sections:
 - kind: text
   id: kenya-hara
   text: |-
-    In November 2023, two months after this edition came out, Kenya Hara, the art director of Muji, came to CEPT to give [a talk](https://www.vibesofindia.com/japans-kenya-hara-discusses-shapes-for-pasta-and-other-design-issues-at-cept/). I got to meet him, and he gave me his autograph, which was wonderful! (Muji was also opening its flagship store and café in Mumbai around then, and he was in India for that too.)
+    In November 2023, two months after this edition came out, [Kenya Hara](/almirah/#kenya-hara), the art director of Muji, came to CEPT to give [a talk](https://www.vibesofindia.com/japans-kenya-hara-discusses-shapes-for-pasta-and-other-design-issues-at-cept/). I got to meet him, and he gave me his autograph, which was wonderful! (Muji was also opening its flagship store and café in Mumbai around then, and he was in India for that too.)
 - kind: full
   image: /images/the-spiral/02-hara-talk.jpg
   caption: 'Kenya Hara in conversation with Saleem Bhatri at CEPT, November 2023'

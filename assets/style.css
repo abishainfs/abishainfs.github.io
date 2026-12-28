@@ -678,3 +678,58 @@ html:not(.wash-none) body::before{content:'';position:fixed;z-index:59;inset:0;p
 .is-deep .stage{background:#f6f5f2}
 @media(max-width:760px){.body>.model{grid-template-columns:minmax(0,1fr);gap:1.4rem}.see{width:100%}}
 @media print{.tools,.points summary span{display:none}}
+
+/* Gujarati words (Hunnarshala). The font only holds the letters those words need. */
+@font-face{font-family:Rasa;src:url(fonts/rasa-gujarati.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC}
+.project .terms{display:block;align-self:start;max-width:28rem;margin-top:0;border-top:0}
+.project .terms div{grid-template-columns:7.5rem 1fr;gap:1rem;align-items:baseline;padding:.4rem 0}
+.project .terms dt{color:var(--ink);font:400 1.75rem/1.2 Rasa,"Noto Serif Gujarati","Gujarati Sangam MN",serif}
+.terms i{margin-right:.7em;color:var(--quiet);font-family:var(--serif);font-size:1.15em}
+/* Two things at the same height */
+.lean-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3rem}
+.lean-pair svg{display:block;width:100%;height:auto;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linejoin:round}
+.lean-pair .ground{stroke:var(--quiet);stroke-width:.8}
+.lean-pair .cable{stroke-width:.7}
+.lean-pair .lean{stroke:#a4581c;stroke-width:1.9;fill:var(--bg)}
+.lean-pair .arc{stroke:#a4581c;stroke-width:1}
+.lean-pair text{fill:#a4581c;stroke:none;font:400 21px var(--serif)}
+.lean-pair p{margin-top:.6rem;color:var(--quiet);font-size:.82rem}
+.drawn figcaption{margin-top:1.1rem}
+@media(max-width:760px){.lean-pair{grid-template-columns:1fr}.lean-pair text{font-size:26px}}
+/* The almirah: a small ring after a word means there is something in it. */
+a[href*="/almirah/#"]::after{content:'';display:inline-block;width:.36em;height:.36em;margin:0 .08em 0 .22em;border:1px solid var(--link);border-radius:50%;vertical-align:.55em}
+a[href*="/almirah/#"].found::after{background:var(--link)}
+a.knob{padding:.5rem .55rem .5rem .15rem;font-size:0;text-decoration:none!important}
+a.knob::after{width:.42rem!important;height:.42rem!important;margin:0!important;vertical-align:.45rem!important}
+.peekaboo{position:fixed;z-index:58;width:min(21rem,calc(100vw - 1.75rem));padding:1.15rem 1.25rem 1.05rem;border:1px solid var(--line);background:var(--bg);box-shadow:0 18px 44px -20px rgba(30,20,50,.4);transform-origin:0 0;animation:ajar .38s cubic-bezier(.16,1,.3,1)}
+.peekaboo:focus{outline:0}
+.peekaboo.gone{opacity:0;transition:opacity .18s}
+.peekaboo .count{margin-top:1rem;padding-top:.7rem;border-top:1px solid var(--line);font-size:.8rem}
+@keyframes ajar{from{opacity:0;transform:perspective(900px) rotateY(-38deg)}}
+.motto{margin-top:2rem;font:400 1.7rem/1.25 var(--serif)}
+.motto .quiet{margin-left:.5rem;font:400 .82rem/1.4 var(--sans)}
+.tally{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin-top:2.4rem;color:var(--quiet);font-size:.85rem}
+.tally button{padding:0;border:0;background:none;color:var(--link);font:inherit;cursor:pointer}
+.tally button:hover{text-decoration:underline;text-underline-offset:.2em}
+.almirah{display:grid;grid-template-columns:repeat(3,1fr);margin:1rem 0 0;padding:0;list-style:none;border:1px solid #9a968f;box-shadow:0 0 0 .5rem var(--bg),0 0 0 calc(.5rem + 1px) #9a968f;margin-inline:.6rem}
+.almirah li{position:relative;min-height:13.5rem;border:solid #9a968f;border-width:0 1px 1px 0;margin:0 -1px -1px 0;perspective:1100px;scroll-margin-top:6rem}
+.thing{padding:1.2rem 1.25rem 1.3rem}
+:is(.thing,.peekaboo) h2{font:400 1.45rem/1.15 var(--serif);text-wrap:balance}
+:is(.thing,.peekaboo) .quiet{margin-top:.25rem;font-size:.8rem}
+:is(.thing,.peekaboo) p:not(.quiet){margin-top:.75rem;font-size:.88rem;line-height:1.5;text-wrap:pretty}
+:is(.thing,.peekaboo) img{float:right;width:5.4rem;height:auto;margin:.2rem 0 .4rem .9rem}
+.thing::after{content:'';display:block;clear:both}
+.has-doors .thing{opacity:0;transition:opacity .5s ease .15s}
+.has-doors .open .thing{opacity:1}
+.door{--wood:color-mix(in srgb,var(--ink) 3.5%,var(--bg));position:absolute;inset:0;background:var(--wood);box-shadow:inset 0 0 0 .55rem var(--wood),inset 0 0 0 calc(.55rem + 1px) color-mix(in srgb,var(--ink) 16%,var(--bg));transform-origin:0 50%;transition:transform 1s cubic-bezier(.3,.9,.3,1),opacity .4s ease .55s}
+.open .door{transform:rotateY(-86deg);opacity:0;pointer-events:none}
+.door button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer}
+.door i{position:absolute;right:1.3rem;top:50%;width:.72rem;height:.72rem;margin-top:-.36rem;border:1px solid #6f6b65;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9d5cf)}
+.door p{position:absolute;left:1.5rem;right:3rem;bottom:1.35rem;font-size:.85rem;color:var(--quiet);pointer-events:none}
+.door p a{pointer-events:auto}
+.rest{margin-top:2.6rem;font-size:.88rem;color:var(--quiet)}
+@media(max-width:1100px){.almirah{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.almirah li{min-height:11.5rem}.thing{padding:1rem}:is(.thing) h2{font-size:1.2rem}.door p{left:1.2rem;right:1.2rem;bottom:1rem;font-size:.8rem}.door i{top:38%}.motto .quiet{display:block;margin:.4rem 0 0}}
+@media print{.door,.tally,.peekaboo,a[href*="/almirah/#"]::after{display:none}}
+.hide{margin-top:1.6rem}
+.hide .knob{padding:.8rem}

@@ -72,7 +72,7 @@ sections:
     The first version of the back was not steam-bent. It was made of three strips, one on top of the other, and the lowest one carried on into the arms. All of it was then cut and carved by hand. This is the one that was shown at India Design ID 2025.
 - kind: text
   text: |-
-    It reminds me of Hans Wegner's [Round Chair](https://www.moma.org/collection/works/4041). In the first version, from 1949, he hadn't quite figured out the joint between the arms and the back, so he wrapped the back in cane. The year after, he worked out a beautiful zigzag joint, removed the cane, and just displayed it to the whole world.
+    It reminds me of Hans Wegner's [Round Chair](/almirah/#round-chair). In the first version, from 1949, he hadn't quite figured out the joint between the arms and the back, so he wrapped the back in cane. The year after, he worked out a beautiful zigzag joint, removed the cane, and just displayed it to the whole world.
 
     (It's the same chair that Kennedy and Nixon sat in for their debate in 1960!)
 - kind: full

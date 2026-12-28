@@ -3,6 +3,11 @@
 <!-- space for: {{ s.caption | replace: "--", "-" }} -->
 {%- elsif s.kind == "framed" -%}
 {% include framed.html src=s.image alt=s.alt caption=s.caption clean=s.clean %}
+{%- elsif s.kind == "drawing" -%}
+{%- capture which %}drawings/{{ s.drawing }}.html{% endcapture -%}
+<figure class="drawn both">{% include {{ which }} alt=s.alt %}{% if s.caption %}<figcaption>{{ s.caption | smartify }}</figcaption>{% endif %}</figure>
+{%- elsif s.kind == "terms" -%}
+<dl class="terms" lang="{{ s.lang }}">{% for w in s.words %}<div><dt>{{ w.word }}</dt><dd lang="en-GB"><i>{{ w.say }}</i> {{ w.means | smartify }}</dd></div>{% endfor %}</dl>
 {%- elsif s.kind == "live" -%}
 {% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption %}
 {%- elsif s.kind == "model" -%}

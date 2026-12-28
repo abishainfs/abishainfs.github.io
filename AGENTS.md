@@ -30,6 +30,8 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `slot` | `caption`: what should go here one day. Never visible on the site. Replace it with `full` and an `image` |
 | `pair` | `image`, `image_2`, `alt`, `alt_2`, `caption` |
 | `text` | `text` (Markdown) |
+| `terms` | words in another language: `lang` (`gu`), and `words`: a list of `word`, `say`, `means`. The Gujarati font in `assets/fonts/rasa-gujarati.woff2` only holds the letters used so far; other letters fall back to the visitor's own font, so make it again (pyftsubset, from @fontsource-variable/rasa) when adding words |
+| `drawing` | `drawing`: the name of a file in `_includes/drawings/`, `alt`, `caption` |
 | `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. On a phone it opens the site itself |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
 | `model` | a 3D model to turn around: `model` (the name of its files), `title`, `caption`, `alt`, and `points`: a list of `at`, `name`, `text` (one sentence each). A line drawing stands there until someone taps it |
@@ -123,3 +125,5 @@ Read his two Substack posts and `Notes/` in his vault first. He writes the way h
 - **Nakashima.** Abishai was at Casegoods while the collection with Mira Nakashima was being made. Never imply that he worked on it.
 - **Kenya Hara** is on The Spiral page. The Mumbai shop was Muji's flagship, not its first in India.
 - **Cleaned scans** come from his original files. Remove scanner edges and dust only; never redraw a line.
+- **The almirah (28 December).** He wants the site peppered with his influences, for people who like to dig. The things are in `_data/almirah.yml`, the cupboard is at `/almirah/`, and each thing is hidden somewhere as a link to `/almirah/#name`. In running text use the words themselves, `[Alamillo Bridge](/almirah/#alamillo)`; where there are no words for it, a lone ring: `[°](/almirah/#name){:.knob}`. Every line comes from his notes, his pages or what he said. Run `python3 tools/almirah.py <built site>` after changing anything. It is not in the menu on purpose: the ethos page and the rings lead there.
+- **Hunnarshala.** Say karigar. The page of the sketchbook with a name written in Gujarati is not shown until he confirms whose name it is. The drawings are cleaned from his scans: paper made white, edges and thumbs removed, no line redrawn. The angles in the drawing of the table and the bridge are real (280 over 162 in his sketchbook, and the published 58 degrees).

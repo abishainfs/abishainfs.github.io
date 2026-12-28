@@ -91,7 +91,7 @@ sections:
     4. **Teaching and legitimising use.** In India, impact often accelerates when early users legitimise an experience for others.
 - kind: text
   text: |-
-    The poster ends with a quote from [*Why Loiter?*](https://notes.abishai.in/why-loiter) by Shilpa Phadke, Sameera Khan and Shilpa Ranade. My highlights from the book are in my notes.
+    The poster ends with a quote from [*Why Loiter?*](/almirah/#loiter) by Shilpa Phadke, Sameera Khan and Shilpa Ranade. My highlights from the book are in my notes.
 - kind: text
   text: |-
     And it worked! You can see [the first project from the master's here](/work/jessa-rego/).

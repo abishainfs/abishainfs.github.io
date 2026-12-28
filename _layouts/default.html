@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches{display:none}</style></noscript>
 <script src="{{ '/assets/stories.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/almirah.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
@@ -53,7 +54,7 @@
 <summary>display</summary>
 <div class="sets">
 {%- if page.url == "/" %}<div role="group" aria-label="Cards"><span>cards</span><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
-<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
+<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button><a href="{{ '/almirah/' | relative_url }}#rotis">rotis?</a></div>
 <div role="group" aria-label="Grain on pictures"><span>grain</span><button type="button" data-set="grain-images">on</button><button type="button" data-set="grain-off">off</button></div>
 <div role="group" aria-label="Gradient in links"><span>gradient</span><button type="button" data-set="gradient-on">on</button><button type="button" data-set="gradient-off">off</button></div>
 <div class="washes" role="group" aria-label="Background tint"><span>tint</span>{% for w in site.data.washes %}<button type="button" data-set="wash-{{ w.name }}" aria-label="{{ w.label }}" title="{{ w.label }}" style="--c:{{ w.colour }}"></button>{% endfor %}</div>

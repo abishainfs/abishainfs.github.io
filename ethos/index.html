@@ -11,4 +11,5 @@ title: ethos
 {%- endfor %}
 </ol>
 {%- assign q = site.data.ethos.reading %}
-<section class="reading-list"><h2>{{ q.title }}</h2><blockquote>{{ q.text | markdownify }}</blockquote><p class="quiet">{{ q.source }} <a href="{{ q.link | relative_url }}">the whole page (PDF)</a></p></section>
+<section class="reading-list"><h2>{{ q.title }}</h2><blockquote>{{ q.text | markdownify }}</blockquote><p class="quiet">{{ q.source }} <a href="{{ q.link | relative_url }}">the whole page (PDF)</a><a class="knob" href="{{ '/almirah/' | relative_url }}#vitruvius"><span>°</span></a></p></section>
+<p class="rest">I keep the things I love and take from in <a href="{{ '/almirah/' | relative_url }}">an almirah</a>. The small rings around this site are for finding them.</p>

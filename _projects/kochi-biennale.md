@@ -23,7 +23,7 @@ facts:
   value: Graphite on archival paper, pinned to tackboard
 sections:
 - kind: text
-  text: If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go.
+  text: If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go. [°](/almirah/#crystal-palace){:.knob}
 - kind: framed
   image: /images/kochi-biennale/01-welcome-to-the-machine.jpg
   alt: Shaded section drawing of a vast factory interior beneath a sloping roof

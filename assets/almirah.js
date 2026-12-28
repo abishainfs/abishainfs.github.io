@@ -73,7 +73,6 @@
     d.append(b); d.querySelector('.thing').inert = true;
   });
   shelf.classList.add('has-doors');
-  document.querySelector('.how').hidden = tally.hidden = false;
   const mine = doors.filter(d => got().includes(d.id));
   setTimeout(() => { mine.forEach((d, i) => setTimeout(() => { swing(d); count(); }, still.matches ? 0 : i * 110)); }, 350);
   count();

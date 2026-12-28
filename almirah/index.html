@@ -4,9 +4,9 @@ layout: default
 title: almirah
 ---
 <h1 class="bar"><b>almirah</b><a href="{{ '/' | relative_url }}">work</a></h1>
-<div class="lead"><p>An almirah is a cupboard. We say it in Hindi, and the Portuguese say <i lang="pt">armário</i>. This one has the things I love and take from.</p><p class="how" hidden>I've hidden them all over this site. When you find one, its door opens here.</p></div>
+<div class="lead"><p>An almirah is a cupboard. We say it in Hindi, and the Portuguese say <i lang="pt">armário</i>. This one has the things I love and take from.</p><p class="how">I've hidden them all over this site. When you find one, its door opens here.</p></div>
 <p class="motto">“{{ site.data.almirah.motto }}” <span class="quiet">{{ site.data.almirah.motto_by }}</span></p>
-<p class="tally" hidden><span aria-live="polite"></span><button type="button">I can't be bothered, open them all</button></p>
+<p class="tally"><span aria-live="polite">None of the {{ site.data.almirah.things | size }} found yet</span><button type="button">I can't be bothered, open them all</button></p>
 <ul class="almirah">
 {%- for t in site.data.almirah.things %}
 <li id="{{ t.id }}" data-where="{{ t.where | relative_url }}" data-hint="{{ t.hint | smartify | escape }}"><div class="thing">{% include thing.html t=t %}</div></li>

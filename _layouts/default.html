@@ -23,7 +23,7 @@
 <script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}}catch{}</script>
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-<noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches{display:none}</style></noscript>
+<noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches,.how,.tally{display:none}</style></noscript>
 <script src="{{ '/assets/stories.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/almirah.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

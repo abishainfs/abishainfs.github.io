@@ -109,7 +109,7 @@ sections:
   image: /images/deep-designing-for-one/09-layers.jpg
   clean: true
   caption: 'The same thing, drawn again. The Velcro only sits under the cushions, so it never touches the child'
-  alt: 'Drawing of a wooden care bed with the cushions floating above it. One is turned over to show two pill-shaped hollows. Red foam anchors sit on strips of Velcro on a fitted sheet'
+  alt: 'Drawing of a wooden care bed with the cushions floating above it. Dashed lines show the pill-shaped hollows inside them. Red foam anchors sit on strips of Velcro on a fitted sheet'
 - kind: text
   text: |-
     The anchors don't have to move all that often. But they're the bulky part when you fold everything up, and you can't really wash the sheet with them on, so they peel off.

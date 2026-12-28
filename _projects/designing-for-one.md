@@ -23,8 +23,8 @@ sections:
 - kind: full
   image: /images/designing-for-one/21-cover.jpg
   clean: true
-  caption: 'One of the cushions, on its way down'
-  alt: 'Drawing of a wooden care bed on yellow paper. A body lies on it between blue cushions. One of the cushions is in the air, turned over, with two pill-shaped hollows in its underside and a red foam anchor below it'
+  caption: 'One of the cushions, about to press onto its anchors'
+  alt: 'Drawing of a wooden care bed with side rails. A body lies on it between blue cushions. One cushion is lifted at the foot end, with two red foam anchors on a strip of Velcro beside it'
 - kind: text
   text: |-
     Some children at Sint Gerardus sleep in a lying orthosis, a mattress made to the shape of their body. It holds them in a healthy position through the night. But when the child grows, the whole thing has to be made again.
@@ -49,7 +49,7 @@ sections:
   wide: true
   ratio: 4 / 3
   caption: 'How it goes together, and how it moves along when the child grows'
-  alt: 'Line drawing of a bed. A fitted sheet with strips of Velcro comes down over the mattress, red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. Then everything comes off again.'
+  alt: 'Pencil drawing of a care bed. The side rail slides down and the mattress lifts, a fitted sheet with strips of Velcro on it falls over and tucks underneath, and the mattress goes back. Red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. The rail goes up. Then everything comes off again.'
 - kind: text
   text: |-
     So we left the mattress alone, and put everything on a bedsheet. Foam anchors stick to it with Velcro, and every cushion has a pill-shaped hollow underneath that presses down over them.

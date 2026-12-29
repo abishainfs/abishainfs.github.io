@@ -32,7 +32,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `text` | `text` (Markdown) |
 | `terms` | words in another language: `lang` (`gu`), and `words`: a list of `word`, `say`, `means`. The Gujarati font in `assets/fonts/rasa-gujarati.woff2` only holds the letters used so far; other letters fall back to the visitor's own font, so make it again (pyftsubset, from @fontsource-variable/rasa) when adding words |
 | `drawing` | `drawing`: the name of a file in `_includes/drawings/`, `alt`, `caption` |
-| `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. On a phone it opens the site itself |
+| `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. `images` puts screenshots next to it (three fit). On a phone it opens the site itself |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
 | `model` | a 3D model to turn around: `model` (the name of its files), `title`, `caption`, `alt`, and `points`: a list of `at`, `name`, `text` (one sentence each). A line drawing stands there until someone taps it |
 
@@ -172,7 +172,7 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **Icon in the browser tab:** three of his, in `assets/icons/`, with a switch under "display". The default is `icon` in `_data/look.yml` (white, his pick), and he wants visitors to be able to switch.
 - **Publications** (`_projects/publications.md`, section kind `shelf`, `_data/publications.yml`) holds portfolios, studio booklets and writing. Before adding a PDF, take out phone numbers, addresses, factory names, supplier lists, and any software other than the three above. The Df...X booklet has been treated like that. Never add the master's application portfolio, or Flyerwala. The October 2023 portfolio is still in `assets/writing/`, because it was too large to send to Drive from here.
 - **Hamsa Gajjala and G Geetanjali Reddy are two different people.**
-- **The baton drawing** (story `baton`, `assets/frames/baton/`) is the one scroll drawing in full colour, at his request: flat and grainy like his poster colours, no glow and no neon. 180 transparent pictures drawn in code (sources in his Jessa folder, "Passing the Baton - Video and Scroll"). The band becomes the stem, the letter the leaves, and the five parts of Hartreis the petals. Red and aluminium only: he asked for the bamboo to go. The letter stays blank.
+- **The baton drawing** (story `baton`, `assets/frames/baton/`) is the one scroll drawing in full colour, at his request: flat and grainy like his poster colours, no glow and no neon. 180 transparent pictures drawn in code (sources in his Jessa folder, "Passing the Baton - Video and Scroll"). The band becomes the stem, the letter the leaves, and the five parts of Hartreis the petals. Red and aluminium only: he asked for the bamboo to go. The letter stays blank. He wants it small and quick, with the words to the right of the picture (below it on a phone).
 
 
 ## Added 29 December 2026

@@ -60,6 +60,7 @@ corner:
 baton:
   colour: '#c8154b'
   ink: '#c8154b'
+  pace: .5
   stops: 0 .12 .34 .515 .69 .87
   alt: 'Drawing in flat, grainy colours. A red baton opens and a red band with four exercises comes out of it, then a letter for a first appointment. A phone taps the baton and five coloured cards come off its screen. The cards curl into petals, the band becomes the stem and the letter becomes two leaves, so that the baton ends up as a vase with a flower in it.'
   says:

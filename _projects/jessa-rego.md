@@ -78,11 +78,16 @@ sections:
   image: /images/jessa-rego/17-hartreis-menu.jpg
   caption: 'The working prototype, in English.'
   alt: 'The Hartreis menu on a phone: a red resistance band held by two hands, with exercises, do and don''t, and mind printed on it'
-- kind: wide
-  clean: true
-  image: /images/jessa-rego/16-hartreis-screens.jpg
-  caption: 'The exercise cards, one of the exercises, what you can and can''t do, and breathing'
-  alt: 'Four phone screens: a stack of exercise cards, an exercise called leg to the side with a one-minute timer, a red traffic light for going to a sauna or spa, and a breathing exercise'
+  images:
+  - image: /images/jessa-rego/20-hartreis-exercises.jpg
+    caption: 'The exercise cards'
+    alt: 'A phone screen with a stack of exercise cards, the first one showing a person moving a leg to the side with a band around the ankles'
+  - image: /images/jessa-rego/21-hartreis-do-and-dont.jpg
+    caption: 'What you can and can''t do'
+    alt: 'A phone screen with a red traffic light for going to a sauna or spa, and the advice to wait until you have talked to your cardiologist'
+  - image: /images/jessa-rego/22-hartreis-mind.jpg
+    caption: 'Breathing'
+    alt: 'A phone screen with a breathing exercise, showing a person from the side with their hands on their belly'
 - kind: gallery
   images:
   - image: /images/jessa-rego/01-baton.jpg

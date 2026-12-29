@@ -553,8 +553,12 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .story .says li{font-size:1.12rem;line-height:1.32}
 .story text{font-size:.78rem}
 }
-.story[data-story=baton].runs .stage{top:3.8rem;height:min(54rem,calc(100vh - 5rem));height:min(54rem,calc(100svh - 5rem))}
-.story[data-story=baton] .says{min-height:3.6rem}
+@media(min-width:761px){
+.story[data-story=baton].runs .stage{top:max(3.8rem,calc(50vh - 15rem));flex-direction:row;align-items:center;gap:2rem;height:min(30rem,calc(100vh - 5rem))}
+.story[data-story=baton].runs svg{flex:1 1 0;width:0;height:100%}
+.story[data-story=baton].runs .says{flex:0 0 15rem;margin:0;align-items:center}
+}
+@media(max-width:760px){.story[data-story=baton].runs .stage{top:max(4.2rem,calc(50svh - 14rem));height:min(27rem,calc(100svh - 5.4rem))}.story[data-story=baton].runs .says{margin-top:.4rem;min-height:4.6rem}}
 @media print{.story.runs{height:auto}.story.runs .stage{position:static}}
 .story.runs .says li+li{opacity:0}
 
@@ -934,3 +938,9 @@ main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 @media(max-width:760px){.reader{width:100vw;height:100dvh}}
 @media(max-width:760px){.film svg{left:.6rem;bottom:.6rem;width:2.3rem}}
 @media(min-width:761px) and (min-height:760px){.order.runs .sketch{inset:-6.5rem 0 -1rem}}
+
+/* The working prototype with screenshots next to it */
+.live-row{display:grid;grid-template-columns:minmax(0,1.45fr) repeat(3,minmax(0,1fr));gap:1.8rem;align-items:start}
+.live-row .handset{width:100%}
+.body .live-row figure.screen:not(.gallery):not(.pair) img{width:100%;max-height:none}
+@media(max-width:760px){.live-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem .8rem}.live-row .live-site{grid-column:1/-1}.live-row .handset{width:min(100%,62vw)}}

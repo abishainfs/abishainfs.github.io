@@ -11,6 +11,8 @@ blurb: 'A tool that draws your interview questions as a net, so you can see how 
 facts:
 - label: Context
   value: AI and Design workshop, Response_Able Futures
+- label: Workshop guide
+  value: Inti Valderas Caro
 - label: My role
   value: Concept, writing and design
 - label: Development
@@ -44,7 +46,7 @@ sections:
   height: 22
   images:
   - image: /images/question-lens/03-typing.jpg
-    caption: 'Başak trying the first version at the workshop'
+    caption: 'Trying the first version at the workshop'
     alt: 'Two hands typing on a laptop, with the first Question Lens open on the screen'
   - image: /images/question-lens/04-table.jpg
     caption: 'Adding a question for the staff'
@@ -65,7 +67,7 @@ sections:
   text: |-
     The answers in the examples come from my own interviews, reworded and without names. The twelve ways a question pulls are drawn as pieces of net, and I started from [the list of biases by The Decision Lab](https://thedecisionlab.com/biases) and looked for each one in my notes.
 
-    Andrea Wilkinson told me about [Riff](https://riffbot.ai), which asks you questions while you reflect, and it inspired me to boil this down to its core. There is no AI running in it anymore, only a list of patterns, and what you write stays in your own browser.
+    [Andrea Wilkinson](https://www.linkedin.com/in/dr-andrea-wilkinson) told me about [Riff](https://riffbot.ai), which asks you questions while you reflect, and it inspired me to boil this down to its core. There is no AI running in it anymore, only a list of patterns, and what you write stays in your own browser.
 
     I developed both versions with Claude, which wrote the code. In a way it was the starting point for this website as well, because it's where I realised how it could work with the material I give it.
 ---

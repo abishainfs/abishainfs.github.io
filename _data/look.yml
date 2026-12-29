@@ -7,7 +7,7 @@
 # serif: garamond or newsreader (titles, and paragraphs when text is serif)
 # filter: none, overlay, soft or lighten (the whole site in one purple, like the colour filter in Cargo)
 # cv: side (it opens in the about column) or page (a page of its own)
-# icon: light, white or initials (the small one in the browser tab)
+# icon: white, light or initials (the small one in the browser tab)
 # switches: true shows the small grey switches at the bottom of every page, false takes them away
 tint: false
 grain: images
@@ -18,4 +18,4 @@ serif: garamond
 switches: true
 filter: none
 cv: side
-icon: light
+icon: white

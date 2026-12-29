@@ -1,6 +1,6 @@
 # The scroll drawing on the Casegoods page. The enquiry is made up. Never put a real client's words, name, address or price in here.
 # In "message" and "reply", <b data-p="name"> marks a phrase. A row with the same "from" gets a thread from it.
-# A row with "ask" starts as an orange question and is answered by the reply. A row without "from" is settled at the end, by the quick drawing (its lines are in _includes/order.html).
+# A row with "ask" starts as an orange question and is answered by the reply. A row without "from" is settled at the end, by the quick drawing (drawn by tools/hold_shelf.py). A "bay" of the Hold Shelf is one level of it, from one sheet to the next.
 hint: Keep scrolling, slowly, and follow the threads.
 before: An enquiry (I made this one up)
 message: >-
@@ -9,9 +9,9 @@ message: >-
   <b data-p="much">how much would it be</b>, and could it be here <b data-p="march">before march</b>?
 between: And the answer to my questions
 reply: >-
-  <b data-p="bays">two bays</b>, i think. ah, and my wall is only <b data-p="tall">210 cm tall</b>! please bill <b data-p="bill">my studio</b>, but send it to <b data-p="home">my home</b> :)
-sketch: So I'd send them a quick drawing
-sketch_alt: 'Quick line drawing of a shelf with two bays, seen from the front. The gaps get smaller on the way up: 900, 600, 300 and 250 mm.'
+  <b data-p="bays">four bays</b>, i think. ah, and it has to fit under <b data-p="tall">a window at 150 cm</b>! please bill <b data-p="bill">my studio</b>, but send it to <b data-p="home">my home</b> :)
+sketch: So I'd send them a quick drawing (Casegoods Studio, Hold Shelf)
+sketch_alt: 'Line drawing of the Hold Shelf by Casegoods, which stacks up piece by piece: small feet, a thin aluminium sheet, a row of slender columns with flared ends, and then the next sheet. It has four bays that get smaller on the way up, 450, 350, 275 and 250 mm, and is 1,437 mm tall.'
 after: And then
 agreed: 'yes, exactly like this!'
 teams:
@@ -19,12 +19,12 @@ teams:
   rows:
   - { from: shelf, text: 'Hold Shelf' }
   - { from: silver, text: 'aluminium, neutral anodised' }
-  - { from: bays, ask: 'how many bays?', text: 'two bays' }
+  - { from: bays, ask: 'how many bays?', text: 'four bays' }
 - name: Workshop
   rows:
-  - { from: tall, ask: 'any particular dimension?', text: 'under 2,100 mm tall' }
-  - { ask: 'which heights?', text: 'gaps of 900, 600, 300 and 250 mm' }
-  - { from: march, text: 'lead time, 4 to 6 weeks' }
+  - { from: tall, ask: 'any particular dimension?', text: 'under 1,500 mm tall' }
+  - { ask: 'which heights?', text: 'bays of 450, 350, 275 and 250 mm' }
+  - { from: march, text: 'lead time, 6 to 8 weeks' }
 - name: Accounts
   rows:
   - { from: two, text: 'quantity, 2' }
@@ -38,5 +38,5 @@ says:
 - An enquiry could arrive as an email, a WhatsApp message, a photo or a drawing.
 - I'd read through it and work out which part of it each team needed.
 - Then I'd find out what was still missing, and go back and ask.
-- Most people can't tell you the height they want for every single shelf, so I'd suggest a progression that I had checked with Kenneth, and make a quick drawing of it, since there was no configurator on the website. (If somebody did know exactly what they wanted, we made that.)
+- Most people can't tell you the height they want for every single bay, so I'd suggest a progression that I had checked with Kenneth, and make a quick drawing of it, since there was no configurator on the website. (If somebody did know exactly what they wanted, we made that.)
 - Once they were happy with it, accounts could prepare the invoice, and everybody was working from the same details.

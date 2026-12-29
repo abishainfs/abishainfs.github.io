@@ -91,8 +91,7 @@
     root.querySelectorAll('.order').forEach(box => {
       if (still.matches) return;
       const stage = box.querySelector('.stage'), svg = box.querySelector('.strings'), me = box.querySelector('.me');
-      const rows = [...box.querySelectorAll('.row[data-from]')], late = [...box.querySelectorAll('.row:not([data-from])')], sketch = box.querySelector('.sketch'), lines = [...sketch.querySelectorAll('.line')], sizes = sketch.querySelectorAll('.size,text'), said = sketch.querySelectorAll('.agreed'), says = [...box.querySelectorAll('.says li')], reply = box.querySelectorAll('.reply'), told = [...box.querySelector('.client').children].filter(e => e !== sketch);
-      lines.forEach(l => { l.setAttribute('pathLength', 1); l.style.strokeDasharray = 1; });
+      const rows = [...box.querySelectorAll('.row[data-from]')], late = [...box.querySelectorAll('.row:not([data-from])')], sketch = box.querySelector('.sketch'), drops = [...sketch.querySelectorAll('.drop')], sizes = sketch.querySelectorAll('.size,text'), said = sketch.querySelectorAll('.agreed'), says = [...box.querySelectorAll('.says li')], reply = box.querySelectorAll('.reply'), told = [...box.querySelector('.client').children].filter(e => e !== sketch);
       const NS = 'http://www.w3.org/2000/svg', add = (n, c) => { const e = document.createElementNS(NS, n); if (c) e.setAttribute('class', c); svg.append(e); return e; };
       box.classList.add('runs');
       const post = add('path', 'post');
@@ -147,8 +146,8 @@
         told.forEach(e => { if (gone || !e.classList.contains('reply')) e.style.opacity = 1 - gone; });
         svg.style.opacity = me.style.opacity = 1 - gone;
         sketch.style.opacity = ease(all, .64, .67); sketch.style.visibility = all > .64 ? 'visible' : 'hidden';
-        lines.forEach((l, i) => l.style.strokeDashoffset = 1 - ease(all, .66 + i / lines.length * .1, .7 + i / lines.length * .1));
-        sizes.forEach((l, i) => l.style.opacity = ease(all, .77 + i * .004, .8 + i * .004));
+        drops.forEach(l => { const a = .66 + l.dataset.at * .145, on = ease(all, a, a + .022); l.style.opacity = Math.min(1, on * 2); l.style.transform = `translateY(${((on - 1) * 46).toFixed(1)}px)`; }); // the shelf is put together from the feet up
+        sizes.forEach((l, i) => l.style.opacity = ease(all, .82 + i * .003, .845 + i * .003));
         said.forEach(e => e.style.opacity = yes);
         late.forEach(e => { e.querySelector('.open').style.opacity = ease(all, .64, .68) * (1 - yes); e.querySelector('.set').style.opacity = yes; });
         const stop = [0, .13, .48, .97, 1.4, 9];
@@ -607,8 +606,6 @@ document.querySelectorAll('.switches button').forEach(b => b.addEventListener('c
   root.classList.add('swap'); document.startViewTransition(change).finished.finally(() => root.classList.remove('swap'));
 }));
 mark();
-// Rotis is only offered where it's installed, because its files can't be put on the web without a licence.
-Promise.all(['local("RotisSansSerifStd"),local("RotisSansSerifStd-Light")', 'local("RotisSerifStd")'].map(n => new FontFace('look', n).load())).then(() => document.querySelectorAll('.switches [data-set$=face-rotis]').forEach(b => b.hidden = false)).catch(() => {});
 const drawer = document.querySelector('.switches'); // stays open from page to page, so that looks can be compared
 if (drawer) {
   try { drawer.open = sessionStorage.drawer === '1'; } catch {}

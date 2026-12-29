@@ -16,11 +16,11 @@
 <meta name="robots" content="noindex">
 {%- endif %}
 <link rel="icon" id="icon" type="image/png" sizes="192x192" href="{{ '/assets/icons/' | append: site.data.look.icon | append: '.png' | relative_url }}">
-<link rel="apple-touch-icon" href="{{ '/assets/icon-phone.png' | relative_url }}?2">
+<link rel="apple-touch-icon" href="{{ '/assets/icon-phone.png' | relative_url }}?3">
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {%- if site.data.look.switches %}
-<script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}if(k.icon){const i=document.getElementById('icon');i.href=i.href.replace(/[a-z]+\.png/,k.icon.slice(5)+'.png')}}catch{}</script>
+<script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face&&!/garamond|newsreader/.test(k.face))k.face='face-garamond';if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}if(k.icon){const i=document.getElementById('icon');i.href=i.href.replace(/[a-z]+\.png/,k.icon.slice(5)+'.png')}}catch{}</script>
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches,.how,.tally{display:none}</style></noscript>
@@ -57,10 +57,10 @@
 <div class="sets">
 {%- if page.url == "/" %}<div role="group" aria-label="Cards"><span>cards</span><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
 <div role="group" aria-label="Where the CV opens"><span>CV</span><button type="button" data-set="cv-side">on the side</button><button type="button" data-set="cv-page">its own page</button></div>
-<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button><button type="button" data-set="text-sans face-rotis" hidden>rotis sans</button><button type="button" data-set="text-serif face-rotis" hidden>rotis serif</button></div>
+<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
 <div role="group" aria-label="Grain on pictures"><span>grain</span><button type="button" data-set="grain-images">on</button><button type="button" data-set="grain-off">off</button></div>
 <div role="group" aria-label="Purple filter"><span>filter</span><button type="button" data-set="filter-none">off</button><button type="button" data-set="filter-overlay">overlay</button><button type="button" data-set="filter-soft">soft light</button><button type="button" data-set="filter-lighten">lighten</button></div>
-<div class="icons" role="group" aria-label="Icon in the browser tab"><span>icon</span>{% assign icons = "light,white,initials" | split: "," %}{% for i in icons %}<button type="button" data-set="icon-{{ i }}" aria-label="{{ i }}" title="{{ i }}"><img src="{{ '/assets/icons/' | append: i | append: '.svg' | relative_url }}" width="20" height="20" alt=""></button>{% endfor %}</div>
+<div class="icons" role="group" aria-label="Icon in the browser tab"><span>icon</span>{% assign icons = "white,light,initials" | split: "," %}{% for i in icons %}<button type="button" data-set="icon-{{ i }}" aria-label="{{ i }}" title="{{ i }}"><img src="{{ '/assets/icons/' | append: i | append: '.svg' | relative_url }}" width="20" height="20" alt=""></button>{% endfor %}</div>
 <div class="dots" role="group" aria-label="Which purple"><span>purple</span>{% for w in site.data.purples %}<button type="button" data-set="hue-{{ w.name }}" aria-label="{{ w.label }}" title="{{ w.label }}" style="--c:{{ w.colour }}"></button>{% endfor %}</div>
 </div>
 </details>

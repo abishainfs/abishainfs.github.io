@@ -1,0 +1,12 @@
+---
+description: The people Abishai Choragudi has thanked over the years.
+layout: default
+title: acknowledgements
+---
+<h1 class="sr">acknowledgements</h1>
+<p class="bar tabs"><a href="{{ '/ethos/' | relative_url }}">ethos</a><a href="{{ '/acknowledgements/' | relative_url }}" aria-current="page">acknowledgements</a></p>
+<ol class="thanks">
+{%- for t in site.data.acknowledgements %}
+<li><p class="quiet"><span>{{ t.when }}</span> {% if t.link %}<a href="{{ t.link | relative_url }}">{{ t.from | smartify }}</a>{% else %}{{ t.from | smartify }}{% endif %}</p><div class="prose">{{ t.text | markdownify }}</div></li>
+{%- endfor %}
+</ol>

@@ -13,8 +13,6 @@ facts:
   value: Student project
 - label: Guides
   value: Hamid Raj, Parth Trivedi
-- label: More
-  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/remodelling-residences-ir2027-monsoon-2020-4369/the-house-of-many-colours-monsoon-2020-ug190029)'
 sections:
 - kind: text
   text: A house in the old city of Ahmedabad, for a traditional Indian family. [°](/almirah/#pallasmaa){:.knob}

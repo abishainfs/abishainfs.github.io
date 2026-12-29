@@ -18,8 +18,6 @@ facts:
   value: G Geetanjali Reddy, Hamsa Gajjala
 - label: Guides
   value: Kaulav Bhagat, Manasa Mahalaxmi
-- label: More
-  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/explorations-in-wood-bd2010-spring-2022/a-search-for-the-traditional-contemporary-spring-2022-ug190029)'
 sections:
 - kind: wide
   image: /images/kieru/05-store.jpg

@@ -67,7 +67,7 @@ sections:
   text: |-
     The answers in the examples come from my own interviews, reworded and without names. The twelve ways a question pulls are drawn as pieces of net, and I started from [the list of biases by The Decision Lab](https://thedecisionlab.com/biases) and looked for each one in my notes.
 
-    [Andrea Wilkinson](https://www.linkedin.com/in/dr-andrea-wilkinson) told me about [Riff](https://riffbot.ai), which asks you questions while you reflect, and it inspired me to boil this down to its core. There is no AI running in it anymore, only a list of patterns, and what you write stays in your own browser.
+    Andrea Wilkinson told me about [Riff](https://riffbot.ai), which asks you questions while you reflect, and it inspired me to boil this down to its core. There is no AI running in it anymore, only a list of patterns, and what you write stays in your own browser.
 
     I developed both versions with Claude, which wrote the code. In a way it was the starting point for this website as well, because it's where I realised how it could work with the material I give it.
 ---

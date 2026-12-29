@@ -42,7 +42,7 @@
   <div class="bio">{% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}</div>
   <nav aria-label="Main">
     <a href="{{ '/cv/' | relative_url }}"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
-    <a href="{{ '/ethos/' | relative_url }}"{% if page.url == "/ethos/" %} aria-current="page"{% endif %}>ethos</a>
+    <a href="{{ '/ethos/' | relative_url }}"{% if page.url == "/ethos/" or page.url == "/acknowledgements/" %} aria-current="page"{% endif %}>ethos</a>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" or page.url == "/all/" %} aria-current="page"{% endif %}>work</a>
     <a href="{{ '/threads/' | relative_url }}" title="how these projects are tied to each other"{% if page.url == "/threads/" %} aria-current="page"{% endif %}>threads</a>
     <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>writing</a>

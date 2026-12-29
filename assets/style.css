@@ -944,3 +944,11 @@ main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 .live-row .handset{width:100%}
 .body .live-row figure.screen:not(.gallery):not(.pair) img{width:100%;max-height:none}
 @media(max-width:760px){.live-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem .8rem}.live-row .live-site{grid-column:1/-1}.live-row .handset{width:min(100%,62vw)}}
+/* Acknowledgements: where it was written on the left, what he wrote on the right. */
+.thanks{margin:0;padding:0;list-style:none}
+.thanks li{display:grid;grid-template-columns:11rem minmax(0,36rem);gap:var(--gut);padding:1.7rem 0;border-bottom:1px solid var(--line)}
+.thanks li:last-child{border:0}
+.thanks li>p{font-size:.88rem;line-height:1.5}
+.thanks li>p span{display:block}
+.thanks .prose{padding:0}
+@media(max-width:760px){.thanks li{grid-template-columns:1fr;gap:.5rem}.thanks li>p span{display:inline;margin-right:.5rem}}

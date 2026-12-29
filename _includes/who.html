@@ -1,2 +1,0 @@
-{%- comment %} Turns the names in _data/collaborators.yml into links. {% endcomment -%}
-{%- assign words = include.text -%}{%- for p in site.data.collaborators -%}{%- capture linked %}[{{ p.name }}]({{ p.link }}){:.who}{% endcapture -%}{%- capture already %}[{{ p.name }}]{% endcapture -%}{%- unless words contains already -%}{%- assign words = words | replace: p.name, linked -%}{%- endunless -%}{%- endfor -%}{{ words | markdownify | remove: "<p>" | remove: "</p>" | strip }}

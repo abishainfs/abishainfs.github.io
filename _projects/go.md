@@ -15,8 +15,6 @@ facts:
   value: 'GO Mate, the physical device: form, modelling and visualisation; the Memoryscapes feature'
 - label: Methods
   value: Survey of 33 people, card sorting, usability testing
-- label: More
-  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/phygital-products-bd3007-monsoon-2023/go-plan-explore-go-monsoon-2023-ug190029)'
 sections:
 - kind: full
   image: /images/go/01-in-hand.jpg

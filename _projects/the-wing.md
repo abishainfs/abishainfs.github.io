@@ -14,8 +14,6 @@ facts:
   value: Runner-up, Design Culture Award 2022, ARCH College, Jaipur
 - label: Status
   value: Concept
-- label: More
-  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/nature-and-form-bd2006-spring-2021/a-seating-artefact-the-wing-spring-2021-ug190029)'
 sections:
 - kind: full
   image: /images/the-wing/01-beach.jpg

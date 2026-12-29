@@ -433,6 +433,17 @@ content:
           - { name: text, label: Text, type: text }
           - { name: source, label: Source, type: string }
           - { name: link, label: PDF, type: string }
+  - name: acknowledgements
+    label: Acknowledgements
+    type: file
+    path: _data/acknowledgements.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: when, label: Year, type: string }
+      - { name: from, label: Where it was written, type: string }
+      - { name: link, label: Link (optional), type: string }
+      - { name: text, label: Text, type: text }
   - name: writing
     label: Writing list
     type: file

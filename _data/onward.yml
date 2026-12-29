@@ -4,4 +4,5 @@
 - { from: /threads/, to: /writing/, name: writing }
 - { from: /writing/, to: /ethos/, name: ethos }
 - { from: /ethos/, to: /cv/, name: CV }
+- { from: /acknowledgements/, to: /cv/, name: CV }
 - { from: /cv/, to: /contact/, name: contact }

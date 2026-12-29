@@ -3,7 +3,8 @@ description: What Abishai Choragudi believes about design, and what he is readin
 layout: default
 title: ethos
 ---
-<h1 class="bar"><b>ethos</b><a href="{{ '/' | relative_url }}">work</a></h1>
+<h1 class="sr">ethos</h1>
+<p class="bar tabs"><a href="{{ '/ethos/' | relative_url }}" aria-current="page">ethos</a><a href="{{ '/acknowledgements/' | relative_url }}">acknowledgements</a></p>
 <div class="lead">{{ site.data.ethos.intro | markdownify }}</div>
 <ol class="beliefs">
 {%- for b in site.data.ethos.beliefs %}

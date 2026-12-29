@@ -1,4 +1,4 @@
 <section class="people">
 <h2>{{ site.data.people.title }}</h2>
-<ul>{% for p in site.data.people.people %}<li><b>{% include who.html text=p.name %}</b>{{ p.line | markdownify | strip }}</li>{% endfor %}</ul>
+<ul>{% for p in site.data.people.people %}<li><b>{{ p.name }}</b>{{ p.line | markdownify | strip }}</li>{% endfor %}</ul>
 </section>

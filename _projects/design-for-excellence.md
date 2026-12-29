@@ -14,8 +14,6 @@ facts:
   value: Manufacturing, production planning, packaging and logistics
 - label: Guides
   value: Sadasivan Iyer, Shrenee Dudhaiya
-- label: More
-  value: '[Project on the CEPT portfolio](https://portfolio.cept.ac.in/fd/df-x-an-immersion-bd3003-monsoon-2022/a-search-for-excellence-monsoon-2022-ug190029)'
 sections:
 - kind: text
   text: 'This is not a design project in the traditional sense of the word. The world is already polluted with enough designed objects, so I took one that exists, a showerhead, left its shape alone, and proposed change only in the way it is made.'

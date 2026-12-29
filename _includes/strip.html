@@ -1,0 +1,9 @@
+{%- comment %} One line of pictures without captions; "caption" is the credit for all of them. {% endcomment -%}
+<figure class="reel">
+<div class="run" tabindex="0" role="group" aria-label="Pictures, scroll sideways">
+{%- for i in include.images %}{% assign z = site.data.sizes[i.image] %}
+<a class="zoom{% if i.clean %} whole{% endif %}" href="{{ i.image | relative_url }}" data-caption="{{ i.caption | default: include.caption | smartify | escape }}" style="--k:{{ z[0] | times: 1.0 | divided_by: z[1] | round: 4 }}"><img src="{{ i.image | relative_url }}" alt="{{ i.alt | escape }}" width="{{ z[0] }}" height="{{ z[1] }}"{% include srcset.html src=i.image phone="80vw" %} loading="lazy"></a>
+{%- endfor %}
+</div>
+<figcaption><span class="says">{{ include.caption | smartify }}</span><span class="steps"><button type="button" class="prev" aria-label="Back">←</button><button type="button" class="nxt" aria-label="Further">→</button></span></figcaption>
+</figure>

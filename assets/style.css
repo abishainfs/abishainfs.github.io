@@ -851,12 +851,19 @@ main .sheet{font-size:.86rem}.text-serif main .sheet{font-size:calc(.86rem*var(-
 a.who::after,.project dl a.who::after{content:none!important}
 /* An X closes things */
 :is(.close,.shut) svg{display:block;width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round}
-.close{padding:.65rem}.overlay .close{top:.45rem}.zoomed .close{top:.35rem}
-.overlay .project>.bar .quiet{margin-right:2.9rem}
+.close{padding:.65rem}.zoomed .close{top:.35rem}
+/* Sticky and not fixed: while the panel slides in, a fixed button is measured from the panel instead of the window, and jumps from the middle to the right. */
+.overlay .close{position:sticky;top:.45rem;right:auto;left:auto;display:block;width:2.45rem;height:2.45rem;margin:0 -.4rem -2.45rem auto}
+.overlay .project>.bar .quiet{margin-right:2.4rem}
+/* A project that is opened as a page of its own (after a refresh, or from a link) has the same X in the same place */
+main .project:not(.deep)>.bar{position:sticky;top:0;z-index:6;background:var(--bg)}
+main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
+.shut.leave{color:var(--ink);padding:.65rem;margin:-.65rem -.65rem -.65rem 0}
+.overlay .leave{display:none}
+@media print{.leave{display:none}}
 .beside .shut{padding:.5rem;margin:-.5rem;color:var(--ink)}.beside .shut svg{width:.9rem;height:.9rem}
-/* Serious work is purple, the rest is grey: in the tabs and in the list */
-.tabs a.serious,.index .serious a{color:var(--link)}
-.tabs a.unserious,.index .unserious a{color:var(--quiet)}
+/* In all work, the list itself is purple, and what stands below it is grey */
+.index.loose a{color:var(--quiet)}
 /* The shelf */
 .body>.shelf{grid-column:1/-1}
 .shelf .sorts{justify-content:flex-start;gap:.3rem 1.05rem;padding:0 0 2rem}
@@ -878,3 +885,25 @@ a.who::after,.project dl a.who::after{content:none!important}
 .slips .now button{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
 @media(max-width:760px){.switch{margin:-1.1rem 0 0 -1.1rem}.machine.runs .slips figure,.machine.runs .slips figure.now{display:grid;grid-template-columns:6.5rem 1fr;gap:.9rem;align-items:start}.body .slips img{height:auto}}
 
+
+/* One strip of pictures: swipe it, use the arrows, or enlarge one and go through them */
+.reel{grid-column:1/-1;min-width:0}
+.reel .run{--tall:19rem;display:flex;gap:1.2rem;overflow:auto hidden;overscroll-behavior-x:contain;scrollbar-width:none}
+.reel .run::-webkit-scrollbar{display:none}
+.body .reel a.zoom{flex:none;width:calc(var(--tall)*var(--k));height:var(--tall)}
+.body .reel img{width:100%;height:100%;max-height:none}
+.reel figcaption{display:flex;justify-content:space-between}.reel .steps button:disabled{opacity:.25;cursor:default}
+@media(max-width:760px){.reel .run{--tall:15rem;gap:.8rem}}
+
+/* The enquiry: the quick drawing that goes back to the client */
+.order .sketch{margin-top:1.6rem}
+.order .sketch svg{display:block;width:100%;max-width:21rem;height:auto;margin:.8rem 0;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.order .sketch .size{stroke:var(--hot);stroke-width:1}.order .sketch text{fill:var(--hot-ink);stroke:none;font:400 13px var(--sans)}
+.order .sketch p.said{margin:0;font:400 1.42rem/1.5 var(--serif)}
+.order.runs{height:470vh}
+.order.runs .sketch{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden}
+.order.runs .sketch svg{flex:0 1 auto;min-height:0;max-height:25rem}
+@media(max-width:760px){.order .sketch p.said{font-size:1.1rem}.order.runs .client{min-height:16.5rem}
+.order.runs .sketch{padding-left:2.1rem;display:grid;grid-template:auto 1fr auto/auto 1fr;column-gap:1rem;justify-content:start}
+.order.runs .sketch .label:first-child{grid-column:1/-1}.order.runs .sketch svg{grid-area:2/1/4/2;width:auto;height:14rem;max-height:none;margin:.5rem 0 0}.order .sketch text{font-size:17px}
+.order.runs .sketch .label.agreed{grid-area:2/2;align-self:end}.order.runs .sketch p.said{grid-area:3/2;margin-bottom:.4rem;line-height:1.3}}

@@ -21,7 +21,7 @@ content:
       default: { sort: order, order: asc }
     fields:
       - { name: password, label: 'Behind the password (Accessibility of Joy only)', type: boolean }
-      - { name: unserious, label: 'Unserious (grey in all work; leave off for serious work, which is purple)', type: boolean, default: false }
+      - { name: experiment, label: 'Experiment (listed under experiments in all work)', type: boolean, default: false }
       - { name: title, label: Title, type: string, required: true }
       - { name: subtitle, label: Subtitle, type: string }
       - { name: year, label: Year (used for sorting), type: number }
@@ -85,6 +85,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: strip, label: 'One strip of pictures, without captions (caption = the credit)' }
                 - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -184,6 +185,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: strip, label: 'One strip of pictures, without captions (caption = the credit)' }
                 - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
@@ -282,6 +284,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: strip, label: 'One strip of pictures, without captions (caption = the credit)' }
                 - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }

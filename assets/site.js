@@ -21,7 +21,7 @@
       if (!project) throw 0;
       clearTimeout(timer); overlay.classList.remove('closing');
       body.replaceChildren(document.adoptNode(project));
-      galleries(body); papers(body); orders(body); rooms(body); locks(body); window.stories?.(body); window.dwgs?.(body); window.machines?.(body); window.clips?.(body); arrive(body);
+      galleries(body); papers(body); reels(body); orders(body); rooms(body); locks(body); window.stories?.(body); window.dwgs?.(body); window.machines?.(body); window.clips?.(body); arrive(body);
       document.title = doc.title;
       if (!overlay.open) overlay.show();
       overlay.scrollTop = 0;
@@ -76,12 +76,23 @@
       p.addEventListener('pointerup', drop); p.addEventListener('pointercancel', drop);
     });
   }
+  // One strip of pictures: swipe, or use the arrows.
+  function reels(root) {
+    root.querySelectorAll('.reel').forEach(g => {
+      const run = g.querySelector('.run'), prev = g.querySelector('.prev'), nxt = g.querySelector('.nxt');
+      const go = d => run.scrollBy({ left: d * run.clientWidth * .8, behavior: still.matches ? 'auto' : 'smooth' });
+      const ends = () => { prev.disabled = run.scrollLeft < 4; nxt.disabled = run.scrollLeft > run.scrollWidth - run.clientWidth - 4; };
+      prev.onclick = () => go(-1); nxt.onclick = () => go(1);
+      run.addEventListener('scroll', ends, { passive: true }); new ResizeObserver(ends).observe(run);
+    });
+  }
   // One enquiry on the Casegoods page. Scrolling draws a thread from each phrase, through one person, to the team that needed it.
   function orders(root) {
     root.querySelectorAll('.order').forEach(box => {
       if (still.matches) return;
       const stage = box.querySelector('.stage'), svg = box.querySelector('.strings'), me = box.querySelector('.me');
-      const rows = [...box.querySelectorAll('.row')], says = [...box.querySelectorAll('.says li')], reply = box.querySelectorAll('.reply');
+      const rows = [...box.querySelectorAll('.row[data-from]')], late = [...box.querySelectorAll('.row:not([data-from])')], sketch = box.querySelector('.sketch'), lines = [...sketch.querySelectorAll('.line')], sizes = sketch.querySelectorAll('.size,text'), said = sketch.querySelectorAll('.agreed'), says = [...box.querySelectorAll('.says li')], reply = box.querySelectorAll('.reply'), told = [...box.querySelector('.client').children].filter(e => e !== sketch);
+      lines.forEach(l => { l.setAttribute('pathLength', 1); l.style.strokeDasharray = 1; });
       const NS = 'http://www.w3.org/2000/svg', add = (n, c) => { const e = document.createElementNS(NS, n); if (c) e.setAttribute('class', c); svg.append(e); return e; };
       box.classList.add('runs');
       const post = add('path', 'post');
@@ -119,7 +130,8 @@
         me.style.whiteSpace = 'nowrap';
       }
       let v = -1, due = 0;
-      function draw(p) {
+      function draw(all) {
+        const p = all / .62; // the threads take the first part, the drawing for the client the rest
         threads.forEach(k => {
           const on = ease(p, k.at, k.at + .12), back = ease(p, .76, .84);
           // What was known runs from the client. What was missing runs back to them.
@@ -131,7 +143,15 @@
         });
         stage.style.setProperty('--faded', (ease(p, .1, .3) * 100).toFixed(0) + '%');
         reply.forEach(e => e.style.opacity = ease(p, .68, .76));
-        const stop = [0, .13, .48, .84, 9];
+        const gone = ease(all, .6, .65), yes = ease(all, .87, .91);
+        told.forEach(e => { if (gone || !e.classList.contains('reply')) e.style.opacity = 1 - gone; });
+        svg.style.opacity = me.style.opacity = 1 - gone;
+        sketch.style.opacity = ease(all, .64, .67); sketch.style.visibility = all > .64 ? 'visible' : 'hidden';
+        lines.forEach((l, i) => l.style.strokeDashoffset = 1 - ease(all, .66 + i / lines.length * .1, .7 + i / lines.length * .1));
+        sizes.forEach((l, i) => l.style.opacity = ease(all, .77 + i * .004, .8 + i * .004));
+        said.forEach(e => e.style.opacity = yes);
+        late.forEach(e => { e.querySelector('.open').style.opacity = ease(all, .64, .68) * (1 - yes); e.querySelector('.set').style.opacity = yes; });
+        const stop = [0, .13, .48, .97, 1.4, 9];
         says.forEach((e, i) => e.style.opacity = (i ? ease(p, stop[i], stop[i] + .035) : 1) * (1 - ease(p, stop[i + 1] - .035, stop[i + 1])));
       }
       const top = () => parseFloat(getComputedStyle(stage).top) || 0;
@@ -380,7 +400,7 @@
       i.addEventListener('load', done, { once: true }); i.addEventListener('error', done, { once: true });
     });
   }
-  galleries(document); papers(document); orders(document); rooms(document); locks(document); window.stories?.(document); window.dwgs?.(document); window.machines?.(document); arrive(document);
+  galleries(document); papers(document); reels(document); orders(document); rooms(document); locks(document); window.stories?.(document); window.dwgs?.(document); window.machines?.(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open) return;
@@ -592,26 +612,11 @@ if (drawer) {
 }
 }
 
-// The list of all work: serious, unserious or everything. The choice is kept in the address, so /all/#unserious can be shared.
-{
-  const list = document.querySelector('.index'), tabs = [...document.querySelectorAll('.tabs a[href*="/all/"]')];
-  if (list && tabs.length && document.querySelector('.index .serious')) {
-    const loose = document.querySelector('.index.loose'), rows = [...list.children, ...loose.children];
-    const only = () => {
-      const want = location.hash.slice(1), one = ['serious', 'unserious'].includes(want) ? want : '';
-      rows.forEach(r => r.hidden = !!one && !r.classList.contains(one));
-      loose.hidden = loose.previousElementSibling.hidden = [...loose.children].every(r => r.hidden);
-      tabs.forEach(t => t.hash.slice(1) === one ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current'));
-    };
-    tabs.forEach(t => t.addEventListener('click', e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); history.replaceState(history.state, '', t.href); only(); }));
-    addEventListener('hashchange', only); only();
-    // The small picture under the about text is only fetched when a row is pointed at.
-    if (matchMedia('(hover:hover) and (min-width:761px) and (min-height:761px)').matches) rows.forEach(r => r.dataset.peek && r.addEventListener('pointerenter', () => {
-      const i = new Image(); i.className = 'peek'; i.alt = ''; i.src = r.dataset.peek;
-      i.decode().catch(() => {}).then(() => { r.append(i); i.getBoundingClientRect(); i.classList.add('in'); });
-    }, { once: true }));
-  }
-}
+// All work: the small picture under the about text is only fetched when a row is pointed at.
+if (matchMedia('(hover:hover) and (min-width:761px) and (min-height:761px)').matches) document.querySelectorAll('.index [data-peek]').forEach(r => r.addEventListener('pointerenter', () => {
+  const i = new Image(); i.className = 'peek'; i.alt = ''; i.src = r.dataset.peek;
+  i.decode().catch(() => {}).then(() => { r.append(i); i.getBoundingClientRect(); i.classList.add('in'); });
+}, { once: true }));
 // The shelf of publications: show one kind.
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-shelf]'); if (!b) return;

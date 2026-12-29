@@ -1,11 +1,12 @@
 {%- assign e = site.data.enquiry -%}
 <div class="order"><div class="stage">
 <svg class="strings" aria-hidden="true"></svg>
-<div class="client"><p class="label">{{ e.before }}</p><blockquote>{{ e.message }}</blockquote><p class="label reply">{{ e.between }}</p><blockquote class="reply">{{ e.reply }}</blockquote></div>
+<div class="client"><p class="label">{{ e.before }}</p><blockquote>{{ e.message }}</blockquote><p class="label reply">{{ e.between }}</p><blockquote class="reply">{{ e.reply }}</blockquote>
+<div class="sketch"><p class="label">{{ e.sketch }}</p><svg preserveAspectRatio="xMinYMid" viewBox="0 0 330 299" role="img" aria-label="{{ e.sketch_alt | escape }}"><path class="line" d="M8 292.8V8"/><path class="line" d="M133 292.8V8"/><path class="line" d="M258 292.8V8"/><path class="line" d="M8 288.8H258"/><path class="line" d="M8 167.2H258"/><path class="line" d="M8 86.2H258"/><path class="line" d="M8 45.7H258"/><path class="line" d="M8 12.0H258"/><path class="size" d="M276 288.8h8M276 167.2h8M280 288.8V167.2"/><text x="292" y="232.5">900</text><path class="size" d="M276 167.2h8M276 86.2h8M280 167.2V86.2"/><text x="292" y="131.2">600</text><path class="size" d="M276 86.2h8M276 45.7h8M280 86.2V45.7"/><text x="292" y="70.5">300</text><path class="size" d="M276 45.7h8M276 12.0h8M280 45.7V12.0"/><text x="292" y="33.4">250</text></svg><p class="label agreed">{{ e.after }}</p><p class="said agreed">{{ e.agreed }}</p></div></div>
 <span class="me" aria-hidden="true">me</span>
 <ul class="teams">
 {%- for t in e.teams %}
-<li><span class="label">{{ t.name }}</span><ul>{% for r in t.rows %}<li class="row" data-from="{{ r.from }}"{% if r.ask %} data-ask="1"{% endif %}>{% if r.ask %}<span class="open" aria-hidden="true">{{ r.ask }}</span>{% endif %}<span class="set">{{ r.text }}</span></li>{% endfor %}</ul></li>
+<li><span class="label">{{ t.name }}</span><ul>{% for r in t.rows %}<li class="row"{% if r.from %} data-from="{{ r.from }}"{% endif %}{% if r.ask %} data-ask="1"{% endif %}>{% if r.ask %}<span class="open" aria-hidden="true">{{ r.ask }}</span>{% endif %}<span class="set">{{ r.text }}</span></li>{% endfor %}</ul></li>
 {%- endfor %}
 </ul>
 <ol class="says">{% for l in e.says %}<li>{{ l }}{% if forloop.first %}<span class="hint">{{ e.hint }}</span>{% endif %}</li>{% endfor %}</ol>

@@ -21,12 +21,12 @@ sections:
   clean: true
   image: /images/deep-drift/01-red-pen.jpg
   alt: Line drawings of the chair from the front, side and top, corrected in red and green pen, with small red capsules drawn around them
-  caption: Red pen over the early drawings, with capsules everywhere
+  caption: 'Casegoods Studio / Red pen over the early drawings, with capsules everywhere'
 - kind: full
   clean: true
   image: /images/deep-drift/02-logicboard.jpg
   alt: Plan drawing of the chair covered in handwritten notes in green ink, with the corner piece shaded
-  caption: The logicboard. I wrote down why each dimension is what it is
+  caption: 'Casegoods Studio / The logicboard. I wrote down why each dimension is what it is'
 - kind: text
   text: |-
     This is the plan of the chair, with my notes on it. We kept changing things, so I needed one place to keep track of which dimensions were fixed, which ones depended on something else, and which ones were important for Deviji, who was building it.
@@ -41,30 +41,30 @@ sections:
   images:
   - image: /images/deep-drift/03-surface.jpg
     alt: Two views of the green surface model where the arm meets the back, with a red arrow drawn on it
-    caption: The surface between the arm and the back
+    caption: 'Casegoods Studio / The surface between the arm and the back'
   - image: /images/deep-drift/04-marked-photo.jpg
     alt: Photograph of the corner of the chair with coloured outlines drawn over it
-    caption: Working out what is happening, on top of a photo
+    caption: 'Casegoods Studio / Working out what is happening, on top of a photo'
 - kind: gallery
   images:
   - image: /images/deep-drift/16-idea-arm.jpg
     clean: true
     alt: Grey model of a leg cut into the underside of an armrest
-    caption: An idea for how the leg meets the arm
+    caption: 'Casegoods Studio / An idea for how the leg meets the arm'
   - image: /images/deep-drift/17-idea-back.jpg
     clean: true
     alt: Grey model of a leg meeting the end of a backrest
-    caption: And one for how it meets the back
+    caption: 'Casegoods Studio / And one for how it meets the back'
 - kind: full
   clean: true
   image: /images/deep-drift/18-rhino.jpg
   alt: Rhino window with four views of the backrest, curved from above and leaning back from the side
-  caption: The backrest in Rhino, from four sides
+  caption: 'Casegoods Studio / The backrest in Rhino, from four sides'
 - kind: full
   clean: true
   image: /images/deep-drift/19-legs.jpg
   alt: Two front views of the chair in green line on black, one with front legs that lean out above the seat and one with straight front legs
-  caption: Front legs that lean out towards the arms, or straight ones
+  caption: 'Casegoods Studio / Front legs that lean out towards the arms, or straight ones'
 - kind: slot
   caption: 'Screenshots: the surfacing in Autodesk Fusion'
 - kind: part
@@ -72,7 +72,7 @@ sections:
 - kind: full
   image: /images/deep-drift/05-three-boards.jpg
   alt: Grey wireframe model of the backrest pulled apart into three curved boards, with the lowest one continuing into both arms
-  caption: The first version, in three strips
+  caption: 'Casegoods Studio / The first version, in three strips'
 - kind: text
   text: |-
     The first version of the back was not steam-bent. It was made of three strips, one on top of the other, and the lowest one carried on into the arms. All of it was then cut and carved by hand. This is the one that was shown at India Design ID 2025.
@@ -88,17 +88,17 @@ sections:
 - kind: full
   image: /images/deep-drift/08-boards-clamped.jpg
   alt: Close view of the stacked boards of the backrest, with their end grain showing, clamped to a leg
-  caption: The strips, before carving. This one is for the lounge
+  caption: 'Casegoods Studio / The strips, before carving. This one is for the lounge'
 - kind: part
   text: The corner
 - kind: gallery
   images:
   - image: /images/deep-drift/06-joint-40.jpg
     alt: Top view of the corner joint in Rhino, with a 40 millimetre extension and a 17.7 millimetre gap to the leg
-    caption: Case 1, 40 mm
+    caption: 'Casegoods Studio / Case 1, 40 mm'
   - image: /images/deep-drift/07-joint-50.jpg
     alt: Top view of the corner joint in Rhino, with a 50 millimetre extension and a 6 millimetre gap to the leg
-    caption: Case 2, 50 mm
+    caption: 'Casegoods Studio / Case 2, 50 mm'
 - kind: text
   text: |-
     This is the joint between the arm and the back, seen from the top. The question here was how far the joint should extend past the corner.
@@ -112,30 +112,30 @@ sections:
 - kind: full
   image: /images/deep-drift/09-marked-corner.jpg
   alt: A piece of ash lying on a full size drawing, with the shapes of the corner and two capsules sketched over the photo in yellow, red and blue
-  caption: The same corner in ash, on its own drawing
+  caption: 'Casegoods Studio / The same corner in ash, on its own drawing'
 - kind: text
   text: 'A surface that looks right on the screen doesn''t always feel right in your hand, so we also printed parts of the corner, filled in the rest with clay, and held them up against the actual chair.'
 - kind: gallery
   images:
   - image: /images/deep-drift/12-print-clay.jpg
     alt: A small printed chair and a full size corner in grey print and brown clay, on top of a drawing
-    caption: A print, some clay, and the drawing
+    caption: 'Casegoods Studio / A print, some clay, and the drawing'
   - image: /images/deep-drift/13-clay.jpg
     alt: The whole corner modelled in brown clay
-    caption: The corner, fully in clay
+    caption: 'Casegoods Studio / The corner, fully in clay'
   - image: /images/deep-drift/14-looking.jpg
     alt: Abishai looking closely along the back of a chair prototype
-    caption: Looking along the curve
+    caption: 'Casegoods Studio / Looking along the curve'
 - kind: full
   image: /images/deep-drift/11-corner-ash.jpg
   alt: The corner in pale ash on a workbench, with the back sweeping down into the arm
-  caption: 'The corner, in ash'
+  caption: 'Casegoods Studio / The corner, in ash'
 - kind: part
   text: Sitting in it
 - kind: full
   image: /images/deep-drift/10-lounge.jpg
   alt: Abishai sitting in an unfinished lounge chair held together by clamps, in the workshop
-  caption: Trying the lounge while it's still held together by clamps
+  caption: 'Casegoods Studio / Trying the lounge while it''s still held together by clamps'
 - kind: text
   text: |-
     An earlier back was at around 5°, and it almost felt like the chair wanted to throw you forwards! So this went up to about 15°. The arms of the first prototype were 630 mm from the floor, which was too short, so they became 650.
@@ -150,14 +150,14 @@ sections:
   text: Small ones
 - kind: full
   image: /images/drift-series/56-models-close.jpg
-  caption: 'The one on the left is a version that never came to be'
+  caption: 'Casegoods Studio / The one on the left is a version that never came to be'
   alt: 'Black and white photo of a dark and a white small chair, close together, seen from behind'
 - kind: gallery
   images:
   - image: /images/deep-drift/21-orange-model.jpg
-    caption: 'The same version in orange, which was a bit of a digression'
+    caption: 'Casegoods Studio / The same version in orange, which was a bit of a digression'
     alt: 'A small orange chair with arms, on grey paper'
   - image: /images/drift-series/55-model-back.jpg
-    caption: 'From the back'
+    caption: 'Casegoods Studio / From the back'
     alt: 'Black and white photo of the same small chair from behind'
 ---

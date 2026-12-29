@@ -4,7 +4,6 @@ subtitle: 'A few drawings'
 undated: true
 year: 2022
 order: 25
-unserious: true
 cover: /images/odds-and-ends/02-thol.jpg
 blurb: 'Drawings that never became projects, but that I still like.'
 years: 2018–2022

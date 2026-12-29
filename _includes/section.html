@@ -36,6 +36,8 @@
 {% include gallery.html images=s.images caption=s.caption %}
 {%- elsif s.kind == "justified" -%}
 {% include justified.html images=s.images height=s.height %}
+{%- elsif s.kind == "strip" -%}
+{% include strip.html images=s.images caption=s.caption %}
 {%- elsif s.kind == "scroll" -%}
 {% include scroll.html drawing=s.drawing images=s.images caption=s.caption alt=s.alt %}
 {%- elsif s.kind == "pair" -%}

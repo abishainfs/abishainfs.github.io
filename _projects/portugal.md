@@ -3,7 +3,7 @@ title: Portuguese Duo
 subtitle: A holder and a hanger
 year: 2023
 order: 12
-unserious: true
+experiment: true
 cover: /images/portugal/01-chhotu.jpg
 facts:
 - label: Context

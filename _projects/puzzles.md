@@ -3,7 +3,7 @@ title: A Journey Through Puzzles
 subtitle: 'Two puzzles from a summer course'
 year: 2024
 order: 13
-unserious: true
+experiment: true
 cover: /images/puzzles/01-wire-maze.jpg
 facts:
 - label: Context

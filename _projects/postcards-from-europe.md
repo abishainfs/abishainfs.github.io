@@ -3,7 +3,7 @@ title: Postcards from Europe
 subtitle: Summer 2022
 year: 2022
 order: 20
-unserious: true
+experiment: true
 cover: /images/postcards-from-europe/04-belem.jpg
 facts:
 - label: Medium

@@ -2,7 +2,7 @@
 layout: default
 ---
 <article class="project">
-<div class="bar"><a href="{{ '/' | relative_url }}" class="back"><b>work</b></a><span class="quiet">{% unless page.undated %}{{ page.years | default: page.year }}{% endunless %}</span></div>
+<div class="bar"><a href="{{ '/' | relative_url }}" class="back"><b>work</b></a><span class="quiet">{% unless page.undated %}{{ page.years | default: page.year }}{% endunless %}</span><a class="shut leave" href="{{ '/' | relative_url }}" data-plain aria-label="Close, back to the work" title="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11"/></svg></a></div>
 <header>
 <h1>{{ page.title }}</h1>
 <p>{{ page.subtitle | smartify }}</p>

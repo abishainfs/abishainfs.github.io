@@ -18,26 +18,26 @@ facts:
 sections:
 - kind: full
   image: /images/casegoods/12-with-prototype.jpg
-  caption: 'Checking a prototype'
+  caption: 'Casegoods Studio / Checking a prototype'
   alt: Abishai looking closely along the backrest of a chair prototype in the workshop
 - kind: text
   text: On paper I was a product designer and communications coordinator. In practice that meant developing furniture and bespoke projects, answering clients, talking to the workshop, and working out what on earth needed to happen next.
 - kind: gallery
   images:
   - image: /images/casegoods/01-sketch.jpg
-    caption: 'Working out a lamp part'
+    caption: 'Casegoods Studio / Working out a lamp part'
     alt: Blue ink sketches of a small lamp part, with a fountain pen and a printed piece on the page
   - image: /images/casegoods/02-lamp-drawing.jpg
-    caption: 'The part, standing on its drawing'
+    caption: 'Casegoods Studio / The part, standing on its drawing'
     alt: A turned metal cup standing on its technical drawing
   - image: /images/casegoods/06-lamp.jpg
     alt: A small metal bowl lamp, lit, on a desk
-    caption: Front Facing Light, prototype
+    caption: 'Casegoods Studio / Front Facing Light, prototype'
 - kind: full
   clean: true
   image: /images/casegoods-drawn/43-line-up.jpg
   alt: Line drawing of chairs, tables and lamps overlapping on one floor, all at the same scale
-  caption: 'Some of the pieces I drew there, all at the same scale'
+  caption: 'Casegoods Studio / Some of the pieces I drew there, all at the same scale'
 - kind: text
   text: |-
     **With the workshop**
@@ -59,26 +59,26 @@ sections:
 - kind: gallery
   images:
   - image: /images/casegoods/05-workshop.jpg
-    caption: 'Inside a brass cylinder'
+    caption: 'Casegoods Studio / Inside a brass cylinder'
     alt: Two people in the workshop looking into a brass cylinder, one holding a tool inside it
   - image: /images/casegoods/09-grinding.jpg
-    caption: 'Grinding a backrest'
+    caption: 'Casegoods Studio / Grinding a backrest'
     alt: A grinder shaping the backrest of a chair, in black and white
   - image: /images/casegoods/03-laser.jpg
     alt: A laser head over a dark red wooden block
-    caption: Building Blocks
+    caption: 'Casegoods Studio / Building Blocks'
   - image: /images/casegoods/07-block.jpg
     alt: A long red wooden block with a small engraved logo, in dappled light
-    caption: Building Blocks
+    caption: 'Casegoods Studio / Building Blocks'
 - kind: gallery
   images:
   - image: /images/casegoods/10-abishai.jpg
-    caption: 'With the Drift chair'
+    caption: 'Casegoods Studio / With the Drift chair'
     alt: Abishai standing behind the Drift chair at an exhibition, in black and white
   - image: /images/casegoods/11-carrying.jpg
-    caption: 'Moving the chair'
+    caption: 'Casegoods Studio / Moving the chair'
     alt: Abishai carrying the Drift chair, smiling
-  caption: India Design ID 2025
+  caption: 'Casegoods Studio / India Design ID 2025'
 - kind: text
   text: 'Even after a piece leaves the workshop, there''s dispatch, loans, care and repair to look after.'
 - kind: note
@@ -100,29 +100,22 @@ sections:
     **These days**
 
     The studio has a new gallery in Mumbai now. These were taken there between October and December 2026, after I'd left for Belgium, so the room and the photographs aren't mine. (The [Drift chair](/work/drift-series/) is in there too, though!)
-- kind: justified
-  height: 17
+- kind: strip
+  caption: 'Courtesy of Casegoods Studio'
   images:
   - image: /images/casegoods/20-gallery-wall.jpg
-    caption: 'The gallery'
     alt: A long daybed in rust-coloured cloth under a weathered plaster wall, with wooden armchairs, a low table and a tube light
   - image: /images/casegoods/21-gallery-above.jpg
-    caption: 'From above'
     alt: The gallery seen from upstairs, with a skylight, a tall glazed cabinet, chairs and plants
   - image: /images/casegoods/22-woven.jpg
-    caption: 'Woven chairs and stools'
     alt: Low wooden chairs and stools with woven seats, scattered on a grey stone floor
   - image: /images/casegoods/24-woven-close.jpg
-    caption: 'How the back is tied on'
     alt: Close view of a dark chair frame with a woven back tied to it
   - image: /images/casegoods/26-leg.jpg
-    caption: 'A leg, close'
     alt: Close view of a turned wooden leg meeting a thick wooden rail
   - image: /images/casegoods/23-table.jpg
-    caption: 'A round table'
     alt: A round wooden table with a darker pentagon in the middle of its top
   - image: /images/casegoods/25-brass.jpg
-    caption: 'Brass, in a cabinet'
     alt: Small polished brass vessels on a wooden shelf in a glazed cabinet
 - kind: text
   id: nakashima

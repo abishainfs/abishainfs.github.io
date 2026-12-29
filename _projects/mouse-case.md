@@ -3,7 +3,7 @@ title: 'Mouse Case'
 subtitle: 'My first try at vacuum forming'
 year: 2022
 order: 18
-unserious: true
+experiment: true
 cover: /images/mouse-case/05-open.jpg
 blurb: "A vacuum-formed case for my computer mouse, made to learn how vacuum forming works."
 facts:

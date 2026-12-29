@@ -1,0 +1,143 @@
+# Question Lens (/question-lens/). The words on the page; the rules that find things in a question are in assets/lens.js, by id.
+# Everything from the interviews is anonymous and reworded: no names, no quotes from the people I spoke to, no figures, nothing about anybody's health.
+
+# Where a question can reach. "start" is the beginning of a question that would reach there.
+directions:
+- { id: day, name: 'a particular day', start: 'Can you tell me about the last time you' }
+- { id: usual, name: 'an ordinary day', start: 'What do you usually do when' }
+- { id: people, name: 'other people', start: 'Who else is there when' }
+- { id: wish, name: 'what they’d like', start: 'What do you wish somebody had told you about' }
+- { id: why, name: 'the reasons', start: 'What made you decide to' }
+- { id: feel, name: 'how it feels', start: 'What was it like for you when' }
+
+# How a question pulls. "bias" is the name in the list of The Decision Lab, and "note" is one line from my own notes.
+# "start" begins a question that would balance it.
+pulls:
+- id: yesno
+  name: Yes or no
+  bias: { name: decision fatigue, slug: decision-fatigue }
+  is: 'The mesh is so tight that only one word fits through, and a tired person will take the shortest way out.'
+  brings: 'a quick answer, and one you can count'
+  slips: 'everything behind it'
+  start: 'What happened when'
+  note: 'Did you get any feedback about it?'
+- id: leading
+  name: Leading
+  bias: { name: suggestibility, slug: suggestibility }
+  is: 'The whole net leans towards the answer you’re hoping for.'
+  brings: 'whether your idea sounds reasonable to them'
+  slips: 'the idea they would have had'
+  start: 'What would you leave exactly the way it is about'
+  note: 'We asked if a single-use version would be better, and that was our own idea.'
+- id: double
+  name: Two in one
+  bias: { name: bundling bias, slug: bundling-bias }
+  is: 'Two nets thrown at once, and they get tangled.'
+  brings: 'two subjects, when there isn’t much time'
+  slips: 'whichever half they don’t pick'
+  start: 'What is it like to'
+  note: 'We put three things into one question, and they asked us what the question was.'
+- id: imagined
+  name: Imagined future
+  bias: { name: projection bias, slug: projection-bias }
+  is: 'It’s cast over water that isn’t there yet, and people are kind about things they’ll never have to do.'
+  brings: 'what they hope for'
+  slips: 'what they really do'
+  start: 'Can you tell me about the last time you'
+  note: 'We asked what they would do with a better material, which we hadn’t found yet.'
+- id: presumed
+  name: Already in the net
+  bias: { name: framing effect, slug: framing-effect }
+  is: 'You put the fish in yourself, before anybody has said a word.'
+  brings: 'a quick way into the subject'
+  slips: 'that it might not be so'
+  start: 'How would you describe'
+  note: '“What motivates you?” has already decided that they are motivated.'
+- id: highlight
+  name: The highlight
+  bias: { name: peak-end rule, slug: peak-end-rule }
+  is: 'One moment sticks out so far that it lifts everything around it.'
+  brings: 'the moment that stayed with them'
+  slips: 'all the ordinary days around it'
+  start: 'What did you do yesterday'
+  note: 'I asked for the best part of coming there, so I only heard about the good parts.'
+- id: ourwords
+  name: Our words
+  bias: { name: illusion of transparency, slug: illusion-of-transparency }
+  is: 'Your net and theirs are made differently, and there is a gap where they should meet.'
+  brings: 'something precise, if they use the word too'
+  slips: 'what they call it themselves'
+  start: 'What do you call'
+  note: 'I asked patients about “the system”, which is our word for it, and I don’t know what theirs is.'
+- id: ownhabits
+  name: My own habits
+  bias: { name: false consensus effect, slug: false-consensus-effect }
+  is: 'You’re looking at the water, and what you see is mostly yourself.'
+  brings: 'some trust, because you gave something of your own first'
+  slips: 'the habit you’ve never heard of'
+  start: 'What do you usually do when'
+  note: 'We offered our own theory about motivation first, and then asked for theirs.'
+- id: secondhand
+  name: Second hand
+  bias: { name: empathy gap, slug: empathy-gap }
+  is: 'You’re looking through somebody else’s lens, at a fish that is further away than it seems.'
+  brings: 'a pattern that somebody has seen many times'
+  slips: 'the person it’s about'
+  start: 'What have you seen yourself when'
+  note: 'No patient had tried it yet, so everything we knew came from the team.'
+- id: stayed
+  name: Only those who stayed
+  bias: { name: survivorship bias, slug: survivorship-bias }
+  is: 'You count what’s in the net, and forget about the hole.'
+  brings: 'what works, for the people it works for'
+  slips: 'everybody who left, or never came'
+  start: 'What nearly stopped you from'
+  note: 'I asked why people come back, and I only spoke to people who had.'
+- id: polite
+  name: A polite answer
+  bias: { name: response bias, slug: response-bias }
+  is: 'It hangs in a smile. It’s hard to be critical of the people who look after you, or in front of them.'
+  brings: 'what is worth keeping'
+  slips: 'what they’d only say at home'
+  start: 'What do you talk about on the way home from'
+  note: 'People said it was the transport. The team thought there was often something else behind it.'
+- id: heavy
+  name: Too soon
+  bias: { name: affect heuristic, slug: affect-heuristic }
+  is: 'A heavy question goes straight to the bottom, and takes the rest of the conversation with it.'
+  brings: 'what really matters, once there is some trust'
+  slips: 'the trust, if it’s the first thing you ask'
+  start: 'What does a normal morning look like when'
+  note: 'The best advice on the first version was to build up to these.'
+
+# The examples. "came" is what came back, "also" is what came up without anybody asking.
+nets:
+- who: Patients
+  about: 'at a rehabilitation centre for the heart'
+  questions:
+  - ask: 'What is the best part of coming here?'
+    came: 'The team is supportive, and the place is well equipped.'
+  - ask: 'What motivates you to come back?'
+    came: 'There’s a programme laid out for them, and they didn’t think they could keep it up alone.'
+  - ask: 'What are some areas you feel you could be supported more, in terms of the system?'
+    came: ''
+  also: 'One of them hadn’t been told what it would cost.'
+- who: Staff
+  about: 'at the same place'
+  questions:
+  - ask: 'If you could remove one frustrating part of your day, what would it be, or something that takes up too much time?'
+    came: 'No complaints. And then there’s the phone, which they have to answer themselves for a part of the day.'
+  - ask: 'What information do you wish patients had before coming here, or something you would like to remind them of every day?'
+    came: 'To keep breathing, because people hold their breath when they exercise.'
+- who: The hospital team
+  about: 'on a call, about an exercise band we had made'
+  questions:
+  - ask: 'Did you get any feedback from your colleagues about the band?'
+    came: 'The material didn’t feel clean, and the printed exercises might come off in the wash.'
+  - ask: 'Do you think it would be better if we had a single-use one, that you can tear off and throw away?'
+    came: 'Maybe, but it would probably cost more.'
+  - ask: 'If we find a better material, would it be possible to include some exercises on the ward?'
+    came: 'On the ward it should be.'
+  - ask: 'Maybe we can show you how the tag works, and maybe we can think about a place for it, and then check the app. What do you think about it?'
+    came: 'They asked us what the question was.'
+  also: 'Somebody would have to explain the app, because many of the patients are older and don’t use apps.'

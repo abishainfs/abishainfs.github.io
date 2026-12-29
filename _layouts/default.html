@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }} hue-{{ site.data.look.purple | default: "obsidian" }} cards-{{ site.data.look.cards }} text-{{ site.data.look.text }} face-{{ site.data.look.serif }} icon-{{ site.data.look.icon }} filter-{{ site.data.look.filter | default: "none" }} cv-{{ site.data.look.cv | default: "side" }}{% if site.data.look.tint %} tint{% endif %}{% if page.collection == "deep" %} is-deep{% endif %}">
+<html lang="{{ site.lang }}" class="grain-{{ site.data.look.grain }} hue-{{ site.data.look.purple | default: "obsidian" }} cards-{{ site.data.look.cards }} text-{{ page.text | default: site.data.look.text }} face-{{ page.face | default: site.data.look.serif }} icon-{{ site.data.look.icon }} filter-{{ site.data.look.filter | default: "none" }} cv-{{ site.data.look.cv | default: "side" }}{% if site.data.look.tint %} tint{% endif %}{% if page.collection == "deep" %} is-deep{% endif %}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,6 +23,9 @@
 <script>try{const k=JSON.parse(localStorage.look||'{}'),c=document.documentElement.classList;if(k.face&&!/garamond|newsreader/.test(k.face))k.face='face-garamond';if(k.face=='face-newsreader')k.text='text-serif';for(const n in k){[...c].filter(x=>x.startsWith(n+'-')).forEach(x=>c.remove(x));c.add(k[n])}if(k.icon){const i=document.getElementById('icon');i.href=i.href.replace(/[a-z]+\.png/,k.icon.slice(5)+'.png')}}catch{}</script>
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{%- if page.layout == "lens" %}
+<link rel="stylesheet" href="{{ '/assets/lens.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{%- endif %}
 <noscript><style>.live .slides{display:grid;overflow-x:auto}.live .slides a{position:static;opacity:1;visibility:visible}.gallery .steps,.sorts,.switches,.how,.tally{display:none}</style></noscript>
 <script src="{{ '/assets/stories.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/dwg.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
@@ -30,8 +33,9 @@
 <script src="{{ '/assets/almirah.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
-<body>
+<body{% if page.alone %} class="alone"{% endif %}>
 <a class="skip" href="#content">Skip to the work</a>
+{%- unless page.alone %}
 <aside class="about" id="about" aria-label="About">
   <div class="bar"><button type="button" class="about-toggle" aria-pressed="false"><b>about</b></button> <span class="quiet">{{ site.year }}</span></div>
   <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
@@ -45,6 +49,7 @@
     <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>contact</a>
   </nav>
 </aside>
+{%- endunless %}
 <main id="content" tabindex="-1">
 {{ content }}
 {%- assign on = site.data.onward | where: "from", page.url | first %}

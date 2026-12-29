@@ -1,0 +1,143 @@
+/* Question Lens (/question-lens/), a tool that stands alone. Colours and typefaces come from style.css, so the switches under "display" work here too. */
+body.alone{display:block}
+.alone main{width:auto;max-width:92rem;margin:0 auto;padding-inline:var(--gut)}
+.lens{font:400 1.08rem/1.5 var(--serif)}
+.lens p{text-wrap:pretty}
+.lens [hidden]{display:none!important}
+.lens .bar{display:flex;justify-content:space-between}
+.lens header{padding:1.6rem 0 2.2rem;border:0}
+.lens h1{margin:0;font:400 2.5rem/1.1 var(--serif);letter-spacing:-.01em}
+.lens h1 a{color:var(--link)}.lens h1 a:hover{text-decoration:none}
+.lens header p{max-width:38rem;margin-top:.8rem;font:400 1.3rem/1.42 var(--serif)}
+.lens button{padding:0;border:0;background:none;color:var(--link);font:inherit;text-align:left;cursor:pointer}
+.lens button:disabled{color:var(--quiet);cursor:default}
+.lens .hint{max-width:40rem}
+.lens .act{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem}
+.lens .act button{min-height:2.75rem;font-weight:600}
+.lens .act button:hover:not(:disabled),.nets button:hover,.starter:hover span{text-decoration:underline;text-underline-offset:.25em}
+
+.nets{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 2.5rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
+.nets>div{display:flex;flex-wrap:wrap;gap:0 1.3rem;align-items:center}
+.nets button{min-height:2.75rem;font-weight:600}
+.nets [aria-pressed=true]{color:var(--ink)}
+.lens .nets .new{order:-1;font-size:1.3rem}
+.lens .nets>div>.new{order:0;font-size:inherit}
+
+.bench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4rem;align-items:start;padding-top:2.2rem}
+.water{position:sticky;top:1rem}
+
+/* Writing: a page with nothing on it */
+.write label{display:block;font-weight:600}
+.write input,.write textarea,.more-form textarea{display:block;width:100%;margin:0;border:0;border-bottom:1px solid var(--ink);border-radius:0;background:none;color:var(--ink);font:400 1.55rem/1.45 var(--serif);-webkit-appearance:none;appearance:none}
+.write input{margin-bottom:2.2rem;padding:.35rem 0 .5rem}
+.write textarea{min-height:14rem;padding:.35rem 0 .8rem;resize:none;overflow:hidden}
+.write :is(input,textarea):focus,.more-form textarea:focus{outline:0;border-color:var(--link);box-shadow:inset 0 -1px 0 var(--link)}
+.lens ::placeholder{color:var(--quiet);opacity:1}
+.write .hint{margin:.9rem 0 .6rem}
+.lens .write .go{font-size:1.3rem}
+
+/* Questions and answers */
+.read h2{margin:0;font:400 1.15rem/1.4 var(--serif);outline:0}
+.read h2 .who{font-weight:600}
+.asked{margin:.6rem 0 0;padding:0;list-style:none}
+.asked>li{padding:1.05rem 0 1.15rem;border-bottom:1px solid var(--line)}
+.ask,.came{display:grid;grid-template-columns:2.3rem minmax(0,1fr)}
+.lens .ask{width:100%;color:var(--ink);font:400 1.36rem/1.38 var(--serif)}
+.no{color:var(--link);font-weight:600;font-size:1.05rem;line-height:1.8rem;font-variant-numeric:lining-nums}
+.came{margin-top:.45rem}
+.came .no{color:var(--quiet);line-height:inherit}
+.came.none span:last-child{color:var(--quiet);font-style:italic}
+.tags{margin:.35rem 0 0 2.3rem;color:var(--quiet);font-size:.98rem}
+.tags .loose{color:var(--link)}
+.lens mark{border-radius:.15em;background:color-mix(in srgb,var(--link) 13%,transparent);color:inherit;box-shadow:0 .1em 0 var(--link);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.detail{margin:1rem 0 0 2.3rem}
+.pull{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:1.2rem;padding:.9rem 0}
+.pull b{font-weight:600}
+.pull .by{color:var(--quiet)}
+.pull .by button,.verdict p button{min-width:1.2em;color:var(--link);font-weight:600}
+.lens .starter{display:block;padding:.4rem 0;font-weight:600;line-height:1.35}
+.more-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:end;margin-top:1.2rem}
+.more-form textarea{padding:.4rem 0 .5rem;font-size:1.36rem;line-height:1.38;resize:none;overflow:hidden}
+.more-form button{min-height:2.75rem;font-weight:600!important}
+.read>.act{margin-top:.7rem}
+
+/* The water */
+.sea{position:relative;width:min(100%,44rem,max(26rem,64vh));aspect-ratio:1;margin:0 auto}
+.sea canvas{display:block;width:100%;height:100%}
+.lens .dir{position:absolute;transform:translate(-50%,-50%);width:max-content;max-width:6.5rem;padding:.5rem;color:var(--ink);font-size:1.05rem;line-height:1.2;text-align:center}
+.lens .dir.empty{color:var(--quiet);font-style:italic}
+.lens .dir[aria-pressed=true]{color:var(--link)}
+.folded .dir{visibility:hidden}
+.lens .knot{position:absolute;left:0;top:0;width:1.9rem;height:1.9rem;transform:translate(-50%,-50%);border:1px solid var(--link);border-radius:50%;background:var(--bg);color:var(--link);font:600 1rem/1 var(--serif);font-variant-numeric:lining-nums;text-align:center}
+.lens .knot::after{content:'';position:absolute;inset:-.45rem}
+.lens .knot[aria-pressed=true]{z-index:1;background:var(--link);color:var(--bg)}
+.verdict{min-height:4.9rem}
+.verdict p{font-size:1.36rem;line-height:1.38}
+.verdict b{font-weight:600}
+.lens .key{max-width:36rem;margin:.4rem auto 0;text-align:center}
+.haul{max-width:36rem;min-height:9rem;margin:1.2rem auto 0}
+.blank :is(.key,.haul){display:none}
+
+/* Twelve pieces of net */
+.guide{margin-top:4.5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.guide h2{margin:0;font:400 1.9rem/1.2 var(--serif)}
+.guide .lead-in{max-width:36rem;margin-top:.7rem;font-size:1.15rem}
+.guide ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4rem 2.6rem;margin:2rem 0 2.2rem;padding:0;list-style:none}
+.guide li{scroll-margin-top:2rem}
+.guide h3{margin:.6rem 0 .2rem;font:400 1.3rem/1.2 var(--serif)}
+.guide .patch{width:8.4rem;margin-left:-.25rem}
+.guide li>p{line-height:1.42}
+.guide .noted{margin-top:.6rem;color:var(--link)}
+.guide .aka{margin-top:.5rem;font-size:.98rem}
+.guide .aka a{color:var(--quiet)}
+.guide .aka a::after{content:'\202F↗';content:'\202F↗'/'';font-size:.82em}
+.patch{aspect-ratio:1}
+.patch svg{display:block;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--ink);stroke-linejoin:round;stroke-linecap:round}
+.patch :is(.in,.out,.ghost){stroke-width:20}
+.patch .in{fill:var(--link);stroke:var(--link)}
+.patch .out{fill:var(--bg);stroke:var(--link)}
+.patch .ghost{fill:var(--bg);stroke:var(--link);stroke-dasharray:44 50}
+.patch .dashed{stroke-dasharray:2.6 3.4}
+.patch .second{stroke:var(--link)}
+.takeaway{display:grid;gap:.2rem;padding:.3rem 0 .6rem}
+.lens .takeaway button{min-height:2.75rem;color:inherit}
+.takeaway b{color:var(--link);font-weight:600}
+.takeaway button:hover b{text-decoration:underline;text-underline-offset:.25em}
+.lens .made-by{margin-top:.3rem}
+.lens .foot{margin-top:3rem}
+
+/* In sans, the running text follows and the questions stay in the serif. */
+.text-sans .lens :is(.takeaway button,.came,.tags,.pull,.verdict p,.haul p,.starter,.act button,.nets,.dir,.write label,.read h2,.guide li>p,.lead-in,.quiet){font-family:var(--sans);font-size:.94rem}
+.text-sans .lens .hint{font-family:var(--sans)}
+
+@media(max-width:1000px){.bench{gap:2.4rem}.guide ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+.lens header p{font-size:1.2rem}
+.bench{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-top:1rem}
+.water{position:static;order:-1}
+.writing .water{order:0}
+.sea{margin-top:0;scroll-margin-top:.5rem}
+.haul{min-height:0}
+.verdict{min-height:0;margin-bottom:.6rem}
+.verdict p{font-size:1.25rem}
+.blank .water{display:none}
+.lens .dir{max-width:5.4rem;padding:.35rem;font-size:.98rem}
+.lens .ask{font-size:1.25rem}
+.pull{grid-template-columns:3.6rem minmax(0,1fr);gap:.9rem}
+.detail{margin-left:0}
+.guide{margin-top:4rem}
+.guide ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 1.3rem}
+.write textarea{min-height:11rem}
+}
+/* On paper: the net, the questions, and room to write under each. */
+@media print{
+.lens .bar,.lens header p,.nets,.more-form,.lens .act,.guide,.lens .foot,.takeaway,.haul,.lens .hint,.switches,.tags,.skip{display:none!important}
+.lens header{padding:0 0 1rem}
+.bench{display:block;padding:0}
+.bench .water{position:static}
+.sea{width:24rem}
+.verdict{min-height:0}
+.asked{margin-top:1rem}
+.asked>li{min-height:7rem;break-inside:avoid}
+.knot,.patch .in{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{%- assign lens = site.data.question_lens %}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="pencil" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="paper"/><feDisplacementMap in="SourceGraphic" in2="paper" scale="1.1" xChannelSelector="R" yChannelSelector="G" result="shaky"/><feColorMatrix in="paper" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4.2 0 0 0 -1.05" result="grain"/><feComposite in="shaky" in2="grain" operator="in"/></filter></svg>
+<article class="lens">
+<div class="bar"><a href="{{ '/' | relative_url }}" data-plain><b>abishai choragudi</b></a><a href="{{ '/work/question-lens/' | relative_url }}" data-plain>how it came about</a></div>
+<header>
+<h1><a href="{{ page.url | relative_url }}">{{ page.title }}</a></h1>
+<p>A set of questions is a net. Write down what you plan to ask somebody, cast it, and see how far it reaches and what it lets through.</p>
+</header>
+
+<div class="nets" role="group" aria-label="Nets"></div>
+<div class="bench">
+<div class="side">
+<noscript><p>This needs JavaScript to run. The twelve pulls are further down.</p></noscript>
+<form class="write" hidden>
+<label for="who">Who are you going to talk to?</label>
+<input id="who" type="text" maxlength="60" autocomplete="off" placeholder="Patients, or one person">
+<label for="many">What do you want to ask them?</label>
+<textarea id="many" rows="8" spellcheck="true" placeholder="One question on each line"></textarea>
+<p class="hint">Write them the way they come, good and bad. Nothing is marked until you cast.</p>
+<p class="act"><button type="submit" class="go" disabled>cast the net</button><button type="button" class="toss">throw it away</button></p>
+</form>
+<div class="read" hidden>
+<h2><span class="who"></span> <span class="quiet about-who"></span></h2>
+<p class="hint">Under each question is how it pulls. The ones in purple have nothing else in the net to make up for them.</p>
+<ol class="asked"></ol>
+<form class="more-form"><label for="one" class="sr">Add a question</label><textarea id="one" rows="1" placeholder="Add a question" enterkeyhint="done"></textarea><button type="submit" disabled>add</button></form>
+<p class="act"><button type="button" class="rewrite">edit them all</button><button type="button" class="link">copy a link</button><button type="button" class="export" aria-expanded="false">export</button><button type="button" class="paper-out">print</button></p>
+<div class="takeaway" hidden><button type="button" class="as-picture"><b>this net, as a picture</b> <span class="quiet">with its questions next to it</span></button><button type="button" class="as-page"><b>the whole session, as a page</b> <span class="quiet">all your nets with their pictures, to open, print or send</span></button></div>
+</div>
+</div>
+<div class="water">
+<div class="verdict" aria-live="polite"></div>
+<div class="sea"><canvas aria-hidden="true"></canvas>
+{%- for d in lens.directions %}<button type="button" class="dir" data-dir="{{ d.id }}">{{ d.name }}</button>{% endfor -%}
+</div>
+<p class="key hint">Each number is one of the questions, and each dot is something they could tell you. The purple ones are within reach. The grey outlines are the other nets.</p>
+<div class="haul"></div>
+</div>
+</div>
+
+<section class="guide" aria-labelledby="guide-title">
+<h2 id="guide-title">Twelve ways a question pulls</h2>
+<p class="lead-in">None of these are wrong. Each one brings something in and lets something slip, so what matters is whether another question in the same net makes up for it.</p>
+<ul>
+{%- for p in lens.pulls %}
+<li id="{{ p.id }}"><div class="patch" data-patch="{{ p.id }}"></div><h3>{{ p.name }}</h3><p>{{ p.is }}</p><p class="noted">{{ p.note }}</p><p class="quiet aka"><a href="https://thedecisionlab.com/biases/{{ p.bias.slug }}">{{ p.bias.name }}</a></p></li>
+{%- endfor %}
+</ul>
+<p class="hint">The line in purple under each one is from my own interviews. The names at the bottom go to The Decision Lab, which explains the bias behind it.</p>
+</section>
+<p class="hint foot">What you write stays in this browser, and a link only carries it to whoever you send it to. It looks for patterns in the words with plain rules, in English, so it will miss things, and sometimes it will be wrong.</p>
+<p class="hint made-by">Made by <a href="{{ '/' | relative_url }}" data-plain>Abishai Choragudi</a>, and developed with <a href="https://claude.com">Claude</a>.</p>
+</article>
+<script type="application/json" id="lens-data">{{ lens | jsonify | replace: "</", "<\/" }}</script>
+<script src="{{ '/assets/lens.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

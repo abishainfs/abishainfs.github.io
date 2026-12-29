@@ -8,7 +8,8 @@
   const still = matchMedia('(prefers-reduced-motion:reduce)');
   let steps = 0, opener = null, timer = 0; // steps: overlay pages added to the browser history
 
-  function focusAbout(on) {
+  function focusAbout(on) { if (!about) return; // a page that stands alone has no about column
+
     root.classList.toggle('on-about', on);
     aboutBtn.setAttribute('aria-pressed', on);
   }
@@ -372,7 +373,7 @@
     if (e.target.closest('.about-toggle')) return focusAbout(!root.classList.contains('on-about'));
     const cv = e.target.closest('.about nav a[href$="/cv/"]');
     if (cv && !narrow.matches && root.classList.contains('cv-side') && !document.querySelector('main .sheet')) { e.preventDefault(); if (overlay.open) focusAbout(true); return beside(cv); }
-    if (about.contains(e.target) && !link) { if (overlay.open) focusAbout(true); return; } // projects named in the about column open on top, like everywhere else
+    if (about?.contains(e.target) && !link) { if (overlay.open) focusAbout(true); return; } // projects named in the about column open on top, like everywhere else
     focusAbout(false);
     if (zoom) {
       e.preventDefault();
@@ -400,7 +401,7 @@
     });
   }
   galleries(document); papers(document); reels(document); orders(document); rooms(document); locks(document); window.stories?.(document); window.dwgs?.(document); window.machines?.(document); arrive(document);
-  about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
+  about?.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
     if (e.key !== 'Escape' || zoomed.open || document.querySelector('.reader')) return;
     if (root.classList.contains('on-about')) focusAbout(false);

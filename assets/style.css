@@ -553,6 +553,8 @@ figcaption{margin-top:.8rem;line-height:1.5}
 .story .says li{font-size:1.12rem;line-height:1.32}
 .story text{font-size:.78rem}
 }
+.story[data-story=baton].runs .stage{top:3.8rem;height:min(54rem,calc(100vh - 5rem));height:min(54rem,calc(100svh - 5rem))}
+.story[data-story=baton] .says{min-height:3.6rem}
 @media print{.story.runs{height:auto}.story.runs .stage{position:static}}
 .story.runs .says li+li{opacity:0}
 

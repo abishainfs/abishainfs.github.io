@@ -61,6 +61,8 @@ sections:
     On the ward, patients learn a few exercises with a physio, using a resistance band. The same exercises are printed on the band, so they can carry on with it at home.
 
     The nurse then hands over the baton at discharge, as in a relay race: we were glad to help you through this part, and now it's yours to carry on. The band and the first rehab appointment are inside it, and at home it becomes a small vase, so that it stays in sight.
+- kind: story
+  story: baton
 - kind: full
   image: /images/jessa-rego/07-band-and-site.jpg
   alt: A resistance band with hand-drawn exercises, a grey tube with a round tag, and a phone showing an exercise

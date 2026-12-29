@@ -250,10 +250,38 @@
         const at = p * (all.length - 1) * 1.02, i = Math.min(all.length - 1, Math.floor(at)), t = ease(at - i, .45, 1);
         all.forEach((e, j) => show(e, j === i ? 1 : j === i + 1 ? t : 0));
       };
+    },
+
+    // The ReGo baton opens, and what is inside it turns into the vase. 180 transparent pictures, drawn in code. On a narrow screen the picture moves closer to whatever is happening.
+    baton(add, W, H, small, data, svg) {
+      const stage = svg.parentNode, box = svg.getBoundingClientRect(), home = stage.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1), all = data.all, n = all.length;
+      const cv = stage.querySelector('canvas') || stage.insertBefore(document.createElement('canvas'), svg), c = cv.getContext('2d');
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.setAttribute('aria-hidden', 'true'); c.imageSmoothingQuality = 'high';
+      cv.style.cssText = `position:absolute;pointer-events:none;left:${box.left - home.left}px;top:${box.top - home.top}px;width:${W}px;height:${H}px`;
+      const close = [[0, 1.04, 800, 600], [.4, 1.04, 800, 600], [.59, 1, 820, 600], [.66, 1.2, 640, 560], [.72, 1.55, 700, 560], [.8, 2.1, 810, 610], [1.01, 2.1, 810, 610]];
+      const nearest = i => { for (let k = 0; k < n; k++) for (const j of [i - k, i + k]) if (all[j]) return all[j]; };
+      let last = 0;
+      const draw = p => {
+        last = p; const m = nearest(Math.round(p * (n - 1))); if (!m) return;
+        let k = 0; while (k < close.length - 2 && p > close[k + 1][0]) k++;
+        const a = close[k], b = close[k + 1], t = ease(p, a[0], b[0]), narrow = W / 1600 < H / 1200, fit = Math.min(W / 1600, H / 1200);
+        const s = narrow ? Math.min(H / 1200, fit * mix(a[1], b[1], t)) : fit, x = narrow ? mix(a[2], b[2], t) : 800, y = narrow ? mix(a[3], b[3], t) : 600;
+        c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.drawImage(m, W / 2 - x * s, H / 2 - y * s, 1600 * s, 1200 * s);
+      };
+      data.fresh = () => draw(last);
+      return draw;
     }
   };
 
   const needs = {
+    // Every sixteenth picture first, so that it can be scrolled at once, and the rest after that. Phones get half of them.
+    baton: async () => {
+      const step = innerWidth < 700 ? 2 : 1, n = 180 / step, data = { all: Array(n) }, order = [...new Set([n - 1, ...[16, 8, 4, 2, 1].flatMap(g => Array.from({ length: Math.ceil(n / g) }, (_, i) => i * g))])];
+      const get = async i => { const m = new Image(); m.src = `/assets/frames/baton/${String(i === n - 1 ? 179 : i * step).padStart(3, '0')}.webp`; await m.decode(); data.all[i] = m; };
+      await Promise.all(order.splice(0, Math.ceil(n / 16) + 1).map(get));
+      Promise.all(Array.from({ length: 6 }, async () => { while (order.length) { try { await get(order.shift()); } catch {} } })).then(() => data.fresh?.());
+      return data;
+    },
     corner: async () => (await fetch('/assets/corner.json?1')).json(),
     drift: async () => (await fetch('/assets/drift.json?6')).json(),
     table: () => Promise.all(Array.from({ length: 11 }, async (_, i) => { const m = new Image(); m.src = `/assets/frames/table/${String(i).padStart(2, '0')}.webp`; await m.decode(); return m; }))

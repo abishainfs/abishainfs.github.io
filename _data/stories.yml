@@ -57,3 +57,15 @@ corner:
   - And this is all of it at once.
   - The section keeps changing on its way up, so we cut it in three places.
   - A big part of what I did here was drawing. I spent a lot of time and energy on formatting everything just the way it needed to be, and on printing it for the team.
+baton:
+  colour: '#c8154b'
+  ink: '#c8154b'
+  stops: 0 .12 .34 .515 .69 .87
+  alt: 'Drawing in flat, grainy colours. A red baton opens and a red band with four exercises comes out of it, then a letter for a first appointment. A phone taps the baton and five coloured cards come off its screen. The cards curl into petals, the band becomes the stem and the letter becomes two leaves, so that the baton ends up as a vase with a flower in it.'
+  says:
+  - This is the baton, which the nurse hands over when you leave the hospital.
+  - The resistance band is inside it, with the exercises printed on it.
+  - And so is the letter with your first rehab appointment.
+  - When you tap your phone on it, Hartreis opens.
+  - At home it becomes a small vase.
+  - 'We printed this one, but it was proposed in aluminium.'

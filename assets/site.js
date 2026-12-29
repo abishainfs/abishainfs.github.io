@@ -403,7 +403,7 @@
   galleries(document); papers(document); reels(document); orders(document); rooms(document); locks(document); window.stories?.(document); window.dwgs?.(document); window.machines?.(document); arrive(document);
   about.addEventListener('focusin', e => { if (overlay.open && e.target !== aboutBtn) focusAbout(true); });
   addEventListener('keydown', e => {
-    if (e.key !== 'Escape' || zoomed.open) return;
+    if (e.key !== 'Escape' || zoomed.open || document.querySelector('.reader')) return;
     if (root.classList.contains('on-about')) focusAbout(false);
     else if (overlay.open) leave();
   });
@@ -596,6 +596,8 @@ document.querySelectorAll('.switches button').forEach(b => b.addEventListener('c
       [...root.classList].filter(c => c.startsWith(set.split('-')[0] + '-')).forEach(c => root.classList.remove(c));
       root.classList.add(set);
     });
+    const tab = sets.find(s => s.startsWith('icon-')), icon = document.getElementById('icon');
+    if (tab) icon.href = icon.href.replace(/[a-z]+\.png/, tab.slice(5) + '.png');
     mark(); dispatchEvent(new Event('resize'));
     const hold = () => scrollBy({ top: b.getBoundingClientRect().top - at, behavior: 'instant' }); // the switch stays under your finger
     hold(); document.fonts?.ready.then(hold);
@@ -605,6 +607,8 @@ document.querySelectorAll('.switches button').forEach(b => b.addEventListener('c
   root.classList.add('swap'); document.startViewTransition(change).finished.finally(() => root.classList.remove('swap'));
 }));
 mark();
+// Rotis is only offered where it's installed, because its files can't be put on the web without a licence.
+Promise.all(['local("RotisSansSerifStd"),local("RotisSansSerifStd-Light")', 'local("RotisSerifStd")'].map(n => new FontFace('look', n).load())).then(() => document.querySelectorAll('.switches [data-set$=face-rotis]').forEach(b => b.hidden = false)).catch(() => {});
 const drawer = document.querySelector('.switches'); // stays open from page to page, so that looks can be compared
 if (drawer) {
   try { drawer.open = sessionStorage.drawer === '1'; } catch {}
@@ -642,3 +646,22 @@ document.addEventListener('click', e => {
   });
   window.clips(document);
 }
+
+// A booklet on Drive (or a PDF kept here) opens in a window on top of the page. On a phone, a PDF kept here is opened by the phone itself.
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href*="drive.google.com/file/d/"],a[href$=".pdf"]'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.closest('.reader')) return;
+  const drive = a.href.includes('drive.google.com');
+  if (!drive && !matchMedia('(min-width:761px) and (hover:hover)').matches) return;
+  e.preventDefault();
+  const name = (a.closest('.book') && ['b', '.quiet'].map(q => a.closest('.book').querySelector(q).textContent.replace(', PDF', '')).join(', ')) || a.closest('li')?.querySelector('a').textContent || a.textContent;
+  const d = document.createElement('dialog'); d.className = 'reader'; d.setAttribute('aria-label', name);
+  d.innerHTML = '<p class="bar"><b></b><a class="small"></a><button type="button" aria-label="Close" title="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11"/></svg></button></p><iframe allow="fullscreen" allowfullscreen></iframe>';
+  d.querySelector('b').textContent = name;
+  const out = d.querySelector('a'); out.href = a.href; out.target = '_blank'; out.rel = 'noopener'; out.textContent = drive ? 'open in Drive' : 'open the PDF';
+  const page = d.querySelector('iframe'); page.title = name; page.src = drive ? a.href.replace(/\/view.*/, '/preview') : a.href;
+  d.querySelector('button').onclick = () => d.close();
+  d.addEventListener('click', x => { if (x.target === d) d.close(); });
+  const was = document.documentElement.style.overflow; document.documentElement.style.overflow = 'hidden';
+  d.addEventListener('close', () => { d.remove(); document.documentElement.style.overflow = was; a.focus({ preventScroll: true }); });
+  document.body.append(d); d.showModal();
+});

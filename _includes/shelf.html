@@ -6,7 +6,7 @@
 <figure class="book" data-kind="{{ b.kind }}">
 {% if b.link %}<a href="{{ b.link | relative_url }}" class="front"{% if z %} style="--k:{{ z[0] | times: 1.0 | divided_by: z[1] | round: 4 }}"{% endif %}><img src="{{ first | relative_url }}" {% include srcset.html src=first %} alt="{{ b.alt | default: b.title | escape }}"{% if z %} width="{{ z[0] }}" height="{{ z[1] }}"{% endif %} loading="lazy"></a>
 {%- else %}{% for p in b.pages %}<a href="{{ p.image | relative_url }}" class="zoom whole{% if forloop.first %} front{% endif %}" data-caption="{{ p.caption | escape }}"{% if forloop.first %}{% if z %} style="--k:{{ z[0] | times: 1.0 | divided_by: z[1] | round: 4 }}"{% endif %}{% else %} hidden{% endif %}><img src="{{ p.image | relative_url }}" {% include srcset.html src=p.image %} alt="{{ p.alt | escape }}"{% if forloop.first and z %} width="{{ z[0] }}" height="{{ z[1] }}"{% endif %} loading="lazy"></a>{% endfor %}{% endif %}
-<figcaption><b>{% if b.link %}<a href="{{ b.link | relative_url }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</b> <span class="quiet">{{ b.year }}{% if b.link contains ".pdf" %}, PDF{% elsif b.pages %}, {{ b.pages | size }} pages{% endif %}</span><span class="about-it">{{ b.about | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></figcaption>
+<figcaption><b>{% if b.link %}<a href="{{ b.link | relative_url }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</b> <span class="quiet">{{ b.year }}{% if b.link contains ".pdf" or b.link contains "drive.google" %}, PDF{% elsif b.pages %}, {{ b.pages | size }} pages{% endif %}</span><span class="about-it">{{ b.about | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></figcaption>
 </figure>
 {%- endfor %}
 </div>

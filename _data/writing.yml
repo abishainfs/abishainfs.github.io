@@ -1,4 +1,4 @@
-# The writing page. A link to a page, a PDF in assets/writing/, or another site. "cover" is optional: entries with one show it underneath the list.
+# The writing page. A link to a page, a PDF on Drive, or another site. "cover" is optional: entries with one show it underneath the list.
 - title: Field Notes
   year: 2026
   note: My notes, and highlights from things I have read
@@ -26,12 +26,12 @@
 - title: The Division Bell
   year: 2020
   note: Reading Objects, Writing Craft, booklet two
-  link: /assets/writing/the-division-bell.pdf
+  link: https://drive.google.com/file/d/1nxNZYmaMj4zvqIm2eUfBqnLTdnGqRwQW/view
   about: 'My second writing portfolio from the Foundation Programme. It has the Ace of Space, a Nakashima chair, the door at SID, and the story of Bapu and the Beast.'
   cover: /images/writing/01-the-division-bell.jpg
 - title: The Final Cut
   year: 2019
   note: Reading Objects, Writing Craft, booklet one
-  link: /assets/writing/the-final-cut.pdf
+  link: https://drive.google.com/file/d/1bXni02EEYIU9nn_d6sT1mEVv1IcskRR1/view
   about: 'The first one, with descriptions of everyday things (a pen, a hand drill, an almirah) and an essay comparing the Morris chair with Thonet''s No. 14.'
   cover: /images/writing/02-the-final-cut.jpg

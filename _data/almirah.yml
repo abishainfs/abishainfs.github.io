@@ -35,7 +35,7 @@ things:
   text: My favourite woodworker. (I know, he's everybody's favourite woodworker.) One of his grass-seated chairs was at CEPT, and I wrote about it in my first year.
   where: /work/kieru/
   hint: near a shelf that leans
-  link: /assets/writing/the-division-bell.pdf
+  link: https://drive.google.com/file/d/1nxNZYmaMj4zvqIm2eUfBqnLTdnGqRwQW/view
   link_name: the booklet (PDF)
 - id: kenya-hara
   name: Kenya Hara
@@ -137,7 +137,7 @@ things:
   text: He took everyday products and made what I believe are the best versions of them. I wrote about him in my first year.
   where: /writing/
   hint: between two booklets
-  link: /assets/writing/the-division-bell.pdf
+  link: https://drive.google.com/file/d/1nxNZYmaMj4zvqIm2eUfBqnLTdnGqRwQW/view
   link_name: the booklet (PDF)
 - id: loud
   name: Guns N' Roses, and Need for Speed Most Wanted

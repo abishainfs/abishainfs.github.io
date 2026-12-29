@@ -913,3 +913,28 @@ main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 .film::after{content:none!important}
 .film svg{position:absolute;left:1.1rem;bottom:1.1rem;width:3.4rem}
 .film circle{fill:var(--purple)}.film path{fill:#fff}
+
+/* Rotis, only from the visitor's own computer. Never add its files here */
+@font-face{font-family:"Rotis Sans";src:local("RotisSansSerifStd"),local("Rotis Sans Serif Std 55 Regular"),local("RotisSansSerifStd-Light");size-adjust:115%;font-weight:100 500}
+@font-face{font-family:"Rotis Sans";src:local("RotisSansSerifStd-Bold"),local("RotisSansSerifStd-ExtraBold");size-adjust:115%;font-weight:501 900}
+@font-face{font-family:"Rotis Sans";src:local("RotisSansSerifStd-Italic"),local("RotisSansSerifStd-LightItalic");size-adjust:115%;font-weight:100 900;font-style:italic}
+@font-face{font-family:"Rotis Serif";src:local("RotisSerifStd");font-weight:100 500}
+@font-face{font-family:"Rotis Serif";src:local("RotisSerifStd-Bold");font-weight:501 900}
+@font-face{font-family:"Rotis Serif";src:local("RotisSerifStd-Italic");font-weight:100 900;font-style:italic}
+.face-rotis{--serif:"Rotis Serif",Garamond,Georgia,serif;--sans:"Rotis Sans",Inter,system-ui,sans-serif;--up:1.08}
+.switches button[hidden]{display:none}
+.icons button{display:inline-flex;padding:.2rem!important;border-radius:50%}
+.icons img{width:1.25rem;height:1.25rem}
+.icons button[aria-pressed=true]{box-shadow:0 0 0 1.5px var(--ink)}
+
+/* A booklet, opened on top of the page */
+.reader{width:min(76rem,100vw - 3rem);max-width:none;height:calc(100dvh - 3rem);max-height:none;margin:auto;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden}
+.reader::backdrop{background:rgb(20 20 20/.55)}
+.reader[open]{display:flex;flex-direction:column}
+.reader .bar{display:flex;align-items:center;gap:1rem;margin:0;padding:.5rem .6rem .5rem 1rem;border:0;position:static}
+.reader .bar b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reader .bar button{display:grid;padding:.6rem;border:0;background:none;color:var(--link);cursor:pointer}
+.reader svg{width:1rem;fill:none;stroke:currentColor;stroke-width:1.6}
+.reader iframe{flex:1;width:100%;border:0;background:#f3f3f3}
+@media(max-width:760px){.reader{width:100vw;height:100dvh}}
+@media(max-width:760px){.film svg{left:.6rem;bottom:.6rem;width:2.3rem}}

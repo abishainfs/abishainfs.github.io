@@ -100,6 +100,12 @@ sections:
 - kind: text
   text: |-
     We left the puzzle, and kept the idea of cushions that come off quickly. A fitted sheet goes over the mattress, and foam anchors stick to it with Velcro. Every cushion is hollow underneath, and goes down over its anchors.
+- kind: clip
+  clip: /assets/clips/night-mattress
+  wide: true
+  ratio: 4 / 3
+  caption: 'How it goes together, and how it moves along when the child grows'
+  alt: 'Pencil drawing of a care bed. The side rail slides down and the mattress lifts, a fitted sheet with strips of Velcro on it falls over and tucks underneath, and the mattress goes back. Red foam anchors stick to the Velcro, and blue cushions press down over the anchors, around the outline of a body. The body grows, and the anchors and cushions move towards the foot of the bed. The rail goes up. Then everything comes off again.'
 - kind: full
   image: /images/deep-designing-for-one/08-final-sketch.jpg
   clean: true

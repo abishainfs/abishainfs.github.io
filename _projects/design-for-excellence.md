@@ -204,7 +204,7 @@ sections:
 
     This is what I wrote in my booklet at the end of the semester: "I never thought twice about taking another semester with Sada sir. His balance of support and critique helped me develop a discipline in the way I think and work."
 
-    The whole booklet is [here](/assets/writing/design-for-excellence.pdf) (PDF, 15 spreads).
+    The whole booklet is [here](https://drive.google.com/file/d/17Pu23wuyoYuWH6mfwgbetvlrCLTwOoex/view) (PDF, 15 spreads).
 - kind: gallery
   images:
   - image: /images/publications/design-for-excellence.jpg

@@ -338,10 +338,13 @@
   // A working prototype in a phone frame. It only loads once someone asks for it.
   function start(a) {
     const f = document.createElement('iframe');
-    f.src = a.href; f.title = a.dataset.live + ', a working prototype'; f.dataset.used = '';
+    f.src = a.dataset.embed || a.href; f.title = a.dataset.live + ', a working prototype'; f.dataset.used = '';
     f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
     const box = document.createElement('div'); box.className = 'handset on'; box.append(f);
-    const fit = () => f.style.transform = `scale(${box.clientWidth / 390})`;
+    // `screen` and `edge`: how wide the screen of the prototype is, and the empty border its player leaves around it, which is cut off.
+    const wide = +a.dataset.screen || 390, edge = +a.dataset.edge || 0;
+    if (a.dataset.screen) { f.style.width = wide + 2 * edge + 'px'; f.style.height = Math.round(wide * 844 / 390) + 2 * edge + 'px'; }
+    const fit = () => { const s = box.clientWidth / wide; f.style.transform = `translate(${-edge * s}px,${-edge * s}px) scale(${s})`; };
     new ResizeObserver(fit).observe(box);
     box.style.backgroundImage = `url("${a.querySelector('img').currentSrc}")`; // stays behind until the page has loaded
     a.replaceWith(box); fit(); f.focus({ preventScroll: true });

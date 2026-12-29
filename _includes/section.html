@@ -9,7 +9,7 @@
 {%- elsif s.kind == "terms" -%}
 <dl class="terms" lang="{{ s.lang }}">{% for w in s.words %}<div><dt>{{ w.word }}</dt><dd lang="en-GB"><i>{{ w.say }}</i> {{ w.means | smartify }}</dd></div>{% endfor %}</dl>
 {%- elsif s.kind == "live" -%}
-{% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption screens=s.images %}
+{% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption screens=s.images embed=s.embed screen=s.screen edge=s.edge %}
 {%- elsif s.kind == "dwg" -%}
 {% include dwg.html s=s %}
 {%- elsif s.kind == "shelf" -%}

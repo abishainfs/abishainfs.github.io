@@ -13,9 +13,9 @@ facts:
 - label: This edition
   value: Foundation Day, September 2023
 - label: Written by
-  value: Anushka, Arnav, Bennet, Bhavana, Fiza, Harini, Ishita, Kanushri, Kashish, Kavea, Kavina, Laasya, Melwyn, Mudit, Nipun, Rushant, Savya, Shivam and Shria
+  value: Anushka, Arnav, Bennet, Bhavana, Fiza, Harini, Ishita, Kanushri, Kashish, Kavea, Kavina, Laasya, Melwyn, Mudit, Nipun, Rushant, Savya, Shivam and Shriya
 - label: Graphics
-  value: Hamsa, Muskaan, Nipun, Shira and Tashu
+  value: Hamsa, Muskaan, Nipun, Shriya and Tashu
 sections:
 - kind: framed
   image: /images/the-spiral/01-cover.jpg

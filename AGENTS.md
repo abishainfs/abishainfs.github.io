@@ -32,7 +32,7 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 | `text` | `text` (Markdown) |
 | `terms` | words in another language: `lang` (`gu`), and `words`: a list of `word`, `say`, `means`. The Gujarati font in `assets/fonts/rasa-gujarati.woff2` only holds the letters used so far; other letters fall back to the visitor's own font, so make it again (pyftsubset, from @fontsource-variable/rasa) when adding words |
 | `drawing` | `drawing`: the name of a file in `_includes/drawings/`, `alt`, `caption` |
-| `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. `images` puts screenshots next to it (three fit). On a phone it opens the site itself |
+| `live` | a working prototype in a phone frame: `url`, `name`, `image` (a 390 x 844 shaped screenshot, shown until someone presses "try it"), `alt`, `caption`. The site has to allow being framed. `images` puts screenshots next to it (three fit). On a phone it opens the site itself. For Figma: `embed` is the embed.figma.com address used in the frame, `screen` the width of its screens, and `edge` the border Figma leaves around them, which is cut off (GO uses 375 and 24, with `scaling=scale-down-width`) |
 | `video` | `video` (YouTube or Vimeo address), `alt` as its title, `caption` |
 | `model` | a 3D model to turn around: `model` (the name of its files), `title`, `caption`, `alt`, and `points`: a list of `at`, `name`, `text` (one sentence each). A line drawing stands there until someone taps it |
 

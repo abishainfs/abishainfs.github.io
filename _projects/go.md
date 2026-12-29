@@ -72,6 +72,15 @@ sections:
     clean: true
     caption: 'Or you make your own, by answering a few questions'
     alt: 'Six screens that ask what you would like to do, when, with whom, how much you will spend and how you will travel, next to a finished plan'
+- kind: live
+  url: https://www.figma.com/proto/ktagPTxFSjVRiVDcdSPsQG/GO-Prototype?page-id=531%3A10756&node-id=572-13268&starting-point-node-id=572%3A13268&scaling=scale-down&content-scaling=fixed&hide-ui=1
+  embed: https://embed.figma.com/proto/ktagPTxFSjVRiVDcdSPsQG/GO-Prototype?page-id=531%3A10756&node-id=572-13268&starting-point-node-id=572%3A13268&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&footer=false&viewport-controls=false&device-frame=false&hotspot-hints=true&embed-host=abishai-in
+  screen: 375
+  edge: 24
+  name: GO
+  image: /images/go/05-prototype.jpg
+  caption: 'The prototype of the app. You can click through it.'
+  alt: 'First screen of the GO app, with a plan called Sunday Heritage Morning and a photo of an old stone gate'
 - kind: text
   text: |-
     I worked on GO Mate, the device. It connects to the app and guides you with light and touch, so that you can keep your phone in your pocket. The dots on top are a matrix of LEDs, which show you the way.

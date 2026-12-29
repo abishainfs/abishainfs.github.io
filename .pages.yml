@@ -113,6 +113,9 @@ content:
           - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
+          - { name: embed, label: 'Address inside the frame, if it is a different one (prototypes only)', type: string }
+          - { name: screen, label: Width of the prototype screen (prototypes only), type: number }
+          - { name: edge, label: Border to cut off (prototypes only), type: number }
           - { name: name, label: Name (working prototypes only), type: string }
           - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }
@@ -213,6 +216,9 @@ content:
           - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
+          - { name: embed, label: 'Address inside the frame, if it is a different one (prototypes only)', type: string }
+          - { name: screen, label: Width of the prototype screen (prototypes only), type: number }
+          - { name: edge, label: Border to cut off (prototypes only), type: number }
           - { name: name, label: Name (working prototypes only), type: string }
           - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }
@@ -315,6 +321,9 @@ content:
           - { name: title, label: Title (field notes and 3D models only), type: string }
           - { name: link, label: Link (field notes only), type: string }
           - { name: url, label: Address (working prototypes only), type: string }
+          - { name: embed, label: 'Address inside the frame, if it is a different one (prototypes only)', type: string }
+          - { name: screen, label: Width of the prototype screen (prototypes only), type: number }
+          - { name: edge, label: Border to cut off (prototypes only), type: number }
           - { name: name, label: Name (working prototypes only), type: string }
           - { name: story, label: Which scroll drawing, type: string }
           - { name: drawing, label: Which drawing (line drawings only), type: string }

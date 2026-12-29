@@ -19,6 +19,10 @@ sections:
   image: /images/future-collection/01-contours.jpg
   caption: 'Future Contours / Odisha Design Week, 2021'
   alt: Poster titled Future Contours showing a sculptural form with a white shell over a gold ribbed frame
+- kind: video
+  video: https://vimeo.com/576382614
+  caption: 'Future Contours.'
+  alt: 'Future Contours, Reimagining the (land)forms of Rest'
 - kind: text
   text: 'I designed a line of conceptual products and furniture for this, around modern manufacturing and parametric design.'
 - kind: gallery
@@ -26,6 +30,16 @@ sections:
   - image: /images/future-collection/05-forms.jpg
     caption: 'Studies of the form'
     alt: Four glossy turquoise digital models exploring related curved forms
+- kind: video
+  video: https://vimeo.com/576382652
+  half: true
+  caption: 'Future Spheres, a chaise and an ottoman, inspired by the aluminium ores in Odisha.'
+  alt: 'Future Spheres, Chaise and Ottoman'
+- kind: video
+  video: https://vimeo.com/579399067
+  half: true
+  caption: 'Future Photons, a lamp.'
+  alt: 'Future Photons'
 - kind: text
   text: 'Some of the objects were inspired by typography.'
 - kind: framed

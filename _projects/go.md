@@ -25,12 +25,10 @@ sections:
 - kind: text
   text: |-
     People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore. We designed it for Ahmedabad.
-- kind: clip
-  clip: /assets/clips/go-app
-  wide: true
-  ratio: 16/9
-  caption: 'The app, in scenes we animated for the exhibition'
-  alt: 'A silent film of the app: curated plans, making your own plan, an itinerary, what you see during a trip, memories, and friends'
+- kind: video
+  video: https://vimeo.com/1155168322
+  caption: 'The app and GO Mate, in a film we made for the exhibition.'
+  alt: 'Go: A Phygital Product for City Exploration'
 - kind: text
   text: |-
     We surveyed 33 people, locals and newcomers. 13 of them had moved to Ahmedabad, mostly to study, and we asked how they find places to go. (They could pick more than one.)

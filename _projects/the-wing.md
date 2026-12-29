@@ -67,5 +67,5 @@ sections:
 - kind: video
   video: https://vimeo.com/547844092
   alt: 'The Wing: A Seating Artefact'
-  caption: 'The Wing, on Vimeo'
+  caption: 'The film, with sound.'
 ---

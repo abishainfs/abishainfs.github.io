@@ -50,7 +50,7 @@
 {% include video.html youtube=id title=s.alt caption=s.caption %}
 {%- else -%}
 {%- assign id = s.video | split: "/" | last | split: "?" | first -%}
-{% include video.html vimeo=id title=s.alt caption=s.caption %}
+{% include video.html vimeo=id title=s.alt caption=s.caption half=s.half %}
 {%- endif -%}
 {%- elsif s.image -%}
 {% include image.html src=s.image alt=s.alt caption=s.caption style=s.kind clean=s.clean %}

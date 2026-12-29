@@ -3,7 +3,6 @@ title: Passing the Baton
 subtitle: The quiet weeks after the hospital
 year: 2026
 order: 1
-kinds: [care]
 selected: true
 cover: /images/jessa-rego/01-baton.jpg
 blurb: 'A baton for heart patients, handed over as they leave the hospital, for the two to three weeks at home before rehab begins.'

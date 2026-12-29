@@ -77,14 +77,12 @@ things:
   hint: next to what I believe
   link: /assets/writing/of-a-designer.pdf
   link_name: the whole page (PDF)
-- id: rotis
-  name: Rotis
-  by: Otl Aicher, 1988
-  text: I love Rotis, but I don't have a licence for it. Otherwise you might be reading it right now.
-  where: /
-  hint: behind a switch, at the very bottom of any page
-  link: https://notes.abishai.in/the-world-as-design
-  link_name: what I marked in his book
+- id: sadasivan
+  name: Kuch-khushi
+  by: Sadasivan Iyer
+  text: It's his phrase for making things however one pleases, and he would contrast it with excellence. He has been a big influence on the way I see the world.
+  where: /work/design-for-excellence/
+  hint: with a showerhead
 - id: doshi
   name: B.V. Doshi
   by: Architect of the CEPT campus

@@ -3,7 +3,6 @@ title: 'Etching and Lithography'
 subtitle: "Kashmir summer school, 2022"
 year: 2022
 order: 9
-kinds: [drawings]
 cover: /images/etching/20-house-blue.jpg
 blurb: "An etching and some lithography from a summer school, and why it stayed with me."
 facts:

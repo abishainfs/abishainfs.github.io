@@ -4,7 +4,6 @@ subtitle: Tables, chairs and lights, 2023 to 2026
 year: 2026
 years: 2023–2026
 order: 7.5
-kinds: [furniture, objects]
 cover: /images/casegoods-drawn/02-cover.jpg
 cover_clean: true
 blurb: The pieces I modelled and drew at Casegoods, all in one room.

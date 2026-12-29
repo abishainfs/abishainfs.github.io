@@ -3,7 +3,6 @@ title: Design for Excellence
 subtitle: Re-engineering a Showerhead
 year: 2022
 order: 4
-kinds: [objects]
 cover_clean: true
 cover: /images/showerhead/16-hephaestus.jpg
 selected: true
@@ -25,6 +24,27 @@ sections:
   clean: true
   caption: 'Sketching and measuring the parts'
   alt: Hand sketches measuring the parts of the showerhead
+- kind: text
+  text: |-
+    **The studio's logo**
+
+    I also did all the branding for the studio, of my own accord. The logo is something I found in an illustration pack, and I felt that it really captured the spirit of the studio, because it's like the recycling sign: you take in a product that already exists, make it better, and send it back into the world.
+
+    Sadasivan Sir really liked it, and everybody used the logo and the templates that I made.
+- kind: gallery
+  images:
+  - image: /images/showerhead/30-logo.jpg
+    clean: true
+    caption: 'The logo'
+    alt: 'Six orange arrows around a centre, above the outlined letters DFX'
+  - image: /images/showerhead/32-templates.jpg
+    clean: true
+    caption: 'Templates for our sheets and reports, in A3 and A4'
+    alt: 'Four blank templates, two white and two black, with thin orange orbits and the logo in a title block'
+  - image: /images/showerhead/31-invitation.jpg
+    clean: true
+    caption: 'Invitations to the jury'
+    alt: 'Two square cards in orange and black that say We would love to have you at our jury'
 - kind: text
   text: |-
     We started by analysing a lot of products around us, such as a tower bolt, the studio stool, the tack board, and the table at the campus café. (This one was a bit of a personal vendetta.)
@@ -105,6 +125,19 @@ sections:
     alt: 'Two sheets with drawings of the holder ring and the rubber gasket'
 - kind: text
   text: |-
+    The front cover is injection moulded in ABS. The spout surface is silicone, which begins its life as quartzite, so the soft part of a showerhead actually starts as a rock!
+- kind: gallery
+  images:
+  - image: /images/deep-dfx/03-mould-sketch.jpg
+    clean: true
+    alt: Hand sketch of a two-part mould, with mild steel in yellow and die steel in blue
+    caption: A mould, in two kinds of steel
+  - image: /images/deep-dfx/02-bulb-sketch.jpg
+    clean: true
+    alt: Red and black section sketch of a rounded product with numbered parts and notes on moulding
+    caption: A sketch from class, looking at how a product was moulded
+- kind: text
+  text: |-
     The face plate had small defects along its edge, so I simulated how the plastic fills the mould.
 - kind: story
   story: mould
@@ -134,8 +167,21 @@ sections:
   clean: true
   caption: 'The Secret Life of a Showerhead / 2022'
   alt: 'Illustrated chart following a showerhead from raw material to packaging'
+- kind: framed
+  image: /images/showerhead/33-welding.jpg
+  clean: true
+  caption: 'Welding Subassembly / 2022'
+  alt: 'Illustrated chart of the pipes being cut, threaded, fixed, welded, brushed and inspected'
 - kind: text
-  text: 'As a studio we also visited factories, for injection moulding, press tools and machining, and I drew what they felt like. These drawings later became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).'
+  text: |-
+    We also learned costing, and one of the exercises was to cost a cup of tea. More than half of it is the fifteen minutes of the person making it.
+- kind: text
+  text: |-
+    **Field trips**
+
+    As a studio we also visited factories, for injection moulding, press tools and machining. One of them had designed a tray that folds, which brought down the cost of packaging and transport. It was a clever product, but it didn't sell, because the carpenters who had to install it didn't take to it. What I wrote down at the end of that visit was, "Design with all stakeholders in mind (especially carpenters)."
+
+    I also drew what the factories felt like, and these drawings became the starting point for my work at the [Kochi Biennale](/work/kochi-biennale/).
 - kind: gallery
   images:
   - image: /images/showerhead/16-hephaestus.jpg
@@ -150,6 +196,29 @@ sections:
     clean: true
     alt: Ink drawing of a deep pit furnace with glowing orange metal at the bottom
     caption: Lake of Fire
+- kind: text
+  text: |-
+    **Sadasivan Sir**
+
+    He has been a big influence on the way I see the world. He has a phrase for making things however one pleases, ['kuch-khushi'](/almirah/#sadasivan), and he would contrast it with excellence.
+
+    This is what I wrote in my booklet at the end of the semester: "I never thought twice about taking another semester with Sada sir. His balance of support and critique helped me develop a discipline in the way I think and work."
+
+    The whole booklet is [here](/assets/writing/design-for-excellence.pdf) (PDF, 15 spreads).
+- kind: gallery
+  images:
+  - image: /images/publications/design-for-excellence.jpg
+    clean: true
+    alt: 'Cover with an orange drawing of a factory floor, the logo, and the title Df...X, an Immersion'
+    caption: 'The booklet, 2022'
+  - image: /images/showerhead/34-booklet-drawings.jpg
+    clean: true
+    alt: 'Spread with sketches of parts on the left, and on the right the sentence Each drawing must be purposeful'
+    caption: 'What a drawing is for'
+  - image: /images/showerhead/35-booklet-research.jpg
+    clean: true
+    alt: 'Spread with old patents and testing codes on the left, and measured sketches of the showerhead on the right'
+    caption: 'Old patents, testing codes, and my measure drawing'
 - kind: slot
   caption: 'Hand drawing: plastic filling the mould, from the side and from the centre, next to each other'
 ---

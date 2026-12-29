@@ -1,0 +1,109 @@
+# The shelf on /work/publications/. "kind" is portfolios, studio or writing. "link" is a PDF in assets/writing/ or a page; "pages" is a few pictures instead, for when the whole thing can't be online (phone numbers, addresses).
+- title: Portfolio
+  year: 'August 2024'
+  kind: portfolios
+  about: "From my internship at [Casegoods](/work/casegoods/)."
+  pages:
+  - image: /images/portfolios/2024-a.jpg
+    alt: White page with a wooden table and the words fillet joint collection
+    caption: 'August 2024, Fillet Joint Collection'
+  - image: /images/portfolios/2024-b.jpg
+    alt: White page with a long flow diagram and a drawing of packaging
+    caption: 'August 2024, packaging'
+  - image: /images/portfolios/2024-c.jpg
+    alt: White page with three photographs of a small lamp and the words front facing light
+    caption: 'August 2024, Front Facing Light'
+- title: portfolio
+  year: 'October 2023'
+  kind: portfolios
+  about: "The same cover as in March, but half the size, and everything in lowercase. I made it during a course on portfolio design and publication, so it also has a laser-cut jacket."
+  pages:
+  - image: /images/portfolios/2023b-a.jpg
+    alt: The same gradient cover with a new square typeface in lowercase
+    caption: 'October 2023, cover'
+  - image: /images/portfolios/2023b-b.jpg
+    alt: Contents page listing six projects in lowercase
+    caption: 'October 2023, contents'
+  - image: /images/portfolios/2023b-c.jpg
+    alt: Page with one photograph of a wooden shelf model
+    caption: 'October 2023, a spread'
+  - image: /images/portfolios/2023b-d.jpg
+    alt: Flat drawing of a book jacket with red cutting lines and the year 2023
+    caption: 'October 2023, the laser-cut jacket'
+- title: Portfolio
+  year: 'March 2023'
+  kind: portfolios
+  about: "The first proper one, with six projects over forty-eight pages. This is also where the gradients begin."
+  pages:
+  - image: /images/portfolios/2023-a.jpg
+    alt: Cover with a white exploded chair drawing over a grey gradient
+    caption: 'March 2023, cover'
+  - image: /images/portfolios/2023-b.jpg
+    alt: Page with an exploded shelf in white line over an orange gradient
+    caption: 'March 2023, Kieru taken apart'
+  - image: /images/portfolios/2023-d.jpg
+    alt: Page introducing Kieru under a brown gradient banner
+    caption: 'March 2023, Kieru explained'
+- title: The Spiral
+  year: 2023
+  kind: writing
+  link: /work/the-spiral/
+  cover: /images/the-spiral/01-cover.jpg
+  alt: Cover of The Spiral
+  about: 'The student newsletter of the Faculty of Design, co-edited with Tejaswini Nettem.'
+- title: Flyerwala
+  year: 2023
+  kind: studio
+  link: /assets/writing/flyerwala.pdf
+  cover: /images/publications/flyerwala.jpg
+  alt: Red cover with a carved sandstone ceiling
+  about: 'A display stand for flyers at an Indian restaurant in Castelo Branco, from my exchange semester. (Parts of it are in Portuguese.)'
+- title: Df...X, an Immersion
+  year: 2022
+  kind: studio
+  link: /assets/writing/design-for-excellence.pdf
+  cover: /images/publications/design-for-excellence.jpg
+  alt: Cover with an orange drawing of a factory floor
+  about: 'My booklet from [Design for Excellence](/work/design-for-excellence/).'
+- title: Reimagining History
+  year: 2022
+  kind: writing
+  link: /assets/writing/reimagining-history.pdf
+  cover: /images/publications/reimagining-history.jpg
+  alt: Grey cover with peonies and pine branches
+  about: 'An essay on the Anglo-Japanese style and what it did for the Modern Movement, starting from a sideboard by E.W. Godwin.'
+- title: Explorations in Wood
+  year: 2022
+  kind: studio
+  link: /assets/writing/explorations-in-wood.pdf
+  cover: /images/publications/explorations-in-wood.jpg
+  alt: Sheet with drawings of a folding wooden chair
+  about: 'The studio in which I made [Kieru](/work/kieru/).'
+- title: The Wing
+  year: 2021
+  kind: studio
+  link: /assets/writing/the-wing.pdf
+  cover: /images/publications/the-wing.jpg
+  alt: Cover with a blue line drawing of a manta ray over a grid
+  about: 'Everything is on a grid of triangles, which I took from the structure of the manta ray''s fin. ([The project](/work/the-wing/).)'
+- title: The House of Many Colours
+  year: 2020
+  kind: studio
+  link: /assets/writing/the-house-of-many-colours.pdf
+  cover: /images/publications/the-house-of-many-colours.jpg
+  alt: Cover with four vertical photographs of interiors
+  about: '[One house](/work/house-of-many-colours/), over eighteen pages.'
+- title: The Division Bell
+  year: 2020
+  kind: writing
+  link: /assets/writing/the-division-bell.pdf
+  cover: /images/writing/01-the-division-bell.jpg
+  alt: Cover of The Division Bell
+  about: 'My second writing portfolio from the Foundation Programme. It has the Ace of Space, a Nakashima chair, the door at SID, and the story of Bapu and the Beast.'
+- title: The Final Cut
+  year: 2019
+  kind: writing
+  link: /assets/writing/the-final-cut.pdf
+  cover: /images/writing/02-the-final-cut.jpg
+  alt: Cover of The Final Cut
+  about: 'The first one, with descriptions of everyday things (a pen, a hand drill, an almirah) and an essay comparing the Morris chair with Thonet''s No. 14.'

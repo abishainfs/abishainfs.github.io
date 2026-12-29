@@ -10,8 +10,4 @@ title: writing
 {%- endfor %}
 </ul>
 <p class="hide"><a class="knob" href="{{ '/almirah/' | relative_url }}#rams"><span>°</span></a></p>
-<div class="grid covers">
-{%- for w in site.data.writing %}{% if w.cover %}
-<a class="card" href="{{ w.link | relative_url }}"><img src="{{ w.cover | relative_url }}" alt=""><h2>{{ w.title }}</h2><p class="quiet">{{ w.about | smartify }}</p></a>
-{%- endif %}{% endfor %}
-</div>
+<p class="shelved"><a href="{{ '/work/publications/' | relative_url }}" data-overlay>Publications</a> <span class="quiet">the booklets with their covers, and my old portfolios</span></p>

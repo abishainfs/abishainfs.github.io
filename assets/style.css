@@ -846,3 +846,35 @@ main .sheet{font-size:.86rem}.text-serif main .sheet{font-size:calc(.86rem*var(-
 @media(max-width:760px){.switch{width:2rem;height:2rem;margin:-1rem 0 0 -1rem;font-size:.9rem}.slips{grid-template-columns:1fr}.machine.runs .slips figure{display:none}.machine.runs .slips figure.now{display:block}.body .slips img{height:auto}.machine>.says{min-height:5.2em}}
 @media(prefers-reduced-motion:reduce){.floor path.flows{animation:none;stroke-dasharray:none}}
 @media print{.machine.off .dark,.switch,.machine>.says{display:none}.machine.runs .slips figure{opacity:1}}
+
+/* 29 December: names are only links, no arrow */
+a.who::after,.project dl a.who::after{content:none!important}
+/* An X closes things */
+:is(.close,.shut) svg{display:block;width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round}
+.close{padding:.65rem}.overlay .close{top:.45rem}.zoomed .close{top:.35rem}
+.overlay .project>.bar .quiet{margin-right:2.9rem}
+.beside .shut{padding:.5rem;margin:-.5rem;color:var(--ink)}.beside .shut svg{width:.9rem;height:.9rem}
+/* Serious work is purple, the rest is grey: in the tabs and in the list */
+.tabs a.serious,.index .serious a{color:var(--link)}
+.tabs a.unserious,.index .unserious a{color:var(--quiet)}
+/* The shelf */
+.body>.shelf{grid-column:1/-1}
+.shelf .sorts{justify-content:flex-start;gap:.3rem 1.05rem;padding:0 0 2rem}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.4rem 2.4rem;align-items:end}
+.body .book[hidden],.book a[hidden]{display:none}
+.body .book{margin:0;display:grid;grid-template-rows:auto 1fr;align-self:start}
+.books{--tall:15rem}.book .front{display:flex;align-items:flex-end;height:var(--tall)}
+.body .book .front img{width:min(100%,calc(var(--tall)*var(--k,1)))!important;height:auto!important;max-height:none!important;border:1px solid var(--line)}
+.book figcaption{color:inherit}.book figcaption b a{color:var(--link)}.about-it{display:block;margin-top:.25rem;color:var(--quiet)}
+.shelved{padding-top:2rem}
+@media(max-width:760px){.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 1.2rem;--tall:11rem}}
+@media print{.shelf .sorts{display:none}}
+/* The machine: small lamps on the drawing, and the names with the notes below it */
+.switch{width:2.2rem;height:2.2rem;margin:-1.1rem 0 0 -1.1rem;border:0;background:none!important;box-shadow:none!important;display:grid;place-items:center}
+.switch::before{content:'';width:.95rem;height:.95rem;border:1.5px solid var(--purple);border-radius:50%;background:#fff;transition:background .3s,box-shadow .3s}
+.switch.done::before{background:var(--purple)}.switch[aria-pressed=true]::before{box-shadow:0 0 0 5px color-mix(in srgb,var(--purple) 35%,transparent)}
+.machine.runs .slips figure{opacity:1}
+.slips button{padding:0;border:0;background:none;color:var(--link);font:inherit;font-weight:600;text-align:left;cursor:pointer}
+.slips .now button{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
+@media(max-width:760px){.switch{margin:-1.1rem 0 0 -1.1rem}.machine.runs .slips figure,.machine.runs .slips figure.now{display:grid;grid-template-columns:6.5rem 1fr;gap:.9rem;align-items:start}.body .slips img{height:auto}}
+

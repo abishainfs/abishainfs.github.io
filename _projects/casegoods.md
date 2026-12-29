@@ -6,7 +6,6 @@ year: 2026
 years: 2023–2026
 order: 7
 selected: true
-kinds: [furniture]
 facts:
 - label: Studio
   value: '[Casegoods](https://casegoods.in/pages/about), Mumbai'

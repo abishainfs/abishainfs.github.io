@@ -4,7 +4,6 @@ subtitle: Getting to know a new city
 blurb: 'An app and a small device for people who have just moved to a city and have no friends there yet. I worked on GO Mate, the device.'
 year: 2023
 order: 5
-kinds: [objects]
 cover: /images/go/01-in-hand.jpg
 selected: true
 facts:

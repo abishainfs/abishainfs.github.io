@@ -21,7 +21,7 @@ content:
       default: { sort: order, order: asc }
     fields:
       - { name: password, label: 'Behind the password (Accessibility of Joy only)', type: boolean }
-      - { name: kinds, label: Shown under (on the page of all work), type: select, options: { multiple: true, values: [care, furniture, objects, spaces, drawings, posters] } }
+      - { name: unserious, label: 'Unserious (grey in all work; leave off for serious work, which is purple)', type: boolean, default: false }
       - { name: title, label: Title, type: string, required: true }
       - { name: subtitle, label: Subtitle, type: string }
       - { name: year, label: Year (used for sorting), type: number }
@@ -85,6 +85,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -183,6 +184,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }
@@ -280,6 +282,7 @@ content:
                 - { value: model, label: A 3D model to turn around }
                 - { value: dwg, label: His drawing file (words in _data/dwg.yml) }
                 - { value: machine, label: The Kochi machine (words in _data/machine.yml) }
+                - { value: shelf, label: The shelf of publications (covers in _data/publications.yml) }
           - { name: id, label: Name to link to (optional), type: string }
           - { name: clean, label: No grain (for drawings on white), type: boolean }
           - { name: image, label: Image, type: image }

@@ -5,7 +5,7 @@ undated: true
 year: 2023
 years: 2018–2023
 order: 13.5
-kinds: [posters]
+unserious: true
 cover: /images/posters/01-spiral-away.jpg
 blurb: Posters from college, and a few from before it.
 threads: false

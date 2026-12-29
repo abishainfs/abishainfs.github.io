@@ -12,6 +12,8 @@
 {% include live.html url=s.url name=s.name src=s.image alt=s.alt caption=s.caption %}
 {%- elsif s.kind == "dwg" -%}
 {% include dwg.html s=s %}
+{%- elsif s.kind == "shelf" -%}
+{% include shelf.html %}
 {%- elsif s.kind == "machine" -%}
 {% include machine.html s=s %}
 {%- elsif s.kind == "model" -%}

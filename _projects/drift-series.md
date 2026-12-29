@@ -4,7 +4,6 @@ subtitle: Collection of Furniture in White Ash
 year: 2026
 years: 2025–2026
 order: 3
-kinds: [furniture]
 selected: true
 cover: /images/drift-series/02-dining.jpg
 blurb: "Casegoods' first dining chair, which I worked on from concept to exhibition. The backrest and armrest are one continuous form, cut and carved by hand from three strips of ash."

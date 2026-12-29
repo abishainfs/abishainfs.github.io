@@ -33,7 +33,6 @@
   projects:
   - the-wing
   - future-collection
-  - portugal
   - kochi-biennale
 - name: places
   question: "How do you get to know a place?"
@@ -42,4 +41,3 @@
   - accessibility-of-joy
   - postcards-from-europe
   - sangam
-  - portugal

@@ -1,0 +1,2 @@
+{%- comment %} One row for all of it: selected is the front page; serious, unserious and all are the same list (assets/site.js shows only the rows you ask for). {% endcomment -%}
+<p class="bar tabs"><a href="{{ '/' | relative_url }}"{% if include.on == "selected" %} aria-current="page"{% endif %}>selected</a><a class="serious" href="{{ '/all/' | relative_url }}#serious">serious</a><a class="unserious" href="{{ '/all/' | relative_url }}#unserious">unserious</a><a href="{{ '/all/' | relative_url }}"{% if include.on == "all" %} aria-current="page"{% endif %}>all</a></p>

@@ -3,7 +3,6 @@ title: Designing for One
 subtitle: A bed that grows with a child
 year: 2026
 order: 2
-kinds: [care]
 selected: true
 cover: /images/designing-for-one/21-cover.jpg
 cover_clean: true

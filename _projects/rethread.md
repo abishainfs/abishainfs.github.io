@@ -3,7 +3,6 @@ title: ReThread
 subtitle: Clothing beyond ownership
 year: 2023
 order: 14
-kinds: [care]
 cover: /images/rethread/06-side-tie.jpg
 blurb: Why do we keep buying clothes? We mapped fast fashion, and then tried clothes that are shared, and that can be tied to fit different bodies.
 facts:

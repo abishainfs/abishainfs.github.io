@@ -335,7 +335,7 @@
       const sheet = new DOMParser().parseFromString(await (await fetch(a.href)).text(), 'text/html').querySelector('.sheet');
       if (!sheet || about.querySelector('.beside')) return;
       const box = document.createElement('div'); box.className = 'beside';
-      box.innerHTML = `<p class="bar"><a class="small" href="${a.getAttribute('href')}">open as a page</a><button type="button">close</button></p>`;
+      box.innerHTML = `<p class="bar"><a class="small" href="${a.getAttribute('href')}">open as a page</a><button type="button" class="shut" aria-label="Close the CV" title="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11"/></svg></button></p>`;
       box.querySelector('button').onclick = () => { box.remove(); a.removeAttribute('aria-expanded'); a.focus({ preventScroll: true }); };
       box.append(sheet); about.append(box); a.setAttribute('aria-expanded', 'true');
       box.scrollIntoView({ block: 'nearest' }); about.scrollTo({ top: box.offsetTop - 90, behavior: still.matches ? 'auto' : 'smooth' });
@@ -592,18 +592,19 @@ if (drawer) {
 }
 }
 
-// The list of all work: show one kind, or turn the order around. The choice is kept in the address, so /all/#posters can be shared.
+// The list of all work: serious, unserious or everything. The choice is kept in the address, so /all/#unserious can be shared.
 {
-  const bar = document.querySelector('.sorts'), list = document.querySelector('.index');
-  if (bar && list) {
-    const loose = document.querySelector('.index.loose'), dated = [...list.children], rows = [...dated, ...(loose ? loose.children : [])], years = dated.map(r => +r.firstElementChild.textContent.trim().slice(-4)); // the list comes sorted, newest first
-    const press = (set, on) => set.forEach(b => b.setAttribute('aria-pressed', b === on));
-    const kinds = [...bar.querySelectorAll('[data-kind]')], orders = [...bar.querySelectorAll('[data-order]')];
-    const only = b => { press(kinds, b); rows.forEach(r => r.hidden = b.dataset.kind !== 'everything' && !r.dataset.kinds.split(' ').includes(b.dataset.kind)); if (loose) loose.hidden = loose.previousElementSibling.hidden = [...loose.children].every(r => r.hidden); };
-    kinds.forEach(b => b.onclick = () => { only(b); history.replaceState(history.state, '', b.dataset.kind === 'everything' ? location.pathname : '#' + b.dataset.kind); });
-    orders.forEach(b => b.onclick = () => { press(orders, b); const old = b.dataset.order === 'old'; dated.map((r, i) => [r, i]).sort((a, c) => old ? years[a[1]] - years[c[1]] || a[1] - c[1] : a[1] - c[1]).forEach(([r]) => list.append(r)); });
-    const first = kinds.find(b => '#' + b.dataset.kind === location.hash); if (first) only(first);
-    bar.hidden = false;
+  const list = document.querySelector('.index'), tabs = [...document.querySelectorAll('.tabs a[href*="/all/"]')];
+  if (list && tabs.length && document.querySelector('.index .serious')) {
+    const loose = document.querySelector('.index.loose'), rows = [...list.children, ...loose.children];
+    const only = () => {
+      const want = location.hash.slice(1), one = ['serious', 'unserious'].includes(want) ? want : '';
+      rows.forEach(r => r.hidden = !!one && !r.classList.contains(one));
+      loose.hidden = loose.previousElementSibling.hidden = [...loose.children].every(r => r.hidden);
+      tabs.forEach(t => t.hash.slice(1) === one ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current'));
+    };
+    tabs.forEach(t => t.addEventListener('click', e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); history.replaceState(history.state, '', t.href); only(); }));
+    addEventListener('hashchange', only); only();
     // The small picture under the about text is only fetched when a row is pointed at.
     if (matchMedia('(hover:hover) and (min-width:761px) and (min-height:761px)').matches) rows.forEach(r => r.dataset.peek && r.addEventListener('pointerenter', () => {
       const i = new Image(); i.className = 'peek'; i.alt = ''; i.src = r.dataset.peek;
@@ -611,6 +612,13 @@ if (drawer) {
     }, { once: true }));
   }
 }
+// The shelf of publications: show one kind.
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-shelf]'); if (!b) return;
+  const box = b.closest('.shelf'), want = b.dataset.shelf;
+  box.querySelectorAll('[data-shelf]').forEach(o => o.setAttribute('aria-pressed', o === b));
+  box.querySelectorAll('.book').forEach(k => k.hidden = want !== 'all' && k.dataset.kind !== want);
+});
 // Short silent clips play only while they can be seen, and not at all for people who prefer less motion.
 {
   const still = matchMedia('(prefers-reduced-motion:reduce)');

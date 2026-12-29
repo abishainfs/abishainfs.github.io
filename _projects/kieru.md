@@ -3,7 +3,6 @@ title: Kieru
 subtitle: Shelving for a Handicraft Store in Gujarat
 year: 2022
 order: 10
-kinds: [furniture]
 cover: /images/kieru/01-shelf.jpg
 blurb: A display shelf in wood for the handicraft store Garvi Gurjari. Keyed loose tenons hold the horizontal members to the leaning posts, so those joints need no bolts.
 facts:

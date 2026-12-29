@@ -2,7 +2,7 @@
 layout: default
 ---
 <h1 class="sr">work</h1>
-<p class="bar tabs"><a href="{{ '/' | relative_url }}" aria-current="page">selected</a><a href="{{ '/all/' | relative_url }}">all</a></p>
+{% include tabs.html on="selected" %}
 <div class="grid">
 {%- assign list = site.projects | where: "selected", true | sort: "order" %}
 {%- for p in list %}

@@ -3,7 +3,6 @@ title: The Spiral
 subtitle: The newsletter of the Faculty of Design, CEPT
 year: 2023
 order: 13.7
-kinds: [posters]
 cover: /images/the-spiral/01-cover.jpg
 cover_clean: true
 blurb: A student newsletter that I co-edited with Tejaswini Nettem.

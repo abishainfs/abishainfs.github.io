@@ -1,7 +1,7 @@
-# Welcome to the Machine, on the Kochi page (section kind "machine", assets/machine.js). Five switches at the five letters of the drawing.
+# Welcome to the Machine, on the Kochi page (section kind "machine", assets/machine.js). Five small switches at the five letters of the drawing, named below it.
 # "at" is where the letter is, and "hose" is the line that the water takes, both on a drawing of 2000 by 1500. "look" is where the lamp goes. The words are his own, from the notes on the small drawings.
 image: /images/kochi-biennale/20-machine.jpg
-start: 'Lights out! Rationing of photons, as required, no more, no less. There are five switches.'
+start: 'Lights out! Rationing of photons, as required, no more, no less. There are five switches, and every one of them has a drawing of its own.'
 idle: 'The SIR is watching. (Sensor of Imaging Rays, i.e. light.)'
 end: 'All five are done. May be true, but check!'
 parts:

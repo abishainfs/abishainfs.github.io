@@ -8,8 +8,8 @@
   why: 'It''s the same showerhead, I wasn''t done with it yet.'
 - from: portugal
   to: postcards-from-europe
-  pull: 3
-  why: "A drawing of Porto that ended up as both a postcard and a desk."
+  pull: 1
+  why: "Both have a bit of Portugal in them."
 - from: drift-series
   to: casegoods
   pull: 3
@@ -42,10 +42,6 @@
   to: portugal
   pull: 1
   why: 'There''s bent wood in both.'
-- from: the-wing
-  to: portugal
-  pull: 1
-  why: 'I borrowed from a manta ray first, and later from a river valley.'
 - from: jessa-rego
   to: go
   pull: 1
@@ -54,18 +50,6 @@
   to: go
   pull: 1
   why: 'Both are about going out in a city, and what gets in the way.'
-- from: on-the-same-page
-  to: the-wing
-  pull: 1
-  why: 'I spoke about this one in the talk.'
-- from: on-the-same-page
-  to: design-for-excellence
-  pull: 1
-  why: 'I spoke about this one in the talk.'
-- from: on-the-same-page
-  to: drift-series
-  pull: 1
-  why: 'I spoke about this one in the talk.'
 - from: sangam
   to: postcards-from-europe
   pull: 2

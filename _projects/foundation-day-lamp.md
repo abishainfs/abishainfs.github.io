@@ -3,7 +3,6 @@ title: 'The Foundation Day Lamp'
 subtitle: 'A new one every year'
 year: 2021
 order: 22
-kinds: [objects]
 cover: /images/foundation-day-lamp/04-lamp-2021.jpg
 blurb: 'Every year the Faculty of Design makes a lamp for its Foundation Day. This is the bamboo one from 2021.'
 threads: false

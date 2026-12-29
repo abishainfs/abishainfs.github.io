@@ -3,7 +3,6 @@ title: The House of Many Colours
 subtitle: Residential Interior Design
 year: 2020
 order: 15
-kinds: [spaces]
 cover: /images/house-of-many-colours/01-street.jpg
 facts:
 - label: Context

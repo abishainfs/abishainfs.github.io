@@ -57,7 +57,7 @@
 <div class="sets">
 {%- if page.url == "/" %}<div role="group" aria-label="Cards"><span>cards</span><button type="button" data-set="cards-vertical">vertical</button><button type="button" data-set="cards-horizontal">horizontal</button></div>{% endif %}
 <div role="group" aria-label="Where the CV opens"><span>CV</span><button type="button" data-set="cv-side">on the side</button><button type="button" data-set="cv-page">its own page</button></div>
-<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button><a href="{{ '/almirah/' | relative_url }}#rotis">rotis?</a></div>
+<div role="group" aria-label="Typeface"><span>type</span><button type="button" data-set="text-sans face-garamond">sans</button><button type="button" data-set="text-serif face-garamond">garamond</button><button type="button" data-set="text-serif face-newsreader">newsreader</button></div>
 <div role="group" aria-label="Grain on pictures"><span>grain</span><button type="button" data-set="grain-images">on</button><button type="button" data-set="grain-off">off</button></div>
 <div role="group" aria-label="Purple filter"><span>filter</span><button type="button" data-set="filter-none">off</button><button type="button" data-set="filter-overlay">overlay</button><button type="button" data-set="filter-soft">soft light</button><button type="button" data-set="filter-lighten">lighten</button></div>
 <div class="dots" role="group" aria-label="Which purple"><span>purple</span>{% for w in site.data.purples %}<button type="button" data-set="hue-{{ w.name }}" aria-label="{{ w.label }}" title="{{ w.label }}" style="--c:{{ w.colour }}"></button>{% endfor %}</div>
@@ -65,7 +65,7 @@
 </details>
 {%- endif %}
 </main>
-<dialog class="overlay" id="overlay" aria-label="Project"><button class="close" type="button">close</button><div class="overlay-body"></div></dialog>
-<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><p class="under"><span class="says"></span><span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></p><button class="close" type="button">close</button></dialog>
+<dialog class="overlay" id="overlay" aria-label="Project"><button class="close" type="button" aria-label="Close" title="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11"/></svg></button><div class="overlay-body"></div></dialog>
+<dialog class="zoomed" id="zoomed" aria-label="Enlarged image"><p class="under"><span class="says"></span><span class="steps"><button type="button" class="prev" aria-label="Previous image">←</button><span class="count"></span><button type="button" class="nxt" aria-label="Next image">→</button></span></p><button class="close" type="button" aria-label="Close" title="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11"/></svg></button></dialog>
 </body>
 </html>

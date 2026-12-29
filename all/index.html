@@ -4,11 +4,7 @@ layout: default
 title: all work
 ---
 <h1 class="sr">all work</h1>
-<p class="bar tabs"><a href="{{ '/' | relative_url }}">selected</a><a href="{{ '/all/' | relative_url }}" aria-current="page">all</a></p>
-<div class="sorts" hidden>
-<div role="group" aria-label="Show">{% assign shows = "everything,care,furniture,objects,spaces,drawings,posters" | split: "," %}{% for k in shows %}<button type="button" data-kind="{{ k }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ k }}</button>{% endfor %}</div>
-<div role="group" aria-label="Order"><button type="button" data-order="new" aria-pressed="true">newest first</button><button type="button" data-order="old" aria-pressed="false">oldest first</button></div>
-</div>
+{% include tabs.html on="all" %}
 <ul class="index">
 {%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
 {%- for y in years %}
@@ -16,7 +12,7 @@ title: all work
 {%- for p in list %}{% if p.undated %}{% continue %}{% endif %}
 {%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
 {%- assign mini = face | replace_first: "/images/", "/tiny/" | append: ".webp" %}{% unless site.data.sizes[mini] %}{% assign mini = face | replace_first: "/images/", "/small/" | append: ".webp" %}{% endunless %}{% unless site.data.sizes[mini] %}{% assign mini = face %}{% endunless %}
-<li data-kinds="{{ p.kinds | join: ' ' }}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
+<li class="{% if p.unserious %}unserious{% else %}serious{% endif %}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet">{{ p.years | default: p.year }}</span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
 {%- endfor %}
 </ul>
@@ -26,6 +22,6 @@ title: all work
 {%- for p in list %}
 {%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}
 {%- assign mini = face | replace_first: "/images/", "/tiny/" | append: ".webp" %}{% unless site.data.sizes[mini] %}{% assign mini = face | replace_first: "/images/", "/small/" | append: ".webp" %}{% endunless %}{% unless site.data.sizes[mini] %}{% assign mini = face %}{% endunless %}
-<li data-kinds="{{ p.kinds | join: ' ' }}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet"></span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
+<li class="{% if p.unserious %}unserious{% else %}serious{% endif %}"{% if face %} data-peek="{{ mini | relative_url }}"{% endif %}><span class="quiet"></span><span>{% if p.in_progress %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a>{% endif %}</span><span class="quiet">{{ p.subtitle }}</span></li>
 {%- endfor %}
 </ul>

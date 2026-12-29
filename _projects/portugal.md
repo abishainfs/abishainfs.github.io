@@ -1,15 +1,15 @@
 ---
-title: Three Objects from Portugal
-subtitle: A holder, a desk and a hanger
+title: Portuguese Duo
+subtitle: A holder and a hanger
 year: 2023
 order: 12
-kinds: [furniture, objects]
+unserious: true
 cover: /images/portugal/01-chhotu.jpg
 facts:
 - label: Context
   value: Exchange semester, Instituto Politécnico de Castelo Branco
 - label: Materials
-  value: Moulded veneer; wood and acrylic; folded metal
+  value: Moulded veneer; folded metal
 sections:
 - kind: full
   image: /images/portugal/01-chhotu.jpg
@@ -32,23 +32,6 @@ sections:
   image: /images/portugal/04-mould.jpg
   alt: The raw bent veneer beside its blue two-part mould
   caption: Straight from the mould, before cutting
-- kind: text
-  text: |-
-    **Strate**
-
-    This desk started in Porto, with [this drawing](/work/postcards-from-europe/), and then with the terraced vineyards further up the Douro. The drawers stack like layers of rock.
-- kind: gallery
-  images:
-  - image: /images/portugal/05-strate.jpg
-    caption: 'Strate, the scale model'
-    alt: 'Scale model of a desk: a thin top on a stack of offset wooden layers and a clear acrylic leg'
-  - image: /images/portugal/07-strate-sketches.jpg
-    clean: true
-    caption: 'Stacking drawers'
-    alt: Sketches of stacked drawers and angled desktops
-  - image: /images/portugal/06-strate-detail.jpg
-    caption: 'Terraces'
-    alt: Close view of the stacked wooden layers
 - kind: text
   text: |-
     **Boomerang**

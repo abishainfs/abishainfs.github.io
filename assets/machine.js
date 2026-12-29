@@ -2,7 +2,7 @@
 (() => {
   const still = matchMedia('(prefers-reduced-motion:reduce)');
   window.machines = root => root.querySelectorAll('.machine:not(.runs)').forEach(box => {
-    const floor = box.querySelector('.floor'), dark = box.querySelector('.dark'), says = box.querySelector('.says p'), lights = box.querySelector('.lights'), all = [...box.querySelectorAll('.switch')], slips = [...box.querySelectorAll('.slips figure')], hoses = [...box.querySelectorAll('path')], first = says.textContent;
+    const floor = box.querySelector('.floor'), dark = box.querySelector('.dark'), says = box.querySelector('.says p'), lights = box.querySelector('.lights'), all = [...box.querySelectorAll('.switch')], slips = [...box.querySelectorAll('.slips figure')], hoses = [...box.querySelectorAll('path')];
     box.classList.add('runs', 'off');
     let at = { x: 12, y: 30, r: 15 }, to = { ...at }, due = 0, seen = false, held = false, idle = 0, t0 = 0;
     const done = new Set(), size = () => innerWidth <= 760 ? 24 : 15;
@@ -24,10 +24,11 @@
     lights.addEventListener('click', () => light(box.classList.contains('off')));
     all.forEach((b, i) => b.addEventListener('click', e => {
       all.forEach(o => o.setAttribute('aria-pressed', o === b)); slips.forEach((s, j) => s.classList.toggle('now', i === j)); slips[i].classList.add('seen'); hoses.forEach((h, j) => h.classList.toggle('flows', i === j));
-      done.add(i); b.classList.add('done'); box.classList.add('open'); says.textContent = first;
+      done.add(i); b.classList.add('done'); box.classList.add('open'); says.textContent = b.dataset.says;
       const [x, y] = b.dataset.look.split(' '); held = false; to.x = x / 20; to.y = y / 15; busy(); wake();
       if (done.size === all.length && box.classList.contains('off')) setTimeout(() => { light(true); hoses.forEach(h => h.classList.add('flows')); says.textContent = box.dataset.end; }, still.matches ? 0 : 4200);
     }));
+    slips.forEach((s, i) => s.querySelector('button').addEventListener('click', () => { all[i].click(); const r = floor.getBoundingClientRect(); if (r.top < 0) floor.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' }); }));
     new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; if (seen) { busy(); wake(); } else clearTimeout(idle); }).observe(floor);
     paint(0);
   });

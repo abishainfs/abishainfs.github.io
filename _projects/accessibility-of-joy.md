@@ -3,7 +3,6 @@ title: The Accessibility of Joy
 subtitle: Who gets to take part in public life?
 year: 2026
 order: 6
-kinds: [care, posters]
 cover: /images/accessibility-of-joy/00-cover.jpg
 cover_alt: Two drawings from the poster, a girl with a backpack at a zebra crossing, and people swinging in baskets high above a traffic jam
 blurb: 'My poster on how the everyday infrastructure of a city decides who gets to take part in it.'

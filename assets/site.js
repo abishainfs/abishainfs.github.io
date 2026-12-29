@@ -617,6 +617,15 @@ if (matchMedia('(hover:hover) and (min-width:761px) and (min-height:761px)').mat
   const i = new Image(); i.className = 'peek'; i.alt = ''; i.src = r.dataset.peek;
   i.decode().catch(() => {}).then(() => { r.append(i); i.getBoundingClientRect(); i.classList.add('in'); });
 }, { once: true }));
+// A film: a still until somebody presses play, and only then the player from Vimeo.
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-film]'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  const f = document.createElement('iframe');
+  f.src = `https://player.vimeo.com/video/${a.dataset.film}?autoplay=1&dnt=1&title=0&byline=0&portrait=0&color=8555f4`;
+  f.title = a.getAttribute('aria-label').replace(/^Play /, ''); f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true;
+  a.replaceWith(f); f.focus();
+});
 // The shelf of publications: show one kind.
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-shelf]'); if (!b) return;

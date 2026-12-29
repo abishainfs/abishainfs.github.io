@@ -856,7 +856,7 @@ a.who::after,.project dl a.who::after{content:none!important}
 .overlay .close{position:sticky;top:.45rem;right:auto;left:auto;display:block;width:2.45rem;height:2.45rem;margin:0 -.4rem -2.45rem auto}
 .overlay .project>.bar .quiet{margin-right:2.4rem}
 /* A project that is opened as a page of its own (after a refresh, or from a link) has the same X in the same place */
-main .project:not(.deep)>.bar{position:sticky;top:0;z-index:6;background:var(--bg)}
+main .project:not(.deep)>.bar{position:sticky;top:0;z-index:6;align-items:center;padding-top:1rem;margin-top:-1rem;background:var(--bg)}
 main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 .shut.leave{color:var(--ink);padding:.65rem;margin:-.65rem -.65rem -.65rem 0}
 .overlay .leave{display:none}

@@ -39,8 +39,8 @@ He also edits through https://app.pagescms.org, which commits straight to `main`
 `image` also accepts a full `https://` address, so images can live elsewhere if the site nears GitHub Pages' 1 GB limit. Never put video files in this repository.
 
 ## Links between projects
-- `_data/links.yml`: pairs of projects with one short line on why, and `pull` (3 taut, 2 in between, 1 slack). Each is written once and appears on both pages under "connected to", and as a string on `/threads/`. Never force one: a project with no links is fine.
-- `_data/threads.yml`: the questions that run through several projects, shown as buttons on `/threads/`.
+- `_data/links.yml`: pairs of projects with one short line on why, and `pull` (3 taut, 2 in between, 1 slack). Each is written once and appears on both pages under "connected to", and as a thread on `/threads/`. Never force one: a project with no links is fine.
+- `_data/threads.yml`: the questions that run through several projects, shown as buttons on `/threads/previous/`.
 - Inside text, link with `[words](/work/other-project/)`. It opens in the overlay.
 - If you rename or delete a project file, update both data files.
 
@@ -186,3 +186,11 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **Export** makes a picture of one net with its questions, or one page with the whole session. Both are made in the browser.
 - He asked for Claude to be credited, on the project page ("Development") and at the foot of the tool.
 - **Acknowledgements** (`/acknowledgements/`, `_data/acknowledgements.yml`), the second tab of ethos. Every word is his, from booklets, letters and notes, oldest first. Never write a new one for him, and never smooth these. What was cut on purpose: client names, the names of the ReGo staff, a sentence that he used for two different teachers, and everything from private letters to family.
+
+## Added 30 December 2026
+- **Threads is a new page**, in the spirit of Shopify's Editions and Raw Mango, and approved by him: heavy grain, one still subject at a time, hardly any text, dark by default with a light mode. It stands alone (`threads/index.html`, no layout) with its own `assets/threads/threads.css` and `threads.js`. The one before it is kept at `/threads/previous/`, linked small at the bottom, until he says it can go. The questions in `_data/threads.yml` live there.
+- **It reads the site by itself:** projects (title, subtitle, year, cover, experiment), `_data/links.yml` and `_data/almirah.yml`. A project whose Context mentions CEPT, LUCA, Castelo Branco or Response_Able Futures is tied to that school. `_data/map.yml` holds only what isn't written anywhere else: cut-outs, places, schools, dates, and ties to notes. The top of that file says how to add to it.
+- **Six major nodes:** influences, projects, experiments, places, notes, education. Countries sit inside places, and Response_Able Futures, CEPT, IPCB and the partner universities inside education.
+- **Notes** come from notes.abishai.in when the page opens; `assets/threads/notes.json` is a copy for when that fails. A note tagged `cept`, `resfut` or `thread-<project>` ties itself.
+- **Cut-outs** in `assets/threads/cut/` are transparent pictures made from his own photographs and drawings, nothing redrawn. Drawings (`drawn: true`) turn into white ink in the dark. Casegoods pictures keep their credit.
+- He likes: threads thin and sharp, no outline around text, dots and not squares, the grain parting around the picture, names lighting up in two rounds on hover. Notes in Inter, everything else in Newsreader.

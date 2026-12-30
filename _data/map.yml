@@ -1,0 +1,197 @@
+# What the threads page knows on top of the projects, the almirah and links.yml, which it reads by itself.
+# A new project shows up there without anything here. To give it more:
+#   projects: pic is a cut-out in assets/threads/cut/ (without one, the cover is used), t is when (2026.5 is the middle of 2026),
+#             at is a list of places, drawn is true for line drawings on white paper, credit is for the photographer
+#   nodes:    places, schools and other things without a page. in says what a place is part of, step: true gives it its own stop in the scroll
+#   links:    a and b are ids, or the address of a note. pull is 1 to 3. why is one short line in his own words, and can be left out
+# Notes come in from notes.abishai.in by themselves. The tag cept or resfut ties a note to that school, and thread-kieru ties it to Kieru.
+notes_index: https://notes.abishai.in/static/contentIndex.json
+hubs:
+- {id: influences, title: Influences}
+- {id: projects, title: Projects}
+- {id: experiments, title: Experiments}
+- {id: places, title: Places}
+- {id: notes, title: Notes}
+- {id: education, title: Education}
+projects:
+  odds-and-ends: {pic: odds-and-ends.webp, t: 2018.0, drawn: true}
+  sangam:
+    pic: sangam.webp
+    t: 2019.012
+    drawn: true
+    at: [varanasi]
+  house-of-many-colours:
+    pic: house-of-many-colours.webp
+    t: 2020.024
+    at: [ahmedabad]
+  the-wing:
+    pic: the-wing.webp
+    t: 2021.036
+    at: [shivrajpur]
+  hunnarshala:
+    pic: hunnarshala.webp
+    t: 2021.048
+    at: [bhuj]
+  foundation-day-lamp:
+    pic: foundation-day-lamp.webp
+    t: 2021.06
+    at: [ahmedabad]
+  future-collection: {pic: future-collection.webp, t: 2021.072}
+  etching:
+    pic: etching.webp
+    t: 2022.084
+    drawn: true
+    at: [srinagar]
+  postcards-from-europe:
+    pic: postcards-from-europe.webp
+    t: 2022.096
+    drawn: true
+    at: [porto, lisbon]
+  kieru:
+    pic: kieru.webp
+    t: 2022.108
+    at: [ahmedabad]
+  mouse-case: {pic: mouse-case.webp, t: 2022.12}
+  design-for-excellence: {pic: design-for-excellence.webp, t: 2022.132, drawn: true}
+  kochi-biennale:
+    pic: kochi-biennale.webp
+    t: 2022.144
+    drawn: true
+    at: [kochi]
+  go:
+    pic: go.webp
+    t: 2023.156
+    at: [ahmedabad]
+  rethread:
+    pic: rethread.webp
+    t: 2023.168
+    drawn: true
+    at: [ahmedabad]
+  portugal:
+    pic: portugal.webp
+    t: 2023.18
+    at: [castelo-branco]
+  the-spiral:
+    pic: the-spiral.webp
+    t: 2023.192
+    drawn: true
+    at: [ahmedabad]
+  puzzles: {pic: puzzles.webp, t: 2024.204}
+  casegoods:
+    pic: casegoods.webp
+    t: 2024.616
+    credit: Casegoods Studio
+    at: [mumbai]
+  drawn-at-casegoods:
+    pic: drawn-at-casegoods.webp
+    t: 2024.928
+    drawn: true
+    credit: Casegoods Studio
+    at: [mumbai]
+  drift-series:
+    pic: drift-series.webp
+    t: 2025.74
+    credit: Casegoods Studio / Kenneth Rodrigues
+    at: [mumbai]
+  accessibility-of-joy: {pic: accessibility-of-joy.webp, t: 2026.252}
+  jessa-rego:
+    pic: jessa-rego.webp
+    t: 2026.276
+    at: [hasselt]
+  question-lens:
+    pic: question-lens.webp
+    t: 2026.288
+    at: [genk]
+  designing-for-one:
+    pic: designing-for-one.webp
+    t: 2026.3
+    at: [diepenbeek]
+influences:
+  kenya-hara: {pic: kenya-hara.webp}
+nodes:
+- {id: cept, hub: education, title: CEPT University, when: 2019–2024, t: 2019.1, line: Bachelor of Design, url: 'https://cept.ac.in/'}
+- {id: ipcb, hub: education, title: IPCB, when: '2023', t: 2023.2, line: 'Instituto Politécnico de Castelo Branco, exchange semester', url: 'https://www.ipcb.pt/'}
+- {id: resfut, hub: education, title: Response_Able Futures, when: 2026 – now, t: 2026.5, line: Erasmus Mundus Joint Master's in Design and Healthcare, url: 'https://www.response-able-futures.eu/'}
+- {id: luca, hub: education, title: LUCA School of Arts, t: 2026.55, line: Belgium, url: 'https://www.luca-arts.be/'}
+- {id: aveiro, hub: education, title: University of Aveiro, t: 2027.1, line: Portugal, url: 'https://www.ua.pt/'}
+- {id: sheffield, hub: education, title: Sheffield Hallam University, t: 2027.7, line: UK, url: 'https://www.shu.ac.uk/'}
+- {id: square-meter, hub: projects, title: The Square Meter, when: '2026', t: 2026.264, line: An assignment by Niels Hendriks and Amber De Coen, pic: square-meter.webp, step: 1}
+- {id: india, hub: places, title: India, country: true}
+- {id: hyderabad, hub: places, title: Hyderabad, in: india}
+- {id: varanasi, hub: places, title: Varanasi, in: india}
+- {id: ahmedabad, hub: places, title: Ahmedabad, in: india}
+- {id: shivrajpur, hub: places, title: Shivrajpur, in: india}
+- {id: bhuj, hub: places, title: Bhuj, in: india}
+- {id: srinagar, hub: places, title: Srinagar, in: india}
+- {id: kochi, hub: places, title: Kochi, in: india}
+- {id: mumbai, hub: places, title: Mumbai, in: india}
+- {id: portugal-country, hub: places, title: Portugal, country: true}
+- {id: porto, hub: places, title: Porto, in: portugal-country}
+- {id: lisbon, hub: places, title: Lisbon, in: portugal-country}
+- {id: castelo-branco, hub: places, title: Castelo Branco, in: portugal-country}
+- {id: belgium, hub: places, title: Belgium, country: true}
+- {id: genk, hub: places, title: Genk, in: belgium}
+- {id: hasselt, hub: places, title: Hasselt, in: belgium}
+- {id: diepenbeek, hub: places, title: Diepenbeek, in: belgium}
+links:
+- {a: ways-of-making, b: juhl-vodder, pull: 2}
+- {a: juhani-pallasmaa, b: pallasmaa, pull: 2}
+- {a: why-loiter, b: loiter, pull: 2}
+- {a: 'cloud-gate,-a-reflection-into-the-soul', b: cloud-gate, pull: 2}
+- {a: the-little-dancer-aged-fourteen, b: little-dancer, pull: 2}
+- {a: a-stroke-of-independence, b: typewriter, pull: 2}
+- {a: learnings-from-the-great-exhibition, b: crystal-palace, pull: 2}
+- {a: alamillo, b: hunnarshala, pull: 3, why: Our table leans because of it!}
+- {a: gandhi-ghat, b: hunnarshala, pull: 1}
+- {a: kolumba, b: hunnarshala, pull: 1}
+- {a: nakashima, b: kieru, pull: 2}
+- {a: kenya-hara, b: the-spiral, pull: 2}
+- {a: round-chair, b: drift-series, pull: 2}
+- {a: juhl-vodder, b: casegoods, pull: 2}
+- {a: juhl-vodder, b: drawn-at-casegoods, pull: 1}
+- {a: pallasmaa, b: house-of-many-colours, pull: 2, why: 'I had no idea about architecture then, and I think my respect for it started there.'}
+- {a: sadasivan, b: design-for-excellence, pull: 3}
+- {a: doshi, b: ahmedabad, pull: 2}
+- {a: loiter, b: accessibility-of-joy, pull: 3, why: The poster I applied to the master's with ends with a quote from it.}
+- {a: little-dancer, b: etching, pull: 1}
+- {a: crystal-palace, b: kochi-biennale, pull: 1}
+- {a: pallasmaa, b: hyderabad, pull: 2}
+- {a: square-meter, b: genk, pull: 1}
+- {a: square-meter, b: designing-for-one, pull: 2, why: i can only design with them.}
+- {a: the-capsule-story---drift-chair, b: drift-series, pull: 3}
+- {a: ways-of-making, b: drift-series, pull: 2}
+- {a: 'people,-labour-and-systems', b: casegoods, pull: 2}
+- {a: when-are-things-"finished", b: casegoods, pull: 1}
+- {a: 'thinking-in-systems,-a-reflection', b: rethread, pull: 3}
+- {a: 'pehchan-kaun,-silicone', b: design-for-excellence, pull: 2}
+- {a: 12-10-care-conversations-with-amber, b: square-meter, pull: 2}
+- {a: building-(with)-products, b: ahmedabad, pull: 2}
+- {a: portuguese, b: portugal-country, pull: 2}
+- {a: spirit-of-mumbai, b: mumbai, pull: 1}
+- {a: my-influences, b: nakashima, pull: 2}
+- {a: my-influences, b: rams, pull: 2}
+- {a: the-philosophy-of-design, b: square-meter, pull: 2}
+- {a: the-world-as-design, b: square-meter, pull: 2}
+- {a: the-will-to-change, b: square-meter, pull: 2}
+- {a: of-a-designer, b: square-meter, pull: 1}
+- {a: of-a-designer, b: the-architecture-of-marcus-vitruvius-pollio, pull: 3}
+- {a: luca, b: resfut, pull: 2}
+- {a: aveiro, b: resfut, pull: 2}
+- {a: sheffield, b: resfut, pull: 2}
+- {a: jessa-rego, b: resfut, pull: 1}
+- {a: designing-for-one, b: resfut, pull: 1}
+- {a: square-meter, b: resfut, pull: 1}
+- {a: square-meter, b: luca, pull: 1}
+- {a: cept, b: ahmedabad, pull: 1}
+- {a: luca, b: genk, pull: 1}
+- {a: ipcb, b: castelo-branco, pull: 1}
+- {a: aveiro, b: portugal-country, pull: 1}
+- {a: hunnarshala, b: cept, pull: 1}
+- {a: the-spiral, b: cept, pull: 1}
+- {a: doshi, b: cept, pull: 1}
+- {a: sadasivan, b: cept, pull: 1}
+- {a: kenya-hara, b: cept, pull: 1}
+semesters: {semester-2: 2020.25, semester-3: 2020.75, semester-4: 2021.25, semester-6: 2022.25, semester-7: 2022.75, semester-8: 2023.25, semester-9: 2023.8, winter-school-2020: 2020.95}
+note_dates: {juhani-pallasmaa: 2019.3, my-influences: 2025.4, spirit-of-mumbai: 2025.6, the-capsule-story---drift-chair: 2026.1, ways-of-making: 2026.35, 'people,-labour-and-systems': 2026.4, when-are-things-"finished": 2026.3,
+  of-a-designer: 2025.2, 12-10-care-conversations-with-amber: 2026.78, from-human-factors-to-human-actors: 2026.8, reflective-digest-notes: 2026.85, notes---listening-to-the-sociomaterial---when-thinking-through-making-extends-beyond-the-individual: 2026.7,
+  decentralisation-of-opticians-and-eyecare: 2025.5, jobs-to-be-done: 2025.3, how-to-live-on-24-hours-a-day: 2025.7}

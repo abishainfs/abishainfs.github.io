@@ -1,0 +1,28 @@
+---
+description: How the projects by Abishai Choragudi are connected.
+layout: default
+title: previous threads page
+---
+<h1 class="bar"><b>previous threads page</b><a href="{{ '/threads/' | relative_url }}">threads</a></h1>
+<div class="threads" role="group" aria-label="Threads">
+{%- for t in site.data.threads %}
+<button type="button" aria-pressed="false" id="{{ t.name | slugify }}" data-question="{{ t.question | escape }}" data-projects="{{ t.projects | join: ' ' }}">{{ t.name }}</button>
+{%- endfor %}
+</div>
+<p class="question" aria-live="polite">Pick a thread, or pull a project and see what comes with it.</p>
+<button type="button" class="everything" hidden>show everything</button>
+<div class="map" data-links="{{ site.data.links | jsonify | escape }}">
+<svg aria-hidden="true"></svg>
+<ul>
+{%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
+{%- for y in years %}
+{%- assign list = y.items | sort: "order" %}
+{%- for p in list %}
+{%- if p.in_progress != true and p.threads != false %}
+<li data-p="{{ p.url | remove: '/work/' | remove: '/' }}"><span class="quiet">{{ p.years | default: p.year }}</span><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet note">{{ p.subtitle }}</span></li>
+{%- endif %}
+{%- endfor %}
+{%- endfor %}
+</ul>
+</div>
+<p class="quiet key">The tighter the string, the closer the two projects are.</p>

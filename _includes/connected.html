@@ -18,7 +18,7 @@
 <h2>Connected to</h2>
 <ul>{{ items }}</ul>
 {%- capture tags -%}
-{%- for t in site.data.threads -%}{%- if t.projects contains me %} <a href="{{ '/threads/' | relative_url }}#{{ t.name | slugify }}">{{ t.name }}</a>{% endif -%}{%- endfor -%}
+{%- for t in site.data.threads -%}{%- if t.projects contains me %} <a href="{{ '/threads/previous/' | relative_url }}#{{ t.name | slugify }}">{{ t.name }}</a>{% endif -%}{%- endfor -%}
 {%- endcapture -%}
 {%- if tags != "" %}
 <p><span class="quiet">threads</span>{{ tags | replace: "</a> <a", "</a>, <a" }}</p>

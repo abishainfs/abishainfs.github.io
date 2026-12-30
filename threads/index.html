@@ -1,28 +1,55 @@
 ---
-description: How the projects by Abishai Choragudi are connected.
-layout: default
+layout: null
 title: threads
+description: How the projects by Abishai Choragudi are connected.
 ---
-<h1 class="bar"><b>threads</b><a href="{{ '/' | relative_url }}">work</a></h1>
-<div class="threads" role="group" aria-label="Threads">
-{%- for t in site.data.threads %}
-<button type="button" aria-pressed="false" id="{{ t.name | slugify }}" data-question="{{ t.question | escape }}" data-projects="{{ t.projects | join: ' ' }}">{{ t.name }}</button>
-{%- endfor %}
-</div>
-<p class="question" aria-live="polite">Pick a thread, or pull a project and see what comes with it.</p>
-<button type="button" class="everything" hidden>show everything</button>
-<div class="map" data-links="{{ site.data.links | jsonify | escape }}">
-<svg aria-hidden="true"></svg>
-<ul>
-{%- assign years = site.projects | group_by: "year" | sort: "name" | reverse %}
-{%- for y in years %}
-{%- assign list = y.items | sort: "order" %}
-{%- for p in list %}
-{%- if p.in_progress != true and p.threads != false %}
-<li data-p="{{ p.url | remove: '/work/' | remove: '/' }}"><span class="quiet">{{ p.years | default: p.year }}</span><a href="{{ p.url | relative_url }}" data-overlay>{{ p.title }}</a><span class="quiet note">{{ p.subtitle }}</span></li>
-{%- endif %}
-{%- endfor %}
-{%- endfor %}
-</ul>
-</div>
-<p class="quiet key">The tighter the string, the closer the two projects are.</p>
+<!doctype html>
+<html lang="{{ site.lang }}" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} — {{ site.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="#0b0910">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:image" content="{{ site.url }}{{ site.cover }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/{{ site.data.look.icon }}.png">
+<link rel="apple-touch-icon" href="/assets/icon-phone.png?3">
+<script>try{if(localStorage.threadsTheme=='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/threads/threads.css?v={{ site.time | date: '%s' }}">
+<script type="application/json" id="data">{"map":{{ site.data.map | jsonify }},"links":{{ site.data.links | jsonify }},"almirah":{{ site.data.almirah.things | jsonify }},"projects":[
+{%- assign first = true -%}
+{%- for p in site.projects -%}{%- unless p.in_progress or p.published == false -%}
+{%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+{"id":{{ p.url | remove: "/work/" | remove: "/" | jsonify }},"title":{{ p.title | jsonify }},"subtitle":{{ p.subtitle | jsonify }},"year":{{ p.year | jsonify }},"years":{{ p.years | jsonify }},"cover":{{ p.cover | jsonify }},"experiment":{{ p.experiment | jsonify }},"undated":{{ p.undated | jsonify }},"threads":{{ p.threads | jsonify }},"password":{{ p.password | jsonify }},"facts":{{ p.facts | jsonify }}}
+{%- endunless -%}{%- endfor -%}]}</script>
+<script src="/assets/threads/threads.js?v={{ site.time | date: '%s' }}" defer></script>
+</head>
+<body>
+<main class="stage" id="stage">
+ <canvas id="gl" aria-hidden="true"></canvas><canvas id="cv" aria-hidden="true"></canvas>
+ <h1 class="title" id="title">Threads</h1>
+ <nav class="top" aria-label="Ways back"><button type="button" id="whole">the whole landscape</button><button type="button" id="all">everything at once</button><button type="button" id="back" hidden></button></nav>
+ <button type="button" class="hint" id="hint"></button><span class="tip" id="tip" aria-hidden="true"></span>
+ <nav class="hubs" id="hubs" aria-label="Kinds of things"></nav>
+ <nav class="years" id="years" aria-label="Years"></nav>
+</main>
+<div id="tall" aria-hidden="true"></div>
+<aside class="panel" id="panel" aria-label="What this is, and what it is tied to">
+ <div class="bar"><button type="button" id="about" aria-pressed="false"><b>about</b></button><span class="quiet" id="when"></span></div>
+ <div class="me">
+  <p class="name"><a href="/">{{ site.title }}</a></p>
+  {% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}
+  <nav aria-label="Main"><a href="/cv/">CV</a><a href="/ethos/">ethos</a><a href="/">work</a><a href="/threads/" aria-current="page">threads</a><a href="/writing/">writing</a><a href="/contact/">contact</a></nav>
+ </div>
+ <div class="info" id="info" aria-live="polite"><noscript><p><a href="/threads/previous/">The previous threads page</a> works without JavaScript.</p></noscript></div>
+ <div class="foot"><div class="seg" role="group" aria-label="How threads are drawn"><button type="button" data-mode="lines">lines</button><button type="button" data-mode="grain">grain</button></div><div class="seg" role="group" aria-label="Dark or light"><button type="button" data-to="dark">dark</button><button type="button" data-to="light">light</button></div><p class="old"><a href="/threads/previous/">Previous threads page</a></p></div>
+</aside>
+</body>
+</html>

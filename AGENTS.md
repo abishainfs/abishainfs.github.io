@@ -202,3 +202,5 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 ## The baton, taken apart
 
 `tools/baton.py` draws `_includes/drawings/baton-parts.html` for Passing the Baton. Sizes and costs come from his costing notes of 31 Dec 2026: they are early estimates, with no supplier quotes, and must always be called that. Give costs per baton only, never yearly volumes. The cap and the base are not to size yet.
+
+One patient has been given a baton (he confirmed this on 1 January 2027), and nobody knows yet what happened after that. He will ask Jessa in January. Until then, say only that, and nothing else about the patient.

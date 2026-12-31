@@ -16,7 +16,7 @@ facts:
 - label: Methods
   value: Stakeholder and journey mapping, patient interviews, co-creation with staff, prototyping
 - label: Status
-  value: Prototype, tested with staff, not yet at discharge
+  value: Prototype, tested with staff, and given to one patient so far
 sections:
 - kind: full
   image: /images/jessa-rego/14-handover.jpg
@@ -121,7 +121,7 @@ sections:
   text: |-
     **What next?**
 
-    So far we have only tested it with the staff. The real test would be at discharge, with and without the baton, to see who goes on to start rehab. The exercises on the band also have to be gone through once more with the physios, and the hospital needs a way to keep the website up to date by themselves.
+    So far we have tested it with the staff, and one patient has been given a baton, but we don't know yet how it went for them. The real test would be at discharge, with and without the baton, to see who goes on to start rehab. The exercises on the band also have to be gone through once more with the physios, and the hospital needs a way to keep the website up to date by themselves.
 - kind: slot
   caption: 'Photo: every baton version in one row, same light, plain paper'
 - kind: slot

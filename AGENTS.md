@@ -198,3 +198,7 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 - **Cut-outs** in `assets/threads/cut/` are transparent pictures made from his own photographs and drawings, nothing redrawn. Drawings (`drawn: true`) turn into white ink in the dark. Casegoods pictures keep their credit.
 - He likes: threads thin and sharp, no outline around text, dots and not squares, the grain parting around the picture, names lighting up in two rounds on hover. Notes in Inter, everything else in Newsreader.
 - **Note on the front page** (`_data/note.yml`), above the selected work, since 31 December 2026. His own words, never edit them. It is a `<details>` that starts open, and the browser remembers if it was folded. `show: false` takes it away: remind him once his own rewriting is done.
+
+## The baton, taken apart
+
+`tools/baton.py` draws `_includes/drawings/baton-parts.html` for Passing the Baton. Sizes and costs come from his costing notes of 31 Dec 2026: they are early estimates, with no supplier quotes, and must always be called that. Give costs per baton only, never yearly volumes. The cap and the base are not to size yet.

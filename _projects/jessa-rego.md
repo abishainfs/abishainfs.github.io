@@ -99,6 +99,17 @@ sections:
   - image: /images/jessa-rego/06-in-hand.jpg
     caption: 'With boxes for your name and the appointment'
     alt: The red baton held at an angle, with boxes marked on it for a name and an appointment date
+- kind: drawing
+  drawing: baton-parts
+  alt: 'Line drawing of the proposed baton, taken apart from top to bottom: a cap with an O-ring, an aluminium tube 240 mm long, 40 mm wide and 2 mm thick with the resistance band rolled up inside, an NFC tag, and a base with a place for the tag'
+  caption: 'The one we proposed, taken apart. The cap and the base still have to be measured on a real tube'
+- kind: text
+  text: |-
+    **Making it**
+
+    The prototype is 3D printed, and for the final one we proposed a standard aluminium tube, cut to 240 mm. Everything else is meant to stay simple: a cap that pushes in, and a tag in the base, since the metal might stop a phone from reading it. (We still have to test that.)
+
+    We also tried to work out what it would cost. Made in the EU, with the band, the tag and the exercises on it, one baton comes to somewhere between 5 and 10 euros. It's an early estimate to compare materials, and not a quote. A paper tube would be cheaper, and printing them all would cost more.
 - kind: text
   text: |-
     We tried it out with the ReGo team and the physios on the ward, and they had suggestions for quite a few things. For example, we had written that patients should drink 1 to 2 litres of water, and they suggested leaving the amount to the care team, since for some patients that's too much.

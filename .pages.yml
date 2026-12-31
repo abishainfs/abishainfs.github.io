@@ -438,11 +438,7 @@ content:
     type: file
     path: _data/acknowledgements.yml
     format: yaml
-    list: true
     fields:
-      - { name: when, label: Year, type: string }
-      - { name: from, label: Where it was written, type: string }
-      - { name: link, label: Link (optional), type: string }
       - { name: text, label: Text, type: text }
   - name: note
     label: Note on the front page

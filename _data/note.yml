@@ -1,0 +1,9 @@
+# His note at the top of the front page. His own words, so don't touch them. It opens by itself, and folds to its first line when a visitor clicks that.
+# show: false takes it away.
+show: true
+first: 'hi everyone! welcome to the new website.'
+text: |-
+  over the christmas holidays, anthropic doubled claude limits as a gift, so i thought this is as good a time as any to revamp my old wix site.
+
+  this is not even a work in progress - it was born in the last week of december - so please bear with me if there are some parts that sound like ai-slop, and not my usual incredibly funny witty and overbearingly complicated self. the whole site was remade with claude, so i asked it to mimic my voice as much as possible, until i can get to different parts of the entire site and rewrite the nonsense with my own, inner sense; in a sense. until then, please treat this as a plea of innocence. merci beaucoup to every creature that visits this corner. i hope it gives you some edification!
+sign: abishai choragudi

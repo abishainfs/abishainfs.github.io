@@ -952,3 +952,13 @@ main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 .thanks li>p span{display:block}
 .thanks .prose{padding:0}
 @media(max-width:760px){.thanks li{grid-template-columns:1fr;gap:.5rem}.thanks li>p span{display:inline;margin-right:.5rem}}
+/* His note on the front page. It folds to its first line. */
+.hello{max-width:39rem;padding:1.7rem 0 1.9rem;font:400 1.16rem/1.5 var(--serif)}
+.hello summary{cursor:pointer;list-style:none;font-size:1.5rem;line-height:1.3}
+.hello summary::-webkit-details-marker{display:none}
+.hello summary::after{content:'+';margin-left:.5rem;color:var(--link)}
+.hello[open] summary::after{content:'\2212'}
+.hello div{padding-top:.8rem}
+.hello p+p{margin-top:.8rem}
+.hello p:last-child{color:var(--quiet)}
+@media print{.hello{display:none}}

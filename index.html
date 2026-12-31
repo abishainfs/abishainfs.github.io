@@ -3,7 +3,12 @@ layout: default
 ---
 <h1 class="sr">work</h1>
 {% include tabs.html on="selected" %}
-<div class="grid">
+{% assign note = site.data.note %}{% if note.show %}<details class="hello" open>
+<summary>{{ note.first | escape }}</summary>
+<div>{{ note.text | markdownify }}<p>{{ note.sign | escape }}</p></div>
+</details>
+<script>try{const h=document.querySelector('.hello');h.open=localStorage.hello!=='read';h.addEventListener('toggle',()=>{try{localStorage.hello=h.open?'':'read'}catch{}})}catch{}</script>
+{% endif %}<div class="grid">
 {%- assign list = site.projects | where: "selected", true | sort: "order" %}
 {%- for p in list %}
 {%- assign face = p.cover %}{% if p.password %}{% assign face = p.cover_locked %}{% endif %}

@@ -444,6 +444,16 @@ content:
       - { name: from, label: Where it was written, type: string }
       - { name: link, label: Link (optional), type: string }
       - { name: text, label: Text, type: text }
+  - name: note
+    label: Note on the front page
+    type: file
+    path: _data/note.yml
+    format: yaml
+    fields:
+      - { name: show, label: Show it, type: boolean }
+      - { name: first, label: First line (stays when folded), type: string }
+      - { name: text, label: Text, type: text }
+      - { name: sign, label: Signed, type: string }
   - name: writing
     label: Writing list
     type: file

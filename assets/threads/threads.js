@@ -2,15 +2,17 @@
 (async()=>{
 const X=JSON.parse(document.getElementById('data').textContent),root=document.documentElement;
 /* the page's own data and the site's, put together */
-const D=(()=>{const M=X.map,fm=M.projects||{},nodes=[],links=[...(M.links||[])];
+const D=(()=>{const pick=o=>o?{t:o.t,step:o.step,drawn:o.drawn}:{},M=X.map,fm=M.projects||{},nodes=[],links=[...(M.links||[])];
  for(const l of X.links)links.push({a:l.from,b:l.to,pull:l.pull,why:l.why});
  for(const p of X.projects){const m=fm[p.id]||{};if(!fm[p.id]&&(p.threads===false||p.undated))continue;const f=(p.facts||[]).filter(f=>/^(context|for)$/i.test(f.label)).map(f=>f.value).join(' ');
   nodes.push({id:p.id,hub:p.experiment?'experiments':'projects',title:p.title,when:String(p.years||p.year),t:m.t||p.year+.5,line:p.subtitle,url:'/work/'+p.id+'/',pic:m.pic?'/assets/threads/cut/'+m.pic:p.password||!p.cover?null:p.cover.replace('/images/','/tiny/'),full:p.cover,drawn:m.drawn,credit:m.credit,step:1});
   for(const[re,id]of[[/CEPT/,'cept'],[/LUCA/,'luca'],[/Castelo Branco/,'ipcb'],[/Response_Able Futures/,'resfut']])if(re.test(f))links.push({a:p.id,b:id,pull:1});
   for(const c of m.at||[])links.push({a:p.id,b:c,pull:1})}
- for(const a of X.almirah)nodes.push({id:a.id,hub:'influences',title:a.name,by:a.by,line:a.text,url:a.link||'/almirah/#'+a.id,pic:(M.influences?.[a.id]||{}).pic?'/assets/threads/cut/'+M.influences[a.id].pic:null});
+ for(const a of X.almirah)nodes.push({id:a.id,hub:'influences',title:a.name,by:a.by,line:a.text,url:a.link||'/almirah/#'+a.id,go:a.link_name,url2:a.link2,go2:a.link2_name,...pick(M.influences?.[a.id]),pic:(M.influences?.[a.id]||{}).pic?'/assets/threads/cut/'+M.influences[a.id].pic:null});
  for(const n of M.nodes)nodes.push({...n,pic:n.pic?'/assets/threads/cut/'+n.pic:null});
  for(const n of M.nodes)if(n.in)links.push({a:n.id,b:n.in,pull:1});
+ /* the areas he takes things from sit inside influences */
+ for(const f of M.areas||[]){nodes.push({id:f.id,hub:'influences',title:f.title,area:true});for(const i of f.things||[])links.push({a:f.id,b:i,pull:2});for(const i of f.notes||[])links.push({a:f.id,b:i,pull:1})}
  return{...M,nodes,links}})();
 const $=s=>document.getElementById(s),TAU=Math.PI*2,clamp=(v,a=0,b=1)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>15;h=Math.imul(h,2246822507);h^=h>>>13;return(h>>>0)/4294967296};
@@ -24,25 +26,26 @@ const links=D.links.map(l=>({...l}));
 for(const h of D.hubs)add({...h,isHub:true,hub:null,t:0});
 for(const n of D.nodes)add({...n});
 const mon='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
-for(const k in raw){const n=raw[k],tags=n.tags||[];let t=D.note_dates[k];
+for(const k in raw){if(D.hide_notes?.includes(k))continue;const n=raw[k],tags=n.tags||[];let t=D.note_dates[k];
  if(!t){const m=/last synced (\d+) (\w{3})\w* (\d{4})/.exec(n.content||'');if(m)t=+m[3]+(mon.indexOf(m[2])+ .5)/12}
  if(!t)for(const g of tags)if(D.semesters[g])t=D.semesters[g];
  if(!t&&n.date){const d=new Date(n.date);if(!isNaN(d)&&!(k in localNotes))t=d.getFullYear()+d.getMonth()/12}
  const a=add({id:k,hub:'notes',title:n.title,t,note:true,url:'https://notes.abishai.in/'+k,text:/highlights/i.test((n.content||'').slice(0,400))?'':(n.content||'').replace(/\s+/g,' ').slice(0,260)});
- a.to=n.links||[];for(const g of tags){if(g.startsWith('thread-'))links.push({a:k,b:g.slice(7),pull:2});if(g=='cept'||g=='resfut')links.push({a:k,b:g,pull:1})}}
+ a.to=n.links||[];for(const g of tags){if(g.startsWith('thread-'))links.push({a:k,b:g.slice(7),pull:2});if(g=='cept'||g=='resfut'||D.areas?.some(f=>f.id==g))links.push({a:k,b:g,pull:1})}}
 for(const n of N)if(n.to)for(const x of n.to)if(by[x]&&by[x]!==n&&!links.some(l=>l.a==n.id&&l.b==x||l.a==x&&l.b==n.id))links.push({a:n.id,b:x,pull:1});
 const adj={};for(const n of N)adj[n.id]=[];
 const E=[];const ek=(a,b)=>a<b?a+'|'+b:b+'|'+a,eBy={};
 const edge=(a,b,o={})=>{const k=ek(a,b);if(eBy[k])return eBy[k];const e={k,a:by[a],b:by[b],pull:1,w:0,to:0,hot:0,ph:hash(k),pool:[],...o};E.push(e);eBy[k]=e;return e};
 for(const l of links){if(!by[l.a]||!by[l.b])continue;edge(l.a,l.b,{pull:l.pull||1,why:l.why,real:true});adj[l.a].push(l.b);adj[l.b].push(l.a)}
 /* things without a date borrow one from what they are tied to */
-for(let r=0;r<3;r++)for(const n of N)if(!n.t&&!n.isHub){const q=adj[n.id].map(i=>by[i].t).filter(Boolean);if(q.length)n.t=Math.min(...q)+.001}
+for(let r=0;r<3;r++)for(const n of N)if(!n.t&&!n.isHub){const q=adj[n.id].filter(i=>!by[i].area).map(i=>by[i].t).filter(Boolean);if(q.length)n.t=n.area?q.reduce((a,b)=>a+b)/q.length:Math.min(...q)+.001}
 for(const n of N)if(!n.t&&!n.isHub)n.t=2019+hash(n.id)*7;
 const kids={};for(const h of D.hubs)kids[h.id]=N.filter(n=>n.hub==h.id||n.also?.includes(h.id)).sort((a,b)=>a.t-b.t);
 for(const h in kids)for(const n of kids[h])edge(h,n.id,{pull:.4,kin:true});
 /* how closely the six are tied, counted from what is inside them */
 const cross={};for(const e of E)if(e.real){const a=e.a.hub,b=e.b.hub;if(a&&b&&a!=b){const k=ek(a,b);cross[k]=(cross[k]||0)+1}}
 for(const k in cross){const[a,b]=k.split('|');edge(a,b,{pull:Math.min(3,.6+Math.sqrt(cross[k])*.45),hubs:true,count:cross[k]})}
+const areas=N.filter(n=>n.area);
 const steps=['*',...D.nodes.filter(n=>n.step).map(n=>n.id).sort((a,b)=>by[a].t-by[b].t),'**'];
 steps.forEach((id,i)=>{if(i>1&&i<steps.length-1)edge(steps[i-1],id,{pull:.4,spine:true})});
 for(const n of N)Object.assign(n,{x:0,y:0,vx:0,vy:0,mx:0,my:0,s:0,a:0,c:0,lab:0,near:0,h1:hash(n.id),h2:hash(n.id+'y')});
@@ -56,7 +59,7 @@ for(const b of document.querySelectorAll('[data-to]'))b.onclick=()=>setTheme(b.d
 let W,H,dpr,small,cx,cy;const stage=$('stage'),cv=$('cv'),g=cv.getContext('2d'),glc=$('gl');
 const rem=()=>parseFloat(getComputedStyle(document.documentElement).fontSize);let R=16;
 const cache={};
-const txt=n=>n.isHub?1.5:n.note?.8:n.pic?0:n.country?1.08:n.hub=='places'?.98:1.1;const short=n=>n.note&&n.title.length>(small?18:34)?n.title.slice(0,small?16:32).trimEnd()+'…':n.title;const face=n=>n.note?'Inter':'Newsreader';
+const txt=n=>n.isHub?1.5:n.note?.8:n.pic?0:n.area?(small?1.02:1.32):n.country?1.08:n.hub=='places'?.98:1.1;const short=n=>n.note&&n.title.length>(small?18:34)?n.title.slice(0,small?16:32).trimEnd()+'…':n.title;const face=n=>n.note?'Inter':'Newsreader';
 const HP={influences:[-.6,-.5],projects:[.02,-.42],experiments:[.64,-.52],education:[.62,.26],places:[.0,.42],notes:[-.62,.24]};
 function relax(P,fix,box){const L=[...P.keys()].filter(k=>k!==fix);for(let r=0;r<150;r++){for(let i=0;i<L.length;i++){const p=P.get(L[i]);
   for(const q of P.values()){if(q===p)continue;const dx=p.x-q.x||.1,dy=p.y-q.y||.1,ox=(p.w+q.w)/2+10-Math.abs(dx),oy=(p.h+q.h)/2+8-Math.abs(dy);if(ox>0&&oy>0){if(ox<oy)p.x+=Math.sign(dx)*ox*.5;else p.y+=Math.sign(dy)*oy*.5}}
@@ -67,15 +70,16 @@ function layout(id){ if(cache[id])return cache[id];const P=new Map(),shown=new M
  if(id=='*'){ for(const h of D.hubs){const[u,v]=HP[h.id]||[Math.cos(hash(h.id)*TAU)*.7,Math.sin(hash(h.id)*TAU)*.7];const n=by[h.id],hx=cx+u*W*(small?.36:.4),hy=H*.47+v*H*.42;P.set(n.id,{x:hx,y:hy,s:0,hub:1,a:1});
    const K=kids[h.id].filter(k=>k.hub==h.id),rad=Math.min(W,H)*(small?.17:.155);K.forEach((k,i)=>{const a=i*2.39996+hash(h.id)*6,q=Math.sqrt((i+.9)/K.length);const z=k.pic?(small?28:R*3.6):0;P.set(k.id,{x:clamp(hx+Math.cos(a)*(.42+q*.74)*rad*1.45,z*.6+6,W-z*.6-6),y:clamp(hy+Math.sin(a)*(.42+q*.74)*rad,z*.6+6,H*.8),s:z,a:.9});show(h.id,k.id,.42)})}
   for(const e of E)if(e.hubs)shown.set(e,.75);
- }else if(id=='**'){const T=N.filter(n=>!n.isHub).sort((a,b)=>a.t-b.t),l=small?16:R*7.6,r=W-(small?24:R*4);T.forEach((n,i)=>{const band={influences:.16,projects:.36,experiments:.47,education:.6,places:.7,notes:.27}[n.hub];P.set(n.id,{x:lerp(l,r,i/(T.length-1)),y:H*(n.note?.06+.72*n.h1:clamp(band+(n.h1-.5)*.34,.07,.78)),s:n.pic?(small?24:R*2.8):0,a:1})});
+ }else if(id=='**'){const T=N.filter(n=>!n.isHub).sort((a,b)=>a.t-b.t),l=small?16:R*7.6,r=W-(small?24:R*4);T.forEach((n,i)=>{const band=n.area?.08:{influences:.2,projects:.36,experiments:.47,education:.6,places:.7,notes:.27}[n.hub];P.set(n.id,{x:lerp(l,r,i/(T.length-1)),y:H*(n.note?.06+.72*n.h1:clamp(band+(n.h1-.5)*.34,.07,.78)),s:n.pic?(small?24:R*2.8):0,a:1})});
   for(const e of E)if(e.real)shown.set(e,.7);
  }else{const n=by[id],hubF=n.isHub,big=n.pic?Math.min(H*.31,W*.34,340):0;const F={x:cx,y:cy,w:big||60,h:big||60,s:big,a:1,focus:1};P.set(id,F);
-  let L=(hubF?kids[id]:[...new Set(adj[id])].map(i=>by[i])).slice().sort((a,b)=>a.t-b.t);
+  let L=(id=='influences'?areas:hubF?kids[id]:[...new Set(adj[id])].map(i=>by[i])).slice().sort((a,b)=>a.t-b.t);
   const si=steps.indexOf(id),soft=new Set();if(si>0)for(const j of[si-1,si+1]){const s=steps[j];if(s&&s[0]!='*'&&!L.includes(by[s])){L.push(by[s]);soft.add(s)}}
-  L.sort((a,b)=>a.t-b.t);const many=L.length>30;
-  L.forEach((k,i)=>{const f=L.length>1?i/(L.length-1):.5,A=many?i*2.39996:lerp(212,-32,f)*Math.PI/180,q=many?Math.sqrt((i+2)/(L.length+2)):.74+.26*k.h1;const pic=k.pic?(many?R*2.6:soft.has(k.id)?R*4.2:small?50:R*(6.2+1.8*k.h2)):0;let w=pic,h=pic;if(!pic){if(k.note&&(many||L.length>16))w=h=10;else[w,h]=measure(k)}
+  if(id!='influences')L.sort((a,b)=>a.t-b.t);const many=L.length>30;
+  L.forEach((k,i)=>{const f=L.length>1?i/(L.length-1):.5,A=many?i*2.39996:id=='influences'?lerp(214,-62,f)*Math.PI/180:lerp(212,-32,f)*Math.PI/180,q=many?Math.sqrt((i+2)/(L.length+2)):id=='influences'?i%2?.98:.8:.74+.26*k.h1;const pic=k.pic?(many?R*2.6:soft.has(k.id)?R*4.2:small?50:R*(6.2+1.8*k.h2)):0;let w=pic,h=pic;if(!pic){if(k.note&&(many||L.length>16))w=h=10;else[w,h]=measure(k)}
    const o={x:cx+Math.cos(A)*W*(many?.4:.35)*q,y:cy-Math.sin(A)*H*(many?.43:.39)*q+(many?0:H*.05*(k.h2-.5)),w:Math.max(w,12),h:Math.max(h,12),s:pic,a:soft.has(k.id)?.55:1,name:!k.pic&&!(k.note&&(many||L.length>16))};P.set(k.id,o);show(id,k.id,soft.has(k.id)?.4:hubF?.55:1)});
   relax(P,id,[[0,H-(small?70:R*7),W*(small?.8:.62),H+400],[cx-(big*.52+16||60),cy-(big*.54+12||40),cx+(big*.52+16||60),cy+(big*.54+12||40)]]);
+  if(id=='influences'){const seen=new Set();for(const f of areas){const o=P.get(f.id),M=adj[f.id].map(i=>by[i]).filter(k=>k.hub=='influences'&&!k.area);let j=0;for(const k of M){if(!seen.has(k)){seen.add(k);const own=M.filter(m=>adj[m.id].map(i=>by[i]).find(i=>i.area)==f).length,z=Math.atan2(cy-o.y,(cx-o.x)*.8)+(own>1?lerp(-1.15,1.15,j/(own-1)):.7),d=R*(2.5+.8*(j%2)),u=o.x+Math.cos(z)*d,v=o.y+Math.sin(z)*d;j++;P.set(k.id,{x:clamp(u,12,W-14),y:clamp(v,R*3.6,H-14),w:10,h:10,s:0,a:1,name:false})}show(f.id,k.id,.45)}}}
   for(const k of L){const o=P.get(k.id);if(o.name){o.flip=o.x<cx;o.x+=o.flip?o.w/2-7:7-o.w/2}}
   for(const a of L)for(const b of L)if(a!==b){const e=eBy[ek(a.id,b.id)];if(e&&e.real&&!shown.has(e))shown.set(e,.42)}
   if(!hubF)for(const h of[n.hub,...(n.also||[])])show(h,id,.7);
@@ -106,7 +110,7 @@ if(gl){paper=prog('attribute vec2 q;void main(){gl_Position=vec4(q,0.,1.);}',`pr
  float h(vec2 p){vec3 a=fract(vec3(p.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
  float fbm(vec2 p){return n(p)*.55+n(p*2.1+7.)*.28+n(p*4.3+3.)*.17;}
- void main(){vec2 p=vec2(gl_FragCoord.x,S.y*d-gl_FragCoord.y)/d;vec2 c=floor(p/1.0),c2=floor(p/2.);
+ void main(){vec2 p=vec2(gl_FragCoord.x,S.y*d-gl_FragCoord.y)/d;float fine=d>1.5?.5:1.;vec2 c=floor(p/fine),c2=floor(p/fine/2.);
   float f=fbm(p*.0042+vec2(T*.02,scr*.35)),f2=fbm(p*vec2(.0016,.0075)+vec2(scr*.22,T*.012));
   float g=base*(.25+1.5*f*f),v=0.;float yy=p.y/S.y;
   float ridge=.80+.16*(f2-.5)+.10*(n(vec2(p.x*.0021+scr*.45,scr*.13))-.5);
@@ -137,10 +141,10 @@ function prepNear(){const i=Math.round(where());steps.map((id,k)=>[Math.abs(k-i)
 let trail=[];const go=(id,quiet)=>{panel.classList.remove('about');if(!quiet&&cur&&cur!=id&&cur!='*')trail.push(cur);if(id=='*'||id=='**')trail=[];names=false;tb();const i=steps.indexOf(id);if(i>=0){pin=null;scrollTo({top:i*seg(),behavior:calm.matches||Math.abs(i-where())>5?'auto':'smooth'})}else if(by[id]){pin=id;pinY=scrollY;prep(by[id])}};
 addEventListener('scroll',()=>{if(pin&&Math.abs(scrollY-pinY)>innerHeight*.12)pin=null},{passive:true});
 for(const e of['wheel','touchmove'])addEventListener(e,()=>{if(trail.length&&!panel.matches(':hover')){trail=[];tb()}},{passive:true});
-let names=false;const tb=()=>{const b=$('back'),t=trail[trail.length-1];b.hidden=!t;if(t)b.textContent='← '+(t=='**'?'everything':by[t].title)};$('back').onclick=()=>{const t=trail.pop();if(t)go(t,1);tb()};
+let names=false;const tb=()=>{const b=$('back'),t=trail[trail.length-1];b.hidden=!t;if(t)b.title='Back to '+(t=='**'?'everything':by[t].title),b.setAttribute('aria-label',b.title)};$('back').onclick=()=>{const t=trail.pop();if(t)go(t,1);tb()};
 /* ---------- the right-hand side ---------- */
 const panel=$('panel'),info=$('info'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const kind={projects:'project',experiments:'experiment',influences:'influence',places:'place',notes:'note',education:'education'};
+const kind={projects:'project',experiments:'experiment',influences:'influence',areas:'area',places:'place',notes:'note',education:'education'};
 const yr=n=>n.when||(n.note?Math.floor(n.t):'');
 const notesOf=id=>by[id]&&!by[id].isHub?[...new Set(adj[id])].filter(i=>by[i].note).length:0,crowd=id=>new Set(adj[id]).size>15;
 function hint(){const c=notesOf(cur),n=by[cur],w=c==1?'the note':`the ${c} notes`;$('hint').textContent=cur=='*'?'Scroll, or click anything':cur=='**'?'Hover to follow a thread':n.isHub?(n.id=='notes'?'Hover to find a note, click to open it':''):n.note?'Read the note ↗':c&&crowd(cur)?'Hover to find a note, click to open it':c?(names?'Hide '+w:`Click to see ${w} tied to this`):''}
@@ -152,33 +156,57 @@ function tell(id){names=false;const n=by[id];let tail='',lead='',L=[],say='',ext
  if(id=='*'){say='Pull a project and see what comes with it.';L=D.hubs.map(h=>[by[h.id],'',kids[h.id].length]);when='2018 to 2026'}
  else if(id=='**'){const e=E.filter(e=>e.real);say=`${N.length-D.hubs.length} things, ${e.length} threads.`;L=D.hubs.map(h=>[by[h.id],'',kids[h.id].length]);when='all of it'}
  else{when=n.isHub?kids[id].length+' things':yr(n)||kind[n.hub];
-  if(n.isHub){L=kids[id].slice().reverse().map(k=>[k,'',yr(k)])}
-  else{say=n.line||'';const seen=new Set();L=adj[id].map(i=>by[i]).filter(k=>!seen.has(k)&&seen.add(k)).sort((a,b)=>eBy[ek(id,b.id)].pull-eBy[ek(id,a.id)].pull||a.t-b.t).map(k=>[k,eBy[ek(id,k.id)].why||'',kind[k.hub]]);
+  if(id=='influences'){say='The areas I take things from.';const inf=k=>adj[k.id].map(i=>by[i]).filter(i=>i.hub=='influences'&&!i.area);L=areas.map(k=>[k,'',adj[k.id].length,inf(k)]);when=kids[id].length-areas.length+' influences'}
+  else if(n.isHub){L=kids[id].slice().reverse().map(k=>[k,'',yr(k)])}
+  else{say=n.line||'';const seen=new Set();L=adj[id].map(i=>by[i]).filter(k=>!seen.has(k)&&seen.add(k)).sort((a,b)=>eBy[ek(id,b.id)].pull-eBy[ek(id,a.id)].pull||a.t-b.t).map(k=>[k,eBy[ek(id,k.id)].why||'',k.area?'area':kind[k.hub]]);if(n.area)when='area';
    if(n.text)extra+=`<p>${esc(n.text)}…</p>`;if(n.credit)tail=`<p class="credit">${esc(n.credit)}</p>`;
-   if(n.url)lead=`<p class="go"><a href="${esc(n.url)}" ${out(n.url)}>${n.note?'Read the note':n.hub=='influences'?'Go and see':n.hub=='education'?'Go to their site':'Open the project'}${/^\//.test(n.url)?'':' ↗'}</a></p>`;if(n.note&&n.text){say='';lead=`<p class="by" style="margin:0;font-size:.92rem;color:#cdc8d8">${esc(n.text)}…</p>`+lead;extra=''}}}
- const lim=8,row=([k,why,s])=>`<li data-id="${esc(k.id)}"${k.note?' class="n"':''}><button type="button">${esc(k.title)}${k.note?'':`<small>${esc(s)}</small>`}</button>${k.note?`<a href="${esc(k.url)}" target="_blank" rel="noopener" aria-label="Read ${esc(k.title)}">read ↗</a>`:''}${why?`<p>${esc(why)}</p>`:''}</li>`;
+   if(n.url)lead=`<p class="go"><a href="${esc(n.url)}" ${out(n.url)}>${n.note?'Read the note':n.go?esc(n.go[0].toUpperCase()+n.go.slice(1)):n.hub=='influences'?'Go and see':n.hub=='education'?'Go to their site':'Open the project'}${/^\//.test(n.url)?'':' ↗'}</a>${n.url2?`<br><a href="${esc(n.url2)}" ${out(n.url2)}>${esc(n.go2[0].toUpperCase()+n.go2.slice(1))} ↗</a>`:''}</p>`;if(n.note&&n.text){say='';lead=`<p class="by" style="margin:0;font-size:.92rem;color:#cdc8d8">${esc(n.text)}…</p>`+lead;extra=''}}}
+ const lim=id=='influences'?99:8,row=([k,why,s,mem])=>`<li data-id="${esc(k.id)}"${k.note?' class="n"':''}><button type="button">${esc(k.title)}${k.note?'':`<small>${esc(s)}</small>`}</button>${k.note?`<a href="${esc(k.url)}" target="_blank" rel="noopener" aria-label="Read ${esc(k.title)}">read ↗</a>`:''}${why?`<p>${esc(why)}</p>`:''}${mem?.length?`<div class="mem">${mem.map(i=>`<button type="button" data-id="${esc(i.id)}">${esc(i.title)}</button>`).join('')}</div>`:''}</li>`;
  const more=extra||L.length>lim||L.some(l=>l[1]);
  info.innerHTML=(n?.by?`<p class="by">${esc(n.by)}</p>`:'')+(say?`<p class="say">${esc(say)}</p>`:'')+lead+tail+(L.length?`<ul class="ties">${L.slice(0,lim).map(row).join('')}</ul>`:'')+(L.length>lim?`<div class="extra"><ul class="ties" style="margin:0">${L.slice(lim).map(row).join('')}</ul></div>`:'')+`<div class="extra">${extra}</div>`+(more?`<button type="button" class="more" aria-expanded="false">Read more</button>`:'');
- panel.classList.remove('open');panel.scrollTop=0;$('when').textContent=when;$('title').textContent=id=='*'?'Threads':id=='**'?'Everything':n.title;stage.style.setProperty('--th',$('title').offsetHeight+'px');$('whole').setAttribute('aria-current',id=='*');$('all').setAttribute('aria-current',id=='**');hint();
+ panel.classList.remove('open');panel.scrollTop=0;$('when').textContent=when;$('title').textContent=id=='*'?'Threads':id=='**'?'Everything':n.title;stage.style.setProperty('--th',$('title').offsetHeight+'px');$('all').setAttribute('aria-current',id=='**');way(id);hint();
  const y=n&&!n.isHub?Math.floor(n.t):0;for(const b of $('years').children)b.setAttribute('aria-current',String(+b.dataset.y==y));place();auto=null;autoAt=performance.now()+1100;listHov=null;shownAuto=undefined}
-info.addEventListener('click',e=>{const m=e.target.closest('.more');if(m){const o=panel.classList.toggle('open');m.textContent=o?'Less':'Read more';m.setAttribute('aria-expanded',o);return}const l=e.target.closest('li');if(l&&e.target.closest('button'))go(l.dataset.id)});
-info.addEventListener('pointerover',e=>{listHov=e.target.closest('li')?.dataset.id||null});info.addEventListener('pointerleave',()=>listHov=null);
+info.addEventListener('click',e=>{const m=e.target.closest('.more');if(m){const o=panel.classList.toggle('open');m.textContent=o?'Less':'Read more';m.setAttribute('aria-expanded',o);return}const l=e.target.closest('button')?.closest('[data-id]');if(l)go(l.dataset.id)});
+info.addEventListener('pointerover',e=>{listHov=e.target.closest('[data-id]')?.dataset.id||null});info.addEventListener('pointerleave',()=>listHov=null);
 info.addEventListener('focusin',e=>{listHov=e.target.closest('li')?.dataset.id||null});info.addEventListener('focusout',()=>listHov=null);
 $('about').onclick=()=>{const o=panel.classList.toggle('about');$('about').setAttribute('aria-pressed',o)};
 const setMode=m=>{if(!gl)m='lines';mode=m;try{localStorage.threads2=m}catch{}for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode==m)};
 for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>setMode(b.dataset.mode);
-$('all').onclick=()=>go('**');$('whole').onclick=()=>go('*');
+$('all').onclick=()=>go('**');
+/* ---------- the bar at the top: where this thing sits, its neighbours, and the thread that is lit ---------- */
+const parent=n=>{if(n.hub=='influences'&&!n.area)return adj[n.id].map(i=>by[i]).find(i=>i.area);if(n.hub=='places'&&n.in)return by[n.in];if(n.hub=='notes')return adj[n.id].map(i=>by[i]).find(i=>i.area)};
+let round=[];
+function way(id){const n=by[id],w=[['*',id=='*'?'the whole landscape':'landscape']];if(id=='**')w.push(['**','everything at once']);
+ else if(n){if(!n.isHub)w.push([n.hub,by[n.hub].title]);const p=!n.isHub&&parent(n);if(p)w.push([p.id,p.title]);w.push([id,n.title])}
+ $('path').innerHTML=w.map(([i,t],k)=>`<li${i==id?' class="now"':''}><button type="button" data-go="${esc(i)}"${i==id?' aria-current="page"':''}>${esc(t)}</button></li>`).join('');
+ const p=n&&!n.isHub&&parent(n);round=!n?[]:n.isHub?D.hubs.map(h=>h.id):n.area?areas.map(a=>a.id):p?kids[n.hub].filter(k=>adj[p.id].includes(k.id)).map(k=>k.id):kids[n.hub].map(k=>k.id);if(n&&round.length<2)round=kids[n.hub].map(k=>k.id);
+ const i=round.indexOf(id);for(const[b,d]of[['prev',-1],['next',1]]){const k=round.length>1&&i>=0&&by[round[(i+d+round.length)%round.length]];$(b).hidden=!k;if(k){$(b).title=k.title;$(b).setAttribute('aria-label',(d<0?'Before: ':'Next: ')+k.title);$(b).onclick=()=>go(k.id)}}
+ $('q').placeholder=n&&(id=='influences'||n.hub=='influences')&&!small?'Search influences':'Search';}
+function tie(id){const t=$('tie'),e=id&&cur&&by[cur]&&eBy[ek(cur,id)];if(!id||id==cur||!e){t.classList.remove('on');return}t.innerHTML=(e.why?`<i>${esc(e.why)}</i>`:'')+`<button type="button" data-go="${esc(id)}">${esc(by[id].title)}</button>`;t.classList.add('on')}
+$('way').onclick=e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)};
+/* ---------- search ---------- */
+const plain=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=$('q'),res=$('res');let found=[],at=-1;
+function search(){const s=plain(q.value).trim(),near=by[cur]&&(cur=='influences'||by[cur].hub=='influences');
+ if(!s)found=near||cur=='*'?areas:[];
+ else{const w=s.split(/\s+/);found=N.map(n=>{const t=plain(n.title),more=plain([n.by,n.line,n.text,n.note?'':adj[n.id]?.map(i=>by[i].area?by[i].title:'').join(' ')].join(' '));let v=0;for(const x of w){const a=t.startsWith(x)?6:(' '+t).includes(' '+x)?5:t.includes(x)&&x.length>2?3:n.by&&(' '+plain(n.by)).includes(' '+x)?5.8:(' '+more).includes(' '+x)?1.2:0;if(!a)return[0,n];v+=a}return[v/w.length+(near&&n.hub=='influences'?2:0)+(n.isHub||n.area?.8:0)-(n.note?.4:0),n]}).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,9).map(a=>a[1])}
+ at=s&&found.length?0:-1;show();}
+function show(){res.hidden=!found.length&&!q.value.trim();q.setAttribute('aria-expanded',!res.hidden);res.innerHTML=found.map((n,i)=>`<li role="option" id="o${i}" data-id="${esc(n.id)}" aria-selected="${i==at}"><span>${esc(n.title)}</span><small>${n.isHub?'':n.area?'area':kind[n.hub]}</small></li>`).join('')||'<li class="none">Nothing here by that name</li>';q.setAttribute('aria-activedescendant',at>=0?'o'+at:'');res.children[at]?.scrollIntoView({block:'nearest'})}
+const shutq=()=>{res.hidden=true;q.setAttribute('aria-expanded',false)},pickq=id=>{q.value='';shutq();q.blur();go(id)};
+q.oninput=q.onfocus=search;q.onblur=()=>setTimeout(shutq,150);
+q.onkeydown=e=>{if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();if(found.length){at=(at+(e.key=='ArrowDown'?1:-1)+found.length)%found.length;show()}}else if(e.key=='Enter'&&found[Math.max(at,0)])pickq(found[Math.max(at,0)].id);else if(e.key=='Escape'){q.value='';shutq();q.blur()}};
+res.onpointerdown=e=>{e.preventDefault();const l=e.target.closest('[data-id]');if(l)pickq(l.dataset.id)};
 $('hubs').innerHTML=D.hubs.map(h=>`<button type="button" data-h="${h.id}">${h.title}</button>`).join('');$('hubs').onclick=e=>e.target.dataset.h&&go(e.target.dataset.h);
 const ys=[...new Set(steps.map(i=>by[i]&&Math.floor(by[i].t)).filter(Boolean))];$('years').innerHTML=ys.map(y=>`<button type="button" data-y="${y}">${y}</button>`).join('');
-$('years').onclick=e=>{const y=+e.target.dataset.y;if(y)go(steps.find(i=>by[i]&&Math.floor(by[i].t)==y))};
-addEventListener('keydown',e=>{if(e.key=='Escape')go(trail.length?trail.pop():'*',1);if(e.metaKey||e.ctrlKey||e.altKey)return;const d=e.key=='ArrowRight'||e.key=='ArrowDown'?1:e.key=='ArrowLeft'||e.key=='ArrowUp'?-1:0;if(d){e.preventDefault();pin=null;scrollTo({top:clamp(Math.round(where())+d,0,steps.length-1)*seg(),behavior:calm.matches?'auto':'smooth'})}});
+$('years').onclick=e=>{const y=+e.target.dataset.y;if(!y)return;const q=steps.filter(i=>by[i]&&Math.floor(by[i].t)==y);go(q[(q.indexOf(cur)+1)%q.length])};
+addEventListener('keydown',e=>{if(e.target.closest?.('.find'))return;if(e.key=='/'){e.preventDefault();$('q').focus();return}if(e.key=='Escape')go(trail.length?trail.pop():'*',1);if(e.metaKey||e.ctrlKey||e.altKey)return;const d=e.key=='ArrowRight'||e.key=='ArrowDown'?1:e.key=='ArrowLeft'||e.key=='ArrowUp'?-1:0;if(d){e.preventDefault();pin=null;scrollTo({top:clamp(Math.round(where())+d,0,steps.length-1)*seg(),behavior:calm.matches?'auto':'smooth'})}});
 /* ---------- the pointer listens ---------- */
-let lx=-1,ly=-1;stage.addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;if(e.clientX==lx&&e.clientY==ly)return;lx=e.clientX;ly=e.clientY;P.x=lx;P.y=ly;P.in=true});
+let lx=-1,ly=-1;const over=e=>e.target.closest('button,a,input,nav,.find');
+stage.addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;if(over(e)){P.in=false;lx=-1;return}if(e.clientX==lx&&e.clientY==ly)return;lx=e.clientX;ly=e.clientY;P.x=lx;P.y=ly;P.in=true});
 stage.addEventListener('pointerleave',()=>{P.in=false;hov=null;if(!everything)listenTo=0;P.down=0});
-stage.addEventListener('pointerdown',e=>{P.dx=e.clientX;P.dy=e.clientY;if(e.pointerType!='touch'&&e.button==0){P.down=1;if(!hov)listenTo=1}});
+stage.addEventListener('pointerdown',e=>{if(over(e))return;P.dx=e.clientX;P.dy=e.clientY;if(e.pointerType!='touch'&&e.button==0){P.down=1;if(!hov)listenTo=1}});
 addEventListener('pointerup',()=>{P.down=0;if(!everything)listenTo=0});
-const hit=(x,y)=>{let b=null,bd=1e9;const pin2=layoutNow();for(const n of N){if(n.a<.25&&listen<.5&&!(n.sp>.7))continue;const o=pin2.P.get(n.id);if(!o&&listen<.5&&!(n.sp>.7))continue;let d;const px=n.x+n.mx,py=n.y+n.my;if(n.tw&&!n.pic&&!n.mid&&n.shown>.3|0){const l=n.flip?px-n.tw-8:px-8;d=x>l&&x<l+n.tw+16&&Math.abs(y-py)<Math.max(11,n.th*.7)?0:Math.hypot(x-px,y-py)}else if(n.isHub&&n.mid)d=Math.max(0,Math.hypot((x-px)/2.2,y-py)-n.tw*.2);else d=Math.max(0,Math.hypot(x-px,y-py)-n.s*.4);if(d<13&&d<bd){bd=d;b=n}}return b};
-stage.addEventListener('click',e=>{if(Math.hypot(e.clientX-P.dx,e.clientY-P.dy)>8)return;const n=hit(e.clientX,e.clientY);if(n&&n.id!=cur)go(n.id);else if(n&&n.note)open(n.url,'_blank','noopener');else if(n&&notesOf(cur)&&!crowd(cur)){names=!names;hint()}else if(!n&&trail.length){go(trail.pop(),1);tb()}});
+const hit=(x,y)=>{let b=null,bd=1e9;const pin2=layoutNow();for(const n of N){if(n.a<.25&&listen<.5&&!(n.sp>.7))continue;const o=pin2.P.get(n.id);if(!o&&listen<.5&&!(n.sp>.7))continue;let d;const px=n.x+n.mx,py=n.y+n.my;if(n.isHub&&n.side&&n.tw)d=x>px-10&&x<px+n.tw+18&&Math.abs(y-py)<(small?8:R*.86)?0:99;else if(n.tw&&!n.pic&&!n.mid&&n.shown>.3|0){const l=n.flip?px-n.tw-8:px-8;d=x>l&&x<l+n.tw+16&&Math.abs(y-py)<Math.max(11,n.th*.7)?0:Math.hypot(x-px,y-py)}else if(n.isHub&&n.mid)d=Math.max(0,Math.hypot((x-px)/2.2,y-py)-n.tw*.2);else d=Math.max(0,Math.hypot(x-px,y-py)-n.s*.4);if(d<13&&d<bd){bd=d;b=n}}return b};
+stage.addEventListener('click',e=>{if(over(e)||Math.hypot(e.clientX-P.dx,e.clientY-P.dy)>8)return;const n=hit(e.clientX,e.clientY);if(n&&n.id!=cur)go(n.id);else if(n&&n.note)open(n.url,'_blank','noopener');else if(n&&notesOf(cur)&&!crowd(cur)){names=!names;hint()}else if(!n&&trail.length){go(trail.pop(),1);tb()}});
 const layoutNow=()=>layout(pin||steps[Math.round(where())]);
 /* ---------- drawing ---------- */
 let spotId=null;const ring=new Map();
@@ -193,8 +221,8 @@ function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last
  const f=by[cur],L=layout(cur),k=still?1:1-Math.exp(-dt*9);listen=still?listenTo:listen+(listenTo-listen)*(1-Math.exp(-dt*(listenTo?2.2:6)));if(listen<.002)listen=0;
  /* what is lit: under the pointer, in the list, or each thread in its turn */
  hov=P.in?hit(P.x,P.y):null;stage.classList.toggle('hot',!!hov&&(hov.id!=cur||!!hov.url));
- if(f&&now>autoAt){const Q=(f.isHub?kids[f.id].map(n=>n.id):[...new Set(adj[f.id])]);if(Q.length){const q=Q.indexOf(auto);auto=Q[(q+1)%Q.length]}autoAt=now+(still?1e9:2600)}
- const spot=listHov||(hov&&hov.id!=cur?hov.id:null);if(spot!==spotId){spotId=spot;light(spot)}const lit=spot||(hov?null:auto);if(lit!==shownAuto){shownAuto=lit;for(const li of info.querySelectorAll('li'))li.classList.toggle('on',li.dataset.id==lit)}
+ if(f&&now>autoAt){const Q=(f.id=='influences'?areas.map(n=>n.id):f.isHub?kids[f.id].map(n=>n.id):[...new Set(adj[f.id])]);if(Q.length){const q=Q.indexOf(auto);auto=Q[(q+1)%Q.length]}autoAt=now+(still?1e9:2600)}
+ const spot=listHov||(hov&&hov.id!=cur?hov.id:null);if(spot!==spotId){spotId=spot;light(spot)}const lit=spot||(hov?null:auto);if(lit!==shownAuto){shownAuto=lit;tie(lit);for(const li of info.querySelectorAll('li'))li.classList.toggle('on',li.dataset.id==lit)}
  const HO=layout('*').P,sway=still?0:1,rad=lerp(small?0:120,Math.hypot(W,H),listen*listen);
  for(const n of N){const a=A.P.get(n.id),b=B.P.get(n.id),h=HO.get(n.id);const bx=h.x+(n.h1-.5)*W*.16,byy=((h.y-w*H*(.05+.05*n.h2)+n.h2*H*.5)%H+H)%H;
   const g1=a||{x:bx,y:byy,s:0,a:0},g2=b||{x:bx,y:byy,s:0,a:0};let tx=lerp(g1.x,g2.x,m),ty=lerp(g1.y,g2.y,m);const ts=lerp(g1.s||0,g2.s||0,m),ta=lerp(a?g1.a:0,b?g2.a:0,m);
@@ -247,10 +275,10 @@ function paint(dt,m,f,w,lit){
  const tip=$('tip');let tt='';if(P.in&&hov&&!small){tt=hov.id!=cur?(hov.note?'click to open this note':'click to follow'):hov.note?'click to read the note ↗':notesOf(cur)&&!crowd(cur)?(names?'click to hide the notes':'click to see its notes'):''}tip.style.opacity=tt?1:0;if(tt){if(tip.textContent!=tt)tip.textContent=tt;tip.style.transform=`translate(${Math.min(P.x+14,W-170)}px,${P.y-30}px)`}
 }
 /* grains leave the page and line up along a thread */
-function dusts(dt,on){let need=0;for(const e of E){e.q=on&&e.w>.03?e.l*(e.real||e.hubs?1.25+.7*e.pull:e.spine?.3:layoutNow().P.size<60?.8:.35)*(e.w)*(1+e.hot*.5):0;need+=e.q}const cap=NG*.86,sc=need>cap?cap/need:1;busy=0;
+function dusts(dt,on){let need=0;for(const e of E){e.q=on&&e.w>.03?e.l*(e.real||e.hubs?1.5+.8*e.pull:e.spine?.3:layoutNow().P.size<60?.8:.35)*(e.w)*(1+e.hot*.5):0;need+=e.q}const cap=NG*.86,sc=need>cap?cap/need:1;busy=0;
  for(const e of E){const q=Math.round(e.q*sc),p=e.pool;if(p.length>q){const n=Math.ceil((p.length-q)*(q==0?.12:.3));for(let i=0;i<n;i++){const g=p.pop();G.e[g]=null;free.push(g)}}
   else if(p.length<q&&free.length){let n=Math.min(free.length,Math.ceil((q-p.length)*(calm.matches?1:.14)));while(n--){const t=Math.random(),tx=lerp(e.x1,e.x2,t),ty=lerp(e.y1,e.y2,t);let b=-1,bd=1e12;for(let c=0;c<14;c++){const j=Math.random()*free.length|0,g=free[j],d=(G.x[g]-tx)**2+(G.y[g]-ty)**2;if(d<bd){bd=d;b=j}}const g=free[b];free[b]=free[free.length-1];free.pop();G.e[g]=e;G.t[g]=t;p.push(g)}}busy+=p.length}
- const v=G.v,still=calm.matches;for(let i=0,o=0;i<NG;i++,o+=5){const e=G.e[i];let tx,ty,s=1.15,c=0,a=.34,sp=2.2+G.r[i]*2.6;if(e){if(!still)G.t[i]+=dt*(.018+.02*G.r[i]);if(G.t[i]>1)G.t[i]-=1;const t=G.t[i],ph=(T*(.17+.05*e.pull)+e.ph*3)%2.4,pu=still?0:Math.exp(-(((t-ph)/.06)**2)),sd=(.16+.17*e.pull*(e.real||e.hubs?1:.4))*(1+pu*9),z=G.j[i]*sd*1.9;tx=lerp(e.x1,e.x2,t)+e.nx*z;ty=lerp(e.y1,e.y2,t)+e.ny*z;c=Math.max(e.hot,pu*.95);a=(.45+.5*Math.min(1,e.w)*(e.kin?.5:1))*(e.dim||1);s=.95+.35*G.r[i]+pu*.5;sp=7+G.r[i]*9;
+ const v=G.v,still=calm.matches;for(let i=0,o=0;i<NG;i++,o+=5){const e=G.e[i];let tx,ty,s=.95,c=0,a=.34,sp=2.2+G.r[i]*2.6;if(e){if(!still)G.t[i]+=dt*(.018+.02*G.r[i]);if(G.t[i]>1)G.t[i]-=1;const t=G.t[i],ph=(T*(.17+.05*e.pull)+e.ph*3)%2.4,pu=still?0:Math.exp(-(((t-ph)/.06)**2)),sd=(.12+.12*e.pull*(e.real||e.hubs?1:.4))*(1+pu*9),z=G.j[i]*sd*1.9;tx=lerp(e.x1,e.x2,t)+e.nx*z;ty=lerp(e.y1,e.y2,t)+e.ny*z;c=Math.max(e.hot,pu*.95);a=(.45+.5*Math.min(1,e.w)*(e.kin?.5:1))*(e.dim||1);s=.78+.3*G.r[i]+pu*.45;sp=7+G.r[i]*9;
    if(P.in){const dx=tx-P.x,dy=ty-P.y,d=dx*dx+dy*dy;if(d<9000){const u=(1-d/9000)**2*.28;tx-=dx*u;ty-=dy*u}}
   }else{tx=G.hx[i];ty=G.hy[i]}
   const k=still?1:1-Math.exp(-dt*sp);G.x[i]+=(tx-G.x[i])*k;G.y[i]+=(ty-G.y[i])*k;v[o]=G.x[i];v[o+1]=G.y[i];v[o+2]=s;v[o+3]=c;v[o+4]=a*(e?1:on?-1:0)}

@@ -35,7 +35,10 @@ description: How the projects by Abishai Choragudi are connected.
 <main class="stage" id="stage">
  <canvas id="gl" aria-hidden="true"></canvas><canvas id="cv" aria-hidden="true"></canvas>
  <h1 class="title" id="title">Threads</h1>
- <nav class="top" aria-label="Ways back"><button type="button" id="whole">the whole landscape</button><button type="button" id="all">everything at once</button><button type="button" id="back" hidden></button></nav>
+ <div class="top">
+  <nav class="way" id="way" aria-label="Where you are"><button type="button" id="back" hidden>←</button><ol id="path"></ol><span class="step"><button type="button" id="prev" hidden>‹</button><button type="button" id="next" hidden>›</button></span><p class="tie" id="tie" aria-hidden="true"></p></nav>
+  <div class="find"><button type="button" id="all">everything at once</button><input type="search" id="q" placeholder="Search" aria-label="Search the threads" role="combobox" aria-expanded="false" aria-controls="res" aria-autocomplete="list" autocomplete="off" spellcheck="false"><ul id="res" role="listbox" aria-label="Found" hidden></ul></div>
+ </div>
  <button type="button" class="hint" id="hint"></button><span class="tip" id="tip" aria-hidden="true"></span>
  <nav class="hubs" id="hubs" aria-label="Kinds of things"></nav>
  <nav class="years" id="years" aria-label="Years"></nav>

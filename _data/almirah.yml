@@ -1,26 +1,11 @@
 # The almirah (a cupboard): things Abishai loves and takes from. Page: /almirah/.
-# Each thing is hidden somewhere on the site as a link to /almirah/#id, for example [Alamillo Bridge](/almirah/#alamillo). Following it puts that thing in the visitor's almirah.
+# Each thing is hidden somewhere on the site as a link to /almirah/#id, for example [Why Loiter?](/almirah/#loiter). Following it puts that thing in the visitor's almirah.
 # "hint" finishes the sentence "it's ...", and "where" is the page it is hidden on. Words come from him: his notes, his pages or what he said. Don't add feelings or claims he hasn't given.
+# Only things he really takes from. Something he wrote an assignment about, or liked once, does not belong here (31 December).
 # To add one: write it here, then put the link somewhere on the page named in "where". tools/almirah.py checks that nothing is missing.
 motto: "Chase down every reference."
 motto_by: Austin Kleon, Steal Like an Artist
 things:
-- id: alamillo
-  name: Puente del Alamillo
-  by: Santiago Calatrava, Seville, 1992
-  text: One leaning pylon, 142 metres tall, holds up the whole bridge, and nothing pulls it back from behind. I've been excited by his work since I was a young boy. Our table leans because of it!
-  where: /work/hunnarshala/
-  hint: on the page about a heavy table
-  link: https://calatrava.com/projects/alamillo-bridge-cartuja-viaduct-seville.html
-  link_name: the bridge
-- id: gandhi-ghat
-  name: Gandhi Ghat
-  by: Habib Rahman, Barrackpore, 1949
-  text: It stands on the banks of the Hooghly, where some of Gandhi's ashes were immersed. This one is for the table too.
-  where: /work/hunnarshala/
-  hint: with the bridge, by the river
-  link: https://artsandculture.google.com/asset/gandhi-ghat-habib-rahman/zQFjlOWVOxKGVQ
-  link_name: a photograph
 - id: kolumba
   name: Kolumba
   by: Peter Zumthor, Cologne, 2007
@@ -63,12 +48,14 @@ things:
   link_name: from my field notes
 - id: pallasmaa
   name: A folded piece of paper
-  by: Juhani Pallasmaa
+  by: "Juhani Pallasmaa, Identity, Intimacy and Domicile: Notes on the Phenomenology of Home"
   text: In 2019 I found it lying on the grass in a garden in Hyderabad. I unfolded it, and it was his essay on what makes a home. I had no idea about architecture then, and I think my respect for it started there.
   where: /work/house-of-many-colours/
   hint: in somebody's house
-  link: https://notes.abishai.in/juhani-pallasmaa
-  link_name: the paper
+  link: https://www.routledge.com/The-Home-Words-Interpretations-Meanings-and-Environments/Benjamin/p/book/9781032864235
+  link_name: the essay, in a book
+  link2: https://notes.abishai.in/juhani-pallasmaa
+  link2_name: how I found it
 - id: vitruvius
   name: Of a Designer
   by: Vitruvius, more or less
@@ -99,38 +86,6 @@ things:
   hint: at the end of a poster
   link: https://notes.abishai.in/why-loiter
   link_name: my highlights
-- id: cloud-gate
-  name: Cloud Gate
-  by: Anish Kapoor, Chicago, 2006
-  text: It brings the sky down, almost close enough to touch. I wrote about it at CEPT without ever having seen it in person.
-  where: /contact/
-  hint: where you'd write to me
-  link: https://notes.abishai.in/cloud-gate,-a-reflection-into-the-soul
-  link_name: what I wrote
-- id: little-dancer
-  name: Little Dancer Aged Fourteen
-  by: Edgar Degas
-  text: She's taking a short pause, before she goes back into the ballet.
-  where: /work/etching/
-  hint: down in the print workshop
-  link: https://notes.abishai.in/the-little-dancer-aged-fourteen
-  link_name: what I wrote
-- id: typewriter
-  name: The Godrej typewriter
-  by: Godrej, Bombay, 1955
-  text: The first typewriter made in India. For most people it was an equaliser. (They also make almirahs.)
-  where: /cv/
-  hint: on something you'd have typed, once
-  link: https://notes.abishai.in/a-stroke-of-independence
-  link_name: what I wrote
-- id: crystal-palace
-  name: The Crystal Palace
-  by: Joseph Paxton, London, 1851
-  text: He knew how to build greenhouses for plants, so he built a giant one for things. I called it a cultural greenhouse.
-  where: /work/kochi-biennale/
-  hint: inside a factory
-  link: https://notes.abishai.in/learnings-from-the-great-exhibition
-  link_name: what I wrote
 - id: rams
   name: Dieter Rams
   by: Braun, mostly
@@ -139,9 +94,3 @@ things:
   hint: between two booklets
   link: https://drive.google.com/file/d/1nxNZYmaMj4zvqIm2eUfBqnLTdnGqRwQW/view
   link_name: the booklet (PDF)
-- id: loud
-  name: Guns N' Roses, and Need for Speed Most Wanted
-  by: Not designers
-  text: On my own map of influences, they are right there with the modernists.
-  where: /404.html
-  hint: on a page that doesn't exist

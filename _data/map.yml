@@ -4,6 +4,9 @@
 #             at is a list of places, drawn is true for line drawings on white paper, credit is for the photographer
 #   nodes:    places, schools and other things without a page. in says what a place is part of, step: true gives it its own stop in the scroll
 #   links:    a and b are ids, or the address of a note. pull is 1 to 3. why is one short line in his own words, and can be left out
+# An area (modernism, psychology) is a place that he takes things from. It sits inside influences, and lists what belongs to it:
+#   things are influences, places or projects, notes are addresses of notes. A note with the area's id as a tag ties itself. No empty areas: he doesn't want dead notes.
+# hide_notes: public notes that don't say anything about his work, so they stay out of here
 # Notes come in from notes.abishai.in by themselves. The tag cept or resfut ties a note to that school, and thread-kieru ties it to Kieru.
 notes_index: https://notes.abishai.in/static/contentIndex.json
 hubs:
@@ -108,6 +111,66 @@ projects:
     at: [diepenbeek]
 influences:
   kenya-hara: {pic: kenya-hara.webp}
+  pallasmaa: {pic: folded-paper.webp, drawn: true, t: 2019.3, step: true}
+areas:
+- id: modernism
+  title: Modernism
+  things: [rams, eames, mies, breuer, corbusier, prouve, thonet, aicher, doshi, foster]
+  notes: [pioneers-of-modern-design, ornament-and-crime, building-(with)-products, the-world-as-design, analogous-and-digital]
+- id: phenomenology
+  title: Phenomenology
+  things: [pallasmaa, kolumba, house-of-many-colours]
+  notes: [juhani-pallasmaa]
+- id: craft
+  title: Craft
+  things: [nakashima, juhl-vodder, round-chair, hunnarshala, kieru, drift-series]
+  notes: [ways-of-making, 'when-are-things-"finished"', the-capsule-story---drift-chair, 'pehchan-kaun,-silicone', notes---listening-to-the-sociomaterial---when-thinking-through-making-extends-beyond-the-individual]
+- id: japan
+  title: Japanese design
+  things: [kenya-hara, fukasawa, ando]
+  notes: [a-new-kind-of-modern, toyota-production-system]
+- id: design-in-india
+  title: Design in India
+  things: [doshi, sadasivan, kumar-vyas, pradyumna-vyas, cept]
+  notes: [a-stroke-of-independence, building-(with)-products]
+- id: history
+  title: History
+  things: [etching]
+  notes: [india-after-gandhi, 'guns,-germs,-and-steel', the-argumentative-indian, learnings-from-the-great-exhibition, a-new-kind-of-modern, a-stroke-of-independence]
+- id: geography
+  title: Geography
+  things: [loiter]
+  notes: [why-loiter, 'guns,-germs,-and-steel', the-uses-of-disorder, practice-of-everyday-life, spirit-of-mumbai, dalit-kitchens-of-marathwada]
+- id: philosophy
+  title: Philosophy
+  things: [vitruvius]
+  notes: [the-philosophy-of-design, the-system-of-objects, limitations-of-science, beyond-good-and-evil, meditations, enchiridion, letters-from-a-stoic, essays-(bacon), of-a-designer, the-architecture-of-marcus-vitruvius-pollio]
+- id: psychology
+  title: Psychology
+  things: [fadell]
+  notes: [emotional-design, mental-models, why-we-buy, user-friendly, from-human-factors-to-human-actors, build, 'good-products,-bad-products']
+- id: care
+  title: Care
+  things: [jessa-rego, designing-for-one, accessibility-of-joy]
+  notes: [care-and-capitalism, the-will-to-change, 12-10-care-conversations-with-amber, the-innovators-prescription, decentralisation-of-opticians-and-eyecare, a-woman-looking-at-men-looking-at-women]
+- id: systems
+  title: Systems
+  things: [rethread]
+  notes: [thinking-in-systems, 'thinking-in-systems,-a-reflection', 'people,-labour-and-systems', toyota-production-system, information-architecture, cognitive-surplus, jobs-to-be-done]
+- id: politics
+  title: Politics and economics
+  things: []
+  notes: [annihilation-of-caste, india-is-broken, why-not-socialism, saving-capitalism-from-the-capitalists, apple-in-china, care-and-capitalism, the-argumentative-indian]
+- id: art
+  title: Art
+  things: [abloh]
+  notes: [ways-of-seeing, what-is-art, art-objects, the-little-dancer-aged-fourteen, 'cloud-gate,-a-reflection-into-the-soul', speculative-everything, austin-kleon]
+- id: literature
+  title: Literature
+  things: []
+  notes: ['hamlet,-prince-of-denmark', the-little-prince, white-nights, notes-from-underground, devotions]
+hide_notes: [quicklet-on-robert-greene's-the-48-laws-of-power, the-value-of-others, the-comprehensive-enfp-survival-guide, master-of-the-game, the-little-book-of-common-sense-investing, portuguese, the-decision-book, the-unspoken-rules, accelerated-learning-for-the-21st-century,
+  how-to-live-on-24-hours-a-day, 12-rules-for-life, atomic-habits, deep-work, the-war-of-art, zero-to-one, this-is-marketing, the-devil-in-the-kitchen, napoleon, mastermind, slaughterhouse-five, winter-hours, 'discourses,-fragments,-handbook']
 nodes:
 - {id: cept, hub: education, title: CEPT University, when: 2019–2024, t: 2019.1, line: Bachelor of Design, url: 'https://cept.ac.in/'}
 - {id: ipcb, hub: education, title: IPCB, when: '2023', t: 2023.2, line: 'Instituto Politécnico de Castelo Branco, exchange semester', url: 'https://www.ipcb.pt/'}
@@ -116,6 +179,21 @@ nodes:
 - {id: aveiro, hub: education, title: University of Aveiro, t: 2027.1, line: Portugal, url: 'https://www.ua.pt/'}
 - {id: sheffield, hub: education, title: Sheffield Hallam University, t: 2027.7, line: UK, url: 'https://www.shu.ac.uk/'}
 - {id: square-meter, hub: projects, title: The Square Meter, when: '2026', t: 2026.264, line: An assignment by Niels Hendriks and Amber De Coen, pic: square-meter.webp, step: 1}
+# The people on his own list, notes.abishai.in/my-influences. A line about each has to come from him
+- {id: fukasawa, hub: influences, title: Naoto Fukasawa, by: Product designer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: eames, hub: influences, title: Charles and Ray Eames, by: Designers, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: prouve, hub: influences, title: Jean Prouvé, by: Metalworker and designer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: foster, hub: influences, title: Norman Foster, by: Architect, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: fadell, hub: influences, title: Tony Fadell, by: Product designer and engineer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: breuer, hub: influences, title: Marcel Breuer, by: Architect and furniture designer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: mies, hub: influences, title: Ludwig Mies van der Rohe, by: Architect, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: aicher, hub: influences, title: Otl Aicher, by: Graphic designer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: corbusier, hub: influences, title: Le Corbusier, by: Architect, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: thonet, hub: influences, title: Michael Thonet, by: Cabinetmaker, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: ando, hub: influences, title: Tadao Ando, by: Architect, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: abloh, hub: influences, title: Virgil Abloh, by: Designer, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: kumar-vyas, hub: influences, title: Kumar Vyas, by: Designer and teacher, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
+- {id: pradyumna-vyas, hub: influences, title: Pradyumna Vyas, by: Designer and teacher, url: 'https://notes.abishai.in/my-influences', go: On my list of influences}
 - {id: india, hub: places, title: India, country: true}
 - {id: hyderabad, hub: places, title: Hyderabad, in: india}
 - {id: varanasi, hub: places, title: Varanasi, in: india}
@@ -137,12 +215,6 @@ links:
 - {a: ways-of-making, b: juhl-vodder, pull: 2}
 - {a: juhani-pallasmaa, b: pallasmaa, pull: 2}
 - {a: why-loiter, b: loiter, pull: 2}
-- {a: 'cloud-gate,-a-reflection-into-the-soul', b: cloud-gate, pull: 2}
-- {a: the-little-dancer-aged-fourteen, b: little-dancer, pull: 2}
-- {a: a-stroke-of-independence, b: typewriter, pull: 2}
-- {a: learnings-from-the-great-exhibition, b: crystal-palace, pull: 2}
-- {a: alamillo, b: hunnarshala, pull: 3, why: Our table leans because of it!}
-- {a: gandhi-ghat, b: hunnarshala, pull: 1}
 - {a: kolumba, b: hunnarshala, pull: 1}
 - {a: nakashima, b: kieru, pull: 2}
 - {a: kenya-hara, b: the-spiral, pull: 2}
@@ -153,8 +225,6 @@ links:
 - {a: sadasivan, b: design-for-excellence, pull: 3}
 - {a: doshi, b: ahmedabad, pull: 2}
 - {a: loiter, b: accessibility-of-joy, pull: 3, why: The poster I applied to the master's with ends with a quote from it.}
-- {a: little-dancer, b: etching, pull: 1}
-- {a: crystal-palace, b: kochi-biennale, pull: 1}
 - {a: pallasmaa, b: hyderabad, pull: 2}
 - {a: square-meter, b: genk, pull: 1}
 - {a: square-meter, b: designing-for-one, pull: 2, why: i can only design with them.}
@@ -166,7 +236,6 @@ links:
 - {a: 'pehchan-kaun,-silicone', b: design-for-excellence, pull: 2}
 - {a: 12-10-care-conversations-with-amber, b: square-meter, pull: 2}
 - {a: building-(with)-products, b: ahmedabad, pull: 2}
-- {a: portuguese, b: portugal-country, pull: 2}
 - {a: spirit-of-mumbai, b: mumbai, pull: 1}
 - {a: my-influences, b: nakashima, pull: 2}
 - {a: my-influences, b: rams, pull: 2}
@@ -175,6 +244,7 @@ links:
 - {a: the-will-to-change, b: square-meter, pull: 2}
 - {a: of-a-designer, b: square-meter, pull: 1}
 - {a: of-a-designer, b: the-architecture-of-marcus-vitruvius-pollio, pull: 3}
+- {a: etching, b: india-after-gandhi, pull: 3, why: They gave me a different perspective on my own plate.}
 - {a: luca, b: resfut, pull: 2}
 - {a: aveiro, b: resfut, pull: 2}
 - {a: sheffield, b: resfut, pull: 2}
@@ -191,6 +261,24 @@ links:
 - {a: doshi, b: cept, pull: 1}
 - {a: sadasivan, b: cept, pull: 1}
 - {a: kenya-hara, b: cept, pull: 1}
+- {a: my-influences, b: fukasawa, pull: 1}
+- {a: my-influences, b: eames, pull: 1}
+- {a: my-influences, b: prouve, pull: 1}
+- {a: my-influences, b: foster, pull: 1}
+- {a: my-influences, b: fadell, pull: 1}
+- {a: my-influences, b: breuer, pull: 1}
+- {a: my-influences, b: mies, pull: 1}
+- {a: my-influences, b: aicher, pull: 1}
+- {a: my-influences, b: corbusier, pull: 1}
+- {a: my-influences, b: thonet, pull: 1}
+- {a: my-influences, b: ando, pull: 1}
+- {a: my-influences, b: abloh, pull: 1}
+- {a: my-influences, b: kumar-vyas, pull: 1}
+- {a: my-influences, b: pradyumna-vyas, pull: 1}
+- {a: my-influences, b: pallasmaa, pull: 2}
+- {a: aicher, b: the-world-as-design, pull: 2}
+- {a: aicher, b: analogous-and-digital, pull: 2}
+- {a: fadell, b: build, pull: 2}
 semesters: {semester-2: 2020.25, semester-3: 2020.75, semester-4: 2021.25, semester-6: 2022.25, semester-7: 2022.75, semester-8: 2023.25, semester-9: 2023.8, winter-school-2020: 2020.95}
 note_dates: {juhani-pallasmaa: 2019.3, my-influences: 2025.4, spirit-of-mumbai: 2025.6, the-capsule-story---drift-chair: 2026.1, ways-of-making: 2026.35, 'people,-labour-and-systems': 2026.4, when-are-things-"finished": 2026.3,
   of-a-designer: 2025.2, 12-10-care-conversations-with-amber: 2026.78, from-human-factors-to-human-actors: 2026.8, reflective-digest-notes: 2026.85, notes---listening-to-the-sociomaterial---when-thinking-through-making-extends-beyond-the-individual: 2026.7,

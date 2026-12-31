@@ -21,7 +21,7 @@ facts:
   value: Graphite on archival paper, pinned to tackboard
 sections:
 - kind: text
-  text: 'If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go. [°](/almirah/#crystal-palace){:.knob}'
+  text: 'If efficiency is pursued without a human touch, a factory can become very oppressive. These drawings speculate about where industrial production might go.'
 - kind: text
   text: 'The installation brought together the work of five of us. It shows the general public how designers think and make decisions about issues that affect them every day, and so builds an accountability between the two.'
 - kind: wide

@@ -17,8 +17,9 @@ a{color:var(--deep);text-decoration:none}a:hover{text-decoration:underline;text-
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .title{position:absolute;left:1rem;bottom:.7rem;max-width:72%;font:400 clamp(2.4rem,4.9vw,5.8rem)/.95 var(--serif);letter-spacing:-.03em;text-wrap:balance;pointer-events:none;color:var(--ink);transition:color .5s,-webkit-text-stroke-color .5s;-webkit-text-stroke:.6px transparent}
 .title.out{color:transparent;-webkit-text-stroke-color:var(--soft)}
-.years{position:absolute;right:.9rem;bottom:1rem;display:grid;gap:.05rem;justify-items:end;font-size:.72rem;color:var(--quiet)}
-.years button{padding:.12rem 0 .12rem 1rem;font-variant-numeric:tabular-nums}
+.years{position:absolute;right:.9rem;bottom:1rem;display:grid;gap:0;justify-items:end;font-size:.72rem;color:var(--quiet)}
+.years button{padding:.2rem .1rem .2rem 1.6rem;font-variant-numeric:tabular-nums}
+.years button:hover{color:var(--ink)}
 .years button[aria-current=true]{color:var(--deep);font-weight:650}
 .hubs{position:absolute;left:-9999px}
 .hubs:focus-within{left:1rem;top:1rem;background:var(--bg);padding:.5rem;display:grid;z-index:3}
@@ -33,7 +34,21 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .ties li{border-top:1px solid var(--line)}
 .ties li{position:relative}.ties li:not(.n) button{font:400 1.08rem/1.3 var(--serif)}.ties small{font-family:var(--sans)}.ties .n button{padding-right:4.6rem}.ties .n a{position:absolute;right:0;top:.42rem;font-size:.78rem}
 .go{margin-top:1.2rem;font-size:.92rem}
-.top{position:absolute;left:1rem;top:1rem;display:flex;gap:.25rem 1.3rem;flex-wrap:wrap;font:400 1.02rem/1.3 var(--serif);z-index:2;right:1rem}.top button{padding:.1rem 0;color:var(--soft)}.top button:hover{color:var(--deep)}.top button[aria-current=true]{color:var(--deep)}.top #whole::before{content:'';display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--purple);margin-right:.5em;vertical-align:.08em}
+.top{position:absolute;left:1rem;right:.9rem;top:.8rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;font:400 1.02rem/1.3 var(--serif);z-index:2;pointer-events:none}
+.top button{color:var(--soft);padding:.2rem 0}.top button:hover{color:var(--deep)}.top button[aria-current]:not([aria-current=false]){color:var(--deep)}
+.way,.find{pointer-events:auto}.way{flex-wrap:wrap;display:flex;align-items:baseline;min-width:0;flex:1 1 0}
+.way ol{flex:0 1 auto;max-width:calc(100% - 5.5rem);display:flex;list-style:none;padding:0;min-width:0}.way li{display:flex;align-items:center;min-width:0;white-space:nowrap}.way li button{overflow:hidden;text-overflow:ellipsis}
+/* the way there is a small thread, with a dot for every place on it */
+.way li::before{content:'';flex:none;width:.42em;height:.42em;border-radius:50%;box-shadow:0 0 0 1px var(--soft);margin:.05em .5em 0 .1em}.way li.now::before{background:var(--purple);box-shadow:none;width:.5em;height:.5em}
+.way li+li{margin-left:.45rem}.way li+li::before{margin-left:0}.way li:not(:last-child)::after{content:'';flex:none;width:1.5rem;height:1px;background:var(--quiet);margin-left:.5rem;opacity:.7}
+#back{margin-right:.8rem}.step{display:flex;margin-left:.5rem}.step button{padding:.2rem .4rem}
+.tie{flex:1 1 15rem;overflow:hidden;display:flex;align-items:baseline;min-width:0;opacity:0;transition:opacity .35s;white-space:nowrap;color:var(--deep)}.tie.on{opacity:1}.tie::before{content:'';align-self:center;flex:none;width:2.4rem;height:1px;background:var(--purple);margin:0 .6rem 0 .3rem}
+.tie i{overflow:hidden;text-overflow:ellipsis;font-size:.94rem;margin-right:.7rem;color:var(--soft)}.tie button{color:var(--deep);overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;max-width:17rem}.tie:not(.on) button{pointer-events:none}
+.find{position:relative;display:flex;gap:1.3rem;align-items:baseline;flex:none}
+.find input{font:400 .86rem/1.3 var(--sans);width:11.5rem;padding:.3rem 0;border:0;border-bottom:1px solid var(--quiet);border-radius:0;background:none;color:var(--ink);outline-offset:4px;-webkit-appearance:none;appearance:none}.find input::placeholder{color:var(--quiet);opacity:1}.find input:focus{outline:0;border-color:var(--purple)}
+.find ul{position:absolute;right:0;top:100%;margin-top:.4rem;width:21rem;max-width:calc(100vw - 2rem);max-height:60vh;overflow:auto;list-style:none;padding:.3rem 0;background:var(--bg);border:1px solid var(--line)}
+.find li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.34rem .8rem;cursor:pointer;color:var(--ink)}.find li:hover,.find li[aria-selected=true]{color:var(--deep)}.find li small{font:400 .72rem var(--sans);color:var(--quiet)}.find .none{color:var(--quiet);cursor:default}
+.mem{display:flex;flex-wrap:wrap;gap:0 .9rem;padding:0 0 .5rem}.ties li:not(.n) .mem button{width:auto;font:400 .8rem/1.5 var(--sans);color:var(--quiet);padding:.05rem 0}.mem button:hover{color:var(--deep)!important}
 .hint{position:absolute;left:1.1rem;font-size:.84rem;color:var(--deep);bottom:calc(var(--th,5rem) + 1.5rem)}.hint:empty{display:none}
 .tip{position:absolute;left:0;top:0;font-size:.76rem;color:var(--soft);pointer-events:none;white-space:nowrap;opacity:0;transition:opacity .18s}
 .ties button{width:100%;display:flex;gap:.7rem;justify-content:space-between;align-items:baseline;padding:.42rem 0;font-size:.86rem;transition:color .15s}
@@ -58,6 +73,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
  .stage{right:0;bottom:36svh}.panel{width:auto;left:0;top:64svh;border-top:1px solid var(--line);padding:.7rem 1rem;transition:top .35s}
  .panel.open,.panel.about{top:30svh}
  .say{font-size:1.35rem}.info{padding:.7rem 0 1rem}.ties{margin-top:.8rem}.title{font-size:2.5rem;max-width:78%}
- .ties .n a{top:.8rem}.top{font-size:1rem}.ties button,.seg button,.more,.bar button,.top button,.hint{min-height:2.4rem;align-items:center}
+ .ties .n a{top:.8rem}.top{font-size:.95rem;gap:.8rem;top:.4rem}.tie,.step,#all,.way li:not(:nth-last-child(-n+2)){display:none}.find input{width:6.2rem;font-size:16px}.mem button{min-height:2.1rem!important}.ties button,.seg button,.more,.bar button,.top button,.hint{min-height:2.4rem;align-items:center}
 }
+@media (max-width:1250px) and (min-width:761px){.tie i,#all{display:none}.find input{width:8rem}}
 @media (prefers-reduced-motion:reduce){.title,.panel{transition:none}}

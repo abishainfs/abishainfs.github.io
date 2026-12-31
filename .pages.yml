@@ -507,7 +507,7 @@ content:
             collapsed: true
             summary: '{index}. {name}'
         fields:
-          - { name: id, label: 'Short name for the link, no spaces (alamillo)', type: string }
+          - { name: id, label: 'Short name for the link, no spaces (kolumba)', type: string }
           - { name: name, label: Name, type: string }
           - { name: by, label: 'Who, where, when', type: string }
           - { name: text, label: Why you love it, type: text }
@@ -515,5 +515,7 @@ content:
           - { name: hint, label: Hint, type: string }
           - { name: link, label: Link (optional), type: string }
           - { name: link_name, label: Words for the link, type: string }
+          - { name: link2, label: Second link (optional), type: string }
+          - { name: link2_name, label: Words for the second link, type: string }
           - { name: image, label: Picture (optional), type: image }
           - { name: alt, label: Describe the picture, type: string }

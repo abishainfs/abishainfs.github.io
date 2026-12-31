@@ -3,4 +3,4 @@
 <h2>{{ t.name | smartify }}</h2><p class="quiet">{{ t.by | smartify }}</p>
 {%- if t.image %}<img src="{{ t.image | replace_first: '/images/', '/tiny/' | append: '.webp' | relative_url }}" alt="{{ t.alt | escape }}" width="{{ site.data.sizes[t.image][0] }}" height="{{ site.data.sizes[t.image][1] }}" loading="lazy">{% endif %}
 <p>{{ t.text | smartify }}</p>
-{%- if t.link %}<p class="more"><a href="{{ t.link | relative_url }}">{{ t.link_name }}</a></p>{% endif -%}
+{%- if t.link %}<p class="more"><a href="{{ t.link | relative_url }}">{{ t.link_name }}</a>{% if t.link2 %} <a href="{{ t.link2 | relative_url }}">{{ t.link2_name }}</a>{% endif %}</p>{% endif -%}

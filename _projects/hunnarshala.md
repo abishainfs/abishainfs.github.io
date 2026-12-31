@@ -81,9 +81,9 @@ sections:
   alt: 'Handwritten note that says craftsmen, a line, users, then lines that get longer, then designer, with an arrow and the words need for the designer'
 - kind: text
   text: |-
-    **The lean.** The reference is the [Alamillo Bridge](/almirah/#alamillo) in Seville, by Santiago Calatrava, where one leaning pylon holds everything up. I've been excited by his work since I was a young boy. It's really lovely work!
+    **The lean.** The reference is the [Alamillo Bridge](https://calatrava.com/projects/alamillo-bridge-cartuja-viaduct-seville.html) in Seville, by Santiago Calatrava, where one leaning pylon holds everything up. I've been excited by his work since I was a young boy. It's really lovely work!
 
-    There's also the [Gandhi Ghat](/almirah/#gandhi-ghat) at Barrackpore, on the banks of the Hooghly, where some of Gandhi's ashes were immersed.
+    There's also the [Gandhi Ghat](https://artsandculture.google.com/asset/gandhi-ghat-habib-rahman/zQFjlOWVOxKGVQ) at Barrackpore, on the banks of the Hooghly, where some of Gandhi's ashes were immersed.
 - kind: drawing
   drawing: lean
   alt: 'Two line drawings side by side at the same height: the table from its end, with a leg leaning at 60 degrees, and the Alamillo Bridge, with a pylon leaning at 58 degrees and thirteen cables'

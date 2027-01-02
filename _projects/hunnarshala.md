@@ -1,11 +1,10 @@
 ---
 title: A Table at Hunnarshala
-subtitle: Made on the floor of a workshop in Bhuj
+subtitle: 'A low wooden table, made with a karigar in Bhuj'
 year: 2021
 order: 6.5
 selected: true
-cover: /images/hunnarshala/01-deck.jpg
-cover_alt: A low table with a thin wooden top on leaning legs, standing on a wooden deck in front of a thatched roof
+cover: /images/hunnarshala/11-all-of-us.jpg
 blurb: A low table that a few of us made with a carpenter in Bhuj. I still have it.
 facts:
 - label: Where
@@ -108,6 +107,8 @@ sections:
     **How we made it.** The top is five boards that slot into each other, with a frame around them. The slots for the legs were cut by hand, with a chisel, and because the legs lean, the slots have to lean as well.
 
     The legs go all the way up through the top. A rail holds the two sides apart, and a small wooden peg holds the rail.
+
+    We were only there for one day, and there wasn't enough matching wood, which is why one little piece of it is from another tree.
 - kind: gallery
   images:
   - image: /images/hunnarshala/05-chisels.jpg

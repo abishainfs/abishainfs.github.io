@@ -1,6 +1,6 @@
 ---
 title: GO
-subtitle: Getting to know a new city
+subtitle: 'An app and a small device for people who are new to a city'
 blurb: 'An app and a small device for people who have just moved to a city and have no friends there yet. I worked on GO Mate, the device.'
 year: 2023
 order: 5
@@ -23,6 +23,8 @@ sections:
 - kind: text
   text: |-
     People who move to a city for study or work often have time, but no friends there yet and too many options. GO is an app and a small device that help them explore. We designed it for Ahmedabad.
+
+    I was that person too, when I first moved there. Dev was one of the first people who showed me around, in a very unique way. He would take us to these paratha places that only opened on Sundays, and had a very limited number of parathas.
 - kind: video
   video: https://vimeo.com/1155168322
   caption: 'The app and GO Mate, in a film we made for the exhibition.'

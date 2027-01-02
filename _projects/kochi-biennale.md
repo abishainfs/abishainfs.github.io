@@ -36,6 +36,15 @@ sections:
   clean: true
   alt: Shaded section drawing of a vast factory interior beneath a sloping roof, with nozzles in the roof, hoses, small figures and an underground tank
   caption: 'Welcome to the Machine / 2022'
+- kind: text
+  text: |-
+    The title is from Pink Floyd, who I've been listening to since high school.
+
+    In *Discipline and Punish*, Michel Foucault writes about the large workshops and factories, and how they needed "an intense, continuous supervision; it ran right through the labour process" (1977, p. 174). The bigger the machines got, the more there was to watch, until watching became somebody's job. In my factory it's the job of a sensor called the SIR.
+
+    He also describes the timetable as a way of getting "ever more available moments and, from each moment, ever more useful forces" out of people's time (p. 154). In the drawings, even the light is rationed.
+
+    *Foucault, M. (1977). Discipline and Punish: The Birth of the Prison (A. Sheridan, Trans.). Pantheon Books. (Original work published 1975)*
 - kind: framed
   image: /images/kochi-biennale/30-jhula.jpg
   clean: true
@@ -64,6 +73,9 @@ sections:
   - image: /images/kochi-biennale/07-panel.jpg
     alt: One large drawing and seven small ones pinned to a hessian panel
     caption: 'On the wall in Kochi'
+- kind: text
+  text: |-
+    I was kind of heading the collaboration, by liaising with Ryan and everybody else, and taking notes in the meetings. Nobody really expects much from a student project, so people were surprised, and they loved it! The curators really enjoyed it too, and I'm still in touch with Amshu to this day.
 - kind: gallery
   images:
   - image: /images/kochi-biennale/27-with-board.jpg

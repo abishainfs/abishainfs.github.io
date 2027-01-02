@@ -209,3 +209,10 @@ One patient has been given a baton (he confirmed this on 1 January 2027), and no
 - `/experiments/at-that-age/` is a page that stands alone: what people he looks up to were doing at 25 or so. It is a reading copy of a private Claude artifact, where he does the searching. **Not linked from anywhere, not in the sitemap, and `noindex`, at his request.** Don't link it or list it under experiments until he asks.
 - `index.html` has no front matter on purpose, so Jekyll copies it as it is. It only uses the fonts in `assets/fonts/`, and nothing is sent anywhere.
 - `people.json` holds the people. His private notes, the encouragement written for him and the portraits stay in the artifact: never add them here. Findings that only rested on Scribd, blogs or copies of Wikipedia were left out.
+
+## Added 2 January 2027
+- **His answers.** He answered 24 questions in his vault (`Notes/Questions for abishai.in.md`) and the texts on Drift, Casegoods, Passing the Baton, Designing for One, GO, Kochi, Sangam, Hunnarshala, Kieru, Etching, The Wing, ethos and the acknowledgements now use them. Stay close to his words there. The rest of that note is private: don't publish, quote or summarise any of it, here either, unless it is already on a page.
+- **Feedback he agreed with:** subtitles on the front page say what the thing is, in plain words. Drift comes first. More people in the pictures (him too), more humour, more dirt. So choose covers with people where there are any.
+- **The photo on the front page** is set in `_data/look.yml`. He wants one where he looks up into the camera at Casegoods; the file hasn't been found yet, so the clamped lounge chair stands in.
+- **Posters and A Journey Through Puzzles are archived** (`published: false`), until he sends better posters.
+- **Every link that leaves the site opens in a new tab** (end of `assets/site.js`), notes.abishai.in included.

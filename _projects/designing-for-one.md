@@ -1,6 +1,6 @@
 ---
 title: Designing for One
-subtitle: A bed that grows with a child
+subtitle: 'Cushions on a bedsheet, for children who need support while they sleep'
 year: 2026
 order: 2
 selected: true
@@ -80,6 +80,9 @@ sections:
   clean: true
   caption: 'A sleepover'
   alt: 'Drawing of two children tucked into one wooden bed under a yellow blanket with red dots, with the blue cushions put away behind it'
+- kind: text
+  text: |-
+    On the last day, one of the students thanked us for working with them "as you would with a normal person". I've never experienced anything like that, honestly. I wasn't performing in any way, I genuinely loved spending time there, and it was one of those times when the human condition just clicks.
 - kind: wide
   image: /images/designing-for-one/00-group.jpg
   caption: 'All of us outside Sint Gerardus'

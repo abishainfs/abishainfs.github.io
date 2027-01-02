@@ -40,7 +40,9 @@ sections:
   text: |-
     Some of the aquatint didn't come out as planned, and you can see it on the roof and on the right side of the plate. I really loved this plate and wanted to keep working on it, so I stayed back for a few more weeks and put in more layers of aquatint. A lot of the richness and depth in the print comes from that, and I'm so grateful for it, because it was during this time that I learned so much.
 
-    You can also spot small Kashmiri motifs and objects in the water. I felt something very profound about this once I read the chapters on Kashmir in Ramachandra Guha's India After Gandhi. They gave me a different perspective on my own work.
+    You can also spot small Kashmiri motifs and objects in the water. I felt something very profound about this once I read the chapters on Kashmir in Ramachandra Guha's India After Gandhi. They gave me a different perspective on my own work. I kept thinking about all the karigari there, and how people have managed to not lose heart. The human spirit is truly alive and well, I suppose.
+
+    Afterwards I went to visit Ansh, and he had it hung up in his house! (I haven't even framed it in my own yet.) Kashmir has a very special meaning for him and his family, and this is decidedly a morbid take on it, so I don't know if it's a great way to remember their summers.
 - kind: gallery
   images:
   - image: /images/etching/01-house.jpg

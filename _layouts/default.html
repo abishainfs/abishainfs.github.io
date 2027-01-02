@@ -48,6 +48,9 @@
     <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>writing</a>
     <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>contact</a>
   </nav>
+{%- if page.url == "/" %}{% assign me = site.data.look.photo %}{% assign z = site.data.sizes[me] %}
+  <figure class="me"><img src="{{ me | relative_url }}" alt="{{ site.data.look.photo_alt | escape }}" width="{{ z[0] }}" height="{{ z[1] }}"{% include srcset.html src=me phone="45vw" desk="14vw" %} decoding="async"><figcaption>{{ site.data.look.photo_caption | smartify }}</figcaption></figure>
+{%- endif %}
 </aside>
 {%- endunless %}
 <main id="content" tabindex="-1">

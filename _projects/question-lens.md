@@ -1,6 +1,6 @@
 ---
 title: Question Lens
-subtitle: Better questions for people in hospital beds
+subtitle: 'A web tool for writing better interview questions'
 year: 2026
 order: 2.5
 selected: true

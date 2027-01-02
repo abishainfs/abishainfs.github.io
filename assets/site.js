@@ -666,3 +666,9 @@ document.addEventListener('click', e => {
   d.addEventListener('close', () => { d.remove(); document.documentElement.style.overflow = was; a.focus({ preventScroll: true }); });
   document.body.append(d); d.showModal();
 });
+
+// Links that leave the site open in a new tab, also his notes. Set at the moment of the click, so that it works for whatever the overlay brings in.
+document.addEventListener('click', e => {
+  const a = e.target.closest?.('a[href]');
+  if (a && /^https?:$/.test(a.protocol) && a.host !== location.host && !a.target) { a.target = '_blank'; a.rel = 'noopener'; }
+}, true);

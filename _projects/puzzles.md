@@ -1,4 +1,5 @@
 ---
+published: false
 title: A Journey Through Puzzles
 subtitle: 'Two puzzles from a summer course'
 year: 2024

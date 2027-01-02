@@ -1,6 +1,6 @@
 ---
 title: Casegoods
-subtitle: 'Furniture, clients and the workshop'
+subtitle: 'Two and a half years at a furniture studio in Mumbai'
 blurb: I developed furniture here, but I also spoke to clients, wrote quotations and worked with the workshop until a piece was in somebody's home.
 year: 2026
 years: 2023–2026
@@ -44,12 +44,18 @@ sections:
 
     I made sketches, models and drawings, and worked on the joinery, stability and finish. For the [Drift chair](/work/drift-series/), we compared timbers and worked with wood-bending specialists to see what the material would allow.
 
+    I really miss the kaarkhana. You could just go down and make something immediately, and it was never a problem. (I didn't take nearly as much advantage of it as I should have.)
+
     The rest of the pieces and the drawings are in [Drawn at Casegoods](/work/drawn-at-casegoods/).
 - kind: text
   text: |-
     **With clients**
 
     Clients often come with a feeling, or a picture, and that isn't something accounts or the workshop can start from yet. So a good part of my job was turning it into dimensions, materials, finishes, quantities and a delivery address, asking about whatever was missing, and passing each part on to the people who needed it. I handled the day-to-day of this, with senior oversight, and accounts made the formal invoices.
+
+    One client, for example, wrote to us from another city and was going to be in Bombay for a bit. I went back and forth with her architect, and made drawings to explain what's possible and what's not, because I'm a designer and I could. When they came, I received them at the studio, and Isha and I showed them around. Nobody asks you to do all of this. You don't have to, but you still do, because it makes a difference (and they did place the order!).
+
+    It was also my joy to stand there and say that I firmly believe this chair is worth its price, because of how it's made, and the care and effort that has gone into it.
 - kind: text
   text: |-
     **With Case Design**

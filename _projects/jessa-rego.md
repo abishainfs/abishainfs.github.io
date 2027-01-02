@@ -1,10 +1,10 @@
 ---
 title: Passing the Baton
-subtitle: The quiet weeks after the hospital
+subtitle: 'A baton that heart patients take home from the hospital, with an exercise band inside'
 year: 2026
 order: 1
 selected: true
-cover: /images/jessa-rego/01-baton.jpg
+cover: /images/jessa-rego/14-handover.jpg
 blurb: 'A baton for heart patients, handed over as they leave the hospital, for the two to three weeks at home before rehab begins.'
 facts:
 - label: Partner
@@ -109,10 +109,14 @@ sections:
 
     The prototype is 3D printed, and for the final one we proposed a standard aluminium tube, cut to 240 mm. Everything else is meant to stay simple: a cap that pushes in, and a tag in the base, since the metal might stop a phone from reading it. (We still have to test that.)
 
-    We also tried to work out what it would cost. Made in the EU, with the band, the tag and the exercises on it, one baton comes to somewhere between 5 and 10 euros. It's an early estimate to compare materials, and not a quote. A paper tube would be cheaper, and printing them all would cost more.
+    We also tried to work out what it would cost. Made in the EU, with the band, the tag and the exercises on it, one baton comes to somewhere between 5 and 10 euros. It's an early estimate to compare materials, and not a quote.
+
+    Honestly, making a thousand of these in aluminium is a bit of a ridiculous proposition. It's easy to keep clean, which matters in a hospital, but hygiene doesn't mean that it has to cost 10 euros, surely not. Paper was an idea that I kept coming back to. We let go of it because it didn't feel like it had the weight of a baton, but I still think it's the one that would work at scale.
 - kind: text
   text: |-
     We tried it out with the ReGo team and the physios on the ward, and they had suggestions for quite a few things. For example, we had written that patients should drink 1 to 2 litres of water, and they suggested leaving the amount to the care team, since for some patients that's too much.
+
+    Somebody on the team was so excited about all of this that they wanted to have it on the ward and test it, and that made a big difference for me. I think the patients were just happy that somebody was thinking about them. I was moved when one of them gave us his email address, because he wanted to help in any way he could, if it meant that someone else would have a better experience.
 - kind: wide
   image: /images/jessa-rego/09-presenting.jpg
   caption: 'Katherine and I at the final presentation, in the hospital'

@@ -1,9 +1,9 @@
 ---
 title: Drift Series
-subtitle: Collection of Furniture in White Ash
+subtitle: 'A dining chair, a lounge chair and a bar stool in ash, for Casegoods'
 year: 2026
 years: 2025–2026
-order: 3
+order: 0.5
 selected: true
 cover: /images/drift-series/02-dining.jpg
 blurb: "Casegoods' first dining chair, which I worked on from concept to exhibition. The backrest and armrest are one continuous form, cut and carved by hand from three strips of ash."
@@ -117,6 +117,9 @@ sections:
     alt: The first finished chair on a workbench before it was sent to the exhibition
 - kind: text
   text: 'Deviji is the carpenter who built it with us (or should I say, for us). We would draw details together, talk about where it might fail, and change our decisions right there, and this taught me how a design can be challenged and made better.'
+- kind: text
+  text: |-
+    We had our creative differences too. He would feel that a certain joint doesn't make sense, or that we were spending too much time on it, and that we should just put it out and see how it goes. He was happy that I came to him with enough information and drawings, and unhappy that I took so long to make them. (I was just a scared young boy, what was I supposed to do?)
 - kind: note
   title: Ways of Making
   link: https://notes.abishai.in/ways-of-making

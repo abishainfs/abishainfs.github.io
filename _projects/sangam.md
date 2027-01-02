@@ -24,6 +24,9 @@ sections:
   text: 'We picked three street junctions in Varanasi, each one further from the river, and drew what people were doing there.'
 - kind: text
   text: 'Near the ghat they sell incense, brass and samosas, and one street in it''s tea and Benarasi saris. The inner lanes are barely wide enough for two people, and the shops are for whoever lives there.'
+- kind: text
+  text: |-
+    What I remember the most is the light. If you saw some to your left or your right, it meant that the river was close by, or some other opening, and you could hear it getting louder. The stairs and the houses were so old, and for the people there it was just life, while for us it was all a novelty. Many of them found this very funny.
 - kind: gallery
   images:
   - image: /images/sangam/04-lane.jpg

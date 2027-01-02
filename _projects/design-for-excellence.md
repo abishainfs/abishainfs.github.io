@@ -1,6 +1,6 @@
 ---
 title: Design for Excellence
-subtitle: Re-engineering a Showerhead
+subtitle: 'An ordinary showerhead, re-engineered part by part'
 year: 2022
 order: 4
 cover_clean: true

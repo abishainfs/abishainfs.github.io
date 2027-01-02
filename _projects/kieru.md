@@ -26,6 +26,9 @@ sections:
   alt: Section drawing through a store with customers around the shelf, which is stacked with folded cloth and seen from the front and from the side
 - kind: text
   text: 'The brief was a shelving and display unit for small artefacts, marquetry boxes and tableware, and it could only be made from wood. I wanted to understand the material before drawing anything, so I studied the tree first, and then the joints.'
+- kind: text
+  text: |-
+    The name is Japanese. I chose it for what it meant and then promptly forgot, so I had to look it up again: *kieru* (消える) is to disappear, or to go out, like a light.
 - kind: full
   image: /images/kieru/02-tree.jpg
   clean: true

@@ -79,7 +79,6 @@ projects:
     t: 2023.192
     drawn: true
     at: [ahmedabad]
-  puzzles: {pic: puzzles.webp, t: 2024.204}
   casegoods:
     pic: casegoods.webp
     t: 2024.616

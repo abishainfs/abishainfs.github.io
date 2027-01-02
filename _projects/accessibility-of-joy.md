@@ -1,6 +1,6 @@
 ---
 title: The Accessibility of Joy
-subtitle: Who gets to take part in public life?
+subtitle: 'A poster on who gets to take part in public life'
 year: 2026
 order: 6
 cover: /images/accessibility-of-joy/00-cover.jpg

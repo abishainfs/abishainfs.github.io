@@ -29,6 +29,9 @@ sections:
 - kind: story
   story: wing
 - kind: text
+  text: |-
+    The idea of sitting came from the remora, a fish that takes refuge underneath the manta ray. So this is a place of refuge too, and of rest.
+- kind: text
   text: 'I used paper models to translate abstract qualities, such as motion, structure and movement, into form.'
 - kind: gallery
   images:
@@ -62,6 +65,11 @@ sections:
   - image: /images/the-wing/04-seat.jpg
     caption: 'With dog'
     alt: Render of a person sitting on the blue surface of the seat with a dog nearby
+- kind: text
+  text: |-
+    I don't know if it would stand up, honestly. It's a very wishful, fanciful project, and it's also where I taught myself a bit of Grasshopper. But it's how I got to know the work of Ernst Haeckel, Rowena Reed Kostellow and David Pye, and started asking what makes a thing that thing, and not another one.
+
+    I was also going through an [Escofet](https://www.escofet.com) phase at the time. They make really interesting street furniture, and there are plenty of benches out there that look more or less like a manta ray.
 - kind: video
   video: https://vimeo.com/547844092
   alt: 'The Wing: A Seating Artefact'

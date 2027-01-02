@@ -962,3 +962,8 @@ main .project>.bar .quiet{margin-left:auto;margin-right:.7rem}
 .parts text{fill:var(--ink);stroke:none;font:400 14px var(--sans)}.parts .cut{fill:var(--purple);stroke:var(--purple)}.parts .band{fill:none;stroke:#d3322b}.parts path.band:first-of-type,.parts .who{fill:none;stroke:#d3322b}
 .parts .hot{fill:#d3322b;stroke:#d3322b}.parts .lead,.parts .size{fill:none;stroke:var(--quiet);stroke-width:.8}.parts text.size{fill:var(--quiet);stroke:none}.parts .axis{fill:none;stroke:var(--quiet);stroke-width:.8;stroke-dasharray:9 3 1.5 3}
 .project figure:has(.parts),figure:has(>.parts),:has(>.parts){grid-column:auto}
+/* Abishai, on the front page only. */
+.me{margin:1.6rem 0 0}
+.me img{display:block;width:auto;height:auto;max-width:100%;max-height:max(11rem,min(calc(100vh - 43.5rem),24rem))}
+.me figcaption{margin-top:.5rem;color:var(--quiet);font-size:.82rem;line-height:1.4}
+@media(max-width:760px){.me img{max-height:17rem}}

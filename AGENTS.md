@@ -213,6 +213,7 @@ One patient has been given a baton (he confirmed this on 1 January 2027), and no
 ## Added 2 January 2027
 - **His answers.** He answered 24 questions in his vault (`Notes/Questions for abishai.in.md`) and the texts on Drift, Casegoods, Passing the Baton, Designing for One, GO, Kochi, Sangam, Hunnarshala, Kieru, Etching, The Wing, ethos and the acknowledgements now use them. Stay close to his words there. The rest of that note is private: don't publish, quote or summarise any of it, here either, unless it is already on a page.
 - **Feedback he agreed with:** subtitles on the front page say what the thing is, in plain words. Drift comes first. More people in the pictures (him too), more humour, more dirt. So choose covers with people where there are any.
-- **The photo on the front page** is set in `_data/look.yml`. He wants one where he looks up into the camera at Casegoods; the file hasn't been found yet, so the clamped lounge chair stands in.
+- **The photo on the front page** is set in `_data/look.yml`: the one he picked, looking up from his desk. It lies on its side on purpose, don't turn it.
+- **The baton in cardboard** means a standard mailing tube, the kind that prints come in. Say kindly why the team chose aluminium: it was a shared decision.
 - **Posters and A Journey Through Puzzles are archived** (`published: false`), until he sends better posters.
 - **Every link that leaves the site opens in a new tab** (end of `assets/site.js`), notes.abishai.in included.

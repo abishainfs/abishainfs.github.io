@@ -111,7 +111,7 @@ sections:
 
     We also tried to work out what it would cost. Made in the EU, with the band, the tag and the exercises on it, one baton comes to somewhere between 5 and 10 euros. It's an early estimate to compare materials, and not a quote.
 
-    Honestly, making a thousand of these in aluminium is a bit of a ridiculous proposition. It's easy to keep clean, which matters in a hospital, but hygiene doesn't mean that it has to cost 10 euros, surely not. Paper was an idea that I kept coming back to. We let go of it because it didn't feel like it had the weight of a baton, but I still think it's the one that would work at scale.
+    We also thought about cardboard, the standard kind of tube that posters and art prints come in. We let go of it because it didn't feel like it had the weight of a baton, and aluminium is easier to keep clean, which matters in a hospital. But I still think that cardboard could work really well if you had to make a thousand of them.
 - kind: text
   text: |-
     We tried it out with the ReGo team and the physios on the ward, and they had suggestions for quite a few things. For example, we had written that patients should drink 1 to 2 litres of water, and they suggested leaving the amount to the care team, since for some patients that's too much.

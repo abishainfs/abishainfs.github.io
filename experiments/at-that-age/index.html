@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>At that age</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/icons/white.png">
+<style>
+@font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-extra-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
+@font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
+@font-face{font-family:"Inter";src:url(/assets/fonts/inter-extra-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171614);--ink:light-dark(#262626,#eeebe4);--soft:light-dark(#6b6b6b,#a8a49b);--line:light-dark(#dedede,#37352f);--v:light-dark(#7c4af0,#b39aff);--warm:light-dark(#f6f0e2,#24211b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.56 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.g{font-family:"EB Garamond",Garamond,Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(34px,4.6vw,44px);line-height:1.06}h3{font-size:23px;line-height:1.2}
+p{margin:0;overflow-wrap:anywhere}button,input,textarea{font:inherit;color:inherit}
+a,.l{color:var(--v);text-decoration:none}a:hover,.l:hover{text-decoration:underline;text-underline-offset:4px}
+.l{background:none;border:0;padding:0;min-height:44px;cursor:pointer;font-weight:650;text-align:left}.l:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--v);outline-offset:3px}[hidden]{display:none!important}
+.s{color:var(--soft)}.sm{font-size:13.5px}
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(16px,2vw,28px) 70px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:0 44px;align-items:start}
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:1px solid var(--line);min-height:60px;margin-bottom:28px}
+.top div{display:flex;gap:22px;align-items:center}.top .l,.top b{color:var(--ink);font-weight:650}
+.art{position:relative;background:var(--warm);overflow:hidden;margin:0}.art svg,.art img{display:block;width:100%;height:auto}.art img{max-height:560px;object-fit:cover;filter:saturate(.82) contrast(1.04)}
+.art::after{content:"";position:absolute;inset:0;background:var(--grain);pointer-events:none}
+@media(min-width:901px){aside{position:sticky;top:0;max-height:100vh;overflow-y:auto;padding-bottom:24px}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}#home main{display:contents}#home aside{order:1;margin-top:34px}#chart{order:2}#saved{order:3}#person aside{order:-1}#person main .top{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#f{display:grid;grid-template-columns:minmax(0,1fr) 74px auto;gap:0 24px;align-items:end;margin:20px 0 6px}
+#f label{font-size:13.5px;color:var(--soft)}#f input{display:block;width:100%;border:0;border-bottom:1px solid var(--ink);background:none;border-radius:0;height:48px;padding:0;font:24px "EB Garamond",Georgia,serif}
+#f input:focus{outline:0;border-bottom:2px solid var(--v)}#f input::placeholder{color:var(--soft);opacity:.75}
+#msg{min-height:26px;color:var(--soft);margin-bottom:14px}
+.r{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:20px;width:100%;border:0;border-bottom:1px solid var(--line);background:none;padding:0;text-align:left;min-height:62px;align-items:center}
+button.r{cursor:pointer}button.r:hover b{text-decoration:underline;text-underline-offset:4px}
+.r b{font-weight:400;color:var(--v);display:block}.r small{font-size:13.5px;color:var(--soft);display:block;line-height:1.35}
+.t{position:relative;align-self:stretch;min-height:44px;margin-inline:11px}
+.t canvas{position:absolute;top:calc(50% - 11px);height:22px}.t i{position:absolute;top:50%;border-top:1px dotted var(--soft);opacity:.7}
+.t em{position:absolute;top:50%;transform:translate(7px,-50%);font:20px "EB Garamond",Georgia,serif}
+.t s{position:absolute;top:0;bottom:-1px;left:calc(var(--a)*1%);border-left:1px solid var(--v)}
+#ticks span{position:absolute;bottom:3px;transform:translateX(-50%);font-size:13px;color:var(--soft)}
+#sl{position:absolute;inset:0 -11px auto;width:calc(100% + 22px);height:32px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:ew-resize}
+#sl::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--v);border:4px solid var(--bg);box-shadow:0 0 0 1px var(--v)}
+#sl::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--v);border:4px solid var(--bg);box-shadow:0 0 0 1px var(--v)}
+#chart{margin-top:34px}#saved{margin-top:58px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:34px 32px;margin-top:20px}
+.grid button{border:0;background:none;padding:0;text-align:left;cursor:pointer;align-self:start}.grid .art{margin-bottom:10px;aspect-ratio:4/2.8}
+.grid b{font-weight:400;color:var(--v);display:block}.grid span{display:block;font-size:13.5px;color:var(--soft);line-height:1.4}
+#hi p{font:19.5px/1.46 "EB Garamond",Georgia,serif;margin-top:13px}
+.verse{border-block:1px solid var(--line);padding:18px 0;margin-top:24px}.verse q{font:italic 21px/1.38 "EB Garamond",Georgia,serif;display:block;quotes:"“" "”"}.verse small{font-size:13.5px;color:var(--soft);display:block;margin-top:8px}
+@media(max-width:600px){#f{grid-template-columns:74px minmax(0,1fr)}#f>div:first-child{grid-column:1/-1;margin-bottom:10px}.r{grid-template-columns:minmax(0,1fr);gap:0;padding-top:12px}.t{min-height:38px}}
+</style>
+<div class="wrap" id="home"><main>
+<div class="top"><div><b>people</b><button class="l" id="jump" type="button">saved</button></div><button class="l mode" type="button" style="color:var(--v)">dark mode</button></div>
+<h1>what were they doing at <span id="ht">25</span>?</h1>
+<form id="f"><div><label for="q">anyone with a public life</label><input id="q" autocomplete="off" maxlength="90" placeholder="a name, any spelling"></div><div><label for="age">age</label><input id="age" type="number" min="18" max="90" value="25" inputmode="numeric"></div><button class="l" id="go">look them up</button></form>
+<p id="msg" role="status"></p>
+<figure class="art" id="hero" role="img" aria-label="Drawing of a desk by a window at dusk, with books, a lamp, a mug and a red baton"></figure>
+<section id="chart"><h3>how long it took</h3><p class="s sm" style="max-width:62ch;margin-top:6px">Each bar starts at your chosen age, thin and scattered, and fills in by the work they're known for. Drag the purple dot, or press a name.</p>
+<div class="r" style="min-height:58px"><span></span><div class="t" id="ticks"><s></s><input id="sl" type="range" min="0" max="100" value="25" aria-label="Age to compare"></div></div><div id="rows"></div>
+<p class="s sm" style="margin-top:12px">Ages are year minus birth year, so they can be one out.</p></section>
+<section id="saved"><div class="top"><b>saved</b></div><p class="s" id="empty">Nobody yet.</p><div class="grid" id="list"></div><details id="away" hidden style="margin-top:34px"><summary class="s">put away</summary><div class="grid" id="list2"></div></details></section>
+</main>
+<aside><div class="top"><b>about</b></div><h2 class="s">at that age</h2><p class="s" style="margin-top:14px">Looked up with Claude, from the pages listed under each person. Not every source has been checked.</p></aside></div>
+
+<style>
+#wash{height:clamp(150px,22vw,250px)}#person aside .top .mode{display:none}@media(max-width:900px){#person aside .top .mode{display:block}}
+#life{list-style:none;margin:26px 0 0;padding:0 0 8px;display:flex;overflow-x:auto;scroll-snap-type:x proximity}
+#life li{flex:1 0 104px;padding-right:12px;font-size:13.5px;line-height:1.4;color:var(--soft);scroll-snap-align:start}
+#life canvas{display:block;width:calc(100% + 12px);height:20px;margin-bottom:6px}#life b{display:block;font:27px/1.1 "EB Garamond",Georgia,serif;color:var(--ink)}#life .on,#life .on b{color:var(--v)}
+.secs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px;margin-top:38px}
+.secs ul{list-style:none;padding:0;margin:12px 0 0}.secs li{margin-bottom:15px}.secs section{border-top:1px solid var(--line);padding-top:14px}.secs .w{grid-column:1/-1}.secs .w ul{columns:2 280px;column-gap:40px}.secs .w li{break-inside:avoid}
+.src{display:block;font-size:13.5px;color:var(--soft);margin-top:2px}.src b{font-weight:500;color:var(--ink)}
+@media(max-width:620px){.secs{grid-template-columns:minmax(0,1fr)}}
+#you{background:var(--warm);margin-top:40px;padding:clamp(22px,4vw,44px);position:relative}#you::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.55;pointer-events:none}#you>*{position:relative}
+#you p{font:clamp(20px,2.2vw,23px)/1.42 "EB Garamond",Georgia,serif;max-width:56ch;margin-top:14px}#you .verse{border-bottom:0;padding-bottom:0;max-width:56ch}
+#act{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px}
+#note{width:100%;min-height:130px;border:1px solid var(--line);background:none;padding:12px;margin-top:8px;border-radius:0;resize:vertical;font:18px/1.45 "EB Garamond",Georgia,serif}
+#person aside h2{color:var(--soft)}#head{font:20px/1.42 "EB Garamond",Georgia,serif;margin-top:14px}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;align-items:center}
+.links{padding:0;list-style:none;margin:10px 0 0}.links li{margin-bottom:7px;overflow-wrap:anywhere}
+</style>
+<div class="wrap" id="person" hidden><main>
+<div class="top"><div><button class="l back" type="button">people</button></div><button class="l mode" type="button" style="color:var(--v)">dark mode</button></div>
+<div class="art wash" id="wash" aria-hidden="true"></div>
+<ol id="life" tabindex="0" aria-label="Life timeline"></ol>
+<div class="secs" id="s1"></div>
+<div class="secs" id="s2"></div>
+<div class="secs" id="more"><section><h3>dig further</h3><ul class="links" id="goog"></ul></section><section id="sbox"><h3>pages it read</h3><ul class="links" id="srcs"></ul></section></div>
+</main><aside><div class="top"><button class="l back" type="button">all people</button><button class="l mode" type="button" style="color:var(--v)">dark mode</button></div>
+<h2 id="name"></h2><p id="head"></p><div id="opts"></div><p class="s sm" id="st" role="status" style="margin-top:12px"></p>
+<div id="act"><button class="l" id="copy" type="button">Copy for Obsidian</button></div>
+<div id="old" class="sm" style="margin-top:14px"></div></aside></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const C={cream:'#f1ead9',white:'#fcfaf3',sand:'#e5b95f',orange:'#dd7c3a',red:'#d2402f',pink:'#f0bfa6',blue:'#3c5cb5',sky:'#a9c1e6',green:'#2f7358',purple:'#8555f4',brown:'#80593a',ink:'#2a2826'};
+const V=[];
+const P=[["Charlotte Perriand",1903,1999,1928,"The LC4 chaise longue"],["Brian Chesky",1981,0,2008,"Airbnb"],["bell hooks",1952,2021,1981,"Ain't I a Woman"],["Tony Fadell",1969,0,2001,"The iPod"],["Hans J. Wegner",1914,2007,1949,"The Round Chair"],["B.V. Doshi",1927,2023,1962,"Ahmedabad's School of Architecture"],["Charles Eames",1907,1978,1945,"The moulded plywood chairs"],["George Nakashima",1905,1990,1946,"His New Hope workshop"],["Donna Haraway",1944,0,1985,"A Cyborg Manifesto"],["Otl Aicher",1922,1991,1972,"The Munich Olympics identity"],["B.R. Ambedkar",1891,1956,1949,"The Constitution of India"],["Amartya Sen",1933,0,1998,"The Nobel prize in economics"]];
+const DK={blue:'#7593ec',green:'#55ab88',purple:'#a78eff',red:'#ea6654'},mq=matchMedia('(prefers-color-scheme: dark)'),R=document.documentElement,dark=()=>{const m=R.dataset.mode||R.dataset.theme;return m?m=='dark':mq.matches};
+const HUE=['orange','blue','red','green','purple','sand'];
+const S1=[["doing","what they were doing"],["funding","who was paying"],["origins","where it came from"],["doubt","what was unsure or going badly"]],S2=[["people","who they knew, and who came later"],["world","what was happening around them"],["later","what it led to"],["unknown","what the record doesn't say"]];
+const now=new Date(),age=()=>Math.min(90,Math.max(18,parseInt($('age').value)||25));
+const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+
+// Grain: one speckled tile laid over drawings and photos, and stippled bars
+{const c=el('canvas');c.width=c.height=220;const x=c.getContext('2d'),d=x.createImageData(220,220),r=rnd(7);for(let i=0;i<d.data.length;i+=4){const k=r(),v=k<.5?25:255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=k<.13?r()*120:k>.88?r()*105:r()*26}x.putImageData(d,0,0);document.documentElement.style.setProperty('--grain',`url(${c.toDataURL()}) 0 0/165px`)}
+function stipple(c,col,seed,a=.06,b=1){const w=c.clientWidth,h=c.clientHeight;if(!w)return;const q=1.5;c.width=w*q;c.height=h*q;const x=c.getContext('2d'),r=rnd(seed);x.fillStyle=dark()&&DK[col]||C[col]||col;
+ const W=c.width,H=c.height,n=W*H*.62;for(let i=0;i<n;i++){const u=r(),y=(r()+r())/2;if(r()>a+(b-a)*Math.pow(u,1.5))continue;const s=r()<.15?2.3:1.4;x.fillRect(u*W,y*H,s,s)}}
+let sid=0;const NS='http://www.w3.org/2000/svg';
+function scene(a,w,h){const s=document.createElementNS(NS,'svg'),id='d'+sid++;s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.setAttribute('preserveAspectRatio','xMidYMid slice');
+ const mk=(t,o,p)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);(p||s).append(e);return e},df=mk('defs',{});
+ const pt=mk('pattern',{id,width:5,height:5,patternUnits:'userSpaceOnUse',patternTransform:'rotate(32)'},df);mk('circle',{cx:2.5,cy:2.5,r:1.15,fill:'#2a2826','fill-opacity':.5},pt);
+ const pl=mk('pattern',{id:id+'l',width:6,height:6,patternUnits:'userSpaceOnUse',patternTransform:'rotate(32)'},df);mk('circle',{cx:3,cy:3,r:1.5,fill:'#fffaf0','fill-opacity':.6},pl);
+ mk('rect',{width:w,height:h,fill:C[a.bg]||C.cream});
+ for(const q of(Array.isArray(a.shapes)?a.shapes:[]).slice(0,60)){const d=String(q.d||'');if(!/^[Mm][MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+$/.test(d)||d.length>900)continue;
+  if(q.line){mk('path',{d,fill:'none',stroke:C[q.f]||C.ink,'stroke-width':Math.min(14,+q.line||2),'stroke-linecap':'round','stroke-linejoin':'round'});continue}
+  mk('path',{d,fill:C[q.f]||C.sand});if(q.t=='dots'||q.t=='light')mk('path',{d,fill:`url(#${id}${q.t=='light'?'l':''})`})}
+ return s}
+// A random wash of colour, always the same one for the same search
+const WASH=['#f1ead9','#e5b95f','#dd7c3a','#d2402f','#f0bfa6','#3c5cb5','#a9c1e6','#2f7358','#8555f4','#c9b6f7','#f3d9a0','#e88f8a'];
+function wash(box,p){let h=9;for(const c of p.id||p.name)h=h*31+c.charCodeAt(0)|0;const r=rnd(h),q=[...WASH];const k=()=>q.splice(Math.floor(r()*q.length),1)[0],at=()=>`${Math.round(r()*100)}% ${Math.round(r()*100)}%`,z=()=>`${Math.round(55+r()*50)}% ${Math.round(70+r()*60)}%`;
+ box.style.background=[0,1,2].map(()=>`radial-gradient(${z()} at ${at()},${k()},transparent)`).join()+`,linear-gradient(${Math.round(r()*360)}deg,${k()},${k()})`}
+
+const box=(x,y,w,h)=>`M${x} ${y}h${w}v${h}h${-w}Z`,ball=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
+$('hero').append(scene({bg:'pink',shapes:[{d:'M390 0L800 0L800 250L560 250Z',f:'cream',t:'light'},
+{d:box(74,22,286,196),f:'white'},{d:box(86,34,262,172),f:'sky',t:'light'},{d:ball(262,118,34),f:'orange'},{d:'M86 150C130 118 170 132 206 150C250 126 300 130 348 146V206H86Z',f:'purple',t:'dots'},{d:'M86 176C150 156 220 186 348 168V206H86Z',f:'green',t:'dots'},{d:box(212,34,10,172),f:'white'},{d:box(64,214,306,11),f:'brown'},
+{d:box(0,250,800,90),f:'sand'},{d:'M0 292H800V340H0Z',f:'orange',t:'dots'},{d:box(0,247,800,6),f:'brown'},
+{d:'M606 112L688 84L782 250H560Z',f:'sand',t:'light'},{d:'M668 246L706 170L648 104',f:'ink',line:6},{d:'M600 116L630 76L676 64L694 90Z',f:'green',t:'dots'},{d:'M636 250C636 238 702 238 702 250Z',f:'ink'},
+{d:box(420,226,134,22),f:'blue',t:'dots'},{d:box(430,204,112,22),f:'red'},{d:box(430,210,112,3),f:'cream'},{d:box(418,184,118,20),f:'cream',t:'dots'},{d:'M424 184L438 164L548 164L536 184Z',f:'purple',t:'light'},
+{d:'M128 208H176V240C176 249 128 249 128 240Z',f:'white'},{d:'M160 208H176V240C176 246 166 247 160 247Z',f:'sky',t:'dots'},{d:'M128 216C110 214 110 236 128 234',f:'white',line:6},
+{d:'M30 250V212H74V250Z',f:'red',t:'dots'},{d:'M52 212C50 180 30 170 20 150C48 152 56 176 54 212Z',f:'green'},{d:'M52 212C54 168 70 156 84 142C84 176 70 190 56 212Z',f:'green',t:'dots'},{d:'M52 212C46 160 50 130 52 112C66 138 62 176 54 212Z',f:'green',t:'light'},
+{d:'M252 312C230 312 230 276 252 276L398 262C418 262 420 297 400 299Z',f:'red'},{d:'M252 312C240 312 236 300 236 294L414 280C414 290 410 298 400 299Z',f:'red',t:'dots'},{d:'M290 273L344 268L346 302L293 307Z',f:'cream'},{d:'M300 284L336 281M301 293L328 291',f:'ink',line:2},
+{d:'M470 310L492 272L572 276L566 314Z',f:'white'},{d:'M572 276L646 268L652 306L566 314Z',f:'white',t:'dots'},{d:'M500 286L556 289M496 296L554 299M584 288L634 283M584 298L626 294',f:'blue',line:2},{d:'M604 322L690 290',f:'sand',line:7},{d:'M604 322L612 319',f:'ink',line:7}]},800,340));
+
+for(let i=0;i<=100;i+=20){const k=el('span',i);k.style.left=i+'%';$('ticks').prepend(k)}
+
+function chart(){const a=age();$('ht').textContent=a;$('sl').value=a;$('chart').style.setProperty('--a',a);
+ $('rows').replaceChildren(...P.map(([n,b,d,k,w],j)=>{const r=el('button',null,'r'),l=el('div'),t=el('div',null,'t'),at=k-b,end=(d||now.getFullYear())-b,i=el('i'),c=el('canvas'),e=el('em',at);r.type='button';
+  l.append(el('b',n),el('small',`${w}, ${k}`),el('small',at>a?`${at-a} year${at-a==1?'':'s'} later`:at==a?'that same year':'already done'));
+  i.style.cssText=`left:0;width:${end}%`;c.style.cssText=`left:${Math.min(a,at)}%;width:${Math.max(1.6,Math.abs(at-a))}%`;if(at<a)c.style.opacity=.35;e.style.left=Math.max(at,a*(at<a))+'%';
+  t.append(i,el('s'),c,e);r.append(l,t);r.onclick=()=>{$('q').value=n;look(n)};return r}));bars()}
+function bars(){[...$('rows').querySelectorAll('canvas')].forEach((c,j)=>stipple(c,HUE[j%6],j+3));[...$('life').querySelectorAll('canvas')].forEach((c,j)=>stipple(c,c.dataset.c,j+40,+c.dataset.a,+c.dataset.b))}
+const MODES=document.querySelectorAll('.mode'),label=()=>{for(const b of MODES)b.textContent=dark()?'light mode':'dark mode'};
+try{const m=localStorage.getItem('at-that-age-mode');if(m=='dark'||m=='light')R.dataset.mode=m}catch{}label();
+for(const b of MODES)b.onclick=()=>{R.dataset.mode=dark()?'light':'dark';try{localStorage.setItem('at-that-age-mode',R.dataset.mode)}catch{}label();bars()};mq.addEventListener('change',()=>{label();bars()});const tw=new MutationObserver(()=>{label();bars()});tw.observe(R,{attributes:true,attributeFilter:['data-theme']});
+let bw=0;const ro=new ResizeObserver(()=>{if(innerWidth!=bw){bw=innerWidth;bars()}});ro.observe(document.body);
+
+// Keeping everything: each search is its own record, never overwritten or erased, in the page's database and in this browser
+let db=null,saved=[],cur=null,x0;
+const KEY='at-that-age-site',local={},js=x=>{try{return JSON.parse(x)}catch{return null}};
+const toDoc=p=>({name:p.name,asked:p.asked||p.name,age:p.age,items:JSON.stringify(p.items),sources:JSON.stringify(p.sources||[]),note:p.note||'',at:p.at||Date.now(),you:JSON.stringify(p.you||null),pic:p.pic||'',hidden:!!p.hidden,partial:!!p.partial});
+const fromDoc=(id,v)=>({...v,id,items:js(v.items)||[],sources:js(v.sources)||[],you:js(v.you||'null')});
+const same=(a,b)=>JSON.stringify(toDoc(a))==JSON.stringify(toDoc(b));
+function rebuild(){saved=Object.entries(local).map(([id,x])=>fromDoc(id,x.d)).sort((a,b)=>b.at-a.at);list()}
+const tok=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/[^a-z0-9]+/).filter(x=>x.length>2);
+const is=(p,n)=>{const q=tok(n),h=tok(p.name+' '+(p.asked||''));return q.length>0&&q.every(x=>h.includes(x))};
+const pal=(a,b)=>is(a,b.name)||is(b,a.name);
+function card(p){const b=el('button'),a=el('div',null,'art');b.type='button';wash(a,p);const k=saved.filter(x=>x.age==p.age&&pal(x,p)).length;b.append(a,el('b',`${p.name}, at ${p.age}`),el('span',(p.items.find(x=>x.t=='at')||{}).headline||''));if(k>1)b.append(el('span',k+' searches kept'));b.onclick=()=>open(p);return b}
+function list(){const live=[];for(const p of saved)if(!p.hidden&&!live.some(x=>x.age==p.age&&pal(x,p)))live.push(p);const off=saved.filter(p=>p.hidden);
+ $('empty').hidden=live.length>0;$('jump').textContent=live.length?`saved (${live.length})`:'saved';$('list').replaceChildren(...live.map(card));$('away').hidden=!off.length;$('list2').replaceChildren(...off.map(card))}
+function picture(box,p){box.hidden=!(p.pic&&/^[\w.-]+$/.test(p.pic));if(box.hidden)return box.replaceChildren();if(box.dataset.p==p.pic&&box.firstChild)return;box.dataset.p=p.pic;const i=el('img');i.alt='Portrait you added of '+p.name;i.src='/_blob/'+p.pic;box.replaceChildren(i)}
+
+function objs(s){const out=[];let d=0,st=0,q=false,esc=false;for(let i=0;i<s.length;i++){const c=s[i];if(q){if(esc)esc=false;else if(c=='\\')esc=true;else if(c=='"')q=false;continue}
+ if(c=='"'&&d)q=true;else if(c=='{'){if(!d)st=i;d++}else if(c=='}'&&d&&!--d){const o=js(s.slice(st,i+1));if(o&&typeof o.t=='string')out.push(o)}}return out}
+const link=(u,x)=>{if(!/^https:\/\//.test(u||''))return null;const a=el('a',x);a.href=u;a.target='_blank';a.rel='noopener';return a},host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return''}},gg=(q,x)=>'https://www.google.com/search?q='+encodeURIComponent(q)+(x||'');
+
+function draw(){const p=cur;if(!p)return;const g=t=>p.items.filter(x=>x.t==t),who=g('who')[0]||{},at=g('at')[0],stop=g('stop')[0],which=g('which')[0],ok=!!at;
+ $('name').textContent=p.name;$('name').append(el('span',', at '+p.age));
+ $('head').textContent=stop?String(stop.text||''):which?'Which person do you mean?':at?[at.when,at.place].filter(Boolean).join(', ')+'. '+(at.headline||''):'';
+ $('opts').replaceChildren(...(which&&Array.isArray(which.options)?which.options:[]).slice(0,5).map(o=>{const n=[o.name,o.hint].filter(Boolean).join(', '),b=el('button',n,'l');b.style.display='block';b.onclick=()=>look(n);return b}));
+ wash($('wash'),p);const m=g('mile').filter(x=>isFinite(x.age)).sort((a,b)=>a.age-b.age);
+ $('life').replaceChildren(...m.map((x,i)=>{const o=+x.age==p.age,l=el('li',null,o?'on':''),c=el('canvas');c.dataset.c=o?'purple':HUE[i%6];c.dataset.a=i/m.length;c.dataset.b=(i+1)/m.length;l.append(c,el('b',x.age),document.createTextNode(String(x.text||'')));return l}));
+ const sec=L=>L.map(([k,h])=>{const it=g('item').filter(x=>x.sec==k);if(!it.length)return'';const s=el('section',null,k=='people'?'w':''),u=el('ul');s.append(el('h3',h));
+  for(const x of it){const l=el('li'),c=el('span',null,'src'),a=link(x.url,x.src||host(x.url));l.append(el('p',x.text));if(x.sure=='inferred'||x.sure=='disputed'){c.append(el('b',x.sure=='inferred'?'a guess from nearby facts':'sources disagree'));if(a)c.append(', ')}if(a)c.append(a);if(c.childNodes.length)l.append(c);u.append(l)}s.append(u);return s});
+ $('s1').replaceChildren(...sec(S1));$('s2').replaceChildren(...sec(S2));
+ const fin=ok;$('more').hidden=$('copy').hidden=!fin;if(fin){const b=+who.born,n=`"${p.name}"`,y1=b+p.age,yr=b?` ${y1} OR ${y1+1}`:'';
+  $('goog').replaceChildren(...[["the years themselves",`${n} biography${b?` ${y1}..${y1+1}`:' early life'}`],["work and study",`${n}${yr} studied OR worked OR apprenticed`],["money",`${n} scholarship OR fellowship OR salary OR "family money" early career`],["people",`${n} mentor OR teacher OR classmate OR roommate${yr}`],["the place",`${at.place||p.name} ${b?y1:''} history`],["doubt and failure",`${n} early rejected OR failed OR "dropped out" OR unsure`],["in their own words",`${n} interview OR memoir OR letters "when I was" OR "in my twenties"`],["archives",`${n} archive OR papers OR correspondence`],["the breakthrough",`${n} first major work OR breakthrough`]].map(([t,q])=>{const l=el('li');l.append(link(gg(q),t));return l}));
+  const so=(p.sources||[]).map(s=>link(s.url,s.title||host(s.url))).filter(Boolean);$('sbox').hidden=!so.length;$('srcs').replaceChildren(...so.map(a=>{const l=el('li');l.append(a);return l}))}
+ const oth=saved.filter(x=>x.id!=p.id&&pal(x,p));$('old').replaceChildren(...(oth.length&&fin?[el('p','also kept','s'),...oth.map(x=>{const b=el('button',`at ${x.age}, searched ${new Date(x.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`,'l');b.style.display='block';b.onclick=()=>open(x);return b})]:[]));
+ bars()}
+function view(v){$('home').hidden=v;$('person').hidden=!v;scrollTo(0,0);if(!v)bars()}
+function open(p){flush();cur=p;$('q').value=p.name;$('age').value=p.age;chart();view(true);$('st').textContent='';draw()}
+
+function look(n){n=n.trim();if(!n){$('msg').textContent='Type a name first.';$('q').focus();return}
+ const a=age(),had=saved.find(p=>p.age==a&&is(p,n))||saved.find(p=>is(p,n));if(had)return open(had);
+ const k=P.find(x=>tok(n).every(t=>tok(x[0]).includes(t))),yr=k?` ${k[1]+a} OR ${k[1]+a+1}`:'',x=link(gg(`"${n}"${yr} "${a} years old" OR studied OR worked OR early`),'search Google');$('msg').replaceChildren(`${n} isn't here yet, but you can `,x,'.')}
+function flush(){}
+$('f').onsubmit=e=>{e.preventDefault();look($('q').value)};const remember=()=>{try{localStorage.setItem(KEY+'-age',age())}catch{}};
+$('age').oninput=()=>{const v=+$('age').value;if(v>=18&&v<=90)chart()};$('age').onchange=()=>{$('age').value=age();chart();remember()};
+$('sl').oninput=()=>{$('age').value=Math.min(90,Math.max(18,+$('sl').value));const a=age();$('ht').textContent=a;requestAnimationFrame(chart)};$('sl').onchange=remember;
+for(const b of document.querySelectorAll('.back'))b.onclick=()=>{flush();cur=null;view(false);list()};
+$('jump').onclick=()=>$('saved').scrollIntoView();
+function md(p){const g=t=>p.items.filter(x=>x.t==t),at=g('at')[0]||{},w=g('who')[0]||{},sec=L=>L.map(([k,h])=>{const i=g('item').filter(x=>x.sec==k);return i.length?`\n## ${h[0].toUpperCase()+h.slice(1)}\n`+i.map(x=>`- ${x.text}${x.sure=='inferred'?' (inferred)':x.sure=='disputed'?' (sources disagree)':''}${/^https:\/\//.test(x.url||'')?` [${x.src||host(x.url)}](${x.url})`:''}`).join('\n')+'\n':''}).join('');
+ return `---\ncategories:\n  - "[[People]]"\nborn: ${w.born||''}\nsource: generated\n---\n# ${p.name} at ${p.age}\n\n${[at.when,at.place].filter(Boolean).join(', ')}. ${at.headline||''}\n${sec(S1)}${sec(S2)}\n## Timeline\n${g('mile').map(x=>`- ${x.age}: ${x.text}`).join('\n')}\n`}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(md(cur));$('st').textContent='Copied. Paste it into a new note.'}catch{$('st').textContent='Copying was blocked here.'}};
+function start(d){d=d||{};let a=25;try{a=+localStorage.getItem(KEY+'-age')||25}catch{}$('q').value=d.q||'';$('age').value=d.age||a;rebuild();chart();if(d.cur&&d.cur.items&&d.cur.items.length){cur=d.cur;delete cur.writing;view(true);draw()}}
+start();document.fonts&&document.fonts.ready.then(bars);
+fetch('people.json').then(r=>r.json()).then(l=>{for(const d of l)local[d.id]={d};rebuild()}).catch(()=>{$('empty').textContent='These couldn\'t be loaded. Reload to try again.'});
+}
+</script></body></html>

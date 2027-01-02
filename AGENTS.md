@@ -204,3 +204,8 @@ If a page needs a memory, an opinion or a feeling, ask him for it. Don't write i
 `tools/baton.py` draws `_includes/drawings/baton-parts.html` for Passing the Baton. Sizes and costs come from his costing notes of 31 Dec 2026: they are early estimates, with no supplier quotes, and must always be called that. Give costs per baton only, never yearly volumes. The cap and the base are not to size yet.
 
 One patient has been given a baton (he confirmed this on 1 January 2027), and nobody knows yet what happened after that. He will ask Jessa in January. Until then, say only that, and nothing else about the patient.
+
+## At that age, 2 January 2027
+- `/experiments/at-that-age/` is a page that stands alone: what people he looks up to were doing at 25 or so. It is a reading copy of a private Claude artifact, where he does the searching. **Not linked from anywhere, not in the sitemap, and `noindex`, at his request.** Don't link it or list it under experiments until he asks.
+- `index.html` has no front matter on purpose, so Jekyll copies it as it is. It only uses the fonts in `assets/fonts/`, and nothing is sent anywhere.
+- `people.json` holds the people. His private notes, the encouragement written for him and the portraits stay in the artifact: never add them here. Findings that only rested on Scribd, blogs or copies of Wikipedia were left out.
